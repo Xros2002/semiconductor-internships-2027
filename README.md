@@ -31,12 +31,14 @@ one notice; so does its recovery.
    (Private: 2,000 free Actions minutes a month, enough for a run every 30 minutes.
    Public: unlimited minutes, so you can poll every 15 minutes, but anyone can see `jobs.csv`.)
 2. **Push these files** to it (or let Claude push them once the repo is attached to the chat).
-3. **Gmail app password**: turn on 2-Step Verification for your Google account, then create an
-   app password at https://myaccount.google.com/apppasswords (name it "internship tracker").
+3. **Sender account + app password**: use a separate Gmail account just for sending alerts, so
+   your main account's credentials never sit in GitHub. On that account, turn on 2-Step
+   Verification, then create an app password at https://myaccount.google.com/apppasswords
+   (name it "internship tracker").
 4. **Secrets**: repo → Settings → Secrets and variables → Actions → New repository secret:
-   - `GMAIL_USER`: the Gmail address that sends the alerts
-   - `GMAIL_APP_PASSWORD`: the 16-character app password
-   - `ALERT_TO` (optional): where alerts go; defaults to `GMAIL_USER`
+   - `GMAIL_USER`: the sender account's address
+   - `GMAIL_APP_PASSWORD`: the sender account's 16-character app password
+   - `ALERT_TO`: the inbox that should receive alerts (e.g. your main Gmail); defaults to `GMAIL_USER`
 5. **Allow pushes**: Settings → Actions → General → Workflow permissions → "Read and write".
 6. **Test the sources**: Actions → "Internship scan" → Run workflow → mode `check`.
    The run summary lists every source as ok / FAIL with how many intern postings it saw.
