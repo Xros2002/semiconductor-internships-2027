@@ -1,0 +1,86 @@
+# What counts as a match. Seeded from your stated interests (thermal, CFD/FEA,
+# heat transfer, packaging, mechanical and manufacturing roles in semiconductors);
+# to be refined from the skills section of your master resume.
+# After editing keywords, run the workflow once in "rescore" mode.
+
+timezone = "America/Chicago"
+degree = "ms"                 # drops postings limited to Bachelor's-only or PhD-only
+allowed_terms = ["summer 2027", "fall 2027", "winter 2027"]
+us_only = true
+
+[scoring]
+strong_title = 6      # per strong keyword in the job title
+medium_title = 3      # per medium keyword in the job title
+strong_desc = 2       # per distinct strong keyword in the description
+medium_desc = 1       # per distinct medium keyword in the description
+desc_cap = 10         # description contributes at most this much
+strong_tier = 8       # score needed for "Strong match"
+possible_tier = 4     # score needed for "Possible match" (below this: logged, not emailed)
+
+[keywords]
+# Thermal / CFD / FEA / packaging: your main interest
+strong = [
+  "thermal", "heat transfer", "thermal management", "thermal design", "thermal analysis",
+  "thermal simulation", "thermo-mechanical", "thermomechanical", "thermal-fluid",
+  "thermal fluids", "cooling", "liquid cooling", "immersion cooling", "two-phase",
+  "heat sink", "heat pipe", "vapor chamber", "cold plate", "thermal interface material",
+  "junction temperature", "CFD", "computational fluid dynamics", "fluid dynamics",
+  "FEA", "FEM", "finite element", "ANSYS", "Fluent", "Icepak", "COMSOL", "Abaqus",
+  "Star-CCM+", "FloTHERM", "6SigmaET", "OpenFOAM", "packaging", "advanced packaging",
+  "semiconductor packaging", "package design", "package integration",
+  "heterogeneous integration", "warpage", "solder joint", "die attach", "underfill",
+  "flip chip", "thermal test", "thermal characterization",
+]
+# Mechanical / manufacturing / semiconductor process: also wanted
+medium = [
+  "mechanical", "mechanical design", "hardware engineer", "hardware engineering", "hardware development", "product design",
+  "structural", "stress analysis", "vibration", "fatigue", "reliability",
+  "failure analysis", "CAD", "SolidWorks", "Creo", "Siemens NX", "CATIA", "GD&T",
+  "tolerance analysis", "DFM", "design for manufacturing", "manufacturing", "fabrication", "process engineer", "process engineering",
+  "process development", "process integration", "yield", "equipment engineer",
+  "semiconductor equipment", "wafer", "fab", "cleanroom", "etch", "deposition", "CVD",
+  "PVD", "ALD", "CMP", "lithography", "plasma", "vacuum", "chamber", "crystal growth",
+  "silicon carbide", "SiC", "metrology", "design of experiments", "SPC",
+  "statistical process control", "six sigma", "MATLAB", "prototyping", "test fixture",
+  "fixture design", "mechatronics", "materials science", "materials engineering",
+  "fluid mechanics", "fluids", "enclosure", "sheet metal", "injection molding",
+  "additive manufacturing", "MEMS", "opto-mechanical", "optomechanical", "chiplet",
+  "substrate", "interposer", "wire bond", "mold compound",
+]
+
+[title]
+# Postings whose TITLE has one of these are skipped, unless the title also has
+# a keyword above (so "Electrical/Mechanical Engineering Intern" is kept).
+exclude = [
+  "software", "firmware", "embedded", "RTL", "ASIC", "FPGA", "SoC", "CPU",
+  "design verification", "verification", "silicon validation", "post-silicon",
+  "physical design", "VLSI", "analog", "mixed-signal", "digital design", "circuit",
+  "PCB", "mask layout", "IC layout", "signal integrity", "power integrity", "SerDes", "RF", "electrical",
+  "electronics", "data science", "data scientist", "data analyst", "data engineer",
+  "analytics", "machine learning", "deep learning", "AI", "ML", "LLM", "compiler",
+  "kernel", "DevOps", "cloud", "IT", "information technology", "cyber", "security",
+  "network", "web", "frontend", "backend", "full stack", "mobile", "iOS", "Android",
+  "finance", "financial", "accounting", "tax", "audit", "treasury", "marketing", "sales",
+  "communications", "HR", "human resources", "people", "talent", "recruiting", "legal",
+  "counsel", "supply chain", "procurement", "sourcing", "buyer", "logistics", "business",
+  "strategy", "product manager", "program manager", "project manager", "UX", "UI",
+  "graphic", "quant", "applications engineer", "application engineer",
+  "field application", "technical sales", "customer", "chemist", "chemistry", "biology",
+  "architect", "architecture", "tapeout", "copilot",
+]
+
+[flags]
+# Shown as a warning on the alert; postings are NOT dropped for these.
+"US citizenship / clearance" = [
+  "U.S. citizen", "US citizen", "United States citizen", "U.S. citizenship",
+  "US citizenship", "security clearance", "secret clearance", "active clearance", "ITAR",
+]
+"export-control screening" = [
+  "export control", "export controlled", "U.S. person", "US person",
+  "export administration regulations", "deemed export",
+]
+"no visa sponsorship" = [
+  "will not sponsor", "not able to sponsor", "unable to sponsor", "no sponsorship",
+  "does not sponsor", "sponsorship is not available", "without sponsorship",
+  "not provide sponsorship", "not offer sponsorship",
+]

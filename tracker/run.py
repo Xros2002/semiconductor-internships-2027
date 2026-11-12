@@ -1,0 +1,245 @@
+"""Orchestrates one scan: fetch sources -> filter -> fetch new descriptions ->
+score -> email -> save state."""
+from __future__ import annotations
+
+import os
+import sys
+import threading
+import time
+import tomllib
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from . import notify
+from .match import INTERN_RE, Matcher
+from .net import make_session
+from .sources import ADAPTERS
+from .store import Store
+from .textutil import fingerprint, norm_company
+
+MAX_DETAIL_FETCHES = 600
+WORKERS = 8
+
+
+def load_config(root: Path):
+    with open(root / "config" / "sources.toml", "rb") as f:
+        sources = tomllib.load(f)
+    with open(root / "config" / "profile.toml", "rb") as f:
+        profile = tomllib.load(f)
+    return sources, profile
+
+
+class _Sessions:
+    """One requests.Session per worker thread."""
+
+    def __init__(self, factory):
+        self.factory = factory
+        self.local = threading.local()
+
+    def get(self):
+        if not hasattr(self.local, "s"):
+            self.local.s = self.factory()
+        return self.local.s
+
+
+def _allowlist(src, direct_sources):
+    names = [norm_company(n) for n in src.get("companies", [])]
+    names += [norm_company(s["company"]) for s in direct_sources]
+    return [n for n in names if n]
+
+
+def _allowed_company(name: str, allow: list) -> bool:
+    padded = f" {norm_company(name)} "
+    return any(f" {a} " in padded for a in allow)
+
+
+def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
+        session_factory=make_session, sender=notify.send, env=None, log=print):
+    env = os.environ if env is None else env
+    root = Path(root or Path(__file__).resolve().parent.parent)
+    sources_cfg, profile = load_config(root)
+    terms = sources_cfg.get("defaults", {}).get("search", ["intern", "co-op"])
+    srcs = [s for s in sources_cfg["source"] if s.get("enabled", True)]
+    direct = [s for s in srcs if s["type"] != "simplify"]
+    store = Store(root / "data")
+    matcher = Matcher(profile)
+    tz = ZoneInfo(profile.get("timezone", "America/Chicago"))
+    baseline = store.is_empty and mode == "scan"
+    sessions = _Sessions(session_factory)
+
+    # ---------------------------------------------------------------- 1. list postings
+    def fetch(src):
+        t0 = time.time()
+        try:
+            jobs = ADAPTERS[src["type"]][0](src, sessions.get(), terms)
+            return src, jobs, None, time.time() - t0
+        except Exception as e:  # noqa: BLE001 - any failure is reported per source
+            return src, [], f"{type(e).__name__}: {e}"[:300], time.time() - t0
+
+    with ThreadPoolExecutor(WORKERS) as ex:
+        results = list(ex.map(fetch, srcs))
+
+    health_events, failing, table = [], [], []
+    first_scan = set()
+    for src, jobs, err, dt in results:
+        interns = sum(1 for j in jobs if INTERN_RE.search(j.title))
+        if err is None and not store.source_has_history(src["id"]) and not baseline:
+            first_scan.add(src["id"])
+        if mode != "check":
+            ev = store.update_health(src["id"], err is None, interns, err)
+            if ev:
+                health_events.append((ev, src["company"], err or ""))
+        if err:
+            failing.append(src["company"])
+        table.append((src["company"], src["type"], "FAIL" if err else "ok", len(jobs), interns, f"{dt:.1f}s", err or ""))
+
+    # ---------------------------------------------------------------- 2. cheap filters
+    reasons = Counter()
+    known_fps = store.fingerprints()
+    direct_fps, cands = set(), []
+    simplify_fps = set()
+    for src, jobs, err, _ in results:
+        allow = _allowlist(src, direct) if src["type"] == "simplify" else None
+        for j in jobs:
+            r = matcher.title_gate(j)
+            if r:
+                reasons[r.split(":")[0]] += 1
+                continue
+            if allow is not None and not _allowed_company(j.company, allow):
+                reasons["company-not-in-list"] += 1
+                continue
+            if matcher.location_ok(j) is False:
+                reasons["not-us"] += 1
+                continue
+            fp = fingerprint(j.company, j.title)
+            if src["type"] == "simplify":
+                if fp in simplify_fps:
+                    continue
+                simplify_fps.add(fp)
+            else:
+                direct_fps.add(fp)
+            cands.append((src, j, fp))
+
+    # drop Simplify duplicates of postings the direct sources already cover
+    cands = [
+        (s, j, fp) for s, j, fp in cands
+        if s["type"] != "simplify" or (fp not in direct_fps and fp not in known_fps)
+    ]
+
+    if mode == "check":
+        _report(table, reasons, len(cands), 0, [], log, env)
+        return {"table": table, "candidates": len(cands)}
+
+    if mode == "rescore":
+        todo = cands
+    else:
+        todo = [(s, j, fp) for s, j, fp in cands if j.key not in store.seen]
+    todo = todo[:MAX_DETAIL_FETCHES]
+
+    # ---------------------------------------------------------------- 3. descriptions for new ones
+    def detail(item):
+        src, job, fp = item
+        fn = ADAPTERS[src["type"]][1]
+        if fn and not job.detail_loaded:
+            try:
+                fn(src, sessions.get(), job)
+            except Exception as e:  # noqa: BLE001
+                job.extra["title_only"] = True
+                job.extra["detail_error"] = f"{type(e).__name__}: {e}"[:200]
+        return item
+
+    with ThreadPoolExecutor(WORKERS) as ex:
+        todo = list(ex.map(detail, todo))
+
+    # ---------------------------------------------------------------- 4. score
+    new_matches, already_open = [], []
+    for src, job, fp in todo:
+        prev_status = (store.seen.get(job.key) or {}).get("status", "")
+        reason = matcher.evaluate(job)
+        status = f"skip:{reason}" if reason else job.tier
+        if job.extra.get("detail_error"):
+            job.flags.append("JD could not be loaded")
+        store.record(job, status, fp)
+        if reason or job.tier not in ("Strong", "Possible"):
+            if reason:
+                reasons[reason.split(":")[0]] += 1
+            continue
+        if mode == "rescore" and prev_status in ("Strong", "Possible"):
+            continue
+        if baseline or src["id"] in first_scan:
+            already_open.append(job)
+        else:
+            new_matches.append(job)
+
+    # ---------------------------------------------------------------- 5. email, then save
+    now_ct = datetime.now(timezone.utc).astimezone(tz)
+    found_at = now_ct.strftime("%b %d, %I:%M %p %Z")
+    repo = env.get("GITHUB_REPOSITORY")
+    repo_url = f"{env.get('GITHUB_SERVER_URL', 'https://github.com')}/{repo}" if repo else ""
+    if new_matches or already_open or health_events or baseline:
+        subject, text, body = notify.build_digest(
+            new_matches, already_open, found_at=found_at, repo_url=repo_url,
+            health_events=health_events, failing_sources=failing, baseline=baseline,
+        )
+        if dry_run:
+            out = root / "out"
+            out.mkdir(exist_ok=True)
+            (out / "digest.html").write_text(body, encoding="utf-8")
+            (out / "digest.txt").write_text(f"Subject: {subject}\n\n{text}", encoding="utf-8")
+            log(f"[dry-run] email not sent; preview in {out / 'digest.html'}")
+        else:
+            user, pw = env.get("GMAIL_USER"), env.get("GMAIL_APP_PASSWORD")
+            if not user or not pw:
+                log("ERROR: GMAIL_USER / GMAIL_APP_PASSWORD secrets are not set; nothing was saved "
+                    "so these postings will be retried on the next run.")
+                _report(table, reasons, len(cands), len(todo), new_matches + already_open, log, env)
+                return {"error": "missing-email-secrets"}
+            sender(subject, text, body, user=user, password=pw, to=env.get("ALERT_TO") or user)
+            log(f"Email sent: {subject}")
+
+    jd_files = {j.key: store.write_jd(j) for j in new_matches + already_open}
+    store.append_matches(new_matches + already_open, now_ct.strftime("%Y-%m-%d %H:%M %Z"), jd_files)
+    store.prune()
+    if not dry_run:
+        store.save()
+    _report(table, reasons, len(cands), len(todo), new_matches + already_open, log, env)
+    return {
+        "new": new_matches, "already_open": already_open, "health_events": health_events,
+        "evaluated": len(todo), "candidates": len(cands), "table": table, "baseline": baseline,
+    }
+
+
+def _report(table, reasons, n_cands, n_eval, matches, log, env):
+    lines = ["| Source | Type | Status | Postings | Intern | Time | Error |", "|---|---|---|---|---|---|---|"]
+    for row in sorted(table, key=lambda r: (r[2] != "FAIL", r[0])):
+        lines.append("| " + " | ".join(str(x).replace("|", "/")[:120] for x in row) + " |")
+    summary = [
+        f"Candidates after filters: {n_cands} · evaluated this run: {n_eval} · alerts: {len(matches)}",
+        "",
+        "Filtered out: " + ", ".join(f"{k} {v}" for k, v in reasons.most_common()),
+        "",
+        *lines,
+    ]
+    if matches:
+        summary += ["", "### Matches"] + [f"- **{j.tier}** {j.company} — [{j.title}]({j.url})" for j in matches]
+    text = "\n".join(summary)
+    log(text)
+    path = env.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write(text + "\n")
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    dry = "--dry-run" in argv
+    argv = [a for a in argv if a != "--dry-run"]
+    mode = argv[0] if argv else "scan"
+    if mode not in ("scan", "check", "rescore"):
+        print("usage: python -m tracker [scan|check|rescore] [--dry-run]")
+        return 2
+    result = run(mode, dry_run=dry)
+    return 1 if result.get("error") else 0

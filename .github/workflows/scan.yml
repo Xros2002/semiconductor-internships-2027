@@ -1,0 +1,54 @@
+name: Internship scan
+
+on:
+  schedule:
+    # Every 30 minutes (UTC). Odd minutes avoid GitHub's top-of-hour backlog.
+    # In a public repo you can use "*/15 * * * *" for free.
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scan = normal run · check = test every source, no email · rescore = re-score open postings after editing keywords"
+        type: choice
+        options: [scan, check, rescore]
+        default: scan
+
+permissions:
+  contents: write
+
+concurrency:
+  group: internship-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      # The runner's built-in Python 3.12 is used directly (no setup step) to keep
+      # each run under one billed minute.
+      - name: Install
+        run: python3 -m pip install -q --break-system-packages -r requirements.txt
+
+      - name: Run tracker
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+        run: python3 -m tracker ${{ github.event.inputs.mode || 'scan' }}
+
+      - name: Save tracker state
+        if: ${{ (github.event.inputs.mode || 'scan') != 'check' }}
+        run: |
+          git config user.name "internship-tracker"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -q -m "tracker: update state"
+            git pull -q --rebase
+            git push -q
+          fi

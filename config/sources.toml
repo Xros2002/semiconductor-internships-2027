@@ -1,0 +1,372 @@
+# Career sites the tracker polls.
+#
+# verified = true  -> the site address was confirmed from a live posting URL
+# verified = false -> best-known address; the "check" run tells you if it works
+# Set enabled = false to pause a source. To add a company, copy a block of the
+# same type and change the fields (the "check" run will confirm it works).
+
+[defaults]
+search = ["intern", "co-op"]   # search words sent to sites that take a query
+
+# ======================================================== Workday
+[[source]]
+id = "amat"
+company = "Applied Materials"
+type = "workday"
+host = "amat.wd1.myworkdayjobs.com"
+tenant = "amat"
+site = "External"
+verified = true
+
+[[source]]
+id = "nvidia"
+company = "NVIDIA"
+type = "workday"
+host = "nvidia.wd5.myworkdayjobs.com"
+tenant = "nvidia"
+site = "NVIDIAExternalCareerSite"
+max_pages = 25
+verified = true
+
+[[source]]
+id = "kla"
+company = "KLA"
+type = "workday"
+host = "kla.wd1.myworkdayjobs.com"
+tenant = "kla"
+site = "Search"
+verified = true
+
+[[source]]
+id = "globalfoundries"
+company = "GlobalFoundries"
+type = "workday"
+host = "globalfoundries.wd1.myworkdayjobs.com"
+tenant = "globalfoundries"
+site = "External"
+verified = true
+
+[[source]]
+id = "marvell"
+company = "Marvell"
+type = "workday"
+host = "marvell.wd1.myworkdayjobs.com"
+tenant = "marvell"
+site = "MarvellCareers"
+verified = true
+
+[[source]]
+id = "nxp"
+company = "NXP Semiconductors"
+type = "workday"
+host = "nxp.wd3.myworkdayjobs.com"
+tenant = "nxp"
+site = "careers"
+verified = true
+
+[[source]]
+id = "tel"
+company = "Tokyo Electron"
+type = "workday"
+host = "tel.wd3.myworkdayjobs.com"
+tenant = "tel"
+site = "tel-careers"
+verified = true
+
+[[source]]
+id = "entegris"
+company = "Entegris"
+type = "workday"
+host = "entegris.wd1.myworkdayjobs.com"
+tenant = "entegris"
+site = "entegriscareers"
+verified = true
+
+[[source]]
+id = "hp"
+company = "HP Inc."
+type = "workday"
+host = "hp.wd5.myworkdayjobs.com"
+tenant = "hp"
+site = "ExternalCareerSite"
+verified = true
+
+[[source]]
+id = "jabil"
+company = "Jabil"
+type = "workday"
+host = "jabil.wd5.myworkdayjobs.com"
+tenant = "jabil"
+site = "Jabil_Careers"
+verified = true
+
+[[source]]
+id = "intel"
+company = "Intel"
+type = "workday"
+host = "intel.wd1.myworkdayjobs.com"
+tenant = "intel"
+site = "External"
+max_pages = 25
+verified = false
+
+[[source]]
+id = "micron"
+company = "Micron Technology"
+type = "workday"
+host = "micron.wd1.myworkdayjobs.com"
+tenant = "micron"
+site = "External"
+verified = false
+
+[[source]]
+id = "adi"
+company = "Analog Devices"
+type = "workday"
+host = "analogdevices.wd1.myworkdayjobs.com"
+tenant = "analogdevices"
+site = "External"
+verified = false
+
+[[source]]
+id = "microchip"
+company = "Microchip Technology"
+type = "workday"
+host = "wd5.myworkdaysite.com"
+tenant = "microchiphr"
+site = "External"
+verified = false
+
+[[source]]
+id = "broadcom"
+company = "Broadcom"
+type = "workday"
+host = "broadcom.wd1.myworkdayjobs.com"
+tenant = "broadcom"
+site = "External_Career"
+verified = false
+
+[[source]]
+id = "seagate"
+company = "Seagate"
+type = "workday"
+host = "seagatecareers.wd1.myworkdayjobs.com"
+tenant = "seagatecareers"
+site = "careers"
+verified = false
+
+[[source]]
+id = "dell"
+company = "Dell Technologies"
+type = "workday"
+host = "dell.wd1.myworkdayjobs.com"
+tenant = "dell"
+site = "External"
+verified = false
+
+[[source]]
+id = "samsung"
+company = "Samsung Semiconductor"
+type = "workday"
+host = "sec.wd3.myworkdayjobs.com"
+tenant = "sec"
+site = "Samsung_Careers"
+verified = false
+
+[[source]]
+id = "logitech"
+company = "Logitech"
+type = "workday"
+host = "logitech.wd5.myworkdayjobs.com"
+tenant = "logitech"
+site = "Logitech"
+verified = false
+
+# ======================================================== Oracle Recruiting Cloud
+[[source]]
+id = "onsemi"
+company = "onsemi"
+type = "oracle"
+host = "hctz.fa.us2.oraclecloud.com"
+site = "CX_1001"
+verified = true
+
+[[source]]
+id = "nokia"
+company = "Nokia"
+type = "oracle"
+host = "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com"
+site = "CX_1"
+verified = true
+
+[[source]]
+id = "ti"
+company = "Texas Instruments"
+type = "oracle"
+host = "edbz.fa.us2.oraclecloud.com"
+site = "CX"
+verified = false
+
+# ======================================================== SmartRecruiters
+[[source]]
+id = "renesas"
+company = "Renesas Electronics"
+type = "smartrecruiters"
+company_id = "RenesasElectronics"
+verified = true
+
+[[source]]
+id = "bosch"
+company = "Bosch"
+type = "smartrecruiters"
+company_id = "BoschGroup"
+verified = true
+
+[[source]]
+id = "wdc"
+company = "Western Digital"
+type = "smartrecruiters"
+company_id = "WesternDigital"
+verified = false
+
+# ======================================================== Eightfold / Jibe / Amazon
+[[source]]
+id = "qualcomm"
+company = "Qualcomm"
+type = "eightfold"
+host = "qualcomm.eightfold.ai"
+domain = "qualcomm.com"
+verified = true
+
+[[source]]
+id = "amd"
+company = "AMD"
+type = "jibe"
+host = "careers.amd.com"
+job_path = "/careers-home/jobs/"
+verified = false
+
+[[source]]
+id = "amazon"
+company = "Amazon"
+type = "amazon"
+queries = [
+  "mechanical engineer intern",
+  "thermal engineer intern",
+  "hardware engineer intern",
+  "manufacturing engineer intern",
+  "reliability engineer intern",
+]
+verified = false
+
+# ======================================================== SuccessFactors (HTML sites)
+[[source]]
+id = "corning"
+company = "Corning"
+type = "successfactors"
+host = "corningjobs.corning.com"
+verified = true
+
+[[source]]
+id = "lam"
+company = "Lam Research"
+type = "successfactors"
+host = "careers.lamresearch.com"
+verified = false
+
+# ======================================================== Greenhouse / Ashby
+[[source]]
+id = "tenstorrent"
+company = "Tenstorrent"
+type = "greenhouse"
+token = "tenstorrent"
+verified = true
+
+[[source]]
+id = "hpiq"
+company = "HP IQ"
+type = "greenhouse"
+token = "hpiq"
+verified = true
+
+[[source]]
+id = "cerebras"
+company = "Cerebras"
+type = "greenhouse"
+token = "cerebrassystems"
+verified = false
+
+[[source]]
+id = "lightmatter"
+company = "Lightmatter"
+type = "greenhouse"
+token = "lightmatter"
+verified = false
+
+[[source]]
+id = "groq"
+company = "Groq"
+type = "greenhouse"
+token = "groq"
+verified = false
+
+[[source]]
+id = "oura"
+company = "Oura"
+type = "greenhouse"
+token = "oura"
+verified = false
+
+[[source]]
+id = "skydio"
+company = "Skydio"
+type = "ashby"
+org = "skydio"
+verified = true
+
+# Other hardware employers, paused by default (outside semis / consumer electronics).
+[[source]]
+id = "anduril"
+company = "Anduril"
+type = "greenhouse"
+token = "andurilindustries"
+enabled = false
+verified = true
+
+[[source]]
+id = "zoox"
+company = "Zoox"
+type = "lever"
+org = "zoox"
+enabled = false
+verified = true
+
+# ======================================================== Community feed (catch-all)
+# The Simplify / Pitt CSC list, refreshed hourly. Catches companies the
+# direct sources above don't cover (Apple, Tesla, Google, Meta, TSMC ...).
+# Only listings from companies below (plus every company above) are kept.
+[[source]]
+id = "simplify"
+company = "Simplify list"
+type = "simplify"
+url = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
+max_age_days = 14
+verified = true
+companies = [
+  "Apple", "Google", "Meta", "Microsoft", "Tesla", "Amkor", "TSMC",
+  "Taiwan Semiconductor", "Infineon", "ASML", "Lam Research", "Texas Instruments",
+  "AMD", "Advanced Micro Devices", "Samsung", "SK hynix", "Sandisk", "Western Digital",
+  "Seagate", "Micron", "Intel", "Qorvo", "Skyworks", "Cirrus Logic", "Wolfspeed",
+  "Coherent", "Lumentum", "MKS Instruments", "Teradyne", "Advantest", "FormFactor",
+  "Onto Innovation", "Veeco", "Axcelis", "Kulicke", "Ultra Clean", "Ichor",
+  "Brewer Science", "SkyWater", "Rapidus", "STMicroelectronics", "Silicon Labs",
+  "Synaptics", "Garmin", "Sonos", "Bose", "Logitech", "GoPro", "Peloton", "Fitbit",
+  "Oura", "Whoop", "Framework", "Dell", "Lenovo", "Cisco", "Arista", "Juniper",
+  "Hewlett Packard Enterprise", "Supermicro", "Super Micro", "Corning", "Entegris",
+  "Nokia", "Ciena", "Infinera", "Ayar Labs", "Celestial AI", "Etched", "d-Matrix",
+  "SambaNova", "Rivos", "Graphcore", "Lightmatter", "Cerebras", "Groq", "Tenstorrent",
+  "Annapurna", "Amazon", "Qualcomm", "Broadcom", "Marvell", "NVIDIA", "KLA",
+  "Applied Materials", "Tokyo Electron", "GlobalFoundries", "onsemi", "NXP",
+  "Analog Devices", "Microchip", "Renesas", "Bosch", "HP", "HP IQ", "Jabil", "Flex",
+  "Foxconn", "Celestica", "Sanmina", "Skydio", "DJI",
+]

@@ -1,0 +1,374 @@
+"""Offline tests: every source adapter is fed recorded-format responses, then a
+full scan runs twice (baseline, then one new posting)."""
+from __future__ import annotations
+
+import html
+import json
+import shutil
+import tempfile
+import time
+import unittest
+from pathlib import Path
+
+from tracker.match import Matcher, is_us, season_pairs
+from tracker.models import Job
+from tracker.run import load_config, run
+from tracker.textutil import html_to_text
+
+REPO = Path(__file__).resolve().parent.parent
+
+TEST_SOURCES = """
+[defaults]
+search = ["intern"]
+
+[[source]]
+id = "amat"
+company = "Applied Materials"
+type = "workday"
+host = "amat.wd1.myworkdayjobs.com"
+tenant = "amat"
+site = "External"
+
+[[source]]
+id = "tenstorrent"
+company = "Tenstorrent"
+type = "greenhouse"
+token = "tenstorrent"
+
+[[source]]
+id = "onsemi"
+company = "onsemi"
+type = "oracle"
+host = "hctz.fa.us2.oraclecloud.com"
+site = "CX_1001"
+
+[[source]]
+id = "renesas"
+company = "Renesas Electronics"
+type = "smartrecruiters"
+company_id = "RenesasElectronics"
+
+[[source]]
+id = "qualcomm"
+company = "Qualcomm"
+type = "eightfold"
+host = "qualcomm.eightfold.ai"
+domain = "qualcomm.com"
+
+[[source]]
+id = "amd"
+company = "AMD"
+type = "jibe"
+host = "careers.amd.com"
+
+[[source]]
+id = "amazon"
+company = "Amazon"
+type = "amazon"
+queries = ["mechanical engineer intern"]
+
+[[source]]
+id = "corning"
+company = "Corning"
+type = "successfactors"
+host = "corningjobs.corning.com"
+
+[[source]]
+id = "lam"
+company = "Lam Research"
+type = "successfactors"
+host = "careers.lamresearch.com"
+
+[[source]]
+id = "skydio"
+company = "Skydio"
+type = "ashby"
+org = "skydio"
+
+[[source]]
+id = "zoox"
+company = "Zoox"
+type = "lever"
+org = "zoox"
+
+[[source]]
+id = "simplify"
+company = "Simplify list"
+type = "simplify"
+url = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
+companies = ["Apple", "Tesla"]
+"""
+
+THERMAL_JD = (
+    "<p>Join our thermal team.</p><ul><li>Run CFD and FEA simulations in ANSYS Fluent and Icepak</li>"
+    "<li>Design cold plates and heat sinks for semiconductor equipment</li>"
+    "<li>Heat transfer fundamentals, SolidWorks, MATLAB</li></ul>"
+)
+
+
+class FakeResp:
+    def __init__(self, data=None, text=None, status=200):
+        self._data, self.status_code = data, status
+        self.text = text if text is not None else json.dumps(data)
+
+    def json(self):
+        return self._data if self._data is not None else json.loads(self.text)
+
+
+class World:
+    """Fake internet. `extra_amat` lets a test add a posting between runs."""
+
+    def __init__(self):
+        self.extra_amat = []
+        now = int(time.time())
+        self.simplify = [
+            {"id": "s1", "company_name": "Apple", "title": "Thermal Engineering Intern",
+             "locations": ["Cupertino, CA"], "url": "https://jobs.apple.com/x", "date_posted": now - 3600,
+             "active": True, "is_visible": True, "terms": ["Summer 2027"], "sponsorship": "Other"},
+            {"id": "s2", "company_name": "Applied Materials",
+             "title": "Thermal Engineering Intern - Summer 2027 (Master's)", "locations": ["Santa Clara, CA"],
+             "url": "https://amat/x", "date_posted": now, "active": True, "is_visible": True, "terms": ["Summer 2027"]},
+            {"id": "s3", "company_name": "Random Startup", "title": "Mechanical Intern", "locations": ["NYC"],
+             "url": "https://r/x", "date_posted": now, "active": True, "is_visible": True, "terms": ["Summer 2027"]},
+            {"id": "s4", "company_name": "Tesla", "title": "Mechanical Design Engineer Intern",
+             "locations": ["Palo Alto, CA"], "url": "https://t/x", "date_posted": now, "active": True,
+             "is_visible": True, "terms": ["Spring 2027"], "sponsorship": "US Citizenship Required"},
+        ]
+
+    def amat_postings(self):
+        base = [
+            ("/job/Santa-Clara-CA/Thermal-Engineering-Intern_R1", "Thermal Engineering Intern - Summer 2027 (Master's)", "Santa Clara, CA"),
+            ("/job/Santa-Clara-CA/ME-Intern-Bachelors_R2", "2027 Summer Mechanical Engineer Intern (Bachelor’s)", "Santa Clara, CA"),
+            ("/job/Austin-TX/Software-Intern_R3", "Software Engineering Intern", "Austin, TX"),
+            ("/job/Austin-TX/Process-Engineer-Intern_R4", "Process Engineer Intern", "2 Locations"),
+            ("/job/Singapore/ME-Intern_R5", "Mechanical Engineering Intern", "Singapore"),
+            ("/job/Santa-Clara-CA/Old-Intern_R6", "Summer 2026 Mechanical Intern", "Santa Clara, CA"),
+            ("/job/Santa-Clara-CA/SC-Intern_R7", "Supply Chain Intern", "Santa Clara, CA"),
+        ] + self.extra_amat
+        return [{"title": t, "externalPath": p, "locationsText": l, "postedOn": "Posted Today"} for p, t, l in base]
+
+    def __call__(self, method, url, kw):
+        if "amat.wd1" in url and url.endswith("/jobs"):
+            body = kw["json"]
+            posts = self.amat_postings()
+            page = posts[body["offset"]: body["offset"] + body["limit"]]
+            return FakeResp({"total": len(posts), "jobPostings": page})
+        if "amat.wd1" in url:
+            path = url.split("/External", 1)[1]
+            desc = THERMAL_JD
+            locs = {"location": "Santa Clara, CA", "additionalLocations": []}
+            if "Process" in path:
+                desc = "<p>Wafer etch and deposition process development; DOE, SPC, yield, cleanroom work.</p>"
+                locs = {"location": "Austin, TX", "additionalLocations": ["Gloucester, MA"]}
+            if "Packaging" in path:
+                desc = "<p>Advanced packaging: warpage, underfill, FEA of solder joints.</p>"
+            return FakeResp({"jobPostingInfo": {"jobDescription": desc, **locs,
+                                                "externalUrl": "https://amat.wd1.myworkdayjobs.com/External" + path}})
+        if "boards-api.greenhouse.io" in url:
+            content = html.escape("<p>Thermal mechanical design for AI servers. CFD, heat sinks. "
+                                  "Candidates must pass export control screening.</p>")
+            return FakeResp({"jobs": [
+                {"id": 11, "title": "Thermal Mechanical Engineering Intern", "absolute_url": "https://gh/11",
+                 "location": {"name": "Austin, Texas, United States"}, "updated_at": "2026-11-10T00:00:00Z",
+                 "content": content},
+                {"id": 12, "title": "Software Intern", "absolute_url": "https://gh/12",
+                 "location": {"name": "Austin, TX"}, "content": ""},
+            ]})
+        if "recruitingCEJobRequisitions?" in url:
+            return FakeResp({"items": [{"TotalJobsCount": 1, "requisitionList": [
+                {"Id": "2506", "Title": "Packaging Engineering Intern", "PostedDate": "2026-11-11",
+                 "PrimaryLocation": "Phoenix, AZ, United States", "PrimaryLocationCountry": "US"}]}]})
+        if "recruitingCEJobRequisitionDetails" in url:
+            return FakeResp({"items": [{"ExternalDescriptionStr": "<p>Flip chip advanced packaging, warpage, thermal test.</p>"}]})
+        if "api.smartrecruiters.com" in url and url.split("?")[0].endswith("/postings"):
+            return FakeResp({"totalFound": 2, "content": [
+                {"id": "744", "name": "Applications Engineer Intern", "releasedDate": "2026-11-11",
+                 "location": {"city": "San Jose", "region": "CA", "country": "us"}},
+                {"id": "745", "name": "Reliability Engineering Intern", "releasedDate": "2026-11-11",
+                 "location": {"city": "San Jose", "region": "CA", "country": "us"}},
+            ]})
+        if "api.smartrecruiters.com" in url:
+            return FakeResp({"jobAd": {"sections": {"jobDescription": {"text": "<p>Reliability testing, failure analysis, vibration and thermal cycling.</p>"}}}})
+        if "eightfold.ai/api/apply/v2/jobs?" in url:
+            return FakeResp({"count": 1, "positions": [
+                {"id": 4467, "name": "Mechanical Engineering Intern - Thermal", "t_create": int(time.time()),
+                 "location": "San Diego, California, United States of America",
+                 "canonicalPositionUrl": "https://qualcomm.eightfold.ai/careers/job/4467"}]})
+        if "eightfold.ai/api/apply/v2/jobs/" in url:
+            return FakeResp({"job_description": "<p>Thermal design of mobile devices using Icepak and FloTHERM.</p>"})
+        if "careers.amd.com/api/jobs" in url:
+            return FakeResp({"totalCount": 1, "jobs": [{"data": {
+                "req_id": "63823", "title": "Thermal Mechanical Engineer Co-op/Intern", "full_location": "Austin, Texas",
+                "country": "United States", "posted_date": "2026-11-11T00:00:00",
+                "description": "<p>Liquid cooling for GPUs. Must be a U.S. citizen.</p>"}}]})
+        if "amazon.jobs" in url:
+            return FakeResp({"jobs": [{"id_icims": "1059", "title": "Mechanical Engineer Intern, Project Kuiper",
+                                       "normalized_location": "Redmond, Washington, USA", "posted_date": "November 11, 2026",
+                                       "job_path": "/en/jobs/1059", "description": "Design enclosures in Creo; FEA; vibration."}]})
+        if "corningjobs.corning.com/search" in url:
+            if "startrow=0" not in url:
+                return FakeResp(text="<html><table></table></html>")
+            page = """<table><tr class="data-row"><td><span class="jobTitle hidden-phone">
+              <a href="/job/Corning-Intern-Haptic/1446860600/" class="jobTitle-link">Intern, Haptic Metrology &amp; Stylus Tablet Development – Summer 2027</a></span>
+              <div class="visible-phone"><a class="jobTitle-link" href="/job/Corning-Intern-Haptic/1446860600/">dup</a></div></td>
+              <td><span class="jobLocation">Corning, NY, US, 14831</span></td><td><span class="jobDate">Nov 4, 2026</span></td></tr></table>"""
+            return FakeResp(text=page)
+        if "corningjobs.corning.com/job/" in url:
+            return FakeResp(text='<html><span class="jobdescription"><p>Mechanical design of test fixtures in SolidWorks; metrology; prototyping.</p></span><footer>x</footer></html>')
+        if "api.ashbyhq.com" in url:
+            return FakeResp({"jobs": [{"id": "a1", "title": "Hardware Test and Reliability Intern - Summer 2027",
+                                       "location": "San Mateo, California", "jobUrl": "https://ashby/a1",
+                                       "publishedAt": "2026-11-01T00:00:00Z", "isListed": True,
+                                       "descriptionPlain": "Drop test, vibration, environmental test fixtures.",
+                                       "address": {"postalAddress": {"addressCountry": "United States"}}}]})
+        if "api.lever.co" in url:
+            return FakeResp([{"id": "l1", "text": "Thermal Systems Intern", "hostedUrl": "https://lever/l1",
+                              "createdAt": int(time.time() * 1000),
+                              "categories": {"location": "Foster City, CA"},
+                              "descriptionPlain": "Battery thermal management and CFD.", "lists": []}])
+        if "listings.json" in url:
+            return FakeResp(self.simplify)
+        return FakeResp({"error": "not found"}, status=404)
+
+
+class FakeSession:
+    def __init__(self, world):
+        self.world = world
+        self.headers = {}
+
+    def request(self, method, url, timeout=None, **kw):
+        return self.world(method, url, kw)
+
+
+def make_root(tmp: Path) -> Path:
+    (tmp / "config").mkdir(parents=True)
+    shutil.copy(REPO / "config" / "profile.toml", tmp / "config" / "profile.toml")
+    (tmp / "config" / "sources.toml").write_text(TEST_SOURCES)
+    return tmp
+
+
+class EndToEnd(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.root = make_root(self.tmp)
+        self.world = World()
+        self.sent = []
+        self.env = {"GMAIL_USER": "me@example.com", "GMAIL_APP_PASSWORD": "x",
+                    "GITHUB_REPOSITORY": "someone/internship-tracker"}
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp)
+
+    def _run(self, mode="scan"):
+        return run(mode, root=self.root, session_factory=lambda: FakeSession(self.world),
+                   sender=lambda *a, **k: self.sent.append((a, k)), env=self.env, log=lambda *_: None)
+
+    def test_baseline_then_new_posting(self):
+        r1 = self._run()
+        self.assertTrue(r1["baseline"])
+        titles = {(j.company, j.title): j for j in r1["already_open"]}
+        expected = {
+            ("Applied Materials", "Thermal Engineering Intern - Summer 2027 (Master's)"),
+            ("Applied Materials", "Process Engineer Intern"),
+            ("Tenstorrent", "Thermal Mechanical Engineering Intern"),
+            ("onsemi", "Packaging Engineering Intern"),
+            ("Renesas Electronics", "Reliability Engineering Intern"),
+            ("Qualcomm", "Mechanical Engineering Intern - Thermal"),
+            ("AMD", "Thermal Mechanical Engineer Co-op/Intern"),
+            ("Amazon", "Mechanical Engineer Intern, Project Kuiper"),
+            ("Corning", "Intern, Haptic Metrology & Stylus Tablet Development – Summer 2027"),
+            ("Skydio", "Hardware Test and Reliability Intern - Summer 2027"),
+            ("Zoox", "Thermal Systems Intern"),
+            ("Apple", "Thermal Engineering Intern"),
+        }
+        self.assertEqual(set(titles), expected)
+        # filtered: bachelor's-only, software, Singapore, 2026, supply chain, apps engineer,
+        # Simplify duplicate of AMAT, company not in list, Tesla spring term
+        self.assertEqual(titles[("Applied Materials", "Thermal Engineering Intern - Summer 2027 (Master's)")].tier, "Strong")
+        self.assertIn("export-control screening", titles[("Tenstorrent", "Thermal Mechanical Engineering Intern")].flags)
+        self.assertIn("US citizenship / clearance", titles[("AMD", "Thermal Mechanical Engineer Co-op/Intern")].flags)
+        self.assertIn("matched on title only", titles[("Apple", "Thermal Engineering Intern")].flags)
+        lam = [row for row in r1["table"] if row[0] == "Lam Research"][0]
+        self.assertEqual(lam[2], "FAIL")
+        self.assertEqual(len(self.sent), 1)
+        self.assertIn("Internship tracker is live", self.sent[0][0][0])
+        csv_text = (self.root / "data" / "jobs.csv").read_text()
+        self.assertEqual(csv_text.count("\n"), len(expected) + 1)
+        self.assertTrue(list((self.root / "data" / "jds").glob("*.md")))
+
+        # second run: nothing new -> no email
+        r2 = self._run()
+        self.assertEqual(r2["new"], [])
+        self.assertEqual(r2["evaluated"], 0)
+        self.assertEqual(len(self.sent), 1)
+
+        # third run: a new AMAT packaging posting appears
+        self.world.extra_amat.append(
+            ("/job/Tempe-AZ/Packaging-Engineer-Intern_R9", "Packaging Engineer Intern", "Tempe, AZ"))
+        r3 = self._run()
+        self.assertEqual([j.title for j in r3["new"]], ["Packaging Engineer Intern"])
+        self.assertEqual(len(self.sent), 2)
+        self.assertIn("Applied Materials – Packaging Engineer Intern", self.sent[1][0][0])
+
+        # Lam keeps failing -> after 3 failures one "stopped working" notice
+        self.assertTrue(any(e[0] == "broken" and e[1] == "Lam Research" for e in r3["health_events"]))
+
+    def test_missing_secrets_saves_nothing(self):
+        self.env = {}
+        r = self._run()
+        self.assertEqual(r.get("error"), "missing-email-secrets")
+        self.assertFalse((self.root / "data" / "seen.json").exists())
+
+    def test_check_mode_is_read_only(self):
+        r = self._run("check")
+        self.assertGreater(r["candidates"], 5)
+        self.assertFalse((self.root / "data" / "seen.json").exists())
+        self.assertEqual(self.sent, [])
+
+
+class Units(unittest.TestCase):
+    def setUp(self):
+        _, profile = load_config(REPO)
+        self.m = Matcher(profile)
+
+    def gate(self, title, terms=()):
+        return self.m.title_gate(Job("x", "X", "1", title, "u", terms=list(terms)))
+
+    def test_title_gate(self):
+        self.assertIsNone(self.gate("Thermal Engineering Intern"))
+        self.assertIsNone(self.gate("Electrical/Mechanical Engineering Co-op"))
+        self.assertIsNone(self.gate("Graduate Intern - Process Engineering"))
+        self.assertIsNone(self.gate("Mechanical Engineering Intern (BS/MS)"))
+        self.assertTrue(self.gate("Mechanical Engineering Intern (Bachelor's)").startswith("degree"))
+        self.assertTrue(self.gate("PhD Thermal Intern").startswith("degree"))
+        self.assertTrue(self.gate("ASIC Verification Intern").startswith("title-excluded"))
+        self.assertTrue(self.gate("Internal Audit Analyst").startswith("not-intern"))
+        self.assertTrue(self.gate("International Sales Manager").startswith("not-intern"))
+        self.assertTrue(self.gate("Thermal Intern - Spring 2027").startswith("term"))
+        self.assertIsNone(self.gate("Thermal Intern - Fall 2027"))
+        self.assertIsNone(self.gate("Thermal Co-op (Winter 2027)"))
+        self.assertTrue(self.gate("2026 Thermal Intern").startswith("term"))
+        self.assertTrue(self.gate("Thermal Intern", ["Summer 2026"]).startswith("term"))
+
+    def test_us(self):
+        self.assertTrue(is_us(["Santa Clara, CA"]))
+        self.assertTrue(is_us(["US-CA-Santa Clara"]))
+        self.assertTrue(is_us(["USA - Texas - Austin"]))
+        self.assertTrue(is_us(["Fremont, CA, US, 94538"]))
+        self.assertTrue(is_us(["Singapore", "Austin, TX"]))
+        self.assertFalse(is_us(["Markham, ON, Canada"]))
+        self.assertFalse(is_us(["Vancouver, BC, Canada"]))
+        self.assertFalse(is_us(["Dresden, DE, Germany"]))
+        self.assertFalse(is_us(["Bangalore, India"]))
+        self.assertTrue(is_us(["Indianapolis, Indiana"]))
+        self.assertIsNone(is_us(["2 Locations"]))
+        self.assertTrue(is_us([], "United States of America"))
+
+    def test_terms_and_html(self):
+        self.assertEqual(season_pairs("Summer '27 or Fall 2027"), {"summer 2027", "fall 2027"})
+        self.assertEqual(season_pairs("2027 Summer Intern"), {"summer 2027"})
+        self.assertEqual(html_to_text("&lt;p&gt;A&lt;/p&gt;&lt;ul&gt;&lt;li&gt;B&lt;/li&gt;&lt;/ul&gt;"), "A\n\n- B")
+
+
+if __name__ == "__main__":
+    unittest.main()
