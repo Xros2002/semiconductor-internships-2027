@@ -42,24 +42,11 @@ def show(label, method, url, body=None, headers=None, n=1800, keys=False, grep=N
 
 
 def main():
-    s = requests.Session()
-    show("lam-pcsx", "GET", "https://lamresearch.eightfold.ai/api/pcsx/search?domain=lamresearch.com&query=intern&location=United%20States&start=0&sort_by=timestamp", keys=True, n=0)
-    show("lam-pcsx-10", "GET", "https://lamresearch.eightfold.ai/api/pcsx/search?domain=lamresearch.com&query=intern&location=United%20States&start=10&sort_by=timestamp", keys=False, n=400)
-    show("amd-jibe", "GET", "https://careers.amd.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false", keys=True, n=0)
-    show("amd-jibe-p2", "GET", "https://careers.amd.com/api/jobs?keywords=intern&page=2&limit=100&sortBy=posted_date&descending=true&internal=false", n=300)
-    show("icims-plain", "GET", "https://external-canoncareers.icims.com/jobs/search?ss=1&searchKeyword=intern", n=600)
-    show("icims-iframe-hdr", "GET", "https://external-canoncareers.icims.com/jobs/search?ss=1&searchKeyword=intern&in_iframe=1", headers={"Accept": "text/html,application/xhtml+xml", "Referer": "https://external-canoncareers.icims.com/jobs/intro"}, n=600)
-    show("icims-intro", "GET", "https://external-canoncareers.icims.com/jobs/intro?hashed=0", n=600)
-    for host in ["seagatecareers.com", "careers.te.com", "jobs.murata.com", "careers.skyworksinc.com", "jobs.wacker.com"]:
-        show("rmk-" + host, "GET", f"https://{host}/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0", headers={"Accept": "text/html"}, n=0, grep=r"jobTitle|data-row|searchResults|job-tile|/job/")
-    show("tsmc-ro-home", "GET", "https://ro.careers.tsmc.com/", n=0, grep=r"search|/go/")
-    show("tsmc-avature", "GET", "https://careers.tsmc.com/en_US/careers/SearchJobs/?search=intern&jobRecordsPerPage=50", n=400)
-    show("ibm-avature", "GET", "https://ibmglobal.avature.net/en_US/careers/SearchJobs/?search=intern&jobRecordsPerPage=50&jobOffset=0", n=0, grep=r"JobDetail")
-    s2 = requests.Session()
-    show("nxp-page", "GET", "https://nxp.wd3.myworkdayjobs.com/en-US/careers", n=300, s=s2)
-    for site in ["careers", "Careers", "NXP_Careers", "external"]:
-        show("nxp-" + site, "POST", f"https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/{site}/jobs", body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "intern"}, headers={"Content-Type": "application/json", "Accept": "application/json"}, n=300, s=s2)
-    show("cirrus-eu", "GET", "https://api.eu.lever.co/v0/postings/cirrus?mode=json", n=200)
+    for host in ["careers.amkor.com", "jobs.amkor.com", "ro.careers.tsmc.com", "careers.te.com", "careers.skyworksinc.com"]:
+        show("rss-" + host, "GET", f"https://{host}/services/rss/job/?locale=en_US&keywords=(intern)", n=700)
+    show("amkor-sf", "GET", "https://career4.successfactors.com/career?company=amkortechn&career_ns=job_listing_summary", n=300)
+    for site in ["careers"]:
+        show("nxp-enUS", "POST", "https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs", body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "intern"}, headers={"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"}, n=300)
 
 
 main()

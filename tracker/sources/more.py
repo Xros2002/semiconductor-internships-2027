@@ -124,7 +124,7 @@ def phenom_list(src, http, search_terms):
         total = rs.get("totalHits") or 0
         size = rs.get("hits") or len((rs.get("data") or {}).get("jobs") or []) or 10
         pages = [rs]
-        offsets = list(range(size, min(total, size * src.get("max_pages", 30)), size))
+        offsets = list(range(size, min(total, size * src.get("max_pages", 10)), size))
         if offsets:
             with ThreadPoolExecutor(4) as ex:
                 for d in ex.map(lambda o: page_at(term, o), offsets):

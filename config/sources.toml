@@ -340,15 +340,6 @@ site = "jobsathpe"
 covers = ["Hewlett Packard Enterprise"]
 
 [[source]]
-id = "hpe-ac"
-company = "Hewlett Packard Enterprise (early careers)"
-type = "workday"
-host = "hpe.wd5.myworkdayjobs.com"
-tenant = "hpe"
-site = "acjobsite"
-covers = ["Hewlett Packard Enterprise"]
-
-[[source]]
 id = "cisco"
 company = "Cisco"
 type = "workday"
@@ -672,6 +663,7 @@ id = "cirrus"
 company = "Cirrus Logic"
 type = "lever"
 org = "cirrus"
+eu = true
 covers = ["Cirrus Logic"]
 
 [[source]]
@@ -876,14 +868,6 @@ domain = "microsoft.com"
 covers = ["Microsoft (Devices, Xbox, Azure hardware)"]
 
 [[source]]
-id = "ibm"
-company = "IBM"
-type = "avature"
-host = "ibmglobal.avature.net"
-base = "en_US/careers"
-covers = ["IBM"]
-
-[[source]]
 id = "synopsys"
 company = "Synopsys (incl. Ansys)"
 type = "avature"
@@ -906,41 +890,6 @@ type = "avature"
 host = "jobs.lenovo.com"
 base = "en_US/careers"
 covers = ["Lenovo"]
-
-[[source]]
-id = "arm"
-company = "Arm (early careers)"
-type = "icims"
-subdomain = "earlycareers-arm"
-covers = ["arm"]
-
-[[source]]
-id = "canon"
-company = "Canon USA"
-type = "icims"
-subdomain = "external-canoncareers"
-covers = ["Canon USA"]
-
-[[source]]
-id = "fujifilm"
-company = "Fujifilm"
-type = "icims"
-subdomain = "uscareers-fujifilm"
-covers = ["Fujifilm Electronic Materials"]
-
-[[source]]
-id = "chemtrade"
-company = "Chemtrade"
-type = "icims"
-subdomain = "careers-chemtradelogistics"
-covers = ["Chemtrade", "Kanto/Chemtrade JV"]
-
-[[source]]
-id = "rambus"
-company = "Rambus"
-type = "icims"
-subdomain = "careers-rambus"
-covers = ["Rambus"]
 
 [[source]]
 id = "diodes"

@@ -89,40 +89,80 @@ class _RmkDescription(HTMLParser):
             self.parts.append(data)
 
 
+def _rss_items(xml_text: str):
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(xml_text)
+    for it in root.iter("item"):
+        yield {c.tag.split("}")[-1]: (c.text or "") for c in it}
+
+
 def successfactors_list(src, http, search_terms):
+    """SAP SuccessFactors career sites. Uses the site's RSS feed (which also
+    carries the job description); falls back to the HTML search page."""
     host = src["host"]
     found = {}
     for term in src.get("search", search_terms):
-        start = 0
-        for _ in range(src.get("max_pages", 4)):
-            url = (
-                f"https://{host}/search/?q={quote(term)}&sortColumn=referencedate"
-                f"&sortDirection=desc&startrow={start}"
+        rss = f"https://{host}/services/rss/job/?locale=en_US&keywords=({quote(term)})"
+        try:
+            items = list(_rss_items(request(http, "GET", rss, headers={"Accept": "application/rss+xml, text/xml"}).text))
+        except Exception:  # noqa: BLE001 - fall back to the HTML page below
+            items = None
+        if items is None:
+            for j in _successfactors_html(src, http, term):
+                found.setdefault(j.job_id, j)
+            continue
+        for it in items:
+            link = (it.get("link") or "").strip()
+            m = re.search(r"/(\d{5,})/?(?:\?|$)", link)
+            jid = m.group(1) if m else link
+            if not jid or jid in found:
+                continue
+            title = (it.get("title") or "").strip()
+            loc = ""
+            tm = re.match(r"^(.*?)\s*\(([^()]*,[^()]*)\)\s*$", title)
+            if tm:
+                title, loc = tm.group(1).strip(), tm.group(2).strip()
+            found[jid] = Job(
+                source=src["id"], company=src["company"], job_id=jid, title=title,
+                url=link, location=loc, posted=(it.get("pubDate") or "")[:16],
+                description=html_to_text(it.get("description")), detail_loaded=bool(it.get("description")),
             )
-            page = request(http, "GET", url, headers={"Accept": "text/html"}).text
-            p = _RmkRows()
-            p.feed(page)
-            new = 0
-            for row in p.rows:
-                href = row["href"]
-                m = re.search(r"/(\d{5,})/?(?:\?|$)", href)
-                jid = m.group(1) if m else href
-                if jid in found:
-                    continue
-                new += 1
-                found[jid] = Job(
-                    source=src["id"],
-                    company=src["company"],
-                    job_id=jid,
-                    title=row.get("title", ""),
-                    url=href if href.startswith("http") else f"https://{host}{href}",
-                    location=row.get("location", ""),
-                    posted=row.get("date", ""),
-                )
-            if new == 0 or len(p.rows) < 10:
-                break
-            start += len(p.rows)
-            time.sleep(0.5)
+    return list(found.values())
+
+
+def _successfactors_html(src, http, term):
+    host = src["host"]
+    found = {}
+    start = 0
+    for _ in range(src.get("max_pages", 4)):
+        url = (
+            f"https://{host}/search/?q={quote(term)}&sortColumn=referencedate"
+            f"&sortDirection=desc&startrow={start}"
+        )
+        page = request(http, "GET", url, headers={"Accept": "text/html"}).text
+        p = _RmkRows()
+        p.feed(page)
+        new = 0
+        for row in p.rows:
+            href = row["href"]
+            m = re.search(r"/(\d{5,})/?(?:\?|$)", href)
+            jid = m.group(1) if m else href
+            if jid in found:
+                continue
+            new += 1
+            found[jid] = Job(
+                source=src["id"],
+                company=src["company"],
+                job_id=jid,
+                title=row.get("title", ""),
+                url=href if href.startswith("http") else f"https://{host}{href}",
+                location=row.get("location", ""),
+                posted=row.get("date", ""),
+            )
+        if new == 0 or len(p.rows) < 10:
+            break
+        start += len(p.rows)
+        time.sleep(0.5)
     return list(found.values())
 
 
