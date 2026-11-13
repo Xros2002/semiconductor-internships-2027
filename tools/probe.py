@@ -43,13 +43,16 @@ def show(label, method, url, body=None, headers=None, n=1800, keys=False, grep=N
 
 def main():
     import xml.etree.ElementTree as ET
-    for url in ["https://corningjobs.corning.com/services/rss/job/?locale=en_US&keywords=(intern)",
-                "https://corningjobs.corning.com/services/rss/job/?locale=en_US&keywords=(intern)&sortColumn=referencedate&sortDirection=desc",
-                "https://corningjobs.corning.com/services/rss/job/?locale=en_US&keywords=(intern)&startrow=20"]:
-        r = requests.get(url, headers={"User-Agent": UA}, timeout=25)
-        items = list(ET.fromstring(r.text).iter("item"))
-        dates = [(i.findtext("pubDate") or "")[5:16] for i in items]
-        print(f"PROBE rss-order {url[-60:]}: {len(items)} items: {dates}")
+    for host in ["corningjobs.corning.com", "careers.te.com"]:
+        sets = []
+        for extra in ["", "&startrow=20", "&start=20", "&page=2"]:
+            url = f"https://{host}/services/rss/job/?locale=en_US&keywords=(intern){extra}"
+            r = requests.get(url, headers={"User-Agent": UA}, timeout=25)
+            items = [i.findtext("link") for i in ET.fromstring(r.text).iter("item")]
+            sets.append(set(items))
+            print(f"PROBE rss-page {host} {extra or 'first'}: {len(items)} items, overlap with first: {len(sets[0] & set(items))}")
+            if not extra:
+                print("PROBE first titles:", [i.findtext("title")[:50] for i in ET.fromstring(r.text).iter("item")][:6])
 
 
 main()

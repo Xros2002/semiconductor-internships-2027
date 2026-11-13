@@ -9,6 +9,7 @@ Result pages after the first are fetched in parallel, so even a site with
 """
 from __future__ import annotations
 
+import time
 from concurrent.futures import ThreadPoolExecutor
 
 from ..models import Job
@@ -16,8 +17,9 @@ from ..net import FetchError, request
 from ..textutil import html_to_text
 
 PAGE = 20            # Workday's maximum page size
-PAGE_WORKERS = 8     # parallel page requests per site
+PAGE_WORKERS = 6     # parallel page requests per site
 MAX_PAGES = 50
+BUDGET = 30          # seconds per site; a slow site keeps what it has read so far
 # Some tenants reject a full browser Accept-Language list ("en-US,en;q=0.9") with HTTP 422.
 HDR = {"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"}
 
@@ -34,7 +36,7 @@ def _public(src, path: str) -> str:
 
 def _search(src, http, headers, term, offset):
     body = {"appliedFacets": src.get("facets", {}), "limit": PAGE, "offset": offset, "searchText": term}
-    return request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers).json()
+    return request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers, timeout=12, retries=1).json()
 
 
 def _first_page(src, http, headers, term, state):
@@ -53,7 +55,7 @@ def _first_page(src, http, headers, term, state):
 def list_jobs(src, http, search_terms):
     found: dict[str, Job] = {}
     headers = {**HDR, "Referer": _public(src, "").rstrip("/")}
-    state: dict = {}
+    state: dict = {"t0": time.time()}
     for term in src.get("search", search_terms):
         first = _first_page(src, http, headers, term, state)
         total = first.get("total") or 0
@@ -62,7 +64,11 @@ def list_jobs(src, http, search_terms):
         pages = [first]
         if offsets:
             with ThreadPoolExecutor(PAGE_WORKERS) as ex:
-                pages += list(ex.map(lambda o: _search(src, http, headers, term, o), offsets))
+                for i in range(0, len(offsets), PAGE_WORKERS * 2):
+                    if time.time() - state.setdefault("t0", time.time()) > src.get("budget", BUDGET):
+                        break
+                    batch = offsets[i: i + PAGE_WORKERS * 2]
+                    pages += list(ex.map(lambda o: _search(src, http, headers, term, o), batch))
         for data in pages:
             for p in data.get("jobPostings") or []:
                 path = p.get("externalPath")

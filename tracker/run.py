@@ -21,7 +21,7 @@ from .store import Store
 from .textutil import fingerprint, norm_company
 
 MAX_DETAIL_FETCHES = 600
-WORKERS = 32
+WORKERS = 24
 
 
 def load_config(root: Path):
