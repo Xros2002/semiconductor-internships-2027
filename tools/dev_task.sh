@@ -1,3 +1,3 @@
 #!/bin/bash
 set -e
-time python3 -m tracker check
+python3 tools/probe.py
