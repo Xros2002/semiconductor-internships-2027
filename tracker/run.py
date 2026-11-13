@@ -20,6 +20,7 @@ from .match import INTERN_RE, Matcher
 from .net import make_session
 from .sources import ADAPTERS
 from .store import Store
+from .dates import posted_date
 from .textutil import fingerprint, norm_company
 
 MAX_DETAIL_FETCHES = 600
@@ -80,6 +81,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     store = Store(root / "data")
     matcher = Matcher(profile)
     tz = ZoneInfo(profile.get("timezone", "America/Chicago"))
+    today = datetime.now(tz).date()
+    fresh = profile.get("freshness", {})
+    catch_up_days = int(fresh.get("catch_up_days", 5))   # first look at a source, "recent" and "rescore" runs
+    new_days = int(fresh.get("new_days", 1))             # later alerts: posted today or yesterday
     baseline = store.is_empty and mode == "scan"
     sessions = _Sessions(session_factory)
 
@@ -127,6 +132,8 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             if matcher.location_ok(j) is False:
                 reasons["not-us"] += 1
                 continue
+            pd = posted_date(j.posted, today)
+            j.extra["posted_date"] = pd.isoformat() if pd else ""
             fp = fingerprint(j.company, j.title)
             if src["type"] == "simplify":
                 if fp in simplify_fps:
@@ -150,10 +157,31 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
                 log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | {j.url[:110]}")
         return {"table": table, "candidates": len(cands)}
 
-    if mode == "rescore":
-        todo = cands
-    else:
-        todo = [(s, j, fp) for s, j, fp in cands if j.key not in store.seen]
+    def age(job):
+        d = job.extra.get("posted_date")
+        return (today - datetime.fromisoformat(d).date()).days if d else None
+
+    todo = []
+    for s, j, fp in cands:
+        a = age(j)
+        if mode in ("rescore", "recent"):
+            # only roles that can be shown as posted within the catch-up window
+            if a is not None and a <= catch_up_days:
+                todo.append((s, j, fp))
+            continue
+        if j.key in store.seen:
+            continue
+        catch_up = baseline or s["id"] in first_scan
+        if a is None and catch_up:
+            # a company's first look lists only roles it can date; undated ones
+            # already open are taken as old, and later undated ones count as new
+            store.record(j, "skip:undated", fp)
+            reasons["undated-on-first-look"] += 1
+        elif a is not None and a > (catch_up_days if catch_up else new_days):
+            store.record(j, "skip:posted-earlier", fp)
+            reasons["posted-earlier"] += 1
+        else:
+            todo.append((s, j, fp))
     todo = todo[:MAX_DETAIL_FETCHES]
 
     # ---------------------------------------------------------------- 3. descriptions for new ones
@@ -172,7 +200,7 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
         todo = list(ex.map(detail, todo))
 
     # ---------------------------------------------------------------- 4. score
-    new_matches, already_open = [], []
+    new_matches, already_open, fresh_finds = [], [], set()
     for src, job, fp in todo:
         prev_status = (store.seen.get(job.key) or {}).get("status", "")
         reason = matcher.evaluate(job)
@@ -186,7 +214,11 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             continue
         if mode == "rescore" and prev_status in ("Strong", "Possible"):
             continue
-        if baseline or src["id"] in first_scan:
+        if mode == "recent":
+            if prev_status not in ("Strong", "Possible"):
+                fresh_finds.add(job.key)
+            already_open.append(job)
+        elif baseline or src["id"] in first_scan:
             already_open.append(job)
         else:
             new_matches.append(job)
@@ -196,10 +228,17 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     found_at = now_ct.strftime("%b %d, %I:%M %p %Z")
     repo = env.get("GITHUB_REPOSITORY")
     repo_url = f"{env.get('GITHUB_SERVER_URL', 'https://github.com')}/{repo}" if repo else ""
-    if new_matches or already_open or health_events or baseline:
+    if new_matches or already_open or health_events or baseline or mode == "recent":
+        if baseline:
+            section = f"Open right now, posted in the last {catch_up_days} days"
+        elif mode == "recent":
+            section = f"Posted in the last {catch_up_days} days"
+        else:
+            section = f"Posted in the last {catch_up_days} days at newly added companies"
         subject, text, body = notify.build_digest(
             new_matches, already_open, found_at=found_at, repo_url=repo_url,
             health_events=health_events, failing_sources=failing, baseline=baseline,
+            today=today, section=section,
         )
         if dry_run:
             out = root / "out"
@@ -217,8 +256,9 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             sender(subject, text, body, user=user, password=pw, to=env.get("ALERT_TO") or user)
             log(f"Email sent: {subject}")
 
-    jd_files = {j.key: store.write_jd(j) for j in new_matches + already_open}
-    store.append_matches(new_matches + already_open, now_ct.strftime("%Y-%m-%d %H:%M %Z"), jd_files)
+    logged = new_matches + [j for j in already_open if mode != "recent" or j.key in fresh_finds]
+    jd_files = {j.key: store.write_jd(j) for j in logged}
+    store.append_matches(logged, now_ct.strftime("%Y-%m-%d %H:%M %Z"), jd_files)
     store.prune()
     if not dry_run:
         store.save()
@@ -255,8 +295,8 @@ def main(argv=None):
     dry = "--dry-run" in argv
     argv = [a for a in argv if a != "--dry-run"]
     mode = argv[0] if argv else "scan"
-    if mode not in ("scan", "check", "rescore"):
-        print("usage: python -m tracker [scan|check|rescore] [--dry-run]")
+    if mode not in ("scan", "check", "rescore", "recent"):
+        print("usage: python -m tracker [scan|check|rescore|recent] [--dry-run]")
         return 2
     result = run(mode, dry_run=dry)
     return 1 if result.get("error") else 0

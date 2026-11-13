@@ -110,16 +110,22 @@ def successfactors_list(src, http, search_terms):
         return _successfactors_api(src, http, terms)
     except FetchError:
         pass
-    found = {}
+    found, html_failed = {}, None
     for term in terms:
-        for j in _successfactors_rss(src, http, term):
-            found.setdefault(j.job_id, j)
         try:
             for j in _successfactors_html(src, http, term):
                 found.setdefault(j.job_id, j)
-        except FetchError:
-            if not found:
-                raise
+        except FetchError as e:
+            html_failed = e
+        for j in _successfactors_rss(src, http, term):
+            have = found.get(j.job_id)
+            if have is None:
+                found[j.job_id] = j
+            elif j.description and not have.description:
+                # keep the search page's posting date; take the feed's description
+                have.description, have.detail_loaded = j.description, True
+    if not found and html_failed:
+        raise html_failed
     return list(found.values())
 
 
@@ -168,6 +174,10 @@ def _successfactors_rss(src, http, term):
         items = list(_rss_items(request(http, "GET", rss, headers={"Accept": "application/rss+xml, text/xml"}, retries=1).text))
     except Exception:  # noqa: BLE001 - RSS is only a supplement
         return []
+    # Some sites stamp every item with the day the feed was built rather than
+    # the day the job was posted; such dates are dropped.
+    days = {(it.get("pubDate") or "")[:16] for it in items}
+    build_stamped = len(items) >= 5 and len(days) == 1
     out = []
     for it in items:
         link = (it.get("link") or "").strip()
@@ -182,7 +192,7 @@ def _successfactors_rss(src, http, term):
             title, loc = tm.group(1).strip(), tm.group(2).strip()
         out.append(Job(
             source=src["id"], company=src["company"], job_id=jid, title=title,
-            url=link, location=loc, posted=(it.get("pubDate") or "")[:16],
+            url=link, location=loc, posted="" if build_stamped else (it.get("pubDate") or "")[:16],
             description=html_to_text(it.get("description")), detail_loaded=bool(it.get("description")),
         ))
     return out
