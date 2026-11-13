@@ -42,11 +42,14 @@ def show(label, method, url, body=None, headers=None, n=1800, keys=False, grep=N
 
 
 def main():
-    for host in ["careers.amkor.com", "jobs.amkor.com", "ro.careers.tsmc.com", "careers.te.com", "careers.skyworksinc.com"]:
-        show("rss-" + host, "GET", f"https://{host}/services/rss/job/?locale=en_US&keywords=(intern)", n=700)
-    show("amkor-sf", "GET", "https://career4.successfactors.com/career?company=amkortechn&career_ns=job_listing_summary", n=300)
-    for site in ["careers"]:
-        show("nxp-enUS", "POST", "https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs", body={"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "intern"}, headers={"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"}, n=300)
+    import xml.etree.ElementTree as ET
+    for url in ["https://corningjobs.corning.com/services/rss/job/?locale=en_US&keywords=(intern)",
+                "https://corningjobs.corning.com/services/rss/job/?locale=en_US&keywords=(intern)&sortColumn=referencedate&sortDirection=desc",
+                "https://corningjobs.corning.com/services/rss/job/?locale=en_US&keywords=(intern)&startrow=20"]:
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=25)
+        items = list(ET.fromstring(r.text).iter("item"))
+        dates = [(i.findtext("pubDate") or "")[5:16] for i in items]
+        print(f"PROBE rss-order {url[-60:]}: {len(items)} items: {dates}")
 
 
 main()

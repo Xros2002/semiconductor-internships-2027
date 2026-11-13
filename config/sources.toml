@@ -61,15 +61,6 @@ site = "MarvellCareers"
 covers = ["Marvell"]
 
 [[source]]
-id = "nxp"
-company = "NXP Semiconductors"
-type = "workday"
-host = "nxp.wd3.myworkdayjobs.com"
-tenant = "nxp"
-site = "careers"
-covers = ["NXP"]
-
-[[source]]
 id = "tel"
 company = "Tokyo Electron"
 type = "workday"

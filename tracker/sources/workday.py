@@ -16,7 +16,7 @@ from ..net import FetchError, request
 from ..textutil import html_to_text
 
 PAGE = 20            # Workday's maximum page size
-PAGE_WORKERS = 6     # parallel page requests per site
+PAGE_WORKERS = 8     # parallel page requests per site
 MAX_PAGES = 50
 # Some tenants reject a full browser Accept-Language list ("en-US,en;q=0.9") with HTTP 422.
 HDR = {"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"}
