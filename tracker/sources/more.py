@@ -186,7 +186,8 @@ def avature_list(src, http, search_terms):
                 lm = _AV_LOC.search(chunk)
                 loc = re.sub(r"<[^>]+>|\s+", " ", lm.group(1)).strip() if lm else ""
                 found[jid] = Job(source=src["id"], company=src["company"], job_id=jid,
-                                 title=text, url=urljoin(url, href), location=loc)
+                                 title=text, url=urljoin(url, href), location=loc,
+                                 posted=_av_posted(chunk))
                 new += 1
             if new == 0:
                 break
@@ -195,8 +196,20 @@ def avature_list(src, http, search_terms):
     return list(found.values())
 
 
+_AV_POSTED = re.compile(r"(?i)\b(?:date\s+posted|posted\s+date|posting\s+date|posted\s+on|posted)\s*:?\s*(?:\|\s*)*([^|]{4,30})")
+
+
+def _av_posted(fragment: str) -> str:
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " | ", fragment))
+    m = _AV_POSTED.search(text)
+    return m.group(1).strip(" |") if m else ""
+
+
 def avature_detail(src, http, job: Job):
     page = request(http, "GET", job.url, headers={"Accept": "text/html"}).text
+    if not job.posted:
+        m = re.search(r"<main.*?</main>", page, re.S | re.I)
+        job.posted = _av_posted(m.group(0) if m else page)
     m = re.search(r"<main.*?</main>", page, re.S | re.I)
     job.description = html_to_text(m.group(0) if m else page)[:20000]
     if not job.location:

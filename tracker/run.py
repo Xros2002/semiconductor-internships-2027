@@ -152,9 +152,12 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     if mode == "check":
         _report(table, reasons, len(cands), 0, [], log, env)
         for src, jobs, err, _ in results:
-            interns = [j for j in jobs if INTERN_RE.search(j.title)][:3]
-            for j in interns:
-                log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | {j.url[:110]}")
+            interns = [j for j in jobs if INTERN_RE.search(j.title)]
+            dated = sum(1 for j in interns if posted_date(j.posted, today))
+            log(f"DATES {src['id']}: {dated}/{len(interns)} intern postings dated")
+            for j in interns[:3]:
+                log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | "
+                    f"{j.posted or '-'} | {j.url[:110]}")
         return {"table": table, "candidates": len(cands)}
 
     def age(job):

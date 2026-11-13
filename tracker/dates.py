@@ -59,7 +59,7 @@ def posted_date(raw, seen: date) -> date | None:
     m = re.search(r"\b([A-Za-z]{3,9})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(\d{4})\b", s)
     if m and _month(m.group(1)):
         return _safe(int(m.group(3)), _month(m.group(1)), int(m.group(2)))
-    m = re.search(r"\b(\d{1,2})\s+([A-Za-z]{3,9})\.?,?\s+(\d{4})\b", s)
+    m = re.search(r"\b(\d{1,2})[\s-]+([A-Za-z]{3,9})\.?,?[\s-]+(\d{4})\b", s)
     if m and _month(m.group(2)):
         return _safe(int(m.group(3)), _month(m.group(2)), int(m.group(1)))
     return None
