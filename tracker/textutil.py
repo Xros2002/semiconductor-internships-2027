@@ -82,5 +82,12 @@ def fingerprint(company: str, title: str) -> str:
     return f"{norm_company(company)}|{norm_title(title)}"
 
 
+def dup_key(company: str, title: str, location: str) -> str:
+    """Same role listed twice (e.g. a company's main board and its university
+    board): same company, title and first location."""
+    root = re.sub(r"\s*\([^)]*\)", "", company or "")
+    return f"{norm_company(root)}|{norm_title(title)}|{re.sub(r'[^a-z]', '', (location or '').lower())[:24]}"
+
+
 def slug(s: str, n: int = 110) -> str:
     return re.sub(r"[^A-Za-z0-9]+", "-", s).strip("-")[:n]

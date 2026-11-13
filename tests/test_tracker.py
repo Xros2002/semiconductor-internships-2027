@@ -399,6 +399,12 @@ class Units(unittest.TestCase):
             self.assertEqual(posted_date(raw, today), want, raw)
         self.assertEqual(posted_date(1794499200000, today), date(2026, 11, 12))
 
+    def test_duplicate_listing_key(self):
+        from tracker.textutil import dup_key
+        a = dup_key("KLA", "Packaging Engineering Intern", "Milpitas, CA")
+        self.assertEqual(a, dup_key("KLA (university)", "Packaging Engineering Intern", "Milpitas, CA"))
+        self.assertNotEqual(a, dup_key("KLA", "Packaging Engineering Intern", "Ann Arbor, MI"))
+
     def test_title_gate(self):
         self.assertIsNone(self.gate("Thermal Engineering Intern"))
         self.assertIsNone(self.gate("Electrical/Mechanical Engineering Co-op"))

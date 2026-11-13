@@ -21,7 +21,7 @@ from .net import make_session
 from .sources import ADAPTERS
 from .store import Store
 from .dates import posted_date
-from .textutil import fingerprint, norm_company
+from .textutil import dup_key, fingerprint, norm_company
 
 MAX_DETAIL_FETCHES = 600
 WORKERS = 24
@@ -204,13 +204,21 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
 
     # ---------------------------------------------------------------- 4. score
     new_matches, already_open, fresh_finds = [], [], set()
+    alerted_before, shown = store.alerted_keys(), set()
     for src, job, fp in todo:
         prev_status = (store.seen.get(job.key) or {}).get("status", "")
         reason = matcher.evaluate(job)
         status = f"skip:{reason}" if reason else job.tier
         if job.extra.get("detail_error"):
             job.flags.append("JD could not be loaded")
-        store.record(job, status, fp)
+        dk = dup_key(job.company, job.title, (job.all_locations() or [""])[0])
+        store.record(job, status, fp, dk)
+        if not reason and job.tier in ("Strong", "Possible"):
+            # the same role on a second board of the same company
+            if dk in shown or (mode == "scan" and dk in alerted_before):
+                reasons["duplicate-listing"] += 1
+                continue
+            shown.add(dk)
         if reason or job.tier not in ("Strong", "Possible"):
             if reason:
                 reasons[reason.split(":")[0]] += 1
