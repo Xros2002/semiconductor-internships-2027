@@ -42,31 +42,31 @@ def show(label, method, url, body=None, headers=None, n=1800, keys=False, grep=N
 
 
 def main():
-    import xml.etree.ElementTree as ET, json as _j
-    hosts = ["corningjobs.corning.com", "seagatecareers.com", "careers.te.com", "careers.skyworksinc.com", "jobs.murata.com", "careers.celestica.com"]
-    for host in hosts:
-        try:
-            body = {"locale": "en_US", "pageNumber": 0, "sortBy": "date", "keywords": "intern", "location": "",
+    H = {"User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"}
+    for host in ["seagatecareers.com", "careers.te.com", "careers.skyworksinc.com"]:
+        ids = []
+        for pn in [0, 1]:
+            body = {"locale": "en_US", "pageNumber": pn, "sortBy": "date", "keywords": "intern", "location": "",
                     "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0, "alertId": "", "rcmCandidateId": ""}
-            r = requests.post(f"https://{host}/services/recruiting/v1/jobs", json=body,
-                              headers={"User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"}, timeout=25)
-            print(f"PROBE v1 {host}: {r.status_code} {r.text[:300]!r}")
-        except Exception as e:
-            print(f"PROBE v1 {host}: ERR {e}")
-        for q in ["intern&sortColumn=referencedate&sortDirection=desc", "intern&startrow=0&sortColumn=referencedate&sortDirection=desc&searchby=title"]:
-            try:
-                r = requests.get(f"https://{host}/services/rss/job/?locale=en_US&keywords=({q})", headers={"User-Agent": UA}, timeout=25)
-                its = list(ET.fromstring(r.text).iter("item"))
-                t = [i.findtext("title")[:40] for i in its]
-                print(f"PROBE rss {host} [{q[:20]}]: {len(its)} intern-titled={sum('intern' in x.lower() for x in t)} first={t[:3]}")
-            except Exception as e:
-                print(f"PROBE rss {host}: ERR {e}")
-        try:
-            r = requests.get(f"https://{host}/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0", headers={"User-Agent": UA}, timeout=25)
-            print(f"PROBE html {host}: {r.status_code} len={len(r.text)} jobTitle-link={r.text.count('jobTitle-link')} data-row={r.text.count('data-row')} totalCount={re.findall(r'totalCount[^0-9]{0,12}(\\d+)', r.text)[:2]} pagination={re.findall(r'Results\\s*<b>[^<]*</b>\\s*of\\s*<b>(\\d+)', r.text)[:1]}")
-            i = r.text.find("jobRecordsFound"); print("PROBE html snippet", host, repr(r.text[i-100:i+200]) if i > 0 else "none")
-        except Exception as e:
-            print(f"PROBE html {host}: ERR {e}")
+            r = requests.post(f"https://{host}/services/recruiting/v1/jobs", json=body, headers=H, timeout=25)
+            d = r.json()
+            res = d.get("jobSearchResult") or []
+            print(f"PROBE v1 {host} page{pn}: total={d.get('totalJobs')} n={len(res)} keys={[k for k in d if k != 'jobSearchResult']}")
+            if pn == 0 and res:
+                print("PROBE keys", host, sorted(res[0]["response"].keys()))
+                print("PROBE titles", host, [(x["response"].get("unifiedStandardTitle"), x["response"].get("unifiedStandardStart")) for x in res[:12]])
+            ids.append([x["response"]["id"] for x in res])
+        print("PROBE overlap", host, len(set(ids[0]) & set(ids[1])))
+        j = res[0]["response"] if res else None
+        if j:
+            for url in [f"https://{host}/job/{j['unifiedUrlTitle']}/{j['id']}-en_US", f"https://{host}/job/{j['unifiedUrlTitle']}/{j['id']}-en_US/",
+                        f"https://{host}/services/recruiting/v1/jobs/{j['id']}?locale=en_US", f"https://{host}/services/recruiting/v1/job/{j['id']}?locale=en_US"]:
+                try:
+                    rr = requests.get(url, headers={"User-Agent": UA}, timeout=25, allow_redirects=True)
+                    t = rr.text
+                    print(f"PROBE get {url[:110]}: {rr.status_code} final={rr.url[:110]} len={len(t)} hasTitle={j['unifiedStandardTitle'][:20] in t} jobdesc={'jobDescription' in t} sample={t[t.find('escription'):t.find('escription')+150]!r}")
+                except Exception as e:
+                    print("PROBE get ERR", url, e)
 
 
 main()
