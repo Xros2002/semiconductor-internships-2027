@@ -313,6 +313,24 @@ class EndToEnd(unittest.TestCase):
         # Lam keeps failing -> after 3 failures one "stopped working" notice
         self.assertTrue(any(e[0] == "broken" and e[1] == "Lam Research" for e in r3["health_events"]))
 
+    def test_changed_source_settings_file_roles_as_already_open(self):
+        self._run()
+        health_path = self.root / "data" / "health.json"
+        health = json.loads(health_path.read_text())
+        amat_id = next(k for k in health if k.startswith("amat"))
+        health[amat_id]["sig"] = "old-settings"
+        health_path.write_text(json.dumps(health))
+        self.world.extra_amat.append(
+            ("/job/Tempe-AZ/Packaging-Engineer-Intern_R9", "Packaging Engineer Intern", "Tempe, AZ"))
+        r = self._run()
+        self.assertEqual(r["new"], [])
+        self.assertEqual([j.title for j in r["already_open"]], ["Packaging Engineer Intern"])
+        # the next scan treats AMAT normally again
+        self.world.extra_amat.append(
+            ("/job/Tempe-AZ/Thermal-Intern_R10", "Thermal Engineering Intern", "Tempe, AZ"))
+        r = self._run()
+        self.assertEqual([j.title for j in r["new"]], ["Thermal Engineering Intern"])
+
     def test_missing_secrets_saves_nothing(self):
         self.env = {}
         r = self._run()
