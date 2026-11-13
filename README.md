@@ -50,7 +50,12 @@ one notice; so does its recovery.
 - **Tracker**: `data/jobs.csv` has every match with a `status` column (starts as `new`).
 - **Add a company**: copy a block of the same type in `config/sources.toml`, then run `check`.
 - **Change keywords**: edit `config/profile.toml`, then run `rescore` to re-score open postings;
-  anything that now qualifies is emailed.
+  anything posted in the last 5 days that now qualifies is emailed.
+- **Catch up**: run mode `recent` to get one email listing every matching role posted in the
+  last 5 days.
+- **How fresh**: alerts only carry roles the site dates today or yesterday and that the tracker had
+  not seen before; a company's first look lists roles from the last 5 days. Both limits are under
+  `[freshness]` in `config/profile.toml`.
 - **Speed**: edit the `cron` line in `.github/workflows/scan.yml`. GitHub can delay scheduled
   runs by several minutes at busy times.
 

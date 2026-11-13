@@ -5,6 +5,7 @@ from __future__ import annotations
 import html
 import json
 import shutil
+from datetime import date, timedelta
 import tempfile
 import time
 import unittest
@@ -106,6 +107,11 @@ THERMAL_JD = (
 )
 
 
+
+def ago(days, fmt="%Y-%m-%d"):
+    """A date `days` before today, as a careers site might print it."""
+    return (date.today() - timedelta(days=days)).strftime(fmt)
+
 class FakeResp:
     def __init__(self, data=None, text=None, status=200):
         self._data, self.status_code = data, status
@@ -144,8 +150,10 @@ class World:
             ("/job/Singapore/ME-Intern_R5", "Mechanical Engineering Intern", "Singapore"),
             ("/job/Santa-Clara-CA/Old-Intern_R6", "Summer 2026 Mechanical Intern", "Santa Clara, CA"),
             ("/job/Santa-Clara-CA/SC-Intern_R7", "Supply Chain Intern", "Santa Clara, CA"),
+            ("/job/Santa-Clara-CA/Thermal-Intern-Old_R8", "Thermal Modeling Intern", "Santa Clara, CA", "Posted 30+ Days Ago"),
         ] + self.extra_amat
-        return [{"title": t, "externalPath": p, "locationsText": l, "postedOn": "Posted Today"} for p, t, l in base]
+        return [{"title": t, "externalPath": p, "locationsText": l, "postedOn": rest[0] if rest else "Posted Today"}
+                for p, t, l, *rest in base]
 
     def __call__(self, method, url, kw):
         if "amat.wd1" in url and url.endswith("/jobs"):
@@ -169,22 +177,22 @@ class World:
                                   "Candidates must pass export control screening.</p>")
             return FakeResp({"jobs": [
                 {"id": 11, "title": "Thermal Mechanical Engineering Intern", "absolute_url": "https://gh/11",
-                 "location": {"name": "Austin, Texas, United States"}, "updated_at": "2026-11-10T00:00:00Z",
+                 "location": {"name": "Austin, Texas, United States"}, "updated_at": f"{ago(3)}T00:00:00Z",
                  "content": content},
                 {"id": 12, "title": "Software Intern", "absolute_url": "https://gh/12",
                  "location": {"name": "Austin, TX"}, "content": ""},
             ]})
         if "recruitingCEJobRequisitions?" in url:
             return FakeResp({"items": [{"TotalJobsCount": 1, "requisitionList": [
-                {"Id": "2506", "Title": "Packaging Engineering Intern", "PostedDate": "2026-11-11",
+                {"Id": "2506", "Title": "Packaging Engineering Intern", "PostedDate": ago(2),
                  "PrimaryLocation": "Phoenix, AZ, United States", "PrimaryLocationCountry": "US"}]}]})
         if "recruitingCEJobRequisitionDetails" in url:
             return FakeResp({"items": [{"ExternalDescriptionStr": "<p>Flip chip advanced packaging, warpage, thermal test.</p>"}]})
         if "api.smartrecruiters.com" in url and url.split("?")[0].endswith("/postings"):
             return FakeResp({"totalFound": 2, "content": [
-                {"id": "744", "name": "Applications Engineer Intern", "releasedDate": "2026-11-11",
+                {"id": "744", "name": "Applications Engineer Intern", "releasedDate": ago(2),
                  "location": {"city": "San Jose", "region": "CA", "country": "us"}},
-                {"id": "745", "name": "Reliability Engineering Intern", "releasedDate": "2026-11-11",
+                {"id": "745", "name": "Reliability Engineering Intern", "releasedDate": ago(2),
                  "location": {"city": "San Jose", "region": "CA", "country": "us"}},
             ]})
         if "api.smartrecruiters.com" in url:
@@ -199,26 +207,26 @@ class World:
         if "careers.amd.com/api/jobs" in url:
             return FakeResp({"totalCount": 1, "jobs": [{"data": {
                 "req_id": "63823", "title": "Thermal Mechanical Engineer Co-op/Intern", "full_location": "Austin, Texas",
-                "country": "United States", "posted_date": "2026-11-11T00:00:00",
+                "country": "United States", "posted_date": f"{ago(2)}T00:00:00",
                 "description": "<p>Liquid cooling for GPUs. Must be a U.S. citizen.</p>"}}]})
         if "amazon.jobs" in url:
             return FakeResp({"jobs": [{"id_icims": "1059", "title": "Mechanical Engineer Intern, Project Kuiper",
-                                       "normalized_location": "Redmond, Washington, USA", "posted_date": "November 11, 2026",
+                                       "normalized_location": "Redmond, Washington, USA", "posted_date": ago(2, "%B %d, %Y"),
                                        "job_path": "/en/jobs/1059", "description": "Design enclosures in Creo; FEA; vibration."}]})
         if "corningjobs.corning.com/search" in url:
             if "startrow=0" not in url:
                 return FakeResp(text="<html><table></table></html>")
-            page = """<table><tr class="data-row"><td><span class="jobTitle hidden-phone">
+            page = f"""<table><tr class="data-row"><td><span class="jobTitle hidden-phone">
               <a href="/job/Corning-Intern-Haptic/1446860600/" class="jobTitle-link">Intern, Haptic Metrology &amp; Stylus Tablet Development – Summer 2027</a></span>
               <div class="visible-phone"><a class="jobTitle-link" href="/job/Corning-Intern-Haptic/1446860600/">dup</a></div></td>
-              <td><span class="jobLocation">Corning, NY, US, 14831</span></td><td><span class="jobDate">Nov 4, 2026</span></td></tr></table>"""
+              <td><span class="jobLocation">Corning, NY, US, 14831</span></td><td><span class="jobDate">{ago(2, "%b %d, %Y")}</span></td></tr></table>"""
             return FakeResp(text=page)
         if "corningjobs.corning.com/job/" in url:
             return FakeResp(text='<html><span class="jobdescription"><p>Mechanical design of test fixtures in SolidWorks; metrology; prototyping.</p></span><footer>x</footer></html>')
         if "api.ashbyhq.com" in url:
             return FakeResp({"jobs": [{"id": "a1", "title": "Hardware Test and Reliability Intern - Summer 2027",
                                        "location": "San Mateo, California", "jobUrl": "https://ashby/a1",
-                                       "publishedAt": "2026-11-01T00:00:00Z", "isListed": True,
+                                       "publishedAt": f"{ago(3)}T00:00:00Z", "isListed": True,
                                        "descriptionPlain": "Drop test, vibration, environmental test fixtures.",
                                        "address": {"postalAddress": {"addressCountry": "United States"}}}]})
         if "api.lever.co" in url:
@@ -331,6 +339,30 @@ class EndToEnd(unittest.TestCase):
         r = self._run()
         self.assertEqual([j.title for j in r["new"]], ["Thermal Engineering Intern"])
 
+    def test_only_recent_postings_are_emailed(self):
+        r1 = self._run()
+        titles = {j.title for j in r1["already_open"]}
+        self.assertNotIn("Thermal Modeling Intern", titles)  # posted 30+ days ago
+        # later scans: a newly listed role dated three days back is not "new"; today's is
+        self.world.extra_amat += [
+            ("/job/Tempe-AZ/Packaging-Intern-R11", "Packaging Engineer Intern", "Tempe, AZ", "Posted 3 Days Ago"),
+            ("/job/Tempe-AZ/Thermal-Intern-R12", "Thermal Engineering Intern", "Tempe, AZ", "Posted Yesterday"),
+            ("/job/Tempe-AZ/CFD-Intern-R13", "CFD Intern", "Tempe, AZ", ""),
+        ]
+        r2 = self._run()
+        self.assertEqual(sorted(j.title for j in r2["new"]), ["CFD Intern", "Thermal Engineering Intern"])
+        body = self.sent[-1][0][2]
+        self.assertIn("Posted yesterday", body)
+        self.assertIn("Posting date not shown by the site", body)
+        # the catch-up mode lists every matching role posted in the last 5 days
+        r3 = self._run("recent")
+        recent = {j.title for j in r3["already_open"]}
+        self.assertIn("Packaging Engineer Intern", recent)
+        self.assertIn("Thermal Engineering Intern", recent)
+        self.assertNotIn("Thermal Modeling Intern", recent)
+        self.assertNotIn("CFD Intern", recent)  # undated
+        self.assertIn("posted in the last 5 days", self.sent[-1][0][0])
+
     def test_missing_secrets_saves_nothing(self):
         self.env = {}
         r = self._run()
@@ -351,6 +383,21 @@ class Units(unittest.TestCase):
 
     def gate(self, title, terms=()):
         return self.m.title_gate(Job("x", "X", "1", title, "u", terms=list(terms)))
+
+    def test_posted_dates(self):
+        from tracker.dates import posted_date
+        today = date(2026, 11, 13)
+        cases = {
+            "Posted Today": date(2026, 11, 13), "Posted Yesterday": date(2026, 11, 12),
+            "Posted 3 Days Ago": date(2026, 11, 10), "Posted 30+ Days Ago": date(2026, 10, 14),
+            "2026-11-10": date(2026, 11, 10), "2026-11-10T08:00:00Z": date(2026, 11, 10),
+            "11/10/26": date(2026, 11, 10), "Nov 4, 2026": date(2026, 11, 4),
+            "November 11, 2026": date(2026, 11, 11), "Tue, 10 Nov 2026": date(2026, 11, 10),
+            "": None, "Full time": None,
+        }
+        for raw, want in cases.items():
+            self.assertEqual(posted_date(raw, today), want, raw)
+        self.assertEqual(posted_date(1794499200000, today), date(2026, 11, 12))
 
     def test_title_gate(self):
         self.assertIsNone(self.gate("Thermal Engineering Intern"))
