@@ -42,17 +42,31 @@ def show(label, method, url, body=None, headers=None, n=1800, keys=False, grep=N
 
 
 def main():
-    import xml.etree.ElementTree as ET
-    for host in ["corningjobs.corning.com", "careers.te.com"]:
-        sets = []
-        for extra in ["", "&startrow=20", "&start=20", "&page=2"]:
-            url = f"https://{host}/services/rss/job/?locale=en_US&keywords=(intern){extra}"
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=25)
-            items = [i.findtext("link") for i in ET.fromstring(r.text).iter("item")]
-            sets.append(set(items))
-            print(f"PROBE rss-page {host} {extra or 'first'}: {len(items)} items, overlap with first: {len(sets[0] & set(items))}")
-            if not extra:
-                print("PROBE first titles:", [i.findtext("title")[:50] for i in ET.fromstring(r.text).iter("item")][:6])
+    import xml.etree.ElementTree as ET, json as _j
+    hosts = ["corningjobs.corning.com", "seagatecareers.com", "careers.te.com", "careers.skyworksinc.com", "jobs.murata.com", "careers.celestica.com"]
+    for host in hosts:
+        try:
+            body = {"locale": "en_US", "pageNumber": 0, "sortBy": "date", "keywords": "intern", "location": "",
+                    "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0, "alertId": "", "rcmCandidateId": ""}
+            r = requests.post(f"https://{host}/services/recruiting/v1/jobs", json=body,
+                              headers={"User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"}, timeout=25)
+            print(f"PROBE v1 {host}: {r.status_code} {r.text[:300]!r}")
+        except Exception as e:
+            print(f"PROBE v1 {host}: ERR {e}")
+        for q in ["intern&sortColumn=referencedate&sortDirection=desc", "intern&startrow=0&sortColumn=referencedate&sortDirection=desc&searchby=title"]:
+            try:
+                r = requests.get(f"https://{host}/services/rss/job/?locale=en_US&keywords=({q})", headers={"User-Agent": UA}, timeout=25)
+                its = list(ET.fromstring(r.text).iter("item"))
+                t = [i.findtext("title")[:40] for i in its]
+                print(f"PROBE rss {host} [{q[:20]}]: {len(its)} intern-titled={sum('intern' in x.lower() for x in t)} first={t[:3]}")
+            except Exception as e:
+                print(f"PROBE rss {host}: ERR {e}")
+        try:
+            r = requests.get(f"https://{host}/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0", headers={"User-Agent": UA}, timeout=25)
+            print(f"PROBE html {host}: {r.status_code} len={len(r.text)} jobTitle-link={r.text.count('jobTitle-link')} data-row={r.text.count('data-row')} totalCount={re.findall(r'totalCount[^0-9]{0,12}(\\d+)', r.text)[:2]} pagination={re.findall(r'Results\\s*<b>[^<]*</b>\\s*of\\s*<b>(\\d+)', r.text)[:1]}")
+            i = r.text.find("jobRecordsFound"); print("PROBE html snippet", host, repr(r.text[i-100:i+200]) if i > 0 else "none")
+        except Exception as e:
+            print(f"PROBE html {host}: ERR {e}")
 
 
 main()
