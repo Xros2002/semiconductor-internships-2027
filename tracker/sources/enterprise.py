@@ -122,61 +122,20 @@ def oracle_detail(src, http, job: Job):
     job.detail_loaded = True
 
 
-# ---------------------------------------------------------------- Eightfold
-def eightfold_list(src, http, search_terms):
-    host, domain = src["host"], src["domain"]
-    found = {}
-    for term in src.get("search", search_terms):
-        start = 0
-        for _ in range(src.get("max_pages", 15)):
-            url = (
-                f"https://{host}/api/apply/v2/jobs?domain={domain}&start={start}&num=10"
-                f"&query={quote(term)}&location={quote(src.get('location', 'United States'))}"
-                f"&sort_by=timestamp"
-            )
-            data = request(http, "GET", url).json()
-            pos = data.get("positions") or []
-            for p in pos:
-                pid = str(p.get("id"))
-                ts = p.get("t_create")
-                found.setdefault(
-                    pid,
-                    Job(
-                        source=src["id"],
-                        company=src["company"],
-                        job_id=pid,
-                        title=(p.get("name") or "").strip(),
-                        url=p.get("canonicalPositionUrl") or f"https://{host}/careers/job/{pid}",
-                        location=p.get("location") or "",
-                        locations=list(p.get("locations") or []),
-                        posted=datetime.fromtimestamp(ts, tz=timezone.utc).date().isoformat() if ts else "",
-                    ),
-                )
-            start += 10
-            if len(pos) < 10 or start >= (data.get("count") or 0):
-                break
-    return list(found.values())
-
-
-def eightfold_detail(src, http, job: Job):
-    url = f"https://{src['host']}/api/apply/v2/jobs/{job.job_id}?domain={src['domain']}"
-    data = request(http, "GET", url).json()
-    job.description = html_to_text(data.get("job_description"))
-    job.detail_loaded = True
-
-
 # ---------------------------------------------------------------- Jibe (careers.amd.com etc.)
 def jibe_list(src, http, search_terms):
     host = src["host"]
     found = {}
     for term in src.get("search", search_terms):
-        for page in range(1, src.get("max_pages", 5) + 1):
+        seen_for_term = 0
+        for page in range(1, src.get("max_pages", 15) + 1):
             url = (
                 f"https://{host}/api/jobs?keywords={quote(term)}&page={page}&limit=100"
                 f"&sortBy=posted_date&descending=true&internal=false"
             )
             data = request(http, "GET", url).json()
             items = data.get("jobs") or []
+            total = data.get("totalCount") or data.get("count") or 0
             for it in items:
                 d = it.get("data") or it
                 rid = str(d.get("req_id") or d.get("slug"))
@@ -185,7 +144,7 @@ def jibe_list(src, http, search_terms):
                     company=src["company"],
                     job_id=rid,
                     title=(d.get("title") or "").strip(),
-                    url=f"https://{host}{src.get('job_path', '/careers-home/jobs/')}{rid}",
+                    url=f"https://{host}{src.get('job_path', '/jobs/')}{rid}",
                     location=d.get("full_location") or d.get("location_name") or "",
                     posted=(d.get("posted_date") or "")[:10],
                     description=html_to_text(d.get("description")),
@@ -194,7 +153,8 @@ def jibe_list(src, http, search_terms):
                 if d.get("country"):
                     job.extra["country"] = d["country"]
                 found.setdefault(rid, job)
-            if len(items) < 100:
+            seen_for_term += len(items)
+            if not items or seen_for_term >= total:
                 break
     return list(found.values())
 

@@ -50,8 +50,11 @@ class Store:
     def fingerprints(self) -> set:
         return {v["fp"] for v in self.seen.values() if v.get("fp")}
 
-    def source_has_history(self, source_id: str) -> bool:
-        return bool((self.health.get(source_id) or {}).get("last_ok"))
+    def source_has_history(self, source_id: str, sig: str | None = None) -> bool:
+        """True when the source was read successfully before with the same settings.
+        A source whose settings changed may now list postings that are not new."""
+        h = self.health.get(source_id) or {}
+        return bool(h.get("last_ok")) and (sig is None or h.get("sig") == sig)
 
     def record(self, job: Job, status: str, fp: str):
         prev = self.seen.get(job.key) or {}
@@ -71,14 +74,15 @@ class Store:
             self.dirty = True
 
     # ------------------------------------------------------------ source health
-    def update_health(self, source_id: str, ok: bool, count: int, error: str | None):
+    def update_health(self, source_id: str, ok: bool, count: int, error: str | None, sig: str = ""):
         """Returns "broken", "recovered" or None."""
         prev = self.health.get(source_id) or {}
         today = _now().strftime("%Y-%m-%d")
         if ok:
             event = "recovered" if prev.get("alerted") else None
-            new = {"ok": True, "fails": 0, "count": count, "last_ok": today, "alerted": False, "error": ""}
-            changed = prev.get("ok") is not True or prev.get("alerted") or not prev.get("last_ok")
+            new = {"ok": True, "fails": 0, "count": count, "last_ok": today, "alerted": False, "error": "", "sig": sig}
+            changed = (prev.get("ok") is not True or prev.get("alerted") or not prev.get("last_ok")
+                       or prev.get("last_ok") != today or prev.get("sig") != sig)
         else:
             fails = min(int(prev.get("fails", 0)) + 1, FAILS_BEFORE_ALERT)
             alert_now = fails >= FAILS_BEFORE_ALERT and not prev.get("alerted")
@@ -90,6 +94,7 @@ class Store:
                 "last_ok": prev.get("last_ok", ""),
                 "alerted": bool(prev.get("alerted") or alert_now),
                 "error": (error or "")[:300],
+                "sig": prev.get("sig", ""),
             }
             changed = fails != prev.get("fails") or prev.get("ok") is not False or alert_now
         self.health[source_id] = new

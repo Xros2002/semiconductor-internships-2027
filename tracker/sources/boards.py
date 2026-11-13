@@ -34,7 +34,8 @@ def greenhouse_list(src, http, search_terms):
 
 
 def lever_list(src, http, search_terms):
-    data = request(http, "GET", f"https://api.lever.co/v0/postings/{src['org']}?mode=json").json()
+    api = "api.eu.lever.co" if src.get("eu") else "api.lever.co"
+    data = request(http, "GET", f"https://{api}/v0/postings/{src['org']}?mode=json").json()
     out = []
     for j in data or []:
         cat = j.get("categories") or {}

@@ -2,13 +2,15 @@
 corningjobs.corning.com) and the community Simplify listings feed."""
 from __future__ import annotations
 
+import json
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from urllib.parse import quote
 
 from ..models import Job
-from ..net import request
+from ..net import FetchError, request
 from ..textutil import html_to_text
 
 
@@ -89,45 +91,151 @@ class _RmkDescription(HTMLParser):
             self.parts.append(data)
 
 
+def _rss_items(xml_text: str):
+    import xml.etree.ElementTree as ET
+    root = ET.fromstring(xml_text)
+    for it in root.iter("item"):
+        yield {c.tag.split("}")[-1]: (c.text or "") for c in it}
+
+
 def successfactors_list(src, http, search_terms):
+    """SAP SuccessFactors career sites.
+
+    Newer sites answer a JSON search API (newest first, 10 per page). Older
+    "RMK" sites don't (HTTP 401); for those, read the HTML search pages and add
+    the RSS feed, which carries descriptions but stops at 20 items per query.
+    """
+    terms = src.get("search", search_terms)
+    try:
+        return _successfactors_api(src, http, terms)
+    except FetchError:
+        pass
+    found = {}
+    for term in terms:
+        for j in _successfactors_rss(src, http, term):
+            found.setdefault(j.job_id, j)
+        try:
+            for j in _successfactors_html(src, http, term):
+                found.setdefault(j.job_id, j)
+        except FetchError:
+            if not found:
+                raise
+    return list(found.values())
+
+
+def _successfactors_api(src, http, terms):
+    host = src["host"]
+    hdr = {"Accept": "application/json", "Content-Type": "application/json"}
+
+    def page(term, n):
+        body = {"locale": "en_US", "pageNumber": n, "sortBy": "date", "keywords": term, "location": "",
+                "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0, "alertId": "", "rcmCandidateId": ""}
+        return request(http, "POST", f"https://{host}/services/recruiting/v1/jobs", json=body,
+                       headers=hdr, timeout=15, retries=1).json()
+
+    found = {}
+    for term in terms:
+        first = page(term, 0)
+        pages = [first]
+        n_pages = min(-(-int(first.get("totalJobs") or 0) // 10), src.get("max_pages", 15))
+        if n_pages > 1:
+            with ThreadPoolExecutor(6) as ex:
+                pages += list(ex.map(lambda n: page(term, n), range(1, n_pages)))
+        for d in pages:
+            for x in d.get("jobSearchResult") or []:
+                r = x.get("response") or {}
+                jid = str(r.get("id") or "")
+                if not jid or jid in found:
+                    continue
+                loc = r.get("jobLocationShort") or r.get("primLocation") or ""
+                if isinstance(loc, list):
+                    loc = "; ".join(loc)
+                loc = re.sub(r"\s+", " ", re.sub(r"<br\s*/?>", "; ", loc)).strip(" ;")
+                slug = r.get("unifiedUrlTitle") or r.get("urlTitle") or "job"
+                found[jid] = Job(
+                    source=src["id"], company=src["company"], job_id=jid,
+                    title=(r.get("unifiedStandardTitle") or "").strip(),
+                    url=f"https://{host}/job/{slug}/{jid}-en_US/", location=loc,
+                    posted=r.get("unifiedStandardStart") or "",
+                )
+    return list(found.values())
+
+
+def _successfactors_rss(src, http, term):
+    host = src["host"]
+    rss = f"https://{host}/services/rss/job/?locale=en_US&keywords=({quote(term)})"
+    try:
+        items = list(_rss_items(request(http, "GET", rss, headers={"Accept": "application/rss+xml, text/xml"}, retries=1).text))
+    except Exception:  # noqa: BLE001 - RSS is only a supplement
+        return []
+    out = []
+    for it in items:
+        link = (it.get("link") or "").strip()
+        m = re.search(r"/(\d{5,})/?(?:\?|$)", link)
+        jid = m.group(1) if m else link
+        if not jid:
+            continue
+        title = (it.get("title") or "").strip()
+        loc = ""
+        tm = re.match(r"^(.*?)\s*\(([^()]*,[^()]*)\)\s*$", title)
+        if tm:
+            title, loc = tm.group(1).strip(), tm.group(2).strip()
+        out.append(Job(
+            source=src["id"], company=src["company"], job_id=jid, title=title,
+            url=link, location=loc, posted=(it.get("pubDate") or "")[:16],
+            description=html_to_text(it.get("description")), detail_loaded=bool(it.get("description")),
+        ))
+    return out
+
+
+def _successfactors_html(src, http, term):
     host = src["host"]
     found = {}
-    for term in src.get("search", search_terms):
-        start = 0
-        for _ in range(src.get("max_pages", 4)):
-            url = (
-                f"https://{host}/search/?q={quote(term)}&sortColumn=referencedate"
-                f"&sortDirection=desc&startrow={start}"
+    start = 0
+    for _ in range(src.get("max_pages", 4)):
+        url = (
+            f"https://{host}/search/?q={quote(term)}&sortColumn=referencedate"
+            f"&sortDirection=desc&startrow={start}"
+        )
+        page = request(http, "GET", url, headers={"Accept": "text/html"}).text
+        p = _RmkRows()
+        p.feed(page)
+        new = 0
+        for row in p.rows:
+            href = row["href"]
+            m = re.search(r"/(\d{5,})/?(?:\?|$)", href)
+            jid = m.group(1) if m else href
+            if jid in found:
+                continue
+            new += 1
+            found[jid] = Job(
+                source=src["id"],
+                company=src["company"],
+                job_id=jid,
+                title=row.get("title", ""),
+                url=href if href.startswith("http") else f"https://{host}{href}",
+                location=row.get("location", ""),
+                posted=row.get("date", ""),
             )
-            page = request(http, "GET", url, headers={"Accept": "text/html"}).text
-            p = _RmkRows()
-            p.feed(page)
-            new = 0
-            for row in p.rows:
-                href = row["href"]
-                m = re.search(r"/(\d{5,})/?(?:\?|$)", href)
-                jid = m.group(1) if m else href
-                if jid in found:
-                    continue
-                new += 1
-                found[jid] = Job(
-                    source=src["id"],
-                    company=src["company"],
-                    job_id=jid,
-                    title=row.get("title", ""),
-                    url=href if href.startswith("http") else f"https://{host}{href}",
-                    location=row.get("location", ""),
-                    posted=row.get("date", ""),
-                )
-            if new == 0 or len(p.rows) < 10:
-                break
-            start += len(p.rows)
-            time.sleep(0.5)
+        if new == 0 or len(p.rows) < 10:
+            break
+        start += len(p.rows)
+        time.sleep(0.5)
     return list(found.values())
 
 
 def successfactors_detail(src, http, job: Job):
     page = request(http, "GET", job.url, headers={"Accept": "text/html"}).text
+    for blob in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page, re.S):
+        try:
+            d = json.loads(blob)
+        except ValueError:
+            continue
+        for item in d if isinstance(d, list) else [d]:
+            if isinstance(item, dict) and item.get("@type") == "JobPosting" and item.get("description"):
+                job.description = html_to_text(item["description"])
+                job.detail_loaded = True
+                return
     p = _RmkDescription()
     p.feed(page)
     text = "".join(p.parts)

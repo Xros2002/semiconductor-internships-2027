@@ -2,6 +2,8 @@
 score -> email -> save state."""
 from __future__ import annotations
 
+import hashlib
+import json
 import os
 import sys
 import threading
@@ -21,7 +23,7 @@ from .store import Store
 from .textutil import fingerprint, norm_company
 
 MAX_DETAIL_FETCHES = 600
-WORKERS = 8
+WORKERS = 24
 
 
 def load_config(root: Path):
@@ -56,6 +58,17 @@ def _allowed_company(name: str, allow: list) -> bool:
     return any(f" {a} " in padded for a in allow)
 
 
+# Bump when an adapter starts reading a site differently (more pages, a new
+# API): the next scan then files unseen roles as "already open", not "new".
+ADAPTER_VERSION = 2
+
+
+def source_sig(src: dict) -> str:
+    keep = {k: v for k, v in src.items() if k not in ("covers", "company", "enabled", "budget")}
+    raw = json.dumps(keep, sort_keys=True, default=str) + f"|{ADAPTER_VERSION}"
+    return hashlib.sha1(raw.encode()).hexdigest()[:10]
+
+
 def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
         session_factory=make_session, sender=notify.send, env=None, log=print):
     env = os.environ if env is None else env
@@ -86,10 +99,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     first_scan = set()
     for src, jobs, err, dt in results:
         interns = sum(1 for j in jobs if INTERN_RE.search(j.title))
-        if err is None and not store.source_has_history(src["id"]) and not baseline:
+        if err is None and not store.source_has_history(src["id"], source_sig(src)) and not baseline:
             first_scan.add(src["id"])
         if mode != "check":
-            ev = store.update_health(src["id"], err is None, interns, err)
+            ev = store.update_health(src["id"], err is None, interns, err, source_sig(src))
             if ev:
                 health_events.append((ev, src["company"], err or ""))
         if err:
@@ -131,6 +144,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
 
     if mode == "check":
         _report(table, reasons, len(cands), 0, [], log, env)
+        for src, jobs, err, _ in results:
+            interns = [j for j in jobs if INTERN_RE.search(j.title)][:3]
+            for j in interns:
+                log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | {j.url[:110]}")
         return {"table": table, "candidates": len(cands)}
 
     if mode == "rescore":
