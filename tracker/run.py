@@ -21,7 +21,7 @@ from .store import Store
 from .textutil import fingerprint, norm_company
 
 MAX_DETAIL_FETCHES = 600
-WORKERS = 8
+WORKERS = 16
 
 
 def load_config(root: Path):
@@ -131,6 +131,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
 
     if mode == "check":
         _report(table, reasons, len(cands), 0, [], log, env)
+        for src, jobs, err, _ in results:
+            interns = [j for j in jobs if INTERN_RE.search(j.title)][:3]
+            for j in interns:
+                log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | {j.url[:110]}")
         return {"table": table, "candidates": len(cands)}
 
     if mode == "rescore":

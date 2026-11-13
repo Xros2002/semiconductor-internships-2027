@@ -1,3 +1,3 @@
 #!/bin/bash
 set -e
-python3 tools/discover.py tools/discover_targets.json
+time python3 -m tracker check

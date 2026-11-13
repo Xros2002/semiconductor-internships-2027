@@ -3,14 +3,21 @@
 Uses the JSON endpoints the career page itself calls:
   POST https://{host}/wday/cxs/{tenant}/{site}/jobs          (search)
   GET  https://{host}/wday/cxs/{tenant}/{site}{externalPath}  (job detail)
+
+Result pages after the first are fetched in parallel, so even a site with
+~900 matching postings is read in a few seconds.
 """
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
+
 from ..models import Job
-from ..net import request
+from ..net import FetchError, request
 from ..textutil import html_to_text
 
-PAGE = 20
+PAGE = 20            # Workday's maximum page size
+PAGE_WORKERS = 6     # parallel page requests per site
+MAX_PAGES = 50
 HDR = {"Content-Type": "application/json", "Accept": "application/json"}
 
 
@@ -24,18 +31,39 @@ def _public(src, path: str) -> str:
     return f"https://{src['host']}/en-US/{src['site']}{path}"
 
 
+def _search(src, http, headers, term, offset):
+    body = {"appliedFacets": src.get("facets", {}), "limit": PAGE, "offset": offset, "searchText": term}
+    return request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers).json()
+
+
+def _first_page(src, http, headers, term, state):
+    try:
+        return _search(src, http, headers, term, 0)
+    except FetchError as e:
+        # Some tenants only answer once the browser has loaded the site and
+        # holds its session cookie. Load it once and try again.
+        if state.get("warmed") or not any(c in str(e) for c in ("HTTP 400", "HTTP 403", "HTTP 422")):
+            raise
+        state["warmed"] = True
+        request(http, "GET", _public(src, ""), headers={"Accept": "text/html"})
+        return _search(src, http, headers, term, 0)
+
+
 def list_jobs(src, http, search_terms):
     found: dict[str, Job] = {}
     headers = {**HDR, "Referer": _public(src, "").rstrip("/")}
+    state: dict = {}
     for term in src.get("search", search_terms):
-        offset, total, pages = 0, None, 0
-        while pages < src.get("max_pages", 15):
-            body = {"appliedFacets": {}, "limit": PAGE, "offset": offset, "searchText": term}
-            data = request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers).json()
-            posts = data.get("jobPostings") or []
-            if total is None:
-                total = data.get("total") or 0
-            for p in posts:
+        first = _first_page(src, http, headers, term, state)
+        total = first.get("total") or 0
+        limit = PAGE * src.get("max_pages", MAX_PAGES)
+        offsets = list(range(PAGE, min(total, limit), PAGE))
+        pages = [first]
+        if offsets:
+            with ThreadPoolExecutor(PAGE_WORKERS) as ex:
+                pages += list(ex.map(lambda o: _search(src, http, headers, term, o), offsets))
+        for data in pages:
+            for p in data.get("jobPostings") or []:
                 path = p.get("externalPath")
                 if not path or path in found:
                     continue
@@ -48,10 +76,6 @@ def list_jobs(src, http, search_terms):
                     location=p.get("locationsText") or "",
                     posted=p.get("postedOn") or "",
                 )
-            pages += 1
-            offset += PAGE
-            if len(posts) < PAGE or (total and offset >= total):
-                break
     return list(found.values())
 
 

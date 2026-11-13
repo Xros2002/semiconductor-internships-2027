@@ -1,14 +1,11 @@
-# Career sites the tracker polls.
-#
-# verified = true  -> the site address was confirmed from a live posting URL
-# verified = false -> best-known address; the "check" run tells you if it works
-# Set enabled = false to pause a source. To add a company, copy a block of the
-# same type and change the fields (the "check" run will confirm it works).
+# Career sites the tracker polls. Generated from the 189-company list;
+# "covers" names the company (as written in that list) each source watches.
+# Set enabled = false to pause a source. To add one, copy a block of the
+# same type, change its fields, and run the workflow once in "check" mode.
 
 [defaults]
-search = ["intern", "co-op"]   # search words sent to sites that take a query
+search = ["intern", "co-op"]
 
-# ======================================================== Workday
 [[source]]
 id = "amat"
 company = "Applied Materials"
@@ -16,7 +13,7 @@ type = "workday"
 host = "amat.wd1.myworkdayjobs.com"
 tenant = "amat"
 site = "External"
-verified = true
+covers = ["Applied Materials"]
 
 [[source]]
 id = "nvidia"
@@ -25,8 +22,7 @@ type = "workday"
 host = "nvidia.wd5.myworkdayjobs.com"
 tenant = "nvidia"
 site = "NVIDIAExternalCareerSite"
-max_pages = 25
-verified = true
+covers = ["NVIDIA"]
 
 [[source]]
 id = "kla"
@@ -35,7 +31,16 @@ type = "workday"
 host = "kla.wd1.myworkdayjobs.com"
 tenant = "kla"
 site = "Search"
-verified = true
+covers = ["KLA"]
+
+[[source]]
+id = "kla-ur"
+company = "KLA (university)"
+type = "workday"
+host = "kla.wd1.myworkdayjobs.com"
+tenant = "kla"
+site = "UR"
+covers = ["KLA"]
 
 [[source]]
 id = "globalfoundries"
@@ -44,7 +49,7 @@ type = "workday"
 host = "globalfoundries.wd1.myworkdayjobs.com"
 tenant = "globalfoundries"
 site = "External"
-verified = true
+covers = ["GlobalFoundries"]
 
 [[source]]
 id = "marvell"
@@ -53,7 +58,7 @@ type = "workday"
 host = "marvell.wd1.myworkdayjobs.com"
 tenant = "marvell"
 site = "MarvellCareers"
-verified = true
+covers = ["Marvell"]
 
 [[source]]
 id = "nxp"
@@ -62,7 +67,7 @@ type = "workday"
 host = "nxp.wd3.myworkdayjobs.com"
 tenant = "nxp"
 site = "careers"
-verified = true
+covers = ["NXP"]
 
 [[source]]
 id = "tel"
@@ -71,7 +76,7 @@ type = "workday"
 host = "tel.wd3.myworkdayjobs.com"
 tenant = "tel"
 site = "tel-careers"
-verified = true
+covers = ["TEL"]
 
 [[source]]
 id = "entegris"
@@ -80,7 +85,7 @@ type = "workday"
 host = "entegris.wd1.myworkdayjobs.com"
 tenant = "entegris"
 site = "entegriscareers"
-verified = true
+covers = ["Entegris"]
 
 [[source]]
 id = "hp"
@@ -89,7 +94,7 @@ type = "workday"
 host = "hp.wd5.myworkdayjobs.com"
 tenant = "hp"
 site = "ExternalCareerSite"
-verified = true
+covers = ["HP Inc."]
 
 [[source]]
 id = "jabil"
@@ -98,7 +103,7 @@ type = "workday"
 host = "jabil.wd5.myworkdayjobs.com"
 tenant = "jabil"
 site = "Jabil_Careers"
-verified = true
+covers = ["Jabil"]
 
 [[source]]
 id = "intel"
@@ -107,8 +112,7 @@ type = "workday"
 host = "intel.wd1.myworkdayjobs.com"
 tenant = "intel"
 site = "External"
-max_pages = 25
-verified = false
+covers = ["Intel", "Intel/Tower"]
 
 [[source]]
 id = "micron"
@@ -117,7 +121,7 @@ type = "workday"
 host = "micron.wd1.myworkdayjobs.com"
 tenant = "micron"
 site = "External"
-verified = false
+covers = ["Micron"]
 
 [[source]]
 id = "adi"
@@ -126,7 +130,7 @@ type = "workday"
 host = "analogdevices.wd1.myworkdayjobs.com"
 tenant = "analogdevices"
 site = "External"
-verified = false
+covers = ["Analog Devices"]
 
 [[source]]
 id = "microchip"
@@ -135,7 +139,7 @@ type = "workday"
 host = "wd5.myworkdaysite.com"
 tenant = "microchiphr"
 site = "External"
-verified = false
+covers = ["Microchip Technology"]
 
 [[source]]
 id = "broadcom"
@@ -144,34 +148,16 @@ type = "workday"
 host = "broadcom.wd1.myworkdayjobs.com"
 tenant = "broadcom"
 site = "External_Career"
-verified = false
-
-[[source]]
-id = "seagate"
-company = "Seagate"
-type = "workday"
-host = "seagatecareers.wd1.myworkdayjobs.com"
-tenant = "seagatecareers"
-site = "careers"
-verified = false
-
-[[source]]
-id = "dell"
-company = "Dell Technologies"
-type = "workday"
-host = "dell.wd1.myworkdayjobs.com"
-tenant = "dell"
-site = "External"
-verified = false
+covers = ["Broadcom"]
 
 [[source]]
 id = "samsung"
-company = "Samsung Semiconductor"
+company = "Samsung"
 type = "workday"
 host = "sec.wd3.myworkdayjobs.com"
 tenant = "sec"
 site = "Samsung_Careers"
-verified = false
+covers = ["Samsung", "Samsung Electronics America"]
 
 [[source]]
 id = "logitech"
@@ -180,24 +166,240 @@ type = "workday"
 host = "logitech.wd5.myworkdayjobs.com"
 tenant = "logitech"
 site = "Logitech"
-verified = false
+covers = ["Logitech"]
 
-# ======================================================== Oracle Recruiting Cloud
+[[source]]
+id = "3m"
+company = "3M"
+type = "workday"
+host = "3m.wd1.myworkdayjobs.com"
+tenant = "3m"
+site = "Search"
+covers = ["3M"]
+
+[[source]]
+id = "airliquide"
+company = "Air Liquide"
+type = "workday"
+host = "airliquidehr.wd3.myworkdayjobs.com"
+tenant = "airliquidehr"
+site = "AirLiquideExternalCareer"
+covers = ["Air Liquide"]
+
+[[source]]
+id = "allegro"
+company = "Allegro MicroSystems"
+type = "workday"
+host = "allegromicro.wd5.myworkdayjobs.com"
+tenant = "allegromicro"
+site = "allegrocareers"
+covers = ["Allegro"]
+
+[[source]]
+id = "asml"
+company = "ASML"
+type = "workday"
+host = "asml.wd3.myworkdayjobs.com"
+tenant = "asml"
+site = "asmlext1"
+covers = ["ASML"]
+
+[[source]]
+id = "cadence"
+company = "Cadence (university)"
+type = "workday"
+host = "cadence.wd1.myworkdayjobs.com"
+tenant = "cadence"
+site = "Univ_Careers"
+covers = ["Cadence"]
+
+[[source]]
+id = "lattice"
+company = "Lattice Semiconductor"
+type = "workday"
+host = "latticesemi.wd5.myworkdayjobs.com"
+tenant = "latticesemi"
+site = "latticesemiconductorscareers"
+covers = ["Lattice Semiconductor"]
+
+[[source]]
+id = "littelfuse"
+company = "Littelfuse"
+type = "workday"
+host = "littelfuse.wd1.myworkdayjobs.com"
+tenant = "littelfuse"
+site = "Littelfuse-Careers"
+covers = ["Littelfuse"]
+
+[[source]]
+id = "northrop"
+company = "Northrop Grumman"
+type = "workday"
+host = "ngc.wd1.myworkdayjobs.com"
+tenant = "ngc"
+site = "Northrop_Grumman_External_Site"
+covers = ["Northrup Grumman"]
+
+[[source]]
+id = "onto"
+company = "Onto Innovation"
+type = "workday"
+host = "onto.wd1.myworkdayjobs.com"
+tenant = "onto"
+site = "onto_careers"
+covers = ["Onto Innovation"]
+
+[[source]]
+id = "polar"
+company = "Polar Semiconductor"
+type = "workday"
+host = "polarsemi.wd501.myworkdayjobs.com"
+tenant = "polarsemi"
+site = "Polar"
+covers = ["Polar Semiconductor"]
+
+[[source]]
+id = "sifive"
+company = "SiFive"
+type = "workday"
+host = "sifive.wd1.myworkdayjobs.com"
+tenant = "sifive"
+site = "sifivecareers"
+covers = ["SiFive"]
+
+[[source]]
+id = "silabs"
+company = "Silicon Labs"
+type = "workday"
+host = "silabs.wd1.myworkdayjobs.com"
+tenant = "silabs"
+site = "SiliconlabsCareers"
+covers = ["Silicon Labs"]
+
+[[source]]
+id = "vishay"
+company = "Vishay Intertechnology"
+type = "workday"
+host = "vishay.wd3.myworkdayjobs.com"
+tenant = "vishay"
+site = "VishayCareers"
+covers = ["Vishay Intertechnology"]
+
+[[source]]
+id = "wolfspeed"
+company = "Wolfspeed"
+type = "workday"
+host = "cree.wd108.myworkdayjobs.com"
+tenant = "cree"
+site = "EXT"
+covers = ["Wolfspeed"]
+
+[[source]]
+id = "sony"
+company = "Sony"
+type = "workday"
+host = "sonyglobal.wd1.myworkdayjobs.com"
+tenant = "sonyglobal"
+site = "SonyGlobalCareers"
+covers = ["Sony (Sony Electronics, Sony Interactive Entertainment)"]
+
+[[source]]
+id = "bose"
+company = "Bose"
+type = "workday"
+host = "boseallaboutme.wd503.myworkdayjobs.com"
+tenant = "boseallaboutme"
+site = "Bose_Careers"
+covers = ["Bose"]
+
+[[source]]
+id = "sonos"
+company = "Sonos"
+type = "workday"
+host = "sonos.wd1.myworkdayjobs.com"
+tenant = "sonos"
+site = "Sonos"
+covers = ["Sonos"]
+
+[[source]]
+id = "zebra"
+company = "Zebra Technologies"
+type = "workday"
+host = "zebra.wd501.myworkdayjobs.com"
+tenant = "zebra"
+site = "Zebra_careers"
+covers = ["Zebra Technologies"]
+
+[[source]]
+id = "hpe"
+company = "Hewlett Packard Enterprise"
+type = "workday"
+host = "hpe.wd5.myworkdayjobs.com"
+tenant = "hpe"
+site = "jobsathpe"
+covers = ["Hewlett Packard Enterprise"]
+
+[[source]]
+id = "hpe-ac"
+company = "Hewlett Packard Enterprise (early careers)"
+type = "workday"
+host = "hpe.wd5.myworkdayjobs.com"
+tenant = "hpe"
+site = "acjobsite"
+covers = ["Hewlett Packard Enterprise"]
+
+[[source]]
+id = "cisco"
+company = "Cisco"
+type = "workday"
+host = "cisco.wd5.myworkdayjobs.com"
+tenant = "cisco"
+site = "cisco_careers"
+covers = ["Cisco"]
+
+[[source]]
+id = "ciena"
+company = "Ciena"
+type = "workday"
+host = "ciena.wd5.myworkdayjobs.com"
+tenant = "ciena"
+site = "Careers"
+covers = ["Ciena"]
+
+[[source]]
+id = "lumentum"
+company = "Lumentum"
+type = "workday"
+host = "lumentum.wd5.myworkdayjobs.com"
+tenant = "lumentum"
+site = "LITE"
+covers = ["Lumentum"]
+
+[[source]]
+id = "flex"
+company = "Flex"
+type = "workday"
+host = "flextronics.wd1.myworkdayjobs.com"
+tenant = "flextronics"
+site = "Careers"
+covers = ["Flex"]
+
+[[source]]
+id = "geappliances"
+company = "GE Appliances"
+type = "workday"
+host = "haier.wd3.myworkdayjobs.com"
+tenant = "haier"
+site = "ge_appliances"
+covers = ["GE Appliances"]
+
 [[source]]
 id = "onsemi"
 company = "onsemi"
 type = "oracle"
 host = "hctz.fa.us2.oraclecloud.com"
 site = "CX_1001"
-verified = true
-
-[[source]]
-id = "nokia"
-company = "Nokia"
-type = "oracle"
-host = "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com"
-site = "CX_1"
-verified = true
+covers = ["onsemi"]
 
 [[source]]
 id = "ti"
@@ -205,168 +407,800 @@ company = "Texas Instruments"
 type = "oracle"
 host = "edbz.fa.us2.oraclecloud.com"
 site = "CX"
-verified = false
+covers = ["Texas Instruments"]
 
-# ======================================================== SmartRecruiters
+[[source]]
+id = "coherent"
+company = "Coherent"
+type = "oracle"
+host = "hcwp.fa.us2.oraclecloud.com"
+site = "CX_1"
+covers = ["Coherent"]
+
+[[source]]
+id = "honeywell"
+company = "Honeywell"
+type = "oracle"
+host = "ibqbjb.fa.ocs.oraclecloud.com"
+site = "Honeywell"
+covers = ["Honeywell Aerospace", "Honeywell Industrial"]
+
+[[source]]
+id = "emerson"
+company = "Emerson (NI)"
+type = "oracle"
+host = "hdjq.fa.us2.oraclecloud.com"
+site = "CX_1"
+covers = ["NI"]
+
+[[source]]
+id = "vertiv"
+company = "Vertiv"
+type = "oracle"
+host = "egup.fa.us2.oraclecloud.com"
+site = "CX"
+covers = ["Vertiv"]
+
+[[source]]
+id = "dell"
+company = "Dell Technologies"
+type = "oracle"
+host = "iawmqy.fa.ocs.oraclecloud.com"
+site = "careers"
+covers = ["Dell Technologies"]
+
+[[source]]
+id = "nokia"
+company = "Nokia (Infinera)"
+type = "oracle"
+host = "fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com"
+site = "CX_1"
+covers = ["Infinera"]
+
 [[source]]
 id = "renesas"
 company = "Renesas Electronics"
 type = "smartrecruiters"
 company_id = "RenesasElectronics"
-verified = true
+covers = ["Renesas Electronics"]
 
 [[source]]
 id = "bosch"
 company = "Bosch"
 type = "smartrecruiters"
 company_id = "BoschGroup"
-verified = true
+covers = ["Bosch"]
 
 [[source]]
 id = "wdc"
 company = "Western Digital"
 type = "smartrecruiters"
 company_id = "WesternDigital"
-verified = false
-
-# ======================================================== Eightfold / Jibe / Amazon
-[[source]]
-id = "qualcomm"
-company = "Qualcomm"
-type = "eightfold"
-host = "qualcomm.eightfold.ai"
-domain = "qualcomm.com"
-verified = true
+covers = ["Western Digital"]
 
 [[source]]
-id = "amd"
-company = "AMD"
-type = "jibe"
-host = "careers.amd.com"
-job_path = "/careers-home/jobs/"
-verified = false
+id = "solidigm"
+company = "Solidigm"
+type = "smartrecruiters"
+company_id = "Solidigm"
+covers = ["Solidigm"]
 
 [[source]]
-id = "amazon"
-company = "Amazon"
-type = "amazon"
-queries = [
-  "mechanical engineer intern",
-  "thermal engineer intern",
-  "hardware engineer intern",
-  "manufacturing engineer intern",
-  "reliability engineer intern",
-]
-verified = false
-
-# ======================================================== SuccessFactors (HTML sites)
-[[source]]
-id = "corning"
-company = "Corning"
-type = "successfactors"
-host = "corningjobs.corning.com"
-verified = true
+id = "kioxia"
+company = "Kioxia"
+type = "smartrecruiters"
+company_id = "Kioxia"
+covers = ["Kioxia"]
 
 [[source]]
-id = "lam"
-company = "Lam Research"
-type = "successfactors"
-host = "careers.lamresearch.com"
-verified = false
+id = "arista"
+company = "Arista Networks"
+type = "smartrecruiters"
+company_id = "AristaNetworks"
+covers = ["Arista Networks"]
 
-# ======================================================== Greenhouse / Ashby
+[[source]]
+id = "sandisk"
+company = "Sandisk"
+type = "smartrecruiters"
+company_id = "Sandisk"
+covers = ["Sandisk"]
+
+[[source]]
+id = "navitas"
+company = "Navitas"
+type = "smartrecruiters"
+company_id = "navitas"
+covers = ["Navitas"]
+
 [[source]]
 id = "tenstorrent"
 company = "Tenstorrent"
 type = "greenhouse"
 token = "tenstorrent"
-verified = true
+covers = ["Tenstorrent"]
+
+[[source]]
+id = "tenstorrent-u"
+company = "Tenstorrent (university)"
+type = "greenhouse"
+token = "tenstorrentuniversity"
+covers = ["Tenstorrent"]
 
 [[source]]
 id = "hpiq"
 company = "HP IQ"
 type = "greenhouse"
 token = "hpiq"
-verified = true
-
-[[source]]
-id = "cerebras"
-company = "Cerebras"
-type = "greenhouse"
-token = "cerebrassystems"
-verified = false
+covers = ["HP IQ"]
 
 [[source]]
 id = "lightmatter"
 company = "Lightmatter"
 type = "greenhouse"
 token = "lightmatter"
-verified = false
-
-[[source]]
-id = "groq"
-company = "Groq"
-type = "greenhouse"
-token = "groq"
-verified = false
+covers = ["Lightmatter"]
 
 [[source]]
 id = "oura"
 company = "Oura"
 type = "greenhouse"
 token = "oura"
-verified = false
+covers = ["Oura"]
+
+[[source]]
+id = "asm"
+company = "ASM"
+type = "greenhouse"
+token = "asm"
+covers = ["ASM"]
+
+[[source]]
+id = "samsung-semi"
+company = "Samsung Semiconductor"
+type = "greenhouse"
+token = "samsungsemiconductor"
+covers = ["Samsung"]
+
+[[source]]
+id = "samsung-research"
+company = "Samsung Research America"
+type = "greenhouse"
+token = "samsungresearchamericainternship"
+covers = ["Samsung Electronics America"]
+
+[[source]]
+id = "skhynix-msa"
+company = "SK hynix"
+type = "greenhouse"
+token = "skhynixmemorysolutionsamericainc"
+covers = ["SK hynix"]
+
+[[source]]
+id = "skhynix-america"
+company = "SK hynix America"
+type = "greenhouse"
+token = "skhynixamerica"
+covers = ["SK hynix"]
+
+[[source]]
+id = "sie"
+company = "Sony Interactive Entertainment"
+type = "greenhouse"
+token = "sonyinteractiveentertainmentglobal"
+covers = ["Sony (Sony Electronics, Sony Interactive Entertainment)"]
+
+[[source]]
+id = "toshiba-gcs"
+company = "Toshiba Global Commerce Solutions"
+type = "greenhouse"
+token = "toshibaglobalcommercesolutions"
+covers = ["Toshiba (Toshiba America Electronic Components, Toshiba International Corp.)"]
+
+[[source]]
+id = "lg"
+company = "LG Electronics"
+type = "greenhouse"
+token = "lgelectronics"
+covers = ["LG Electronics USA"]
+
+[[source]]
+id = "gopro"
+company = "GoPro"
+type = "greenhouse"
+token = "goprojobs"
+covers = ["GoPro"]
+
+[[source]]
+id = "nintendo"
+company = "Nintendo"
+type = "greenhouse"
+token = "nintendo"
+covers = ["Nintendo of America"]
+
+[[source]]
+id = "sharkninja"
+company = "SharkNinja"
+type = "greenhouse"
+token = "sharkninjaoperatingllc"
+covers = ["SharkNinja"]
+
+[[source]]
+id = "graphcore"
+company = "Graphcore"
+type = "greenhouse"
+token = "graphcore"
+covers = ["Graphcore"]
+
+[[source]]
+id = "graphcore-ec"
+company = "Graphcore (early careers)"
+type = "greenhouse"
+token = "graphcore-early-careers"
+covers = ["Graphcore"]
 
 [[source]]
 id = "skydio"
 company = "Skydio"
 type = "ashby"
 org = "skydio"
-verified = true
-
-# Other hardware employers, paused by default (outside semis / consumer electronics).
-[[source]]
-id = "anduril"
-company = "Anduril"
-type = "greenhouse"
-token = "andurilindustries"
-enabled = false
-verified = true
+covers = ["Skydio"]
 
 [[source]]
-id = "zoox"
-company = "Zoox"
+id = "cerebras"
+company = "Cerebras"
+type = "ashby"
+org = "cerebras"
+covers = ["Cerebras"]
+
+[[source]]
+id = "etched"
+company = "Etched"
+type = "ashby"
+org = "Etched"
+covers = ["Etched"]
+
+[[source]]
+id = "whoop"
+company = "Whoop"
+type = "ashby"
+org = "whoop"
+covers = ["Whoop"]
+
+[[source]]
+id = "cirrus"
+company = "Cirrus Logic"
 type = "lever"
-org = "zoox"
-enabled = false
-verified = true
+org = "cirrus"
+covers = ["Cirrus Logic"]
 
-# ======================================================== Community feed (catch-all)
-# The Simplify / Pitt CSC list, refreshed hourly. Catches companies the
-# direct sources above don't cover (Apple, Tesla, Google, Meta, TSMC ...).
-# Only listings from companies below (plus every company above) are kept.
+[[source]]
+id = "microvision"
+company = "MicroVision (linked from Luminar's careers page)"
+type = "lever"
+org = "microvision"
+covers = ["Luminar"]
+
+[[source]]
+id = "amd"
+company = "AMD"
+type = "jibe"
+host = "careers.amd.com"
+job_path = "/jobs/"
+covers = ["AMD"]
+
+[[source]]
+id = "garmin"
+company = "Garmin"
+type = "jibe"
+host = "careers.garmin.com"
+job_path = "/jobs/"
+covers = ["Garmin"]
+
+[[source]]
+id = "keysight"
+company = "Keysight Technologies"
+type = "jibe"
+host = "jobs.keysight.com"
+job_path = "/jobs/"
+covers = ["Keysight Technologies"]
+
+[[source]]
+id = "panasonic"
+company = "Panasonic North America"
+type = "jibe"
+host = "careers.na.panasonic.com"
+job_path = "/jobs/"
+covers = ["Panasonic North America"]
+
+[[source]]
+id = "corning"
+company = "Corning"
+type = "successfactors"
+host = "corningjobs.corning.com"
+covers = ["Corning"]
+
+[[source]]
+id = "seagate"
+company = "Seagate"
+type = "successfactors"
+host = "seagatecareers.com"
+covers = ["Seagate"]
+
+[[source]]
+id = "qorvo"
+company = "Qorvo"
+type = "successfactors"
+host = "careers.qorvo.com"
+covers = ["Qorvo"]
+
+[[source]]
+id = "supermicro"
+company = "Supermicro"
+type = "successfactors"
+host = "jobs.supermicro.com"
+covers = ["Supermicro"]
+
+[[source]]
+id = "te"
+company = "TE Connectivity"
+type = "successfactors"
+host = "careers.te.com"
+covers = ["TE Connectivity"]
+
+[[source]]
+id = "ametek"
+company = "AMETEK"
+type = "successfactors"
+host = "jobs.ametek.com"
+covers = ["AMETEK"]
+
+[[source]]
+id = "celestica"
+company = "Celestica"
+type = "successfactors"
+host = "careers.celestica.com"
+covers = ["Celestica"]
+
+[[source]]
+id = "murata"
+company = "Murata (incl. pSemi)"
+type = "successfactors"
+host = "jobs.murata.com"
+covers = ["Murata Electronics", "pSemi"]
+
+[[source]]
+id = "wacker"
+company = "Wacker"
+type = "successfactors"
+host = "jobs.wacker.com"
+covers = ["Wacker Chemical", "Wacker Polysilicon"]
+
+[[source]]
+id = "xfab"
+company = "X-FAB"
+type = "successfactors"
+host = "jobs.xfab.com"
+covers = ["X-FAB"]
+
+[[source]]
+id = "hemlock"
+company = "Hemlock Semiconductor"
+type = "successfactors"
+host = "careers.hscpoly.com"
+covers = ["Hemlock Semiconductor"]
+
+[[source]]
+id = "mersen"
+company = "Mersen"
+type = "successfactors"
+host = "jobs.mersen.com"
+covers = ["Mersen USA"]
+
+[[source]]
+id = "skyworks"
+company = "Skyworks"
+type = "successfactors"
+host = "careers.skyworksinc.com"
+covers = ["Skyworks"]
+
+[[source]]
+id = "tsmc"
+company = "TSMC"
+type = "successfactors"
+host = "ro.careers.tsmc.com"
+covers = ["TSMC"]
+
+[[source]]
+id = "qnity"
+company = "Qnity (DuPont electronics)"
+type = "phenom"
+host = "careers.qnityelectronics.com"
+prefix = "/us/en"
+covers = ["DuPont Semiconductor Technologies"]
+
+[[source]]
+id = "dupont"
+company = "DuPont"
+type = "phenom"
+host = "careers.dupont.com"
+prefix = "/us/en"
+covers = ["DuPont Semiconductor Technologies"]
+
+[[source]]
+id = "emd"
+company = "EMD Electronics"
+type = "phenom"
+host = "careers.emdgroup.com"
+prefix = "/us/en"
+covers = ["EMD"]
+
+[[source]]
+id = "bae"
+company = "BAE Systems"
+type = "phenom"
+host = "jobs.baesystems.com"
+prefix = "/global/en"
+covers = ["BAE Systems"]
+
+[[source]]
+id = "lam"
+company = "Lam Research"
+type = "eightfold"
+host = "lamresearch.eightfold.ai"
+domain = "lamresearch.com"
+covers = ["Lam Research"]
+
+[[source]]
+id = "qualcomm"
+company = "Qualcomm"
+type = "eightfold"
+host = "qualcomm.eightfold.ai"
+domain = "qualcomm.com"
+covers = ["Qualcomm"]
+
+[[source]]
+id = "infineon"
+company = "Infineon Technologies"
+type = "eightfold"
+host = "infineon.eightfold.ai"
+domain = "infineon.com"
+covers = ["Infineon Technologies"]
+
+[[source]]
+id = "microsoft"
+company = "Microsoft"
+type = "eightfold"
+host = "apply.careers.microsoft.com"
+domain = "microsoft.com"
+covers = ["Microsoft (Devices, Xbox, Azure hardware)"]
+
+[[source]]
+id = "ibm"
+company = "IBM"
+type = "avature"
+host = "ibmglobal.avature.net"
+base = "en_US/careers"
+covers = ["IBM"]
+
+[[source]]
+id = "synopsys"
+company = "Synopsys (incl. Ansys)"
+type = "avature"
+host = "synopsys.avature.net"
+base = "careers"
+covers = ["Synopsys", "Ansys"]
+
+[[source]]
+id = "xerox"
+company = "Xerox"
+type = "avature"
+host = "xerox.avature.net"
+base = "careers"
+covers = ["Xerox (incl. Lexmark)"]
+
+[[source]]
+id = "lenovo"
+company = "Lenovo"
+type = "avature"
+host = "jobs.lenovo.com"
+base = "en_US/careers"
+covers = ["Lenovo"]
+
+[[source]]
+id = "arm"
+company = "Arm (early careers)"
+type = "icims"
+subdomain = "earlycareers-arm"
+covers = ["arm"]
+
+[[source]]
+id = "canon"
+company = "Canon USA"
+type = "icims"
+subdomain = "external-canoncareers"
+covers = ["Canon USA"]
+
+[[source]]
+id = "fujifilm"
+company = "Fujifilm"
+type = "icims"
+subdomain = "uscareers-fujifilm"
+covers = ["Fujifilm Electronic Materials"]
+
+[[source]]
+id = "chemtrade"
+company = "Chemtrade"
+type = "icims"
+subdomain = "careers-chemtradelogistics"
+covers = ["Chemtrade", "Kanto/Chemtrade JV"]
+
+[[source]]
+id = "rambus"
+company = "Rambus"
+type = "icims"
+subdomain = "careers-rambus"
+covers = ["Rambus"]
+
+[[source]]
+id = "diodes"
+company = "Diodes Incorporated"
+type = "adp"
+cid = "d72519df-1ce1-4f1d-b01b-50a082de06d5"
+covers = ["Diodes Incorporated"]
+
+[[source]]
+id = "seh"
+company = "Shin-Etsu Handotai America"
+type = "adp"
+cid = "263d7f2a-913f-4a18-85d4-7ed1ff540596"
+covers = ["Shin-Etsu Handotai America"]
+
+[[source]]
+id = "everspin"
+company = "Everspin Technologies"
+type = "adp"
+cid = "4216857b-b67f-4b35-bea7-b30f194f5496"
+covers = ["Everspin Technologies"]
+
+[[source]]
+id = "integra"
+company = "Integra Technologies"
+type = "adp"
+cid = "a3aef361-a18c-402f-be14-639117066f53"
+covers = ["Integra Technologies"]
+
+[[source]]
+id = "apple"
+company = "Apple"
+type = "apple"
+queries = ["intern", "internship"]
+covers = ["Apple"]
+
+[[source]]
+id = "amazon"
+company = "Amazon"
+type = "amazon"
+queries = ["mechanical engineer intern", "thermal engineer intern", "hardware engineer intern", "manufacturing engineer intern", "reliability engineer intern", "packaging engineer intern"]
+covers = ["Amazon (Devices, Project Kuiper)"]
+
+# Community list (Simplify), refreshed hourly: catches companies with no
+# direct source above (Google, Meta, Amkor, ...). Only postings from companies
+# on the list are kept, matched by name.
 [[source]]
 id = "simplify"
 company = "Simplify list"
 type = "simplify"
 url = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
 max_age_days = 14
-verified = true
 companies = [
-  "Apple", "Google", "Meta", "Microsoft", "Tesla", "Amkor", "TSMC",
-  "Taiwan Semiconductor", "Infineon", "ASML", "Lam Research", "Texas Instruments",
-  "AMD", "Advanced Micro Devices", "Samsung", "SK hynix", "Sandisk", "Western Digital",
-  "Seagate", "Micron", "Intel", "Qorvo", "Skyworks", "Cirrus Logic", "Wolfspeed",
-  "Coherent", "Lumentum", "MKS Instruments", "Teradyne", "Advantest", "FormFactor",
-  "Onto Innovation", "Veeco", "Axcelis", "Kulicke", "Ultra Clean", "Ichor",
-  "Brewer Science", "SkyWater", "Rapidus", "STMicroelectronics", "Silicon Labs",
-  "Synaptics", "Garmin", "Sonos", "Bose", "Logitech", "GoPro", "Peloton", "Fitbit",
-  "Oura", "Whoop", "Framework", "Dell", "Lenovo", "Cisco", "Arista", "Juniper",
-  "Hewlett Packard Enterprise", "Supermicro", "Super Micro", "Corning", "Entegris",
-  "Nokia", "Ciena", "Infinera", "Ayar Labs", "Celestial AI", "Etched", "d-Matrix",
-  "SambaNova", "Rivos", "Graphcore", "Lightmatter", "Cerebras", "Groq", "Tenstorrent",
-  "Annapurna", "Amazon", "Qualcomm", "Broadcom", "Marvell", "NVIDIA", "KLA",
-  "Applied Materials", "Tokyo Electron", "GlobalFoundries", "onsemi", "NXP",
-  "Analog Devices", "Microchip", "Renesas", "Bosch", "HP", "HP IQ", "Jabil", "Flex",
-  "Foxconn", "Celestica", "Sanmina", "Skydio", "DJI",
+  "3M",
+  "Absolics",
+  "Advanced Micro Devices",
+  "Air Liquide",
+  "Akash Systems",
+  "Akoustis",
+  "Allegro",
+  "Allegro MicroSystems",
+  "Alpha & Omega Semiconductor",
+  "Amazon",
+  "AMD",
+  "AMETEK",
+  "Amkor",
+  "Ampere",
+  "Amphenol",
+  "Analog Devices",
+  "Ansys",
+  "Apple",
+  "Applied Materials",
+  "Arista Networks",
+  "arm",
+  "Arteris IP",
+  "ASM",
+  "ASML",
+  "Ayar Labs",
+  "BAE Systems",
+  "Bosch",
+  "Bose",
+  "Brewer Science",
+  "Broadcom",
+  "Cadence",
+  "Canon",
+  "Canon USA",
+  "Celestica",
+  "Cerebras",
+  "Chang Chun Group",
+  "Chemtrade",
+  "Ciena",
+  "Cirrus Logic",
+  "Cisco",
+  "Cleveland Electric Laboratories",
+  "Coherent",
+  "Compound Photonics",
+  "Corning",
+  "Dell Technologies",
+  "Diodes Incorporated",
+  "DuPont",
+  "DuPont Semiconductor Technologies",
+  "Edwards Vacuum",
+  "EFC Gases & Advanced Materials",
+  "EMD",
+  "EMD Electronics",
+  "Emerson",
+  "EMP Shield",
+  "Entegris",
+  "Etched",
+  "EUV Tech",
+  "Everspin Technologies",
+  "Flex",
+  "FM Industries",
+  "Fujifilm Electronic Materials",
+  "Garmin",
+  "GE Appliances",
+  "GlobalFoundries",
+  "GlobalWafers",
+  "Google",
+  "GoPro",
+  "Graphcore",
+  "Hemlock Semiconductor",
+  "Hewlett Packard Enterprise",
+  "Honeywell",
+  "Honeywell Aerospace",
+  "Honeywell Industrial",
+  "HP Inc.",
+  "HP IQ",
+  "IBM",
+  "Infineon Technologies",
+  "Infinera",
+  "Integra Technologies",
+  "Intel",
+  "Intel/Tower",
+  "IQE",
+  "Jabil",
+  "JX Nippon Mining & Metal",
+  "K&B Industries",
+  "Kanto/Chemtrade JV",
+  "Keysight Technologies",
+  "Kioxia",
+  "KLA",
+  "Kyocera",
+  "Kyocera AVX",
+  "LA Semiconductor",
+  "Lam Research",
+  "Lansdale",
+  "Lattice Semiconductor",
+  "LCY Chemical",
+  "Lenovo",
+  "Lexmark",
+  "LG Electronics",
+  "LG Electronics USA",
+  "Lightmatter",
+  "Linde",
+  "Littelfuse",
+  "Logitech",
+  "Lumentum",
+  "Luminar",
+  "MACOM Technology Solutions",
+  "Marvell",
+  "Massachusetts Bay Technologies",
+  "MediaTek",
+  "Menlo Microsystems",
+  "Mersen USA",
+  "Meta",
+  "Microchip Technology",
+  "Micromize",
+  "Micron",
+  "Microsoft",
+  "MicroVision",
+  "Mitsubishi Gas Chemicals",
+  "Mitsubishi Semiconductor",
+  "Molex",
+  "Moses Lake Industries",
+  "Multibeam Corporation",
+  "Murata",
+  "Murata Electronics",
+  "Navitas",
+  "NHanced Semiconductors",
+  "NI",
+  "Nikon",
+  "Nintendo of America",
+  "Nokia",
+  "Northrop Grumman",
+  "NVIDIA",
+  "NXP",
+  "Odyssey Semiconductor",
+  "onsemi",
+  "Onto Innovation",
+  "Oura",
+  "Pallidus",
+  "Panasonic",
+  "Panasonic North America",
+  "Pentagon Technologies",
+  "Polar Semiconductor",
+  "Power Integrations",
+  "pSemi",
+  "Qnity",
+  "Qorvo",
+  "Qualcomm",
+  "Radiation Detection Technologies",
+  "Rambus",
+  "Reliable Microsystems",
+  "Renesas Electronics",
+  "Rochester Electronics",
+  "Rogue Valley Microdevices",
+  "Samsung",
+  "Samsung Electronics America",
+  "Sandisk",
+  "Sanmina",
+  "Saras Micro Devices",
+  "Schunk Xycarb",
+  "Seagate",
+  "SharkNinja",
+  "Shin-Etsu Handotai America",
+  "SiFive",
+  "Silicon Laboratories",
+  "Silicon Labs",
+  "Siltronic",
+  "SK hynix",
+  "SK Siltron CSS",
+  "Skydio",
+  "SkyWater Technology",
+  "Skyworks",
+  "Socionext",
+  "Solidigm",
+  "Solvay",
+  "Sonos",
+  "Sony",
+  "SUMCO",
+  "Sunlit Chemical",
+  "Super Micro",
+  "Supermicro",
+  "Synaptics",
+  "Synopsys",
+  "Taiwan Semiconductor",
+  "TDK",
+  "TE Connectivity",
+  "TEL",
+  "Tenstorrent",
+  "Texas Instruments",
+  "Tokyo Electron",
+  "Toshiba",
+  "Tosoh SMD",
+  "Tower Semiconductor",
+  "Trusted Semiconductor Solutions",
+  "TSMC",
+  "Vertiv",
+  "Vishay Intertechnology",
+  "Wacker",
+  "Wacker Chemical",
+  "Wacker Polysilicon",
+  "Western Design Center",
+  "Western Digital",
+  "Whirlpool",
+  "Whoop",
+  "Wolfspeed",
+  "X-FAB",
+  "Xerox",
+  "Yield Engineering Systems",
+  "Zebra Technologies",
 ]
