@@ -309,6 +309,16 @@
 "fp": "ametek|mechanical engineer",
 "status": "Possible"
 },
+"ametek:1450616300": {
+"first": "2026-11-13T18:32Z",
+"fp": "ametek|engineering superior tube collegeville pa",
+"status": "Low"
+},
+"ametek:1450616500": {
+"first": "2026-11-13T18:32Z",
+"fp": "ametek|engineering superior tube collegeville pa",
+"status": "Low"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
@@ -1674,6 +1684,11 @@
 "fp": "graphcore|knowledge management and training project",
 "status": "Low"
 },
+"hemlock:1450621600": {
+"first": "2026-11-13T18:32Z",
+"fp": "hemlock|manufacturing systems software developer",
+"status": "Low"
+},
 "honeywell:159658": {
 "first": "2026-11-13T18:02Z",
 "fp": "honeywell|product management mba",
@@ -2612,6 +2627,11 @@
 "lenovo:83398": {
 "first": "2026-11-13T18:02Z",
 "fp": "lenovo|benefits team",
+"status": "Low"
+},
+"lenovo:83534": {
+"first": "2026-11-13T18:32Z",
+"fp": "lenovo|gpu cluster engineer",
 "status": "Low"
 },
 "lenovo:83580": {
@@ -3562,6 +3582,11 @@
 "seagate:15524": {
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|storage systems in seagate research group",
+"status": "Low"
+},
+"seagate:15529": {
+"first": "2026-11-13T18:32Z",
+"fp": "seagate|advanced data storage device physics",
 "status": "Low"
 },
 "seagate:15530": {
@@ -4572,6 +4597,11 @@
 "wacker:32045": {
 "first": "2026-11-13T18:02Z",
 "fp": "wacker|environmental",
+"status": "Low"
+},
+"wacker:32061": {
+"first": "2026-11-13T18:32Z",
+"fp": "wacker|research and development",
 "status": "Low"
 },
 "wdc:744000149106240": {
