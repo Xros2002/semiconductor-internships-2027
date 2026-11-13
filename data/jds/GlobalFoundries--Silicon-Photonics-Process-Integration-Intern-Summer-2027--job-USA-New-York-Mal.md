@@ -2,8 +2,8 @@
 
 - Company: GlobalFoundries
 - Location: USA - New York - Malta
-- Posted: Posted 17 Days Ago
-- Link: https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Process-Integration-Intern--Summer-2027-_JR-2604265
+- Posted: Posted Today
+- Link: https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Silicon-Photonics-Process-Integration-Intern--Summer-2027-_JR-2604267
 - Match: Strong (score 10)
 - Keywords: process integration, packaging, yield, fab, design of experiments, MATLAB, materials science
 - Flags: none

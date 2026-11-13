@@ -1,11 +1,39 @@
 {
+ "3m": {
+  "alerted": false,
+  "count": 18,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "476b35a48d"
+ },
  "adi": {
   "alerted": false,
   "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "657b671027"
+ },
+ "airliquide": {
+  "alerted": false,
+  "count": 24,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "0db3f7c4c2"
+ },
+ "allegro": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "3a3d0ace1e"
  },
  "amat": {
   "alerted": false,
@@ -13,7 +41,8 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "defeff367d"
  },
  "amazon": {
   "alerted": false,
@@ -21,7 +50,8 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "07bacdb7ab"
  },
  "amd": {
   "alerted": false,
@@ -29,15 +59,80 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "eda323498d"
  },
- "bosch": {
+ "ametek": {
   "alerted": false,
-  "count": 129,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "1f839aee18"
+ },
+ "apple": {
+  "alerted": false,
+  "count": 24,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "caed92f981"
+ },
+ "arista": {
+  "alerted": false,
+  "count": 3,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "be325fea7d"
+ },
+ "asm": {
+  "alerted": false,
+  "count": 13,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "f03db2e752"
+ },
+ "asml": {
+  "alerted": false,
+  "count": 142,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "306f15dc4e"
+ },
+ "bae": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "6f46845c7e"
+ },
+ "bosch": {
+  "alerted": false,
+  "count": 130,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "ea3530ccaf"
+ },
+ "bose": {
+  "alerted": false,
+  "count": 12,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "e8b8cb09a2"
  },
  "broadcom": {
   "alerted": false,
@@ -45,15 +140,71 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "14c54ce1a0"
+ },
+ "cadence": {
+  "alerted": false,
+  "count": 12,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "8bc4347698"
+ },
+ "celestica": {
+  "alerted": false,
+  "count": 8,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "6e563d4903"
  },
  "cerebras": {
   "alerted": false,
   "count": 0,
-  "error": "FetchError: HTTP 404 from https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=true",
-  "fails": 1,
-  "last_ok": "",
-  "ok": false
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "2633c12b09"
+ },
+ "ciena": {
+  "alerted": false,
+  "count": 19,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "fbeb041a50"
+ },
+ "cirrus": {
+  "alerted": false,
+  "count": 11,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "bf61d2f094"
+ },
+ "cisco": {
+  "alerted": false,
+  "count": 34,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "b58957bec2"
+ },
+ "coherent": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "19a04ae523"
  },
  "corning": {
   "alerted": false,
@@ -61,15 +212,53 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "f05cf05e5c"
  },
  "dell": {
   "alerted": false,
+  "count": 20,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "681a22dd27"
+ },
+ "diodes": {
+  "alerted": false,
   "count": 0,
-  "error": "FetchError: HTTP 422 from https://dell.wd1.myworkdayjobs.com/wday/cxs/dell/External/jobs",
-  "fails": 1,
-  "last_ok": "",
-  "ok": false
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "38b5e08af7"
+ },
+ "dupont": {
+  "alerted": false,
+  "count": 4,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "a0db35ee95"
+ },
+ "emd": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "e2a727ed3e"
+ },
+ "emerson": {
+  "alerted": false,
+  "count": 42,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "e9eb688ead"
  },
  "entegris": {
   "alerted": false,
@@ -77,15 +266,89 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "bb2e2020e3"
  },
- "globalfoundries": {
+ "etched": {
   "alerted": false,
-  "count": 102,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "a6463799bb"
+ },
+ "everspin": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "f5a6373e2f"
+ },
+ "flex": {
+  "alerted": false,
+  "count": 17,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "2331fa2b9b"
+ },
+ "garmin": {
+  "alerted": false,
+  "count": 44,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "c5afbc30f0"
+ },
+ "geappliances": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "4815763085"
+ },
+ "globalfoundries": {
+  "alerted": false,
+  "count": 103,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "6621f8837b"
+ },
+ "gopro": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "3daff6bcad"
+ },
+ "graphcore": {
+  "alerted": false,
+  "count": 11,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "640e0f395c"
+ },
+ "graphcore-ec": {
+  "alerted": false,
+  "count": 11,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "66020b69ab"
  },
  "groq": {
   "alerted": false,
@@ -95,13 +358,41 @@
   "last_ok": "",
   "ok": false
  },
- "hp": {
+ "hemlock": {
   "alerted": false,
-  "count": 67,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "4b464f9979"
+ },
+ "honeywell": {
+  "alerted": false,
+  "count": 79,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "264f2102d6"
+ },
+ "hp": {
+  "alerted": false,
+  "count": 117,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "0264ffcb38"
+ },
+ "hpe": {
+  "alerted": false,
+  "count": 185,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "0d0bb22318"
  },
  "hpiq": {
   "alerted": false,
@@ -109,7 +400,26 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "032af90d1a"
+ },
+ "infineon": {
+  "alerted": false,
+  "count": 21,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "030cc7a944"
+ },
+ "integra": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "5f9292406e"
  },
  "intel": {
   "alerted": false,
@@ -117,15 +427,35 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "9a236f580f"
  },
  "jabil": {
   "alerted": false,
-  "count": 12,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "dbd2e3330f"
+ },
+ "keysight": {
+  "alerted": false,
+  "count": 124,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "b8930304f0"
+ },
+ "kioxia": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "df6c46f387"
  },
  "kla": {
   "alerted": false,
@@ -133,15 +463,53 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "39f9608665"
+ },
+ "kla-ur": {
+  "alerted": false,
+  "count": 118,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "419ec111bd"
  },
  "lam": {
+  "alerted": false,
+  "count": 6,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "65e56f5fd7"
+ },
+ "lattice": {
   "alerted": false,
   "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "5075892abe"
+ },
+ "lenovo": {
+  "alerted": false,
+  "count": 9,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "2b3c5aa901"
+ },
+ "lg": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "8172ded23c"
  },
  "lightmatter": {
   "alerted": false,
@@ -149,7 +517,17 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "cb3d8c7bb7"
+ },
+ "littelfuse": {
+  "alerted": false,
+  "count": 3,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "5e05704eef"
  },
  "logitech": {
   "alerted": false,
@@ -157,31 +535,98 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "2b36fc49e2"
+ },
+ "lumentum": {
+  "alerted": false,
+  "count": 17,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "d164348824"
  },
  "marvell": {
   "alerted": false,
-  "count": 85,
+  "count": 86,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "759abc913e"
+ },
+ "mersen": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "07158c19ea"
  },
  "microchip": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "6a1180378c"
  },
  "micron": {
   "alerted": false,
-  "count": 20,
+  "count": 55,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "2105f44e52"
+ },
+ "microsoft": {
+  "alerted": false,
+  "count": 40,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "c0e8270488"
+ },
+ "microvision": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "c4ab9b3afe"
+ },
+ "murata": {
+  "alerted": false,
+  "count": 3,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "bd2a23079f"
+ },
+ "navitas": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "82bd80d54c"
+ },
+ "nintendo": {
+  "alerted": false,
+  "count": 22,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "81326fde0f"
  },
  "nokia": {
   "alerted": false,
@@ -189,7 +634,17 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "0968392aa2"
+ },
+ "northrop": {
+  "alerted": false,
+  "count": 25,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "d8052cf1e2"
  },
  "nvidia": {
   "alerted": false,
@@ -197,7 +652,8 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "7ee8f14ad0"
  },
  "nxp": {
   "alerted": false,
@@ -213,7 +669,17 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "1cff27de04"
+ },
+ "onto": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "b05245df34"
  },
  "oura": {
   "alerted": false,
@@ -221,23 +687,62 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "3e36067fec"
  },
- "qualcomm": {
+ "panasonic": {
   "alerted": false,
-  "count": 0,
-  "error": "FetchError: HTTP 403 from https://qualcomm.eightfold.ai/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&query=intern&location=United%20States",
-  "fails": 1,
-  "last_ok": "",
-  "ok": false
- },
- "renesas": {
-  "alerted": false,
-  "count": 14,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "5610b247b2"
+ },
+ "polar": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "2a822d297c"
+ },
+ "qnity": {
+  "alerted": false,
+  "count": 8,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "ce0f610f11"
+ },
+ "qorvo": {
+  "alerted": false,
+  "count": 6,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "a8973f7d6e"
+ },
+ "qualcomm": {
+  "alerted": false,
+  "count": 16,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "68ff9bbbb2"
+ },
+ "renesas": {
+  "alerted": false,
+  "count": 13,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "3356e3665d"
  },
  "samsung": {
   "alerted": false,
@@ -245,23 +750,116 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "6854f15a42"
  },
- "seagate": {
+ "samsung-research": {
   "alerted": false,
-  "count": 0,
-  "error": "FetchError: HTTP 422 from https://seagatecareers.wd1.myworkdayjobs.com/wday/cxs/seagatecareers/careers/jobs",
-  "fails": 1,
-  "last_ok": "",
-  "ok": false
- },
- "simplify": {
-  "alerted": false,
-  "count": 889,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "6bbdf609ac"
+ },
+ "samsung-semi": {
+  "alerted": false,
+  "count": 8,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "03e445d835"
+ },
+ "sandisk": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "0598b8d7d4"
+ },
+ "seagate": {
+  "alerted": false,
+  "count": 117,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "257251b1b2"
+ },
+ "seh": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "5392c24865"
+ },
+ "sharkninja": {
+  "alerted": false,
+  "count": 48,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "ebb1306b8f"
+ },
+ "sie": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "2c219495ee"
+ },
+ "sifive": {
+  "alerted": false,
+  "count": 2,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "69c20c2477"
+ },
+ "silabs": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "aab0a48073"
+ },
+ "simplify": {
+  "alerted": false,
+  "count": 884,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "778380eff9"
+ },
+ "skhynix-america": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "869c515d1e"
+ },
+ "skhynix-msa": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "de60c7123e"
  },
  "skydio": {
   "alerted": false,
@@ -269,7 +867,71 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "c953be0c2d"
+ },
+ "skyworks": {
+  "alerted": false,
+  "count": 196,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "c0fb98330e"
+ },
+ "solidigm": {
+  "alerted": false,
+  "count": 14,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "2221c5ec72"
+ },
+ "sonos": {
+  "alerted": false,
+  "count": 3,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "80aea00860"
+ },
+ "sony": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "7db48e4fa8"
+ },
+ "supermicro": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "cc9669b099"
+ },
+ "synopsys": {
+  "alerted": false,
+  "count": 7,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "be72144c10"
+ },
+ "te": {
+  "alerted": false,
+  "count": 18,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "95df78bd0e"
  },
  "tel": {
   "alerted": false,
@@ -277,7 +939,8 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "e9d448c5fa"
  },
  "tenstorrent": {
   "alerted": false,
@@ -285,7 +948,17 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "17d371a982"
+ },
+ "tenstorrent-u": {
+  "alerted": false,
+  "count": 13,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "00ba490bf6"
  },
  "ti": {
   "alerted": false,
@@ -293,7 +966,53 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "b021605d30"
+ },
+ "toshiba-gcs": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "ba05c34bdf"
+ },
+ "tsmc": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "8739a2de84"
+ },
+ "vertiv": {
+  "alerted": false,
+  "count": 10,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "dc7873d2a4"
+ },
+ "vishay": {
+  "alerted": false,
+  "count": 7,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "3c0c62452d"
+ },
+ "wacker": {
+  "alerted": false,
+  "count": 6,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "118250cf81"
  },
  "wdc": {
   "alerted": false,
@@ -301,6 +1020,52 @@
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
-  "ok": true
+  "ok": true,
+  "sig": "80a848a801"
+ },
+ "whoop": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "de9d5c4da2"
+ },
+ "wolfspeed": {
+  "alerted": false,
+  "count": 9,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "d5ed405d4e"
+ },
+ "xerox": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "668b9cfcc6"
+ },
+ "xfab": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "b1f52f024b"
+ },
+ "zebra": {
+  "alerted": false,
+  "count": 17,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-13",
+  "ok": true,
+  "sig": "46bfcec850"
  }
 }
