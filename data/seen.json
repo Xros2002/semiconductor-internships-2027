@@ -534,6 +534,11 @@
 "fp": "bae systems|material engineering iii or",
 "status": "Low"
 },
+"bae:129873BR": {
+"first": "2026-11-13T18:42Z",
+"fp": "bae systems|engineering iii",
+"status": "skip:posted-earlier"
+},
 "bae:130509BR": {
 "first": "2026-11-13T18:02Z",
 "fp": "bae systems|operations engineering industrial mechanical electrical",

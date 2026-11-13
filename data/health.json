@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
@@ -432,7 +432,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 36,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
@@ -710,7 +710,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
@@ -836,7 +836,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 883,
+  "count": 878,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
@@ -962,7 +962,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 74,
+  "count": 75,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-13",
