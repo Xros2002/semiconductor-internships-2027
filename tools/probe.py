@@ -1,28 +1,35 @@
-import json
-import re
-
 import requests
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-H = {"User-Agent": UA, "Accept-Language": "en-US"}
+
+
+def show(label, r):
+    print(f"PROBE {label}: {r.status_code} ct={r.headers.get('content-type')} server={r.headers.get('server')} "
+          f"cf={r.headers.get('cf-ray')} len={len(r.content)} body={r.text[:300]!r}")
 
 
 def main():
-    for host, base in [("synopsys.avature.net", "careers"), ("jobs.lenovo.com", "en_US/careers"), ("xerox.avature.net", "careers")]:
-        url = f"https://{host}/{base}/SearchJobs/?search=intern&jobRecordsPerPage=50&jobOffset=0"
-        t = requests.get(url, headers=H, timeout=25).text
-        i = t.find("JobDetail")
-        print("PROBE list", host, len(t), "date words:", sorted(set(re.findall(r"(?i)(posted[^<]{0,40}|date[^<]{0,30})", t)))[:8])
-        print("PROBE list chunk", host, re.sub(r"\s+", " ", t[i - 200:i + 1500])[:1400])
-        m = re.search(r'href="([^"]*JobDetail[^"]*)"', t)
-        if m:
-            d = requests.get(m.group(1) if m.group(1).startswith("http") else f"https://{host}{m.group(1)}", headers=H, timeout=25).text
-            print("PROBE detail", host, "ld+json:", "ld+json" in d, "datePosted:", re.findall(r'"datePosted"\s*:\s*"[^"]+"', d)[:2])
-            for mm in re.finditer(r"(?i)(posted|posting date|date posted|publication)", d):
-                print("PROBE detail ctx", host, re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d[mm.start() - 80: mm.start() + 200]))[:240])
-                break
-    r = requests.get("https://boards-api.greenhouse.io/v1/boards/lightmatter/jobs?content=false", headers=H, timeout=25).json()
-    print("PROBE greenhouse keys", sorted(r["jobs"][0].keys()), r["jobs"][0].get("first_published"), r["jobs"][0].get("updated_at"))
+    tenants = [("nvidia", "wd5", "NVIDIAExternalCareerSite"), ("amat", "wd1", "External"), ("intel", "wd1", "External"),
+               ("cisco", "wd5", "Cisco_Careers"), ("asmlext1", "wd3", "asmlext1")]
+    for t, dc, site in tenants:
+        base = f"https://{t}.{dc}.myworkdayjobs.com"
+        body = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "intern"}
+        for hdr in [{"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"},
+                    {"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US", "User-Agent": UA}]:
+            try:
+                r = requests.post(f"{base}/wday/cxs/{t}/{site}/jobs", json=body, headers=hdr, timeout=25)
+                show(f"{t} POST ua={'User-Agent' in hdr}", r)
+            except Exception as e:
+                print("PROBE", t, "ERR", e)
+        try:
+            s = requests.Session()
+            r = s.get(f"{base}/en-US/{site}", headers={"User-Agent": UA}, timeout=25)
+            show(f"{t} GET page", r)
+            r = s.post(f"{base}/wday/cxs/{t}/{site}/jobs", json=body,
+                       headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": UA}, timeout=25)
+            show(f"{t} POST after page", r)
+        except Exception as e:
+            print("PROBE", t, "ERR", e)
 
 
 main()

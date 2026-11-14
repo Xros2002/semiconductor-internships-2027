@@ -8,6 +8,11 @@ degree = "ms"                 # drops postings limited to Bachelor's-only or PhD
 allowed_terms = ["summer 2027", "fall 2027", "winter 2027"]
 us_only = true
 
+[freshness]
+# Days since the site says the job was posted (most sites give only the date).
+catch_up_days = 5   # a company's first look, and "recent" / "rescore" runs: posted within 5 days
+new_days = 1        # every later alert: posted today or yesterday, and not seen on an earlier run
+
 [scoring]
 strong_title = 6      # per strong keyword in the job title
 medium_title = 3      # per medium keyword in the job title

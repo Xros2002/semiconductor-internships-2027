@@ -56,14 +56,19 @@ class Store:
         h = self.health.get(source_id) or {}
         return bool(h.get("last_ok")) and (sig is None or h.get("sig") == sig)
 
-    def record(self, job: Job, status: str, fp: str):
+    def record(self, job: Job, status: str, fp: str, dk: str = ""):
         prev = self.seen.get(job.key) or {}
         self.seen[job.key] = {
             "first": prev.get("first") or _now().strftime("%Y-%m-%dT%H:%MZ"),
             "status": status,
             "fp": fp,
         }
+        if dk or prev.get("dk"):
+            self.seen[job.key]["dk"] = dk or prev["dk"]
         self.dirty = True
+
+    def alerted_keys(self) -> set:
+        return {v["dk"] for v in self.seen.values() if v.get("dk") and v.get("status") in ("Strong", "Possible")}
 
     def prune(self, days: int = 240):
         cutoff = (_now() - timedelta(days=days)).strftime("%Y-%m-%dT%H:%MZ")
