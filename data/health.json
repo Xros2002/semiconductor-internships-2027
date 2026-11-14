@@ -2,19 +2,20 @@
  "3m": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "476b35a48d"
  },
  "adi": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "count": 81,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "657b671027"
  },
  "airliquide": {
@@ -38,8 +39,9 @@
  "amat": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "defeff367d"
@@ -109,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-14",
@@ -137,19 +139,20 @@
  "broadcom": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "14c54ce1a0"
  },
  "cadence": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "count": 12,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "8bc4347698"
  },
  "celestica": {
@@ -171,12 +174,12 @@
   "sig": "2633c12b09"
  },
  "ciena": {
-  "alerted": true,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 3,
-  "last_ok": "2026-11-13",
-  "ok": false,
+  "alerted": false,
+  "count": 20,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-14",
+  "ok": true,
   "sig": "fbeb041a50"
  },
  "cirrus": {
@@ -189,12 +192,12 @@
   "sig": "bf61d2f094"
  },
  "cisco": {
-  "alerted": true,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 3,
-  "last_ok": "2026-11-13",
-  "ok": false,
+  "alerted": false,
+  "count": 34,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-14",
+  "ok": true,
   "sig": "b58957bec2"
  },
  "coherent": {
@@ -262,11 +265,11 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "count": 87,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "bb2e2020e3"
  },
  "etched": {
@@ -290,8 +293,9 @@
  "flex": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "2331fa2b9b"
@@ -316,11 +320,11 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "count": 99,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -379,8 +383,9 @@
  "hp": {
   "alerted": true,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 3,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 4,
   "last_ok": "2026-11-13",
   "ok": false,
   "sig": "0264ffcb38"
@@ -388,8 +393,9 @@
  "hpe": {
   "alerted": true,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 3,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 4,
   "last_ok": "2026-11-13",
   "ok": false,
   "sig": "0d0bb22318"
@@ -424,8 +430,9 @@
  "intel": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "9a236f580f"
@@ -433,8 +440,9 @@
  "jabil": {
   "alerted": true,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 3,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 4,
   "last_ok": "2026-11-13",
   "ok": false,
   "sig": "dbd2e3330f"
@@ -460,8 +468,9 @@
  "kla": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "39f9608665"
@@ -469,8 +478,9 @@
  "kla-ur": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "419ec111bd"
@@ -523,35 +533,37 @@
  "littelfuse": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "5e05704eef"
  },
  "logitech": {
-  "alerted": true,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 3,
-  "last_ok": "2026-11-13",
-  "ok": false,
+  "alerted": false,
+  "count": 40,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-14",
+  "ok": true,
   "sig": "2b36fc49e2"
  },
  "lumentum": {
-  "alerted": true,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 3,
-  "last_ok": "2026-11-13",
-  "ok": false,
+  "alerted": false,
+  "count": 17,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-14",
+  "ok": true,
   "sig": "d164348824"
  },
  "marvell": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "759abc913e"
@@ -567,18 +579,19 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 1,
+  "count": 7,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "6a1180378c"
  },
  "micron": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "2105f44e52"
@@ -640,8 +653,9 @@
  "northrop": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "d8052cf1e2"
@@ -649,8 +663,9 @@
  "nvidia": {
   "alerted": true,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 3,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 4,
   "last_ok": "2026-11-13",
   "ok": false,
   "sig": "7ee8f14ad0"
@@ -674,11 +689,11 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "count": 1,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "b05245df34"
  },
  "oura": {
@@ -818,25 +833,25 @@
  },
  "sifive": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "count": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "69c20c2477"
  },
  "silabs": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "count": 5,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "aab0a48073"
  },
  "simplify": {
   "alerted": false,
-  "count": 880,
+  "count": 881,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-14",
@@ -890,18 +905,19 @@
  },
  "sonos": {
   "alerted": false,
-  "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "count": 3,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "80aea00860"
  },
  "sony": {
   "alerted": false,
   "count": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 2,
+  "down_since": "2026-11-14T15:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 3,
   "last_ok": "2026-11-14",
   "ok": false,
   "sig": "7db48e4fa8"

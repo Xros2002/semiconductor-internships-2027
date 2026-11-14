@@ -678,6 +678,12 @@
 "fp": "ciena|layout design",
 "status": "skip:not-us"
 },
+"ciena:/job/Ottawa/Technical-Solution-Engineer--Intern---SE-I_R032114": {
+"dk": "ciena|technical solution engineer se i|ottawa",
+"first": "2026-11-14T15:32Z",
+"fp": "ciena|technical solution engineer se i",
+"status": "skip:not-us"
+},
 "cirrus:46a841b3-e3ce-4c78-b010-0e9cfe9e0f8e": {
 "first": "2026-11-13T18:02Z",
 "fp": "cirrus logic|product test engineer",
