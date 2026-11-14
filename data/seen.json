@@ -748,6 +748,12 @@
 "fp": "corning|microscopy surface analysis",
 "status": "Low"
 },
+"corning:1431248600": {
+"dk": "corning|purchasing|apodacanlemx",
+"first": "2026-11-14T14:04Z",
+"fp": "corning|purchasing",
+"status": "Low"
+},
 "corning:1432275700": {
 "first": "2026-11-13T17:24Z",
 "fp": "corning|advanced process controls",
@@ -2668,6 +2674,11 @@
 "fp": "lenovo|lenovo future x",
 "status": "Low"
 },
+"lenovo:83664": {
+"first": "2026-11-14T14:04Z",
+"fp": "lenovo|partner relationship part time",
+"status": "skip:posted-earlier"
+},
 "lightmatter:5425407008": {
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|silicon hardware photonics engineering",
@@ -4428,6 +4439,11 @@
 "first": "2026-11-13T18:02Z",
 "fp": "synopsys incl ansys|infrastructure",
 "status": "Strong"
+},
+"synopsys:19750": {
+"first": "2026-11-14T14:04Z",
+"fp": "synopsys incl ansys|technical engineering memory design engineering 19750",
+"status": "skip:posted-earlier"
 },
 "te:154820": {
 "first": "2026-11-13T18:02Z",
