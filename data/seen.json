@@ -25,6 +25,7 @@
 "status": "Low"
 },
 "adi:/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506": {
+"dk": "analog devices|advanced algorithms research|usmaboston",
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|advanced algorithms research",
 "status": "Low"
@@ -50,6 +51,7 @@
 "status": "Low"
 },
 "adi:/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R266128": {
+"dk": "analog devices|design evaluation engineer|usmawilmington",
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|design evaluation engineer",
 "status": "Low"
@@ -65,6 +67,7 @@
 "status": "Strong"
 },
 "adi:/job/US-MA-Wilmington/Mechanical-Engineer---Advanced-Robotics-Intern_R268505": {
+"dk": "analog devices|mechanical engineer advanced robotics|usmawilmington",
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|mechanical engineer advanced robotics",
 "status": "Strong"
@@ -105,6 +108,7 @@
 "status": "Strong"
 },
 "adi:/job/US-OR-Beaverton/Mechatronics-Engineering-Intern_R268831": {
+"dk": "analog devices|mechatronics engineering|usorbeaverton",
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|mechatronics engineering",
 "status": "Strong"
@@ -125,6 +129,7 @@
 "status": "Low"
 },
 "airliquide:/job/Houston-TX-HO---NAM-Corporate/XMLNAME-2027Summer-Intern---Non-Engineering_R10099605": {
+"dk": "air liquide|non engineering|houstontxhonamcorporate",
 "first": "2026-11-13T18:02Z",
 "fp": "air liquide|non engineering",
 "status": "Low"
@@ -287,6 +292,7 @@
 "status": "Low"
 },
 "ametek:1439324200": {
+"dk": "ametek|mechanical engineering|kentohus",
 "first": "2026-11-13T18:02Z",
 "fp": "ametek|mechanical engineering",
 "status": "Low"
@@ -302,31 +308,37 @@
 "status": "Possible"
 },
 "ametek:1448824200": {
+"dk": "ametek|engineering|piercetoninus",
 "first": "2026-11-13T18:02Z",
 "fp": "ametek|engineering",
 "status": "Low"
 },
 "ametek:1449196600": {
+"dk": "ametek|pre engineering omni|milfordnhus",
 "first": "2026-11-13T18:02Z",
 "fp": "ametek|pre engineering omni",
 "status": "Low"
 },
 "ametek:1449941400": {
+"dk": "ametek|quality|woodstocknyus",
 "first": "2026-11-13T18:02Z",
 "fp": "ametek|quality",
 "status": "Possible"
 },
 "ametek:1450171700": {
+"dk": "ametek|mechanical engineer|aurorailus",
 "first": "2026-11-13T18:02Z",
 "fp": "ametek|mechanical engineer",
 "status": "Possible"
 },
 "ametek:1450616300": {
+"dk": "ametek|engineering superior tube collegeville pa|collegevillepaus",
 "first": "2026-11-13T18:32Z",
 "fp": "ametek|engineering superior tube collegeville pa",
 "status": "Low"
 },
 "ametek:1450616500": {
+"dk": "ametek|engineering superior tube collegeville pa|collegevillepaus",
 "first": "2026-11-13T18:32Z",
 "fp": "ametek|engineering superior tube collegeville pa",
 "status": "Low"
@@ -392,6 +404,7 @@
 "status": "Strong"
 },
 "asm:5031707101": {
+"dk": "asm|ehs environment health safety|usarizonaphoenix",
 "first": "2026-11-13T18:02Z",
 "fp": "asm|ehs environment health safety",
 "status": "Low"
@@ -432,6 +445,7 @@
 "status": "Strong"
 },
 "asml:/job/San-Jose-CA-USA/Internship---Imaging-Physics-R-D_J-00357006": {
+"dk": "asml|imaging physics r d|sanjosecausa",
 "first": "2026-11-13T18:02Z",
 "fp": "asml|imaging physics r d",
 "status": "Low"
@@ -442,6 +456,7 @@
 "status": "Possible"
 },
 "asml:/job/San-Jose-CA-USA/Internship--Configuration-Management_J-00355728": {
+"dk": "asml|configuration management|sanjosecausa",
 "first": "2026-11-13T18:02Z",
 "fp": "asml|configuration management",
 "status": "Low"
@@ -467,6 +482,7 @@
 "status": "Possible"
 },
 "asml:/job/Tainan-Taiwan/XMLNAME--Taiwan-Pipeline--Internship---CS-EUV-UIR-Team---Tainan--Kaohsiung_J-00315123": {
+"dk": "asml|taiwan pipeline cs euv uir team tainan kaohsiung|tainantaiwan",
 "first": "2026-11-13T18:02Z",
 "fp": "asml|taiwan pipeline cs euv uir team tainan kaohsiung",
 "status": "skip:not-us"
@@ -492,6 +508,7 @@
 "status": "Possible"
 },
 "asml:/job/Wilton-CT-USA/Internship---Electromechanical-Engineer_J-00356069": {
+"dk": "asml|electromechanical engineer|wiltonctusa",
 "first": "2026-11-13T18:02Z",
 "fp": "asml|electromechanical engineer",
 "status": "Low"
@@ -639,6 +656,7 @@
 "status": "Possible"
 },
 "celestica:1446546133": {
+"dk": "celestica|student processes and applications programmer|torontoonca",
 "first": "2026-11-13T18:02Z",
 "fp": "celestica|student processes and applications programmer",
 "status": "Low"
@@ -649,6 +667,7 @@
 "status": "Low"
 },
 "celestica:1456169333": {
+"dk": "celestica|student automation support development engineering|newmarketonca",
 "first": "2026-11-13T18:02Z",
 "fp": "celestica|student automation support development engineering",
 "status": "Possible"
@@ -674,6 +693,7 @@
 "status": "skip:not-us"
 },
 "ciena:/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103": {
+"dk": "ciena|layout design|ottawa",
 "first": "2026-11-13T18:02Z",
 "fp": "ciena|layout design",
 "status": "skip:not-us"
@@ -700,6 +720,7 @@
 "status": "Possible"
 },
 "cirrus:92cc5842-b83a-4ab3-921d-27fbd8484290": {
+"dk": "cirrus logic|layout design|austintexas",
 "first": "2026-11-13T18:02Z",
 "fp": "cirrus logic|layout design",
 "status": "Low"
@@ -720,6 +741,7 @@
 "status": "Possible"
 },
 "cisco:/job/San-Jose-California-US/Hardware-Engineer-I--Intern----United-States_2024756": {
+"dk": "cisco|hardware engineer i united states|sanjosecaliforniaus",
 "first": "2026-11-13T18:02Z",
 "fp": "cisco|hardware engineer i united states",
 "status": "Possible"
@@ -740,6 +762,7 @@
 "status": "Strong"
 },
 "cisco:/job/San-Jose-California-US/Sustainability-Analyst-I--Intern----United-States-GSC-GSM-ETR_2027214-1": {
+"dk": "cisco|sustainability analyst i united states gsc gsm etr|sanjosecaliforniaus",
 "first": "2026-11-13T18:02Z",
 "fp": "cisco|sustainability analyst i united states gsc gsm etr",
 "status": "Low"
@@ -856,6 +879,7 @@
 "status": "Low"
 },
 "entegris:/job/Aurora-IL/Data-Engineering-Intern---Summer-2027_REQ-15839": {
+"dk": "entegris|data engineering|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|data engineering",
 "status": "Low"
@@ -866,11 +890,13 @@
 "status": "Low"
 },
 "entegris:/job/Aurora-IL/Formulation-Scientist--Intern---Summer-2027_REQ-15876": {
+"dk": "entegris|formulation scientist|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|formulation scientist",
 "status": "Low"
 },
 "entegris:/job/Aurora-IL/IC-Metals-Slurry-Development-Intern---Summer-2027_REQ-15863": {
+"dk": "entegris|ic metals slurry development|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|ic metals slurry development",
 "status": "Low"
@@ -881,36 +907,43 @@
 "status": "Possible"
 },
 "entegris:/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1": {
+"dk": "entegris|manufacturing engineering|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|manufacturing engineering",
 "status": "Possible"
 },
 "entegris:/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15860": {
+"dk": "entegris|materials solutions engineering|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|materials solutions engineering",
 "status": "Possible"
 },
 "entegris:/job/Aurora-IL/Research-Associate-Co-Op---ICPS_REQ-14482": {
+"dk": "entegris|research associate icps|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|research associate icps",
 "status": "Possible"
 },
 "entegris:/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15849": {
+"dk": "entegris|research associate|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|research associate",
 "status": "Possible"
 },
 "entegris:/job/Aurora-IL/Research-Associate-Intern---Summer-2027_REQ-15864": {
+"dk": "entegris|research associate|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|research associate",
 "status": "Possible"
 },
 "entegris:/job/Austin-TX/Controls-Engineering-Co-Op_REQ-14460": {
+"dk": "entegris|controls engineering|austintx",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|controls engineering",
 "status": "Low"
 },
 "entegris:/job/Bedford-MA/Continuous-Improvement-Intern_REQ-15862": {
+"dk": "entegris|continuous improvement|bedfordma",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|continuous improvement",
 "status": "Low"
@@ -931,11 +964,13 @@
 "status": "Possible"
 },
 "entegris:/job/Bedford-MA/Manufacturing-Engineer-Intern_REQ-15886-1": {
+"dk": "entegris|manufacturing engineer|bedfordma",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|manufacturing engineer",
 "status": "Possible"
 },
 "entegris:/job/Bedford-MA/New-Product-Introduction-Intern_REQ-15833": {
+"dk": "entegris|new product introduction|bedfordma",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|new product introduction",
 "status": "Low"
@@ -946,6 +981,7 @@
 "status": "Possible"
 },
 "entegris:/job/Billerica-MA/Analytical-Metrology-Scientist-Intern_REQ-15873": {
+"dk": "entegris|analytical metrology scientist|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|analytical metrology scientist",
 "status": "Low"
@@ -961,21 +997,25 @@
 "status": "Low"
 },
 "entegris:/job/Billerica-MA/Continuous-Improvement-Intern_REQ-15861": {
+"dk": "entegris|continuous improvement|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|continuous improvement",
 "status": "Low"
 },
 "entegris:/job/Billerica-MA/Equipment-Engineering-Intern_REQ-15883": {
+"dk": "entegris|equipment engineering|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|equipment engineering",
 "status": "Low"
 },
 "entegris:/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840": {
+"dk": "entegris|filtration portfolio automation|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|filtration portfolio automation",
 "status": "Low"
 },
 "entegris:/job/Billerica-MA/Global-Service-Intern_REQ-15854": {
+"dk": "entegris|global service|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|global service",
 "status": "Low"
@@ -986,6 +1026,7 @@
 "status": "Low"
 },
 "entegris:/job/Billerica-MA/Mechanical-Engineering-Intern_REQ-15834": {
+"dk": "entegris|mechanical engineering|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|mechanical engineering",
 "status": "Possible"
@@ -996,21 +1037,25 @@
 "status": "Low"
 },
 "entegris:/job/Billerica-MA/Metrology-Scientist-Intern_REQ-15874": {
+"dk": "entegris|metrology scientist|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|metrology scientist",
 "status": "Possible"
 },
 "entegris:/job/Billerica-MA/Microanalysis-Scientist-Intern_REQ-15842": {
+"dk": "entegris|microanalysis scientist|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|microanalysis scientist",
 "status": "Low"
 },
 "entegris:/job/Billerica-MA/Organic-Scientist-Intern_REQ-15872": {
+"dk": "entegris|organic scientist|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|organic scientist",
 "status": "Low"
 },
 "entegris:/job/Billerica-MA/Solutions-Engineering-Intern_REQ-15884": {
+"dk": "entegris|solutions engineering|billericama",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|solutions engineering",
 "status": "Low"
@@ -1021,21 +1066,25 @@
 "status": "Possible"
 },
 "entegris:/job/Bloomington-MN/Continuous-Improvement-Intern_REQ-15852": {
+"dk": "entegris|continuous improvement|bloomingtonmn",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|continuous improvement",
 "status": "Possible"
 },
 "entegris:/job/Bloomington-MN/Mechanical-Engineering-Intern_REQ-15847": {
+"dk": "entegris|mechanical engineering|bloomingtonmn",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|mechanical engineering",
 "status": "Strong"
 },
 "entegris:/job/Bloomington-MN/Supply-Planning-Intern---Summer-2027_REQ-15885-1": {
+"dk": "entegris|supply planning|bloomingtonmn",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|supply planning",
 "status": "Low"
 },
 "entegris:/job/Chaska-MN/Continuous-Improvement-Intern---Summer-2027_REQ-15853": {
+"dk": "entegris|continuous improvement|chaskamn",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|continuous improvement",
 "status": "Possible"
@@ -1071,41 +1120,49 @@
 "status": "Low"
 },
 "entegris:/job/Chaska-MN/Product-Development-Engineering-Intern_REQ-15875": {
+"dk": "entegris|product development engineering|chaskamn",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|product development engineering",
 "status": "Possible"
 },
 "entegris:/job/Chaska-MN/Product-Engineering-Intern_REQ-15848": {
+"dk": "entegris|product engineering|chaskamn",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|product engineering",
 "status": "Low"
 },
 "entegris:/job/Chaska-MN/Quality-Engineering-Intern_REQ-15878": {
+"dk": "entegris|quality engineering|chaskamn",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|quality engineering",
 "status": "Strong"
 },
 "entegris:/job/Chaska-MN/Technical-Training-Co-Op_REQ-14459": {
+"dk": "entegris|technical training|chaskamn",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|technical training",
 "status": "Low"
 },
 "entegris:/job/Colorado-Springs-CO/Manufacturing-Engineer-Intern_REQ-15871": {
+"dk": "entegris|manufacturing engineer|coloradospringsco",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|manufacturing engineer",
 "status": "Possible"
 },
 "entegris:/job/Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15880": {
+"dk": "entegris|new product introduction engineering|coloradospringsco",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|new product introduction engineering",
 "status": "Possible"
 },
 "entegris:/job/Colorado-Springs-CO/Product-Design-R-D-Intern---Summer-2027_REQ-15877": {
+"dk": "entegris|product design r d|coloradospringsco",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|product design r d",
 "status": "Strong"
 },
 "entegris:/job/Colorado-Springs-CO/Quality-Engineering-Intern_REQ-15867": {
+"dk": "entegris|quality engineering|coloradospringsco",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|quality engineering",
 "status": "Strong"
@@ -1116,21 +1173,25 @@
 "status": "Possible"
 },
 "entegris:/job/Danbury-CT/Production-Planning-Intern_REQ-15837": {
+"dk": "entegris|production planning|danburyct",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|production planning",
 "status": "Low"
 },
 "entegris:/job/Franklin-MA/Quality-Engineering-Intern_REQ-15850": {
+"dk": "entegris|quality engineering|franklinma",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|quality engineering",
 "status": "Low"
 },
 "entegris:/job/Franklin-MA/R-D-Intern_REQ-15857-1": {
+"dk": "entegris|r d|franklinma",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|r d",
 "status": "Low"
 },
 "entegris:/job/Hillsboro-OR/CMP-Pad-R-D-Summer-Intern---Summer-2027_REQ-15865": {
+"dk": "entegris|cmp pad r d|hillsboroor",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|cmp pad r d",
 "status": "Possible"
@@ -1156,21 +1217,25 @@
 "status": "Low"
 },
 "entegris:/job/Rockrimmon-Colorado-Springs-CO/Automation-and-Controls-Interns_REQ-15858-1": {
+"dk": "entegris|automation and controls interns|rockrimmoncoloradospring",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|automation and controls interns",
 "status": "Possible"
 },
 "entegris:/job/Rockrimmon-Colorado-Springs-CO/Environmental-Health---Safety-Co-Op_REQ-14448": {
+"dk": "entegris|environmental health safety|rockrimmoncoloradospring",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|environmental health safety",
 "status": "Low"
 },
 "entegris:/job/Rockrimmon-Colorado-Springs-CO/Equipment-Engineering-Intern_REQ-15882": {
+"dk": "entegris|equipment engineering|rockrimmoncoloradospring",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|equipment engineering",
 "status": "Possible"
 },
 "entegris:/job/Rockrimmon-Colorado-Springs-CO/Facilities-Technician-Intern---Summer-2027_REQ-15851": {
+"dk": "entegris|facilities technician|rockrimmoncoloradospring",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|facilities technician",
 "status": "Low"
@@ -1181,6 +1246,7 @@
 "status": "Low"
 },
 "entegris:/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838": {
+"dk": "entegris|product management|rockrimmoncoloradospring",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|product management",
 "status": "Low"
@@ -1196,21 +1262,25 @@
 "status": "Possible"
 },
 "entegris:/job/San-Luis-Obispo-CA/Mechanical-Engineering-Intern---Summer-2027_REQ-15866": {
+"dk": "entegris|mechanical engineering|sanluisobispoca",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|mechanical engineering",
 "status": "Strong"
 },
 "entegris:/job/San-Luis-Obispo-CA/Quality-Intern---Summer-2027_REQ-15846": {
+"dk": "entegris|quality|sanluisobispoca",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|quality",
 "status": "Low"
 },
 "entegris:/job/San-Luis-Obispo-CA/Research---Development-Intern---Summer-2027_REQ-15859": {
+"dk": "entegris|research development|sanluisobispoca",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|research development",
 "status": "Strong"
 },
 "entegris:/job/San-Luis-Obispo-CA/Research-and-Development-Intern---Summer-2027_REQ-15868": {
+"dk": "entegris|research and development|sanluisobispoca",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|research and development",
 "status": "Low"
@@ -1376,6 +1446,7 @@
 "status": "skip:not-us"
 },
 "geappliances:/job/USA-Atlanta-GA/University-Relations-Intern_REQ-27266": {
+"dk": "ge appliances|university relations|usaatlantaga",
 "first": "2026-11-13T18:02Z",
 "fp": "ge appliances|university relations",
 "status": "Low"
@@ -1391,6 +1462,7 @@
 "status": "skip:not-us"
 },
 "globalfoundries:/job/MYS---Penang/Intern_JR-2604403": {
+"dk": "globalfoundries||myspenang",
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|",
 "status": "skip:not-us"
@@ -1601,6 +1673,7 @@
 "status": "Low"
 },
 "globalfoundries:/job/USA---New-York---Malta/Maintenance-Technician-Intern--Associates-Degree--Summer-2027-_JR-2604614": {
+"dk": "globalfoundries|maintenance technician associates degree|usanewyorkmalta",
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|maintenance technician associates degree",
 "status": "Possible"
@@ -1651,6 +1724,7 @@
 "status": "Possible"
 },
 "globalfoundries:/job/USA---Texas---Richardson/Systems-Engineering-Intern--Summer-2027-_JR-2604045": {
+"dk": "globalfoundries|systems engineering|usatexasrichardson",
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|systems engineering",
 "status": "Low"
@@ -1726,6 +1800,7 @@
 "status": "Low"
 },
 "hemlock:1450621600": {
+"dk": "hemlock|manufacturing systems software developer|",
 "first": "2026-11-13T18:32Z",
 "fp": "hemlock|manufacturing systems software developer",
 "status": "Low"
@@ -1991,6 +2066,7 @@
 "status": "Strong"
 },
 "hpiq:6230959004": {
+"dk": "hp iq|experience design|sanfranciscoca",
 "first": "2026-11-13T17:24Z",
 "fp": "hp iq|experience design",
 "status": "Low"
@@ -2141,6 +2217,7 @@
 "status": "Low"
 },
 "jabil:/job/Guadalajara/Intern---Accounts-Payable_J2471239": {
+"dk": "jabil|accounts payable|guadalajara",
 "first": "2026-11-13T17:24Z",
 "fp": "jabil|accounts payable",
 "status": "skip:not-us"
@@ -2151,11 +2228,13 @@
 "status": "skip:not-us"
 },
 "jabil:/job/Guadalajara/Product-Engineer-Intern_J2471423": {
+"dk": "jabil|product engineer|guadalajara",
 "first": "2026-11-13T17:24Z",
 "fp": "jabil|product engineer",
 "status": "skip:not-us"
 },
 "jabil:/job/Monument-CO/Manufacturing-Engineering-Intern---Medical-Device-Manufacturing_J2469027": {
+"dk": "jabil|manufacturing engineering medical device manufacturing|monumentco",
 "first": "2026-11-13T17:24Z",
 "fp": "jabil|manufacturing engineering medical device manufacturing",
 "status": "Strong"
@@ -2178,6 +2257,12 @@
 "jabil:/job/St-PetersburgTampa-FL/Computer-Systems-Analyst-Intern_J2464586-1": {
 "first": "2026-11-13T18:02Z",
 "fp": "jabil|computer systems analyst",
+"status": "Low"
+},
+"jabil:/job/St-PetersburgTampa-FL/Industrial-Engineering-Intern_J2470894": {
+"dk": "jabil|industrial engineering|stpetersburgtampafl",
+"first": "2026-11-14T17:50Z",
+"fp": "jabil|industrial engineering",
 "status": "Low"
 },
 "jabil:/job/St-PetersburgTampa-FL/Mechanical-Engineering-Intern_J2470824-1": {
@@ -2381,6 +2466,7 @@
 "status": "Low"
 },
 "keysight:56432": {
+"dk": "keysight|hardware engineering ee|santarosacalifornia",
 "first": "2026-11-13T18:02Z",
 "fp": "keysight|hardware engineering ee",
 "status": "Possible"
@@ -2426,6 +2512,7 @@
 "status": "Strong"
 },
 "kla-ur:/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569": {
+"dk": "kla|advanced algorithm|milpitasca",
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|advanced algorithm",
 "status": "Strong"
@@ -2471,6 +2558,7 @@
 "status": "Strong"
 },
 "kla-ur:/job/Milpitas-CA/NPI-Engineering-Intern_2642012": {
+"dk": "kla|npi engineering|milpitasca",
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|npi engineering",
 "status": "Strong"
@@ -2481,6 +2569,7 @@
 "status": "Strong"
 },
 "kla-ur:/job/Milpitas-CA/Packaging-Engineering-Intern_2642999": {
+"dk": "kla|packaging engineering|milpitasca",
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|packaging engineering",
 "status": "Strong"
@@ -2556,6 +2645,7 @@
 "status": "Strong"
 },
 "kla:/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569-1": {
+"dk": "kla|advanced algorithm|milpitasca",
 "first": "2026-11-13T17:24Z",
 "fp": "kla|advanced algorithm",
 "status": "Strong"
@@ -2601,6 +2691,7 @@
 "status": "Strong"
 },
 "kla:/job/Milpitas-CA/NPI-Engineering-Intern_2642012-1": {
+"dk": "kla|npi engineering|milpitasca",
 "first": "2026-11-13T17:24Z",
 "fp": "kla|npi engineering",
 "status": "Strong"
@@ -2611,6 +2702,7 @@
 "status": "Strong"
 },
 "kla:/job/Milpitas-CA/Packaging-Engineering-Intern_2642999-1": {
+"dk": "kla|packaging engineering|milpitasca",
 "first": "2026-11-13T17:24Z",
 "fp": "kla|packaging engineering",
 "status": "Strong"
@@ -2681,9 +2773,10 @@
 "status": "Low"
 },
 "lenovo:83664": {
+"dk": "lenovo|partner relationship part time|university",
 "first": "2026-11-14T14:04Z",
 "fp": "lenovo|partner relationship part time",
-"status": "skip:posted-earlier"
+"status": "Low"
 },
 "lightmatter:5425407008": {
 "first": "2026-11-13T17:24Z",
@@ -2691,6 +2784,7 @@
 "status": "Possible"
 },
 "lightmatter:5473740008": {
+"dk": "lightmatter|package layout automation|mountainviewca",
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|package layout automation",
 "status": "Low"
@@ -2702,26 +2796,31 @@
 "status": "Low"
 },
 "lightmatter:5473871008": {
+"dk": "lightmatter|packaging thermal and mechanical analysis|mountainviewca",
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|packaging thermal and mechanical analysis",
 "status": "Strong"
 },
 "lightmatter:5474812008": {
+"dk": "lightmatter|quality reliability|mountainviewca",
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|quality reliability",
 "status": "Possible"
 },
 "lightmatter:5479605008": {
+"dk": "lightmatter|photonics engineer|bostonma",
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|photonics engineer",
 "status": "Possible"
 },
 "lightmatter:5479611008": {
+"dk": "lightmatter|photonics layout|bostonma",
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|photonics layout",
 "status": "Low"
 },
 "lightmatter:5479684008": {
+"dk": "lightmatter|packaging mechanical design|mountainviewca",
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|packaging mechanical design",
 "status": "Strong"
@@ -2762,6 +2861,7 @@
 "status": "Strong"
 },
 "marvell:/job/CH---Adliswil/Materials-and-Reliability-Engineering-Intern_2605195-1": {
+"dk": "marvell|materials and reliability engineering|chadliswil",
 "first": "2026-11-13T17:24Z",
 "fp": "marvell|materials and reliability engineering",
 "status": "skip:not-us"
@@ -2773,6 +2873,7 @@
 "status": "skip:not-us"
 },
 "marvell:/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240": {
+"dk": "marvell|silicon photonics test characterisation|chadliswil",
 "first": "2026-11-13T18:02Z",
 "fp": "marvell|silicon photonics test characterisation",
 "status": "skip:not-us"
@@ -2818,6 +2919,7 @@
 "status": "Low"
 },
 "microchip:/job/CA---San-Jose---Fortune-Dr-Micrel-HDQ/Intern---Device-Engineer_R4398-26": {
+"dk": "microchip|device engineer|casanjosefortunedrmicrel",
 "first": "2026-11-13T17:24Z",
 "fp": "microchip|device engineer",
 "status": "Possible"
@@ -2833,16 +2935,19 @@
 "status": "Low"
 },
 "micron:/job/Boise-ID---ID1/Intern---Category-Supply-Management_JR110644": {
+"dk": "micron|category supply management|boiseidid",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|category supply management",
 "status": "Low"
 },
 "micron:/job/Boise-ID---ID1/Intern---DRAM-Device-Engineer_JR114109": {
+"dk": "micron|dram device engineer|boiseidid",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|dram device engineer",
 "status": "Possible"
 },
 "micron:/job/Boise-ID---ID1/Intern---Metrology-Applications_JR115691": {
+"dk": "micron|metrology applications|boiseidid",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|metrology applications",
 "status": "Strong"
@@ -2858,6 +2963,7 @@
 "status": "Strong"
 },
 "micron:/job/Boise-ID---ID1/Physical-Failure-Analysis-Technician---6-Month-Intern-2027_JR114535": {
+"dk": "micron|physical failure analysis technician 6 month|boiseidid",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|physical failure analysis technician 6 month",
 "status": "Possible"
@@ -2893,6 +2999,7 @@
 "status": "Low"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--Dry-Etch_JR107326": {
+"dk": "micron|process development engineer dry etch|boiseidmainsite",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|process development engineer dry etch",
 "status": "Strong"
@@ -2918,6 +3025,7 @@
 "status": "Possible"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---Revenue-Operations_JR117383": {
+"dk": "micron|revenue operations|boiseidmainsite",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|revenue operations",
 "status": "Low"
@@ -2953,6 +3061,7 @@
 "status": "Low"
 },
 "micron:/job/Richardson-TX/Intern---HIG-HBM-DTPCO_JR116993": {
+"dk": "micron|hig hbm dtpco|richardsontx",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|hig hbm dtpco",
 "status": "Possible"
@@ -2968,6 +3077,7 @@
 "status": "Low"
 },
 "microsoft:1970393556986141": {
+"dk": "microsoft|applied science opportunities redmond|unitedstateswashingtonre",
 "first": "2026-11-13T18:02Z",
 "fp": "microsoft|applied science opportunities redmond",
 "status": "Low"
@@ -3113,16 +3223,19 @@
 "status": "Low"
 },
 "northrop:/job/United-States-Arizona-Chandler/Engineering-Technician---4---Electrical-Ground-Support-Equipment_R10260399": {
+"dk": "northrop grumman|skillbridge opportunity seeking enlisted active military applicants engineering technician 4|unitedstatesarizonachand",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|skillbridge opportunity seeking enlisted active military applicants engineering technician 4",
 "status": "Low"
 },
 "northrop:/job/United-States-California-Northridge/XMLNAME-2027-Materials---Process-Engineering-Intern---Northridge-CA_R10260526": {
+"dk": "northrop grumman|materials process engineering northridge ca|unitedstatescaliforniano",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|materials process engineering northridge ca",
 "status": "Possible"
 },
 "northrop:/job/United-States-California-Northridge/XMLNAME-2027-Program-Cost-and-Schedule-Control-Intern---Northridge-CA_R10260298": {
+"dk": "northrop grumman|cost and schedule control northridge ca|unitedstatescaliforniano",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|cost and schedule control northridge ca",
 "status": "Low"
@@ -3133,6 +3246,7 @@
 "status": "Low"
 },
 "northrop:/job/United-States-California-Sunnyvale/XMLNAME-2027-Aeronautical-Engineering-Intern---Sunnyvale-CA_R10260488": {
+"dk": "northrop grumman|aeronautical engineering sunnyvale ca|unitedstatescaliforniasu",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|aeronautical engineering sunnyvale ca",
 "status": "Possible"
@@ -3154,31 +3268,37 @@
 "status": "Low"
 },
 "northrop:/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Electromechanical-Engineer-Intern---Rolling-Meadows-IL_R10260085": {
+"dk": "northrop grumman|electromechanical engineer rolling meadows il|unitedstatesillinoisroll",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|electromechanical engineer rolling meadows il",
 "status": "Strong"
 },
 "northrop:/job/United-States-Maryland-Annapolis/XMLNAME-2027-Manufacturing-Engineering-Intern---Annapolis-MD_R10260385": {
+"dk": "northrop grumman|manufacturing engineering annapolis md|unitedstatesmarylandanna",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering annapolis md",
 "status": "Strong"
 },
 "northrop:/job/United-States-Maryland-Elkridge/XMLNAME-2027-Industrial-Engineering-Intern---Elkridge-MD_R10260314": {
+"dk": "northrop grumman|industrial engineering elkridge md|unitedstatesmarylandelkr",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|industrial engineering elkridge md",
 "status": "Low"
 },
 "northrop:/job/United-States-Maryland-Elkridge/XMLNAME-2027-Manufacturing-Engineering-Intern---Elkridge-MD_R10260318": {
+"dk": "northrop grumman|manufacturing engineering elkridge md|unitedstatesmarylandelkr",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering elkridge md",
 "status": "Possible"
 },
 "northrop:/job/United-States-Minnesota-Plymouth/XMLNAME-2027-Systems-Engineering-Intern---Graduate-Level---Plymouth-MN_R10260431": {
+"dk": "northrop grumman|systems engineering level plymouth mn|unitedstatesminnesotaply",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|systems engineering level plymouth mn",
 "status": "Low"
 },
 "northrop:/job/United-States-Missouri-Saint-Charles/XMLNAME-2027-Wafer-Processing-Engineering-Internship---Saint-Charles-MO_R10260401": {
+"dk": "northrop grumman|wafer processing engineering saint charles mo|unitedstatesmissourisain",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|wafer processing engineering saint charles mo",
 "status": "skip:term:stale-description"
@@ -3189,21 +3309,25 @@
 "status": "Low"
 },
 "northrop:/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Charlottesville-VA_R10260251": {
+"dk": "northrop grumman|manufacturing engineering charlottesville va|unitedstatesvirginiachar",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering charlottesville va",
 "status": "Possible"
 },
 "northrop:/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Charlottesville-VA_R10260260": {
+"dk": "northrop grumman|manufacturing engineering charlottesville va|unitedstatesvirginiachar",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering charlottesville va",
 "status": "Possible"
 },
 "northrop:/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Charlottesville-VA_R10260268-1": {
+"dk": "northrop grumman|manufacturing engineering charlottesville va|unitedstatesvirginiachar",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering charlottesville va",
 "status": "Possible"
 },
 "northrop:/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Waynesboro-VA_R10260271": {
+"dk": "northrop grumman|manufacturing engineering waynesboro va|unitedstatesvirginiachar",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering waynesboro va",
 "status": "Possible"
@@ -3214,6 +3338,7 @@
 "status": "Low"
 },
 "northrop:/job/United-States-Virginia-Dulles/XMLNAME-2027-Systems-Engineer-Intern---Dulles-VA-or-McLean-VA_R10259857": {
+"dk": "northrop grumman|systems engineer dulles va or mclean va|unitedstatesvirginiadull",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|systems engineer dulles va or mclean va",
 "status": "Low"
@@ -3274,6 +3399,7 @@
 "status": "skip:not-us"
 },
 "nvidia:/job/US-CA-Santa-Clara/Corporate-Development-MBA-Intern---Summer-2027_JR2029532-1": {
+"dk": "nvidia|corporate development mba|uscasantaclara",
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|corporate development mba",
 "status": "Low"
@@ -3314,6 +3440,7 @@
 "status": "Low"
 },
 "nvidia:/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628": {
+"dk": "nvidia|product management space compute mba|uscasantaclara",
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|product management space compute mba",
 "status": "Low"
@@ -3344,6 +3471,7 @@
 "status": "Low"
 },
 "nvidia:/job/US-CA-Santa-Clara/Systems-Research-Intern--Observability---Summer-2027_JR2026644": {
+"dk": "nvidia|systems research observability|uscasantaclara",
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|systems research observability",
 "status": "Low"
@@ -3359,6 +3487,7 @@
 "status": "Low"
 },
 "onsemi:2506606": {
+"dk": "onsemi|validation engineering|nampaidunitedstates",
 "first": "2026-11-13T17:24Z",
 "fp": "onsemi|validation engineering",
 "status": "Low"
@@ -3404,6 +3533,7 @@
 "status": "Low"
 },
 "panasonic:52334": {
+"dk": "panasonic north america|ranken lab technician|bridgetonmissouri",
 "first": "2026-11-13T18:02Z",
 "fp": "panasonic north america|ranken lab technician",
 "status": "Low"
@@ -3474,6 +3604,7 @@
 "status": "Low"
 },
 "renesas:744000160632739": {
+"dk": "renesas electronics|validation|sanjosecaliforniaus",
 "first": "2026-11-13T17:24Z",
 "fp": "renesas electronics|validation",
 "status": "Low"
@@ -3484,6 +3615,7 @@
 "status": "Low"
 },
 "renesas:744000160961609": {
+"dk": "renesas electronics|equipment maintenance technician|palmbayfloridaus",
 "first": "2026-11-13T17:24Z",
 "fp": "renesas electronics|equipment maintenance technician",
 "status": "Possible"
@@ -3570,6 +3702,7 @@
 "status": "Strong"
 },
 "seagate:15257": {
+"dk": "seagate|head disk mechanical|shakopeemnusa",
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|head disk mechanical",
 "status": "Possible"
@@ -3590,6 +3723,7 @@
 "status": "Possible"
 },
 "seagate:15299": {
+"dk": "seagate|digital workplace enablement desktop support|longmontcousa",
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|digital workplace enablement desktop support",
 "status": "Low"
@@ -3605,6 +3739,7 @@
 "status": "Strong"
 },
 "seagate:15374": {
+"dk": "seagate|gas dynamics and interface contact modeling|bloomingtonmnusa",
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|gas dynamics and interface contact modeling",
 "status": "Strong"
@@ -3635,6 +3770,7 @@
 "status": "Possible"
 },
 "seagate:15490": {
+"dk": "seagate|amer public relations|remoteuscolorado",
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|amer public relations",
 "status": "Low"
@@ -3650,21 +3786,25 @@
 "status": "Strong"
 },
 "seagate:15524": {
+"dk": "seagate|storage systems in seagate research group|longmontcousa",
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|storage systems in seagate research group",
 "status": "Low"
 },
 "seagate:15529": {
+"dk": "seagate|advanced data storage device physics|bloomingtonmnusa",
 "first": "2026-11-13T18:32Z",
 "fp": "seagate|advanced data storage device physics",
 "status": "Low"
 },
 "seagate:15530": {
+"dk": "seagate|wafer photo process engineering|bloomingtonmnusa",
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|wafer photo process engineering",
 "status": "Strong"
 },
 "seagate:15531": {
+"dk": "seagate|development off shift engineering|bloomingtonmnusa",
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|development off shift engineering",
 "status": "Strong"
@@ -3715,6 +3855,7 @@
 "status": "Strong"
 },
 "sharkninja:4719580006": {
+"dk": "sharkninja|mechanical engineering ninja may to august|needhammaunitedstates",
 "first": "2026-11-13T18:02Z",
 "fp": "sharkninja|mechanical engineering ninja may to august",
 "status": "Strong"
@@ -3725,6 +3866,7 @@
 "status": "Possible"
 },
 "sharkninja:4721651006": {
+"dk": "sharkninja|control systems algorithms may to august|needhammaunitedstates",
 "first": "2026-11-13T18:02Z",
 "fp": "sharkninja|control systems algorithms may to august",
 "status": "Possible"
@@ -3832,6 +3974,7 @@
 "status": "Possible"
 },
 "skydio:33f1f123-8cec-4e6a-b125-e8831603a62a": {
+"dk": "skydio|systems engineering|sanmateocaliforniaunited",
 "first": "2026-11-13T17:24Z",
 "fp": "skydio|systems engineering",
 "status": "Low"
@@ -4077,6 +4220,7 @@
 "status": "Low"
 },
 "skyworks:78538": {
+"dk": "skyworks||austintxusa",
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|",
 "status": "Low"
@@ -4347,6 +4491,7 @@
 "status": "Low"
 },
 "skyworks:78799": {
+"dk": "skyworks|process engineering|richardsonusa",
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|process engineering",
 "status": "Low"
@@ -4397,11 +4542,13 @@
 "status": "Low"
 },
 "skyworks:79090": {
+"dk": "skyworks|high speed optoelectronics design jan june 27|irvinecausa",
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|high speed optoelectronics design jan june 27",
 "status": "Low"
 },
 "skyworks:79091": {
+"dk": "skyworks|product development assembly and tuning june dec 27|newburyparkcausa",
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|product development assembly and tuning june dec 27",
 "status": "Low"
@@ -4417,6 +4564,7 @@
 "status": "Low"
 },
 "sonos:/job/Boston-MA/Compliance-Engineering-Intern_R2906-1": {
+"dk": "sonos|compliance engineering|bostonma",
 "first": "2026-11-13T18:02Z",
 "fp": "sonos|compliance engineering",
 "status": "Low"
@@ -4427,6 +4575,7 @@
 "status": "Low"
 },
 "sony:/job/Culver-City/Localization-Production-Intern_JR-119857": {
+"dk": "sony|localization production|culvercity",
 "first": "2026-11-13T18:02Z",
 "fp": "sony|localization production",
 "status": "Low"
@@ -4447,9 +4596,10 @@
 "status": "Strong"
 },
 "synopsys:19750": {
+"dk": "synopsys|technical engineering memory design engineering 19750|hochiminhcityvietnamvn",
 "first": "2026-11-14T14:04Z",
 "fp": "synopsys incl ansys|technical engineering memory design engineering 19750",
-"status": "skip:posted-earlier"
+"status": "skip:not-us"
 },
 "te:154820": {
 "first": "2026-11-13T18:02Z",
@@ -4477,6 +4627,7 @@
 "status": "Low"
 },
 "te:156318": {
+"dk": "te connectivity|r d product development engineering|middletownpausa",
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|r d product development engineering",
 "status": "Low"
@@ -4517,6 +4668,7 @@
 "status": "Low"
 },
 "te:161674": {
+"dk": "te connectivity|manufacturing engineering|fuquayvarinancusa",
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|manufacturing engineering",
 "status": "Low"
@@ -4532,6 +4684,7 @@
 "status": "Low"
 },
 "te:162531": {
+"dk": "te connectivity|s2p with german f m d|krakowmapol",
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|s2p with german f m d",
 "status": "Low"
@@ -4603,6 +4756,7 @@
 "status": "Strong"
 },
 "ti:25019928": {
+"dk": "texas instruments|quality engineering santa clara|unitedstates",
 "first": "2026-11-13T17:24Z",
 "fp": "texas instruments|quality engineering santa clara",
 "status": "Low"
@@ -4623,6 +4777,7 @@
 "status": "Strong"
 },
 "vertiv:20279277": {
+"dk": "vertiv|purchasing|andersonscunitedstates",
 "first": "2026-11-13T18:02Z",
 "fp": "vertiv|purchasing",
 "status": "Low"
@@ -4638,6 +4793,7 @@
 "status": "Strong"
 },
 "vertiv:20285130": {
+"dk": "vertiv|engineering|delawareohunitedstates",
 "first": "2026-11-13T18:02Z",
 "fp": "vertiv|engineering",
 "status": "Possible"
@@ -4653,6 +4809,7 @@
 "status": "Low"
 },
 "vishay:/job/Yankton-SD/Process-Engineering-Intern_JR-21885": {
+"dk": "vishay intertechnology|process engineering|yanktonsd",
 "first": "2026-11-13T18:02Z",
 "fp": "vishay intertechnology|process engineering",
 "status": "Possible"
@@ -4663,6 +4820,7 @@
 "status": "Low"
 },
 "vishay:/job/Yankton-SD/R-D-Engineering-Intern_JR-21904": {
+"dk": "vishay intertechnology|r d engineering|yanktonsd",
 "first": "2026-11-13T18:02Z",
 "fp": "vishay intertechnology|r d engineering",
 "status": "Low"
@@ -4683,16 +4841,19 @@
 "status": "Low"
 },
 "wacker:32035": {
+"dk": "wacker|distillation conversion asset|charlestontnusa",
 "first": "2026-11-13T18:02Z",
 "fp": "wacker|distillation conversion asset",
 "status": "Low"
 },
 "wacker:32045": {
+"dk": "wacker|environmental|charlestontnusa",
 "first": "2026-11-13T18:02Z",
 "fp": "wacker|environmental",
 "status": "Low"
 },
 "wacker:32061": {
+"dk": "wacker|research and development|annarbormiusa",
 "first": "2026-11-13T18:32Z",
 "fp": "wacker|research and development",
 "status": "Low"
@@ -4708,6 +4869,7 @@
 "status": "Low"
 },
 "wdc:744000160975864": {
+"dk": "western digital|hardware engineering|sanjosecaus",
 "first": "2026-11-13T17:24Z",
 "fp": "western digital|hardware engineering",
 "status": "Strong"
