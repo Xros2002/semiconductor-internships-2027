@@ -4,7 +4,7 @@
   "count": 18,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "476b35a48d"
  },
@@ -13,7 +13,7 @@
   "count": 81,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "657b671027"
  },
@@ -22,25 +22,25 @@
   "count": 24,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "0db3f7c4c2"
  },
  "allegro": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "error": "FetchError: HTTP 521 from https://allegromicro.wd5.myworkdayjobs.com/wday/cxs/allegromicro/allegrocareers/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "3a3d0ace1e"
  },
  "amat": {
   "alerted": false,
-  "count": 83,
+  "count": 82,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "defeff367d"
  },
@@ -49,7 +49,7 @@
   "count": 16,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "07bacdb7ab"
  },
@@ -58,16 +58,16 @@
   "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "eda323498d"
  },
  "ametek": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "1f839aee18"
  },
@@ -76,7 +76,7 @@
   "count": 24,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "caed92f981"
  },
@@ -85,7 +85,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "be325fea7d"
  },
@@ -94,25 +94,25 @@
   "count": 13,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "f03db2e752"
  },
  "asml": {
   "alerted": false,
-  "count": 142,
+  "count": 144,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "306f15dc4e"
  },
  "bae": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "6f46845c7e"
  },
@@ -121,7 +121,7 @@
   "count": 130,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "ea3530ccaf"
  },
@@ -130,7 +130,7 @@
   "count": 12,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "e8b8cb09a2"
  },
@@ -139,7 +139,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "14c54ce1a0"
  },
@@ -148,17 +148,17 @@
   "count": 12,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "8bc4347698"
  },
  "celestica": {
   "alerted": false,
-  "count": 8,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 404 from https://careers.celestica.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -166,17 +166,17 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "2633c12b09"
  },
  "ciena": {
   "alerted": false,
-  "count": 19,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 521 from https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "fbeb041a50"
  },
  "cirrus": {
@@ -184,17 +184,17 @@
   "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "bf61d2f094"
  },
  "cisco": {
   "alerted": false,
-  "count": 34,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 521 from https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "b58957bec2"
  },
  "coherent": {
@@ -202,16 +202,16 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "19a04ae523"
  },
  "corning": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "f05cf05e5c"
  },
@@ -220,7 +220,7 @@
   "count": 20,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "681a22dd27"
  },
@@ -229,7 +229,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "38b5e08af7"
  },
@@ -238,7 +238,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "a0db35ee95"
  },
@@ -247,16 +247,16 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "e2a727ed3e"
  },
  "emerson": {
   "alerted": false,
-  "count": 42,
+  "count": 43,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "e9eb688ead"
  },
@@ -265,7 +265,7 @@
   "count": 87,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "bb2e2020e3"
  },
@@ -274,7 +274,7 @@
   "count": 14,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "a6463799bb"
  },
@@ -283,16 +283,16 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "f5a6373e2f"
  },
  "flex": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "2331fa2b9b"
  },
@@ -301,7 +301,7 @@
   "count": 44,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "c5afbc30f0"
  },
@@ -310,16 +310,16 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "4815763085"
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 103,
+  "count": 99,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "6621f8837b"
  },
@@ -328,7 +328,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "3daff6bcad"
  },
@@ -337,7 +337,7 @@
   "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "640e0f395c"
  },
@@ -346,7 +346,7 @@
   "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "66020b69ab"
  },
@@ -363,35 +363,35 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "4b464f9979"
  },
  "honeywell": {
   "alerted": false,
-  "count": 79,
+  "count": 76,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "264f2102d6"
  },
  "hp": {
   "alerted": false,
-  "count": 117,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 521 from https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "0264ffcb38"
  },
  "hpe": {
   "alerted": false,
-  "count": 185,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 521 from https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/jobsathpe/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "0d0bb22318"
  },
  "hpiq": {
@@ -399,16 +399,16 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "032af90d1a"
  },
  "infineon": {
   "alerted": false,
-  "count": 21,
+  "count": 20,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "030cc7a944"
  },
@@ -417,34 +417,34 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "5f9292406e"
  },
  "intel": {
   "alerted": false,
-  "count": 95,
+  "count": 85,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "9a236f580f"
  },
  "jabil": {
   "alerted": false,
-  "count": 27,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 521 from https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "dbd2e3330f"
  },
  "keysight": {
   "alerted": false,
-  "count": 124,
+  "count": 123,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "b8930304f0"
  },
@@ -453,7 +453,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "df6c46f387"
  },
@@ -462,7 +462,7 @@
   "count": 50,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "39f9608665"
  },
@@ -471,7 +471,7 @@
   "count": 118,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "419ec111bd"
  },
@@ -480,25 +480,25 @@
   "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "65e56f5fd7"
  },
  "lattice": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "error": "FetchError: HTTP 521 from https://latticesemi.wd5.myworkdayjobs.com/wday/cxs/latticesemi/latticesemiconductorscareers/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "5075892abe"
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "2b3c5aa901"
  },
@@ -507,16 +507,16 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "8172ded23c"
  },
  "lightmatter": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "cb3d8c7bb7"
  },
@@ -525,44 +525,44 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "5e05704eef"
  },
  "logitech": {
   "alerted": false,
-  "count": 40,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 521 from https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "2b36fc49e2"
  },
  "lumentum": {
   "alerted": false,
-  "count": 17,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 521 from https://lumentum.wd5.myworkdayjobs.com/wday/cxs/lumentum/LITE/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "d164348824"
  },
  "marvell": {
   "alerted": false,
-  "count": 86,
+  "count": 87,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "759abc913e"
  },
  "mersen": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "error": "FetchError: HTTP 404 from https://jobs.mersen.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "07158c19ea"
  },
  "microchip": {
@@ -570,25 +570,25 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "6a1180378c"
  },
  "micron": {
   "alerted": false,
-  "count": 56,
+  "count": 55,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "2105f44e52"
  },
  "microsoft": {
   "alerted": false,
-  "count": 40,
+  "count": 43,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "c0e8270488"
  },
@@ -597,7 +597,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "c4ab9b3afe"
  },
@@ -606,7 +606,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "bd2a23079f"
  },
@@ -615,7 +615,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "82bd80d54c"
  },
@@ -624,35 +624,35 @@
   "count": 22,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "81326fde0f"
  },
  "nokia": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "0968392aa2"
  },
  "northrop": {
   "alerted": false,
-  "count": 25,
+  "count": 26,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
   "alerted": false,
-  "count": 226,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 521 from https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "7ee8f14ad0"
  },
  "nxp": {
@@ -668,7 +668,7 @@
   "count": 21,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "1cff27de04"
  },
@@ -677,7 +677,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "b05245df34"
  },
@@ -686,7 +686,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "3e36067fec"
  },
@@ -695,7 +695,7 @@
   "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "5610b247b2"
  },
@@ -704,16 +704,16 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "2a822d297c"
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "ce0f610f11"
  },
@@ -722,7 +722,7 @@
   "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "a8973f7d6e"
  },
@@ -731,25 +731,25 @@
   "count": 17,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "68ff9bbbb2"
  },
  "renesas": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "3356e3665d"
  },
  "samsung": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "6854f15a42"
  },
@@ -758,16 +758,16 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "6bbdf609ac"
  },
  "samsung-semi": {
   "alerted": false,
-  "count": 8,
+  "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "03e445d835"
  },
@@ -776,16 +776,16 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "0598b8d7d4"
  },
  "seagate": {
   "alerted": false,
-  "count": 118,
+  "count": 117,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "257251b1b2"
  },
@@ -794,16 +794,16 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "5392c24865"
  },
  "sharkninja": {
   "alerted": false,
-  "count": 48,
+  "count": 50,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "ebb1306b8f"
  },
@@ -812,7 +812,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "2c219495ee"
  },
@@ -821,7 +821,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "69c20c2477"
  },
@@ -830,16 +830,16 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "aab0a48073"
  },
  "simplify": {
   "alerted": false,
-  "count": 878,
+  "count": 882,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "778380eff9"
  },
@@ -848,7 +848,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "869c515d1e"
  },
@@ -857,7 +857,7 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "de60c7123e"
  },
@@ -866,16 +866,16 @@
   "count": 28,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "c953be0c2d"
  },
  "skyworks": {
   "alerted": false,
-  "count": 196,
+  "count": 195,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "c0fb98330e"
  },
@@ -884,7 +884,7 @@
   "count": 14,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "2221c5ec72"
  },
@@ -893,7 +893,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "80aea00860"
  },
@@ -902,7 +902,7 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "7db48e4fa8"
  },
@@ -911,7 +911,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "cc9669b099"
  },
@@ -920,16 +920,16 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "be72144c10"
  },
  "te": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "95df78bd0e"
  },
@@ -938,7 +938,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "e9d448c5fa"
  },
@@ -947,7 +947,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "17d371a982"
  },
@@ -956,16 +956,16 @@
   "count": 13,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "00ba490bf6"
  },
  "ti": {
   "alerted": false,
-  "count": 75,
+  "count": 78,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "b021605d30"
  },
@@ -974,16 +974,16 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "ba05c34bdf"
  },
  "tsmc": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "8739a2de84"
  },
@@ -992,7 +992,7 @@
   "count": 10,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "dc7873d2a4"
  },
@@ -1001,17 +1001,17 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "3c0c62452d"
  },
  "wacker": {
   "alerted": false,
-  "count": 7,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "error": "FetchError: HTTP 404 from https://jobs.wacker.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "118250cf81"
  },
  "wdc": {
@@ -1019,7 +1019,7 @@
   "count": 27,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "80a848a801"
  },
@@ -1028,7 +1028,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "de9d5c4da2"
  },
@@ -1037,7 +1037,7 @@
   "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "d5ed405d4e"
  },
@@ -1046,17 +1046,17 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "668b9cfcc6"
  },
  "xfab": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "error": "FetchError: HTTP 404 from https://jobs.xfab.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-13",
-  "ok": true,
+  "ok": false,
   "sig": "b1f52f024b"
  },
  "zebra": {
@@ -1064,7 +1064,7 @@
   "count": 17,
   "error": "",
   "fails": 0,
-  "last_ok": "2026-11-13",
+  "last_ok": "2026-11-14",
   "ok": true,
   "sig": "46bfcec850"
  }

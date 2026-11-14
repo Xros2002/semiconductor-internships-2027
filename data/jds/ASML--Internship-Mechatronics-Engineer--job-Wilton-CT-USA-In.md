@@ -2,65 +2,77 @@
 
 - Company: ASML
 - Location: Wilton, CT, USA
-- Posted: Posted 15 Days Ago
-- Link: https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356213
-- Match: Possible (score 6)
-- Keywords: mechatronics, mechanical, lithography, MATLAB
+- Posted: Posted Today
+- Link: https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356697
+- Match: Strong (score 8)
+- Keywords: mechatronics, mechanical, manufacturing, lithography, vacuum, MATLAB
 - Flags: export-control screening
 
 ## Job description
 
 Introduction to the job
 
-ASML develops some of the world’s most advanced lithography systems, combining precision mechanics, controls, electronics, software, sensors and actuators to enable extremely accurate and reliable system performance.
+As the world’s leading semiconductor lithography machine (the machine that makes computer chips) manufacturer, ASML enables chip manufacturers to make cheaper, faster, chips, thereby enabling all the technology you use today. The machines we make require high speed, magnetically levitated stages with sub-nanometer accuracy, robotic mask delivery systems, mechatronic devices to shape and correct the laser illumination source, and optical modules that can detect sub-nanometer alignment errors and pattern distortions. Temperature controlled to milli-kelvins, particulate free, and operating in complete vacuum, the technical challenges are endless. Solving these requires expertise in servo controls, mechatronics, mechanical engineering, electrical engineering, embedded software engineering, optics, physics, manufacturing, industrialization, and more. If you like extreme challenges and want to help bring the next generation of technology to the world, then come join ASML
 
-Our engineering teams in Wilton, CT work on complex mechatronic systems where precision motion, controls, dynamics and system integration come together. We are looking for a Mechatronics Engineering Intern interested in applying engineering fundamentals to real-world challenges in advanced precision systems.
+ASML headquarters are in the Netherlands, but has a global presence with US design and manufacturing offices in Wilton, CT (precision stages, robotics, optical modules), San Diego, CA (EUV laser source creation), and Santa Clara, CA (computational SW for pattern recognition and correction).
 
-You will work alongside experienced engineers on a real mechatronics or system-performance challenge, with the assignment tailored to your technical background and learning objectives.
+The Development and Engineering department at ASML in Wilton, CT has intern opportunities in mechatronics, controls, dynamics, and robotics. If you have experience in one of these competences and a desire to be challenged, please apply for a position to work on our high precision linear stages, robotic reticle handler, or uniformity corrector module.
 
-Roles and Responsibilities
+Role and Responsibilities
 
-- Modeling and analyzing dynamic or mechatronic system behavior.
+A well-rounded mechatronics engineer in this position will work on mechatronics, precision handling of delicate parts, product and system integration and software functionality, all specific to ASML products. The main focus will be mechatronics and control systems on advanced modules in lithography tools. Candidate should have direct experience in the design and test of mechatronic systems and control systems, preferably in the area industrial robotics integration.
 
-- Using MATLAB/Simulink, Python, or similar engineering tools for simulation and data analysis.
+The job requires a strong technical individual contributor to:
 
-- Analyzing test and measurement data to understand system performance and identify potential root causes.
+- Work in a team environment alongside experienced engineers on real-life mechatronics topics
 
-- Supporting structured troubleshooting and root-cause analysis of technical issues.
+- Work on solving an actual issue or design challenge the group is facing at the time. Specific tasks will also be tailored to match the education / experience level of the intern as well as the student’s learning objectives for the duration.
 
-- Planning and executing experiments, tests or validation activities in the lab or on ASML equipment.
+- Perform some autonomous work (modeling, data collection, data analysis, test execution in the lab or clean room) as well as some supervised and/or collaborative work.
 
-- Comparing measured behavior with models or expected system performance and developing practical recommendations.
+- Assignments are usually a mix of analysis and hands on work with hardware
 
-- Collaborating with engineers across mechatronics, controls, mechanical, electrical, software and system disciplines.
+- Document and present their findings as well as making an end of program presentation to the group about what they achieved during their internship.
 
-- Documenting your work and presenting your findings and recommendations to the engineering team.
+The goal of the internship is for you to learn about working in a corporate setting and to provide hands on experience solving real world problems in a team environment.
 
-The internship provides a combination of analysis, modeling and hands-on engineering, giving you the opportunity to see how engineering fundamentals are applied to complex high-performance systems.
+This position is located on-site in Wilton, CT. It requires onsite presence to attend in-person work-related events, trainings and meetings and to further ensure teamwork, collaboration and innovation. Must be available for 12 weeks for one of these sessions starting with the following dates: 6/2/2027 or 6/14/2027
 
 Education and Experience
 
-You are currently pursuing a Bachelor’s, Master’s or PhD in Mechatronics, Mechanical Engineering, Electrical Engineering, Robotics, Controls, Applied Physics or a related technical field.
+- Mechatronics engineering background or specialization in closely related areas such as robotics or other fields.
 
-You bring:
+- Basic experience with MATLAB / SIMULINK or similar tools
 
-- A strong interest in mechatronics, controls, dynamics and precision systems.
+- Ability to derive conclusions from analyses and make practical recommendations.
 
-- Experience through coursework, projects or research in areas such as dynamic systems, feedback control, robotics, modeling, simulation or data analysis.
+- Strong technical writing and communication skills in English, including presenting results based on strong statistical evidence to audiences of a wide range of technical abilities
 
-- Familiarity with MATLAB/Simulink; experience with Python or similar engineering tools is a plus.
+- Current active students in Engineering, preferably Mechanical / Mechatronics
 
-- Strong analytical and structured problem-solving skills.
+- 2 years of completed college courses
 
-- Curiosity and a willingness to investigate complex technical problems and understand their root causes.
+Personal skills
 
-- A hands-on mindset and willingness to work with engineering hardware and test setups when needed.
+- Possess strong ownership characteristics and commitment to achieving results on time
 
-- Good communication skills and the ability to clearly explain technical results and conclusions.
+- Genuine interest in mechatronics engineering and analysis, as well as in developing precision systems that can perform reliably at customer sites
 
-- A collaborative mindset, willingness to learn and ability to independently drive an assigned task.
+- High-energy, quick study with flexible nature.
 
-Potential candidates will meet the education and experience requirements provided on the above job description and excel in completing the listed responsibilities for this role. All candidates receiving an offer of employment must successfully complete a background check and any other tests that may be required.
+- Self-motivated team player with strong desire to learn and ability to handle multiple projects and tasks concurrently and with minimal guidance.
+
+ASML Offers:
+
+- A challenging opportunity to expand your knowledge in a wide variety of engineering application areas and to work on problems spanning all technical fields.
+
+- Highly creative and qualified teams with a diversity of experience.
+
+- Great career opportunities at a quickly growing high-tech company.
+
+- World class technical problems to solve
+
+- EEO/AA Employer
 
 The current base hourly range for this role is currently:
 

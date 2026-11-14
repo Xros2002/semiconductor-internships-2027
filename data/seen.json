@@ -519,6 +519,12 @@
 "fp": "asml|mechatronics engineer",
 "status": "Possible"
 },
+"asml:/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356697": {
+"dk": "asml|mechatronics engineer|wiltonctusa",
+"first": "2026-11-14T00:18Z",
+"fp": "asml|mechatronics engineer",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship--Mechatronics-Engineer_J-00356535": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|mechatronics engineer",
@@ -2654,6 +2660,12 @@
 "fp": "lightmatter|package layout automation",
 "status": "Low"
 },
+"lightmatter:5473869008": {
+"dk": "lightmatter|hardware test engineering|mountainviewca",
+"first": "2026-11-14T00:18Z",
+"fp": "lightmatter|hardware test engineering",
+"status": "Low"
+},
 "lightmatter:5473871008": {
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|packaging thermal and mechanical analysis",
@@ -2717,6 +2729,12 @@
 "marvell:/job/CH---Adliswil/Materials-and-Reliability-Engineering-Intern_2605195-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "marvell|materials and reliability engineering",
+"status": "skip:not-us"
+},
+"marvell:/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605294": {
+"dk": "marvell|silicon photonic design|chadliswil",
+"first": "2026-11-14T00:18Z",
+"fp": "marvell|silicon photonic design",
 "status": "skip:not-us"
 },
 "marvell:/job/CH---Adliswil/Silicon-Photonics-Test---Characterisation-Intern_2605240": {
@@ -3082,6 +3100,12 @@
 "northrop:/job/United-States-California-Sunnyvale/XMLNAME-2027-Aeronautical-Engineering-Intern---Sunnyvale-CA_R10260488": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|aeronautical engineering sunnyvale ca",
+"status": "Possible"
+},
+"northrop:/job/United-States-California-Sunnyvale/XMLNAME-2027-Manufacturing-Engineering-Intern---Sunnyvale-CA_R10260394": {
+"dk": "northrop grumman|manufacturing engineering sunnyvale ca|unitedstatescaliforniasu",
+"first": "2026-11-14T00:18Z",
+"fp": "northrop grumman|manufacturing engineering sunnyvale ca",
 "status": "Possible"
 },
 "northrop:/job/United-States-Florida-Apopka/XMLNAME-2027-Optics-Photonic-Engineering-Intern---Apopka-FL_R10260049": {
@@ -3454,6 +3478,12 @@
 "fp": "samsung|",
 "status": "Low"
 },
+"samsung:/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122243": {
+"dk": "samsung|sarc acl r d multiple engineering teams|ncapitaloftexashwyaustin",
+"first": "2026-11-14T00:18Z",
+"fp": "samsung|sarc acl r d multiple engineering teams",
+"status": "Low"
+},
 "samsung:/job/6625-Excellence-Way-Plano-TX-USA/Summer-Intern---VD-eCommerce--Direct-Value-Proposition---Partnerships-_R121994": {
 "first": "2026-11-13T17:24Z",
 "fp": "samsung|vd ecommerce direct value proposition partnerships",
@@ -3679,6 +3709,12 @@
 "fp": "silicon labs|validation engineering",
 "status": "skip:not-us"
 },
+"simplify:244ece75-c37a-420d-9923-f0415e7ba302": {
+"dk": "lightmatter|hardware test engineer|mountainviewca",
+"first": "2026-11-14T00:18Z",
+"fp": "lightmatter|hardware test engineer",
+"status": "Low"
+},
 "simplify:300bff18-a855-45ba-a091-cac4b99a1e29": {
 "first": "2026-11-13T17:24Z",
 "fp": "tesla|product management product management megapack services 3",
@@ -3687,6 +3723,12 @@
 "simplify:42c83536-2c93-4f65-bad9-24c556e1049d": {
 "first": "2026-11-13T17:24Z",
 "fp": "corning|image analysis",
+"status": "Low"
+},
+"simplify:47e607e8-bfa3-490f-9847-4eec64d1daf3": {
+"dk": "amazon|robotics applied scientist 2 robotics|seattlewanorthreadingman",
+"first": "2026-11-14T00:18Z",
+"fp": "amazon|robotics applied scientist 2 robotics",
 "status": "Low"
 },
 "simplify:5dc1cb01-b65f-4d85-b792-b235ef4fa95b": {
@@ -4483,6 +4525,12 @@
 "first": "2026-11-13T17:24Z",
 "fp": "texas instruments|facilities civil structural architectural",
 "status": "Possible"
+},
+"ti:25016015": {
+"dk": "texas instruments|product engineering failure analysis|dallastxunitedstates",
+"first": "2026-11-14T00:18Z",
+"fp": "texas instruments|product engineering failure analysis",
+"status": "Strong"
 },
 "ti:25017542": {
 "first": "2026-11-13T17:24Z",
