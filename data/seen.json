@@ -269,6 +269,18 @@
 "fp": "amazon|data center infrastructure engineer midwest southeast",
 "status": "Possible"
 },
+"amazon:10605132": {
+"dk": "amazon|data center infrastructure engineer west coast|umatillaoregonusa",
+"first": "2026-11-14T06:58Z",
+"fp": "amazon|data center infrastructure engineer west coast",
+"status": "Possible"
+},
+"amazon:10605141": {
+"dk": "amazon|data center infrastructure engineer east|herndonvirginiausa",
+"first": "2026-11-14T06:58Z",
+"fp": "amazon|data center infrastructure engineer east",
+"status": "Possible"
+},
 "ametek:1419245600": {
 "first": "2026-11-13T18:02Z",
 "fp": "ametek|operational excellence",
@@ -483,6 +495,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "asml|electromechanical engineer",
 "status": "Low"
+},
+"asml:/job/Wilton-CT-USA/Internship---Engineer--Defectivity--Materials---Contamination-Analysis-_J-00357005": {
+"dk": "asml|engineer defectivity materials contamination analysis|wiltonctusa",
+"first": "2026-11-14T06:58Z",
+"fp": "asml|engineer defectivity materials contamination analysis",
+"status": "Strong"
 },
 "asml:/job/Wilton-CT-USA/Internship---Mechanical-Design-Engineer_J-00356215": {
 "first": "2026-11-13T18:02Z",
