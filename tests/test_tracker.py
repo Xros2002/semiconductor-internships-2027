@@ -116,6 +116,7 @@ class FakeResp:
     def __init__(self, data=None, text=None, status=200):
         self._data, self.status_code = data, status
         self.text = text if text is not None else json.dumps(data)
+        self.headers = {"content-type": "text/html" if text is not None else "application/json"}
 
     def json(self):
         return self._data if self._data is not None else json.loads(self.text)
@@ -126,6 +127,7 @@ class World:
 
     def __init__(self):
         self.extra_amat = []
+        self.workday_down = False
         now = int(time.time())
         self.simplify = [
             {"id": "s1", "company_name": "Apple", "title": "Thermal Engineering Intern",
@@ -156,6 +158,8 @@ class World:
                 for p, t, l, *rest in base]
 
     def __call__(self, method, url, kw):
+        if "amat.wd1" in url and self.workday_down:
+            return FakeResp(text="<!DOCTYPE html><html><body>Down for maintenance</body></html>")
         if "amat.wd1" in url and url.endswith("/jobs"):
             body = kw["json"]
             posts = self.amat_postings()
@@ -318,8 +322,8 @@ class EndToEnd(unittest.TestCase):
         self.assertEqual(len(self.sent), 2)
         self.assertIn("Applied Materials – Packaging Engineer Intern", self.sent[1][0][0])
 
-        # Lam keeps failing -> after 3 failures one "stopped working" notice
-        self.assertTrue(any(e[0] == "broken" and e[1] == "Lam Research" for e in r3["health_events"]))
+        # Lam keeps failing, but no notice until it has been down for a day
+        self.assertFalse(any(e[0] == "broken" for e in r3["health_events"]))
 
     def test_changed_source_settings_file_roles_as_already_open(self):
         self._run()
@@ -362,6 +366,30 @@ class EndToEnd(unittest.TestCase):
         self.assertNotIn("Thermal Modeling Intern", recent)
         self.assertNotIn("CFD Intern", recent)  # undated
         self.assertIn("posted in the last 5 days", self.sent[-1][0][0])
+
+    def test_outage_is_reported_once_after_a_day(self):
+        self._run()
+        self.world.workday_down = True
+        sent_before = len(self.sent)
+        r = self._run()
+        self.assertEqual(r["health_events"], [])
+        self.assertEqual(len(self.sent), sent_before)  # no email for a short outage
+        health_path = self.root / "data" / "health.json"
+        health = json.loads(health_path.read_text())
+        amat_id = next(k for k in health if k.startswith("amat"))
+        self.assertIn("maintenance page", health[amat_id]["error"])
+        health[amat_id]["down_since"] = "2020-01-01T00:00Z"
+        health_path.write_text(json.dumps(health))
+        r = self._run()
+        self.assertEqual([e[0] for e in r["health_events"]], ["broken"])
+        self.assertIn("Unreadable for over a day", self.sent[-1][0][2])
+        r = self._run()
+        self.assertEqual(r["health_events"], [])  # reported once
+        self.world.workday_down = False
+        sent_before = len(self.sent)
+        r = self._run()
+        self.assertEqual([e[0] for e in r["health_events"]], ["recovered"])
+        self.assertEqual(len(self.sent), sent_before)  # "working again" waits for the next real email
 
     def test_missing_secrets_saves_nothing(self):
         self.env = {}

@@ -56,6 +56,32 @@ def _sorted(jobs):
                                        -j.score, j.company))
 
 
+PLATFORM = {"workday": "Workday", "successfactors": "SuccessFactors", "oracle": "Oracle", "eightfold": "Eightfold",
+            "phenom": "Phenom", "greenhouse": "Greenhouse", "smartrecruiters": "SmartRecruiters"}
+
+
+def _health_lines(events):
+    """One line per platform when several of its sites fail together (an outage
+    at Workday, say), otherwise one line per company."""
+    out = []
+    for kind in ("broken", "recovered"):
+        groups = {}
+        for ev in events:
+            if ev[0] == kind:
+                groups.setdefault(ev[3] if len(ev) > 3 else "", []).append(ev)
+        for typ, evs in groups.items():
+            names = ", ".join(e[1] for e in evs)
+            if kind == "broken" and len(evs) >= 3:
+                out.append((f"{len(evs)} {PLATFORM.get(typ, typ)} career sites have been unreadable for over a day: "
+                            f"{names}. Last error: {evs[0][2][:120]}. The tracker keeps trying them every run.", "#a33"))
+            elif kind == "broken":
+                out += [(f"Unreadable for over a day: {e[1]} ({e[2][:140]}). The tracker keeps trying.", "#a33")
+                        for e in evs]
+            else:
+                out.append((f"Working again: {names}", "#1b7f3b"))
+    return out
+
+
 def build_digest(new_jobs, already_open, *, found_at, repo_url="", health_events=None,
                  failing_sources=None, baseline=False, cap=60, today=None,
                  section="Posted in the last few days at newly added companies"):
@@ -71,7 +97,7 @@ def build_digest(new_jobs, already_open, *, found_at, repo_url="", health_events
         subject = f"🔔 New intern role: {top.company} – {top.title}{more}"
     elif already_open:
         subject = f"Tracker: {len(already_open)} roles · {section[:1].lower()}{section[1:]}"
-    elif not health_events:
+    elif not any(ev[0] == "broken" for ev in health_events):
         subject = f"Tracker: no matching roles {section[:1].lower()}{section[1:]}"
     else:
         subject = "Tracker: a job source needs attention"
@@ -102,12 +128,8 @@ def build_digest(new_jobs, already_open, *, found_at, repo_url="", health_events
         t += [_job_text(j, today) for j in shown]
         if len(already_open) > cap:
             h.append(f'<p style="font-size:13px">…and {len(already_open) - cap} more in jobs.csv.</p>')
-    for kind, name, err in health_events:
-        if kind == "broken":
-            msg = f"Source stopped working: {name} ({err[:140]})"
-        else:
-            msg = f"Source working again: {name}"
-        h.append(f'<p style="font-size:13px;color:#a33">{html.escape(msg)}</p>')
+    for msg, color in _health_lines(health_events):
+        h.append(f'<p style="font-size:13px;color:{color}">{html.escape(msg)}</p>')
         t.append(msg)
     if baseline and failing_sources:
         msg = "Sources that could not be read on this first run: " + ", ".join(failing_sources)

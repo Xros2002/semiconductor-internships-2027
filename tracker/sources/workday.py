@@ -36,7 +36,10 @@ def _public(src, path: str) -> str:
 
 def _search(src, http, headers, term, offset):
     body = {"appliedFacets": src.get("facets", {}), "limit": PAGE, "offset": offset, "searchText": term}
-    return request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers, timeout=12, retries=1).json()
+    r = request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers, timeout=12, retries=1)
+    if "json" not in (r.headers.get("content-type") or ""):
+        raise FetchError("Workday is showing a maintenance page instead of job data")
+    return r.json()
 
 
 def _first_page(src, http, headers, term, state):
