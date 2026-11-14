@@ -377,23 +377,21 @@
   "sig": "264f2102d6"
  },
  "hp": {
-  "alerted": true,
-  "count": 0,
-  "down_since": "2026-11-14T15:32Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 5,
-  "last_ok": "2026-11-13",
-  "ok": false,
+  "alerted": false,
+  "count": 116,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-14",
+  "ok": true,
   "sig": "0264ffcb38"
  },
  "hpe": {
-  "alerted": true,
-  "count": 0,
-  "down_since": "2026-11-14T15:32Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 5,
-  "last_ok": "2026-11-13",
-  "ok": false,
+  "alerted": false,
+  "count": 184,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-11-14",
+  "ok": true,
   "sig": "0d0bb22318"
  },
  "hpiq": {
@@ -425,12 +423,11 @@
  },
  "intel": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-14T15:32Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 85,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-14",
-  "ok": false,
+  "ok": true,
   "sig": "9a236f580f"
  },
  "jabil": {
@@ -713,7 +710,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-14",
@@ -920,7 +917,7 @@
  },
  "synopsys": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-14",
