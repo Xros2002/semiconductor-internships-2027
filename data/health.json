@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 33,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 114,
+  "count": 116,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 82,
+  "count": 89,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 37,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -640,12 +640,11 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T21:39Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 226,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "7ee8f14ad0"
  },
  "onsemi": {
