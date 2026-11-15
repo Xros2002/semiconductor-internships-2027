@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 34,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -350,14 +350,6 @@
   "ok": true,
   "sig": "66020b69ab"
  },
- "groq": {
-  "alerted": false,
-  "count": 0,
-  "error": "FetchError: HTTP 404 from https://boards-api.greenhouse.io/v1/boards/groq/jobs?content=true",
-  "fails": 1,
-  "last_ok": "",
-  "ok": false
- },
  "hemlock": {
   "alerted": false,
   "count": 3,
@@ -378,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 116,
+  "count": 114,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -432,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 37,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -549,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 89,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -576,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 55,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -639,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 12,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -654,14 +646,6 @@
   "last_ok": "2026-11-15",
   "ok": true,
   "sig": "7ee8f14ad0"
- },
- "nxp": {
-  "alerted": false,
-  "count": 0,
-  "error": "FetchError: HTTP 422 from https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
-  "fails": 1,
-  "last_ok": "",
-  "ok": false
  },
  "onsemi": {
   "alerted": false,
@@ -710,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 5,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -836,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 881,
+  "count": 886,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
