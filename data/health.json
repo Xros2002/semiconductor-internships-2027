@@ -4,19 +4,18 @@
   "count": 0,
   "down_since": "2026-11-15T04:30Z",
   "error": "FetchError: HTTP 429 from https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-11-15",
   "ok": false,
   "sig": "476b35a48d"
  },
  "adi": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-  "fails": 1,
+  "count": 81,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "657b671027"
  },
  "airliquide": {
@@ -39,12 +38,11 @@
  },
  "amat": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs",
-  "fails": 1,
+  "count": 81,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "defeff367d"
  },
  "amazon": {
@@ -112,7 +110,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -265,12 +263,11 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://entegris.wd1.myworkdayjobs.com/wday/cxs/entegris/entegriscareers/jobs",
-  "fails": 1,
+  "count": 87,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "bb2e2020e3"
  },
  "etched": {
@@ -296,7 +293,7 @@
   "count": 0,
   "down_since": "2026-11-15T04:30Z",
   "error": "FetchError: HTTP 429 from https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/Careers/jobs",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-11-15",
   "ok": false,
   "sig": "2331fa2b9b"
@@ -321,12 +318,11 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs",
-  "fails": 1,
+  "count": 99,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -429,17 +425,16 @@
  },
  "intel": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "fails": 1,
+  "count": 85,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "9a236f580f"
  },
  "jabil": {
   "alerted": false,
-  "count": 37,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -646,12 +641,11 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
-  "fails": 1,
+  "count": 13,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
@@ -835,12 +829,11 @@
  },
  "silabs": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://silabs.wd1.myworkdayjobs.com/wday/cxs/silabs/SiliconlabsCareers/jobs",
-  "fails": 1,
+  "count": 5,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "aab0a48073"
  },
  "simplify": {
@@ -899,22 +892,20 @@
  },
  "sonos": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://sonos.wd1.myworkdayjobs.com/wday/cxs/sonos/Sonos/jobs",
-  "fails": 1,
+  "count": 3,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "80aea00860"
  },
  "sony": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs",
-  "fails": 1,
+  "count": 5,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "7db48e4fa8"
  },
  "supermicro": {
