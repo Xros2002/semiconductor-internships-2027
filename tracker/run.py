@@ -79,6 +79,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     srcs = [s for s in sources_cfg["source"] if s.get("enabled", True)]
     direct = [s for s in srcs if s["type"] != "simplify"]
     store = Store(root / "data")
+    if mode != "check":
+        for gone in set(store.health) - {s["id"] for s in srcs}:   # sources since removed
+            del store.health[gone]
+            store.dirty = True
     matcher = Matcher(profile)
     tz = ZoneInfo(profile.get("timezone", "America/Chicago"))
     today = datetime.now(tz).date()

@@ -9,6 +9,8 @@ Result pages after the first are fetched in parallel, so even a site with
 """
 from __future__ import annotations
 
+import re
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 
@@ -19,6 +21,20 @@ from ..textutil import html_to_text
 PAGE = 20            # Workday's maximum page size
 PAGE_WORKERS = 6     # parallel page requests per site
 MAX_PAGES = 50
+# Workday rate-limits bursts (HTTP 429), so requests to one Workday data
+# centre (wd1, wd5, ...) are capped, whichever company they are for.
+PER_DATACENTRE = 6
+_gates: dict = {}
+_gates_lock = threading.Lock()
+
+
+def _gate(src):
+    dc = re.search(r"\.(wd\d+)\.", src.get("host", "") or "")
+    key = dc.group(1) if dc else src.get("host", "")
+    with _gates_lock:
+        return _gates.setdefault(key, threading.BoundedSemaphore(PER_DATACENTRE))
+
+
 BUDGET = 12          # seconds per site; results are relevance-sorted, so real intern titles come first
 # Some tenants reject a full browser Accept-Language list ("en-US,en;q=0.9") with HTTP 422.
 HDR = {"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"}
@@ -36,7 +52,8 @@ def _public(src, path: str) -> str:
 
 def _search(src, http, headers, term, offset):
     body = {"appliedFacets": src.get("facets", {}), "limit": PAGE, "offset": offset, "searchText": term}
-    r = request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers, timeout=12, retries=1)
+    with _gate(src):
+        r = request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers, timeout=12, retries=2)
     if "json" not in (r.headers.get("content-type") or ""):
         raise FetchError("Workday is showing a maintenance page instead of job data")
     return r.json()
@@ -90,7 +107,8 @@ def list_jobs(src, http, search_terms):
 
 
 def load_detail(src, http, job: Job):
-    data = request(http, "GET", _api(src) + job.job_id, headers={"Accept": "application/json", "Accept-Language": "en-US"}).json()
+    with _gate(src):
+        data = request(http, "GET", _api(src) + job.job_id, headers={"Accept": "application/json", "Accept-Language": "en-US"}).json()
     info = data.get("jobPostingInfo") or {}
     job.description = html_to_text(info.get("jobDescription"))
     locs = [info.get("location")] + list(info.get("additionalLocations") or [])
