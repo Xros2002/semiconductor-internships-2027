@@ -1,12 +1,11 @@
 {
  "3m": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs",
-  "fails": 2,
+  "count": 18,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "476b35a48d"
  },
  "adi": {
@@ -290,12 +289,11 @@
  },
  "flex": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-15T04:30Z",
-  "error": "FetchError: HTTP 429 from https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/Careers/jobs",
-  "fails": 2,
+  "count": 16,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-15",
-  "ok": false,
+  "ok": true,
   "sig": "2331fa2b9b"
  },
  "garmin": {
@@ -434,7 +432,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 36,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
@@ -712,7 +710,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-15",
