@@ -462,7 +462,7 @@ class Units(unittest.TestCase):
                  "Toronto, ON, CAN": False, "Kulim, Kedah, MYS": False, "Cork, IE": False, "Kumamoto": False,
                  "Malta, NY": True, "Dublin, CA": True, "Vancouver, WA": True, "Chicago, IL": True, "Mexico, MO": True,
                  "Indianapolis, IN": True, "Wilmington, DE": True, "Aguadilla, Puerto Rico, Puerto Rico": True,
-                 "Remote": None, "Austin": None}
+                 "Remote": None, "Austin": None, "Toronto, ON, CA": False, "Fremont, CA, US": True}
         for loc, want in cases.items():
             self.assertEqual(is_us([loc]), want, loc)
         from tracker.match import us_from_text

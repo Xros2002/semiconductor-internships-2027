@@ -55,6 +55,7 @@ _NON_US_CODE3_RE = re.compile(
     r"MAC|ARE|SAU|EGY|ZAF|UKR|HRV|SRB|BGR|GRC|EST|LVA|LTU|LUX|MLT|MAR|PAK|BGD|LKA)"
     r"(?=$|[\s,;)\-])"
 )
+_CANADA_RE = re.compile(r",\s*(ON|QC|BC|AB|MB|SK|NS|NB|NL|PE|YT|NT|NU)\s*,\s*(CA|CAN|Canada)\b")
 _NON_US_CODE2_RE = re.compile(
     r"(?:^|[\s,;(\-])("
     r"TH|MY|SG|CN|TW|KR|JP|GB|IE|NL|FR|PH|VN|MX|BR|IT|ES|CH|AT|PL|CZ|SE|FI|DK|NO|AU|HK)"
@@ -111,6 +112,9 @@ def is_us(locations: list, country: str = ""):
         # which beats foreign-sounding town names (Malta NY, Dublin CA, Vancouver WA)
         if _US_EXACT_RE.search(t) or _US_RE.search(t) or _STATE_NAME_RE.search(t):
             return True
+        if _CANADA_RE.search(t):
+            verdicts.append(True)    # "Toronto, ON, CA": a province, then Canada's code
+            continue
         last = re.split(r"[,\-]", t.strip().rstrip(",;- "))[-1].strip()
         if _NON_US_CODE3_RE.search(t) or (last and (_NON_US_RE.search(last) or _NON_US_CODE2_RE.search(last))):
             verdicts.append(True)    # "Penang, MYS", "Dresden, DE, Germany"
