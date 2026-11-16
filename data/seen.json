@@ -3309,11 +3309,29 @@
 "fp": "northrop grumman|electromechanical engineer rolling meadows il",
 "status": "Strong"
 },
+"northrop:/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Environmental-Safety-Fire-Protection-Intern---Rolling-Meadows-IL_R10260856": {
+"dk": "northrop grumman|environmental safety fire protection rolling meadows il|unitedstatesillinoisroll",
+"first": "2026-11-16T17:31Z",
+"fp": "northrop grumman|environmental safety fire protection rolling meadows il",
+"status": "Low"
+},
 "northrop:/job/United-States-Maryland-Annapolis/XMLNAME-2027-Manufacturing-Engineering-Intern---Annapolis-MD_R10260385": {
 "dk": "northrop grumman|manufacturing engineering annapolis md|unitedstatesmarylandanna",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering annapolis md",
 "status": "Strong"
+},
+"northrop:/job/United-States-Maryland-Baltimore/XMLNAME-2027-Mechanical-Engineer-Intern---Baltimore-MD_R10251088": {
+"dk": "northrop grumman|mechanical engineer baltimore md|unitedstatesmarylandbalt",
+"first": "2026-11-16T17:31Z",
+"fp": "northrop grumman|mechanical engineer baltimore md",
+"status": "Low"
+},
+"northrop:/job/United-States-Maryland-Baltimore/XMLNAME-2027-Systems-Engineer-Intern---Baltimore-MD_R10251094": {
+"dk": "northrop grumman|systems engineer baltimore md|unitedstatesmarylandbalt",
+"first": "2026-11-16T17:31Z",
+"fp": "northrop grumman|systems engineer baltimore md",
+"status": "Low"
 },
 "northrop:/job/United-States-Maryland-Elkridge/XMLNAME-2027-Industrial-Engineering-Intern---Elkridge-MD_R10260314": {
 "dk": "northrop grumman|industrial engineering elkridge md|unitedstatesmarylandelkr",
