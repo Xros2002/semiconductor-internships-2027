@@ -3917,6 +3917,12 @@
 "fp": "silicon labs|internships",
 "status": "Low"
 },
+"silabs:/job/Budapest/IoT-Applications-Internship_21230-1": {
+"dk": "silicon labs|iot applications|budapest",
+"first": "2026-11-16T16:01Z",
+"fp": "silicon labs|iot applications",
+"status": "skip:not-us"
+},
 "silabs:/job/Oslo/Validation-Engineering-Summer-Internship-2027_21192": {
 "first": "2026-11-13T18:02Z",
 "fp": "silicon labs|validation engineering",
