@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 144,
+  "count": 146,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 132,
+  "count": 131,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 9,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 41,
+  "count": 40,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 28,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 225,
+  "count": 223,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -649,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 20,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -784,7 +784,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 52,
+  "count": 53,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 823,
+  "count": 836,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",

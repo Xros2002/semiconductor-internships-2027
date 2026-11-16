@@ -560,6 +560,12 @@
 "fp": "asml|mechatronics engineer",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Supplier-Quality-Engineer_J-00357508": {
+"dk": "asml|supplier quality engineer|wiltonctusa",
+"first": "2026-11-16T16:31Z",
+"fp": "asml|supplier quality engineer",
+"status": "Low"
+},
 "asml:/job/Wilton-CT-USA/Internship--Mechatronics-Engineer_J-00356535": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|mechatronics engineer",
@@ -689,6 +695,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "celestica|student automation support development engineering",
 "status": "Possible"
+},
+"ciena:/job/Atlanta/Hardware-Design-Engineer-Intern--Winter-2027-_R032096": {
+"dk": "ciena|hardware design engineer|atlanta",
+"first": "2026-11-16T16:31Z",
+"fp": "ciena|hardware design engineer",
+"status": "Low"
 },
 "ciena:/job/Montreal/Optical-New-Product-Engineering-Intern_R032040": {
 "first": "2026-11-13T18:02Z",
@@ -3331,6 +3343,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|propulsion engineering promontory ut",
 "status": "Low"
+},
+"northrop:/job/United-States-Utah-Salt-Lake-City/XMLNAME-2027-Manufacturing-Engineer-Intern----Salt-Lake-City-UT_R10260837": {
+"dk": "northrop grumman|manufacturing engineer salt lake city ut|unitedstatesutahsaltlake",
+"first": "2026-11-16T16:31Z",
+"fp": "northrop grumman|manufacturing engineer salt lake city ut",
+"status": "Possible"
 },
 "northrop:/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Charlottesville-VA_R10260251": {
 "dk": "northrop grumman|manufacturing engineering charlottesville va|unitedstatesvirginiachar",
