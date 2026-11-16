@@ -1,35 +1,21 @@
-import requests
+import json
+import tomllib
 
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+from tracker.match import INTERN_RE, Matcher
+from tracker.models import Job
+from tracker.net import make_session
+from tracker.sources.workday import list_jobs, load_detail
 
-
-def show(label, r):
-    print(f"PROBE {label}: {r.status_code} ct={r.headers.get('content-type')} server={r.headers.get('server')} "
-          f"cf={r.headers.get('cf-ray')} len={len(r.content)} body={r.text[:300]!r}")
-
-
-def main():
-    tenants = [("nvidia", "wd5", "NVIDIAExternalCareerSite"), ("amat", "wd1", "External"), ("intel", "wd1", "External"),
-               ("cisco", "wd5", "Cisco_Careers"), ("asmlext1", "wd3", "asmlext1")]
-    for t, dc, site in tenants:
-        base = f"https://{t}.{dc}.myworkdayjobs.com"
-        body = {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": "intern"}
-        for hdr in [{"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"},
-                    {"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US", "User-Agent": UA}]:
-            try:
-                r = requests.post(f"{base}/wday/cxs/{t}/{site}/jobs", json=body, headers=hdr, timeout=25)
-                show(f"{t} POST ua={'User-Agent' in hdr}", r)
-            except Exception as e:
-                print("PROBE", t, "ERR", e)
-        try:
-            s = requests.Session()
-            r = s.get(f"{base}/en-US/{site}", headers={"User-Agent": UA}, timeout=25)
-            show(f"{t} GET page", r)
-            r = s.post(f"{base}/wday/cxs/{t}/{site}/jobs", json=body,
-                       headers={"Content-Type": "application/json", "Accept": "application/json", "User-Agent": UA}, timeout=25)
-            show(f"{t} POST after page", r)
-        except Exception as e:
-            print("PROBE", t, "ERR", e)
-
-
-main()
+profile = tomllib.load(open("config/profile.toml", "rb"))
+m = Matcher(profile)
+src = next(s for s in tomllib.load(open("config/sources.toml", "rb"))["source"] if s["id"] == "amat")
+http = make_session()
+for term in ["Jorhat", "intern"]:
+    jobs = list_jobs(dict(src, budget=40), http, [term])
+    hits = [j for j in jobs if "jorhat" in (j.location + j.title).lower() or term == "Jorhat"]
+    print(f"PROBE term={term}: {len(jobs)} postings, {len(hits)} mention Jorhat")
+    for j in hits[:15]:
+        load_detail(src, http, j)
+        print("PROBE job:", j.title, "|", j.location, "|", j.all_locations()[:3], "|", j.extra.get("country"), "|", j.posted,
+              "| intern-title:", bool(INTERN_RE.search(j.title)), "| title gate:", m.title_gate(j),
+              "| location_ok:", m.location_ok(j), "|", j.url)

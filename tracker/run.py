@@ -79,6 +79,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     srcs = [s for s in sources_cfg["source"] if s.get("enabled", True)]
     direct = [s for s in srcs if s["type"] != "simplify"]
     store = Store(root / "data")
+    if mode != "check":
+        for gone in set(store.health) - {s["id"] for s in srcs}:   # sources since removed
+            del store.health[gone]
+            store.dirty = True
     matcher = Matcher(profile)
     tz = ZoneInfo(profile.get("timezone", "America/Chicago"))
     today = datetime.now(tz).date()
@@ -101,15 +105,19 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
         results = list(ex.map(fetch, srcs))
 
     health_events, failing, table = [], [], []
-    first_scan = set()
+    first_scan, gap = set(), {}
     for src, jobs, err, dt in results:
         interns = sum(1 for j in jobs if INTERN_RE.search(j.title))
         if err is None and not store.source_has_history(src["id"], source_sig(src)) and not baseline:
             first_scan.add(src["id"])
+        last_ok = (store.health.get(src["id"]) or {}).get("last_ok")
+        if err is None and last_ok:
+            # a source that was down for days gets a wider "new" window once back
+            gap[src["id"]] = max(0, (today - datetime.fromisoformat(last_ok).date()).days)
         if mode != "check":
             ev = store.update_health(src["id"], err is None, interns, err, source_sig(src))
             if ev:
-                health_events.append((ev, src["company"], err or ""))
+                health_events.append((ev, src["company"], err or "", src["type"]))
         if err:
             failing.append(src["company"])
         table.append((src["company"], src["type"], "FAIL" if err else "ok", len(jobs), interns, f"{dt:.1f}s", err or ""))
@@ -180,7 +188,7 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             # already open are taken as old, and later undated ones count as new
             store.record(j, "skip:undated", fp)
             reasons["undated-on-first-look"] += 1
-        elif a is not None and a > (catch_up_days if catch_up else new_days):
+        elif a is not None and a > (catch_up_days if catch_up else new_days + gap.get(s["id"], 0)):
             store.record(j, "skip:posted-earlier", fp)
             reasons["posted-earlier"] += 1
         else:
@@ -239,7 +247,9 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     found_at = now_ct.strftime("%b %d, %I:%M %p %Z")
     repo = env.get("GITHUB_REPOSITORY")
     repo_url = f"{env.get('GITHUB_SERVER_URL', 'https://github.com')}/{repo}" if repo else ""
-    if new_matches or already_open or health_events or baseline or mode == "recent":
+    # a source coming back is mentioned in the next email that goes out anyway
+    broken = any(ev[0] == "broken" for ev in health_events)
+    if new_matches or already_open or broken or baseline or mode == "recent":
         if baseline:
             section = f"Open right now, posted in the last {catch_up_days} days"
         elif mode == "recent":

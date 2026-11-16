@@ -19,7 +19,10 @@ CSV_FIELDS = [
     "found_at", "tier", "score", "company", "title", "location", "posted",
     "url", "keywords", "flags", "status", "jd_file", "key",
 ]
-FAILS_BEFORE_ALERT = 3
+# A source has to stay unreadable this long before an email says so. Careers
+# platforms (Workday, SuccessFactors) go down for hours of maintenance, mostly
+# at weekends, and come back on their own.
+ALERT_AFTER_HOURS = 24
 
 
 def _now() -> datetime:
@@ -82,26 +85,30 @@ class Store:
     def update_health(self, source_id: str, ok: bool, count: int, error: str | None, sig: str = ""):
         """Returns "broken", "recovered" or None."""
         prev = self.health.get(source_id) or {}
-        today = _now().strftime("%Y-%m-%d")
+        now = _now()
+        today = now.strftime("%Y-%m-%d")
         if ok:
             event = "recovered" if prev.get("alerted") else None
             new = {"ok": True, "fails": 0, "count": count, "last_ok": today, "alerted": False, "error": "", "sig": sig}
             changed = (prev.get("ok") is not True or prev.get("alerted") or not prev.get("last_ok")
                        or prev.get("last_ok") != today or prev.get("sig") != sig)
         else:
-            fails = min(int(prev.get("fails", 0)) + 1, FAILS_BEFORE_ALERT)
-            alert_now = fails >= FAILS_BEFORE_ALERT and not prev.get("alerted")
+            down_since = prev.get("down_since") if prev.get("ok") is False else None
+            down_since = down_since or now.strftime("%Y-%m-%dT%H:%MZ")
+            hours = (now - datetime.strptime(down_since, "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc)).total_seconds() / 3600
+            alert_now = hours >= ALERT_AFTER_HOURS and not prev.get("alerted")
             event = "broken" if alert_now else None
             new = {
                 "ok": False,
-                "fails": fails,
+                "fails": int(prev.get("fails", 0)) + 1,
                 "count": 0,
                 "last_ok": prev.get("last_ok", ""),
+                "down_since": down_since,
                 "alerted": bool(prev.get("alerted") or alert_now),
                 "error": (error or "")[:300],
                 "sig": prev.get("sig", ""),
             }
-            changed = fails != prev.get("fails") or prev.get("ok") is not False or alert_now
+            changed = True
         self.health[source_id] = new
         if changed:
             self.dirty = True

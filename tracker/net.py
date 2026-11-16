@@ -44,5 +44,10 @@ def request(session, method: str, url: str, *, retries: int = 2, timeout: int = 
             if r.status_code not in RETRY_STATUS:
                 break
         if attempt < retries:
-            time.sleep(2 * (attempt + 1))
+            wait = 2 * (attempt + 1)
+            if last.startswith("HTTP 429"):
+                # rate limited: wait as long as the site asks, within reason
+                ra = (r.headers.get("Retry-After") or "").strip()
+                wait = min(int(ra), 15) if ra.isdigit() else 5 * (attempt + 1)
+            time.sleep(wait)
     raise FetchError(last or f"request failed: {url[:120]}")
