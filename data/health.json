@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 149,
+  "count": 151,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 87,
+  "count": 86,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 27,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 118,
+  "count": 119,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -505,7 +505,7 @@
  },
  "lightmatter": {
   "alerted": false,
-  "count": 12,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 18,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 801,
+  "count": 784,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",

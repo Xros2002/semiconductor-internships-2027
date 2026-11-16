@@ -584,6 +584,12 @@
 "fp": "asml|supplier quality engineer",
 "status": "Low"
 },
+"asml:/job/Wilton-CT-USA/Internship---Tool-Center-Engineer--Co-op-_J-00358223": {
+"dk": "asml|tool center engineer|wiltonctusa",
+"first": "2026-11-16T23:31Z",
+"fp": "asml|tool center engineer",
+"status": "Possible"
+},
 "asml:/job/Wilton-CT-USA/Internship--Mechatronics-Engineer_J-00356535": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|mechatronics engineer",
@@ -2890,6 +2896,12 @@
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|quality reliability",
 "status": "Possible"
+},
+"lightmatter:5478834008": {
+"dk": "lightmatter|optical packaging integration|mountainviewca",
+"first": "2026-11-16T23:31Z",
+"fp": "lightmatter|optical packaging integration",
+"status": "Strong"
 },
 "lightmatter:5479605008": {
 "dk": "lightmatter|photonics engineer|bostonma",
