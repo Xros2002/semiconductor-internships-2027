@@ -824,6 +824,12 @@
 "fp": "dell|global operations supplier process engineer",
 "status": "Possible"
 },
+"dell:302688": {
+"dk": "dell|user research|austintxunitedstates",
+"first": "2026-11-16T15:19Z",
+"fp": "dell|user research",
+"status": "Low"
+},
 "dupont:250296W": {
 "first": "2026-11-13T18:02Z",
 "fp": "dupont|engineering opportunities",

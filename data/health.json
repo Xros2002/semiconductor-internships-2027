@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 15,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 80,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -19,7 +19,7 @@
  },
  "airliquide": {
   "alerted": false,
-  "count": 24,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 16,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 128,
+  "count": 129,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 14,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 44,
+  "count": 41,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 85,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 28,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -523,7 +523,7 @@
  },
  "logitech": {
   "alerted": false,
-  "count": 40,
+  "count": 41,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -532,7 +532,7 @@
  },
  "lumentum": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 14,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -784,7 +784,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 51,
+  "count": 52,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -811,7 +811,7 @@
  },
  "silabs": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 835,
+  "count": 827,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 196,
+  "count": 193,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 78,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -973,7 +973,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
