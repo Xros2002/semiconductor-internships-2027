@@ -1,31 +1,23 @@
-import json
-import re
+import tomllib
 
-import requests
+from tracker.match import Matcher
+from tracker.net import make_session
+from tracker.sources import ADAPTERS
 
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-H = {"User-Agent": UA, "Accept": "application/json", "Content-Type": "application/json"}
-
-
-def sf_api(host, want):
-    body = {"locale": "en_US", "pageNumber": 0, "sortBy": "date", "keywords": want, "location": "",
-            "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0, "alertId": "", "rcmCandidateId": ""}
-    d = requests.post(f"https://{host}/services/recruiting/v1/jobs", json=body, headers=H, timeout=25).json()
-    for x in (d.get("jobSearchResult") or [])[:2]:
-        r = x["response"]
-        print("PROBE", host, json.dumps({k: r.get(k) for k in r if "ocation" in k or k in ("region", "unifiedStandardTitle")})[:700])
-
-
-def main():
-    sf_api("careers.te.com", "CO-OP/INTERN")
-    sf_api("careers.skyworksinc.com", "Filter Design Engineer Co-op")
-    t = requests.get("https://careers.hscpoly.com/search/?q=intern&sortColumn=referencedate&sortDirection=desc", headers={"User-Agent": UA}, timeout=25).text
-    i = t.find("data-row")
-    print("PROBE hemlock row", re.sub(r"\s+", " ", t[i:i + 2500])[:1500])
-    for host, base in [("synopsys.avature.net", "careers"), ("jobs.lenovo.com", "en_US/careers")]:
-        t = requests.get(f"https://{host}/{base}/SearchJobs/?search=intern&jobRecordsPerPage=50&jobOffset=0", headers={"User-Agent": UA}, timeout=25).text
-        i = t.find("JobDetail")
-        print("PROBE", host, re.sub(r"\s+", " ", t[i - 100:i + 2200])[:2000])
-
-
-main()
+want = {"celestica": "1439155533", "dell": "302688", "bosch": ["744000161841434", "744000161844052"],
+        "vishay": ["/job/Yankton-SD/Lean-Intern_JR-21886", "/job/Yankton-SD/Quality-Engineering-Intern_JR-21905"]}
+profile = tomllib.load(open("config/profile.toml", "rb"))
+m = Matcher(profile)
+srcs = {s["id"]: s for s in tomllib.load(open("config/sources.toml", "rb"))["source"]}
+http = make_session()
+for sid, ids in want.items():
+    ids = ids if isinstance(ids, list) else [ids]
+    src = srcs[sid]
+    lister, detail = ADAPTERS[src["type"]]
+    jobs = lister(src, http, profile.get("search_terms", ["intern", "co-op"]))
+    for j in jobs:
+        if j.job_id in ids:
+            if not j.detail_loaded and detail:
+                detail(src, http, j)
+            m.evaluate(j)
+            print(f"PROBE {sid}: {j.title} | {'; '.join(j.all_locations())[:60]} | {j.posted} | tier={j.tier} score={j.score} kw={j.keywords[:8]}")
