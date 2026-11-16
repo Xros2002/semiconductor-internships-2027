@@ -3759,6 +3759,12 @@
 "fp": "seagate|hardware engineering",
 "status": "Strong"
 },
+"seagate:15455": {
+"dk": "seagate|hoc metrology support materials characterization data analytics|nakhonratchasimatha",
+"first": "2026-11-16T04:31Z",
+"fp": "seagate|hoc metrology support materials characterization data analytics",
+"status": "Strong"
+},
 "seagate:15463": {
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|wafer manufacturing",
