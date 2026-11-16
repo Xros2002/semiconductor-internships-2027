@@ -10,12 +10,10 @@ profile = tomllib.load(open("config/profile.toml", "rb"))
 m = Matcher(profile)
 src = next(s for s in tomllib.load(open("config/sources.toml", "rb"))["source"] if s["id"] == "amat")
 http = make_session()
-for term in ["Jorhat", "intern"]:
+for term in ["Assam", "India intern"]:
     jobs = list_jobs(dict(src, budget=40), http, [term])
-    hits = [j for j in jobs if "jorhat" in (j.location + j.title).lower() or term == "Jorhat"]
-    print(f"PROBE term={term}: {len(jobs)} postings, {len(hits)} mention Jorhat")
-    for j in hits[:15]:
-        load_detail(src, http, j)
-        print("PROBE job:", j.title, "|", j.location, "|", j.all_locations()[:3], "|", j.extra.get("country"), "|", j.posted,
-              "| intern-title:", bool(INTERN_RE.search(j.title)), "| title gate:", m.title_gate(j),
-              "| location_ok:", m.location_ok(j), "|", j.url)
+    print(f"PROBE term={term}: {len(jobs)} postings")
+    fresh = [j for j in jobs if any(w in j.posted for w in ("Today", "Yesterday", "2 Days", "3 Days"))]
+    print(f"PROBE   posted in last 3 days: {len(fresh)}")
+    for j in fresh[:25]:
+        print("PROBE  ", j.posted, "|", j.title[:70], "|", j.location[:50], "| intern:", bool(INTERN_RE.search(j.title)))
