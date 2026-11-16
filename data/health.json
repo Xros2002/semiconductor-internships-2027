@@ -397,12 +397,11 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-16T06:01Z",
-  "error": "FetchError: HTTP 403 from https://infineon.eightfold.ai/api/apply/v2/jobs?domain=infineon.com&start=0&num=10&query=intern&location=United%20States",
-  "fails": 1,
+  "count": 20,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-16",
-  "ok": false,
+  "ok": true,
   "sig": "030cc7a944"
  },
  "integra": {
@@ -425,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 16,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -470,12 +469,11 @@
  },
  "lam": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-16T06:01Z",
-  "error": "FetchError: HTTP 403 from https://lamresearch.eightfold.ai/api/apply/v2/jobs?domain=lamresearch.com&start=0&num=10&query=intern&location=United%20",
-  "fails": 1,
+  "count": 6,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-16",
-  "ok": false,
+  "ok": true,
   "sig": "65e56f5fd7"
  },
  "lattice": {
@@ -570,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 2,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -696,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -714,12 +712,11 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-16T06:01Z",
-  "error": "FetchError: HTTP 403 from https://qualcomm.eightfold.ai/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&query=intern&location=United%20States",
-  "fails": 1,
+  "count": 17,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-16",
-  "ok": false,
+  "ok": true,
   "sig": "68ff9bbbb2"
  },
  "renesas": {
@@ -823,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 843,
+  "count": 842,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
