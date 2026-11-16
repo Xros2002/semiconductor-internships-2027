@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 148,
+  "count": 149,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 83,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 49,
+  "count": 50,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 117,
+  "count": 118,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -469,7 +469,7 @@
  },
  "lam": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -559,7 +559,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 15,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -649,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 19,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 803,
+  "count": 801,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 79,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",

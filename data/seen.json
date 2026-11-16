@@ -424,6 +424,12 @@
 "fp": "asml|euv cscm uir",
 "status": "Low"
 },
+"asml:/job/Hillsboro-OR-USA/Internship---HBO-EUV-sustaining_J-00357476": {
+"dk": "asml|hbo euv sustaining|hillsboroorusa",
+"first": "2026-11-16T23:01Z",
+"fp": "asml|hbo euv sustaining",
+"status": "Low"
+},
 "asml:/job/N-Phoenix-AZ-USA/Internship---EUV-sustaining-team_J-00354056": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|euv sustaining team",
@@ -964,6 +970,12 @@
 "dk": "entegris|manufacturing engineering|aurorail",
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|manufacturing engineering",
+"status": "Possible"
+},
+"entegris:/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15856": {
+"dk": "entegris|materials solutions engineering|aurorail",
+"first": "2026-11-16T23:01Z",
+"fp": "entegris|materials solutions engineering",
 "status": "Possible"
 },
 "entegris:/job/Aurora-IL/Materials-Solutions-Engineering-Intern---Summer-2027_REQ-15860": {
@@ -3336,6 +3348,12 @@
 "fp": "northrop grumman|cost and schedule control northridge ca",
 "status": "Low"
 },
+"northrop:/job/United-States-California-Redondo-Beach/XMLNAME-2027-Mechanical-Engineer-Intern--Redondo-beach-CA_R10260955-1": {
+"dk": "northrop grumman|mechanical engineer redondo beach ca|unitedstatescaliforniare",
+"first": "2026-11-16T23:01Z",
+"fp": "northrop grumman|mechanical engineer redondo beach ca",
+"status": "Possible"
+},
 "northrop:/job/United-States-California-San-Diego/XMLNAME-2027-Intern-Facilities-Management---San-Diego-CA_R10258075": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|facilities management san diego ca",
@@ -3940,6 +3958,12 @@
 "first": "2026-11-16T15:31Z",
 "fp": "seagate|mechanical design",
 "status": "Strong"
+},
+"seagate:15527": {
+"dk": "seagate|semiconductor memory characterization engineer|shakopeemnusa",
+"first": "2026-11-16T23:01Z",
+"fp": "seagate|semiconductor memory characterization engineer",
+"status": "Low"
 },
 "seagate:15529": {
 "dk": "seagate|advanced data storage device physics|bloomingtonmnusa",
