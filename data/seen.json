@@ -615,6 +615,18 @@
 "fp": "bosch|vision language action vla research",
 "status": "Low"
 },
+"bosch:744000161841434": {
+"dk": "bosch|research multimodal sensor foundation models|pittsburghpaus",
+"first": "2026-11-16T15:31Z",
+"fp": "bosch|research multimodal sensor foundation models",
+"status": "Low"
+},
+"bosch:744000161844052": {
+"dk": "bosch|research multimodal foundation models for healthcare|pittsburghpaus",
+"first": "2026-11-16T15:31Z",
+"fp": "bosch|research multimodal foundation models for healthcare",
+"status": "Low"
+},
 "bose:/job/US-MA---Framingham/Product-Compliance-and-Safety-Co-op_R29255": {
 "first": "2026-11-13T18:02Z",
 "fp": "bose|product compliance and safety",
@@ -3808,6 +3820,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|storage systems in seagate research group",
 "status": "Low"
+},
+"seagate:15525": {
+"dk": "seagate|mechanical design|bloomingtonmnusa",
+"first": "2026-11-16T15:31Z",
+"fp": "seagate|mechanical design",
+"status": "Strong"
 },
 "seagate:15529": {
 "dk": "seagate|advanced data storage device physics|bloomingtonmnusa",
