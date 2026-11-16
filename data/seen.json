@@ -4820,11 +4820,23 @@
 "fp": "vishay intertechnology|r d engineer",
 "status": "Low"
 },
+"vishay:/job/Yankton-SD/Lean-Intern_JR-21886": {
+"dk": "vishay intertechnology|lean|yanktonsd",
+"first": "2026-11-16T13:31Z",
+"fp": "vishay intertechnology|lean",
+"status": "Low"
+},
 "vishay:/job/Yankton-SD/Process-Engineering-Intern_JR-21885": {
 "dk": "vishay intertechnology|process engineering|yanktonsd",
 "first": "2026-11-13T18:02Z",
 "fp": "vishay intertechnology|process engineering",
 "status": "Possible"
+},
+"vishay:/job/Yankton-SD/Quality-Engineering-Intern_JR-21905": {
+"dk": "vishay intertechnology|quality engineering|yanktonsd",
+"first": "2026-11-16T13:31Z",
+"fp": "vishay intertechnology|quality engineering",
+"status": "Low"
 },
 "vishay:/job/Yankton-SD/R-D-Engineering-Intern_JR-20288": {
 "first": "2026-11-13T18:02Z",
