@@ -458,6 +458,18 @@ class Units(unittest.TestCase):
         self.assertFalse(is_us(["Markham, ON, Canada"]))
         self.assertFalse(is_us(["Vancouver, BC, Canada"]))
         self.assertFalse(is_us(["Dresden, DE, Germany"]))
+        cases = {"Nakhon Ratchasima, THA,": False, "Bangalore,IND": False, "Hsinchu,TWN": False, "Penang, MY": False,
+                 "Toronto, ON, CAN": False, "Kulim, Kedah, MYS": False, "Cork, IE": False, "Kumamoto": False,
+                 "Malta, NY": True, "Dublin, CA": True, "Vancouver, WA": True, "Chicago, IL": True, "Mexico, MO": True,
+                 "Indianapolis, IN": True, "Wilmington, DE": True, "Aguadilla, Puerto Rico, Puerto Rico": True,
+                 "Remote": None, "Austin": None}
+        for loc, want in cases.items():
+            self.assertEqual(is_us([loc]), want, loc)
+        from tracker.match import us_from_text
+        self.assertFalse(us_from_text("Location: Nakhon Ratchasima, Thailand\nAbout the role"))
+        self.assertFalse(us_from_text("Join our wafer fab team in Penang, Malaysia."))
+        self.assertTrue(us_from_text("Join our team in Austin, Texas."))
+        self.assertIsNone(us_from_text("A great internship."))
         self.assertFalse(is_us(["Bangalore, India"]))
         self.assertTrue(is_us(["Indianapolis, Indiana"]))
         self.assertIsNone(is_us(["2 Locations"]))

@@ -23,7 +23,7 @@ STATES = {
 _STATE_NAME_RE = re.compile(r"\b(" + "|".join(sorted(STATES.values(), key=len, reverse=True)) + r")\b", re.I)
 # "Santa Clara, CA" or "US-CA-Santa Clara"; only trusted when no foreign country is named
 _STATE_ABBR_RE = re.compile(r"(?:,\s*|\bUS[-\s])(" + "|".join(STATES) + r")(?:\b|-)")
-_US_RE = re.compile(r"\b(united states|usa)\b|\bu\.s\.", re.I)
+_US_RE = re.compile(r"\b(united states|usa|puerto rico|guam)\b|\bu\.s\.", re.I)
 _US_EXACT_RE = re.compile(r"(?:^|[\s,(\-])US(?:$|[\s,)\-])")
 _NON_US_RE = re.compile(
     r"\b(canada|ontario|quebec|british columbia|alberta|mexico|brazil|united kingdom|uk|england|"
@@ -124,6 +124,28 @@ def is_us(locations: list, country: str = ""):
     return False if all(verdicts) else None
 
 
+_LOC_FIELD = re.compile(r"\b(?:job\s+|work\s+|primary\s+)?locations?\s*[:|]\s*([^\n|]{3,100})", re.I)
+
+
+def us_from_text(text: str):
+    """Where a job is, judged from its description when the site gives no location:
+    a "Location: ..." line if there is one, else which countries the opening names.
+    True / False / None."""
+    if not text:
+        return None
+    m = _LOC_FIELD.search(text)
+    if m:
+        v = is_us([m.group(1)])
+        if v is not None:
+            return v
+    head = text[:3000]
+    us = bool(_US_RE.search(head) or _STATE_NAME_RE.search(head) or _STATE_ABBR_RE.search(head))
+    foreign = bool(_NON_US_RE.search(head) or _NON_US_CODE3_RE.search(head))
+    if foreign != us:
+        return us
+    return None
+
+
 class Matcher:
     def __init__(self, profile: dict):
         self.p = profile
@@ -189,7 +211,12 @@ class Matcher:
     def evaluate(self, job: Job):
         """Score a job whose description (if any) is loaded. Sets tier/score/keywords/flags.
         Returns a reject reason or None."""
-        if self.location_ok(job) is False:
+        where = self.location_ok(job)
+        if where is None and self.p.get("us_only", True):
+            where = us_from_text(job.description)
+            if where is False:
+                job.extra["location_from_description"] = True
+        if where is False:
             return "not-us"
         title = _clean(job.title)
         desc = _clean(job.description)
@@ -231,7 +258,7 @@ class Matcher:
             flags.append("no visa sponsorship")
         if title_only:
             flags.append("matched on title only")
-        if self.location_ok(job) is None:
-            flags.append("location unclear")
+        if where is None:
+            flags.append("location not shown – check it's in the US")
         job.flags = flags
         return None

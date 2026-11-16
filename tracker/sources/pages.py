@@ -9,6 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from urllib.parse import quote
 
+from ..match import STATES
 from ..models import Job
 from ..net import FetchError, request
 from ..textutil import html_to_text
@@ -153,7 +154,9 @@ def _successfactors_api(src, http, terms):
                 jid = str(r.get("id") or "")
                 if not jid or jid in found:
                     continue
-                loc = r.get("jobLocationShort") or r.get("primLocation") or ""
+                loc = (r.get("jobLocationShort") or r.get("primLocation")
+                       or [c.get("value", "") for c in r.get("jobLocationShortWithCoordinates") or [] if isinstance(c, dict)]
+                       or "")
                 if isinstance(loc, list):
                     loc = "; ".join(loc)
                 loc = re.sub(r"\s+", " ", re.sub(r"<br\s*/?>", "; ", loc)).strip(" ;")
@@ -198,6 +201,12 @@ def _successfactors_rss(src, http, term):
     return out
 
 
+def _place_from_url(href: str) -> str:
+    """Older SuccessFactors sites put "...-MI-48626/" (state, ZIP) in the job URL."""
+    m = re.search(r"-([A-Z]{2})-(\d{5})/", href)
+    return f"{m.group(1)}, {m.group(2)}, US" if m and m.group(1) in STATES else ""
+
+
 def _successfactors_html(src, http, term):
     host = src["host"]
     found = {}
@@ -224,7 +233,7 @@ def _successfactors_html(src, http, term):
                 job_id=jid,
                 title=row.get("title", ""),
                 url=href if href.startswith("http") else f"https://{host}{href}",
-                location=row.get("location", ""),
+                location=row.get("location", "") or _place_from_url(href),
                 posted=row.get("date", ""),
             )
         if new == 0 or len(p.rows) < 10:
