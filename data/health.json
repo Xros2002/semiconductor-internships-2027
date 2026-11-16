@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 127,
+  "count": 126,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -397,11 +397,12 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 20,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-16T06:01Z",
+  "error": "FetchError: HTTP 403 from https://infineon.eightfold.ai/api/apply/v2/jobs?domain=infineon.com&start=0&num=10&query=intern&location=United%20States",
+  "fails": 1,
   "last_ok": "2026-11-16",
-  "ok": true,
+  "ok": false,
   "sig": "030cc7a944"
  },
  "integra": {
@@ -469,11 +470,12 @@
  },
  "lam": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-16T06:01Z",
+  "error": "FetchError: HTTP 403 from https://lamresearch.eightfold.ai/api/apply/v2/jobs?domain=lamresearch.com&start=0&num=10&query=intern&location=United%20",
+  "fails": 1,
   "last_ok": "2026-11-16",
-  "ok": true,
+  "ok": false,
   "sig": "65e56f5fd7"
  },
  "lattice": {
@@ -541,7 +543,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 89,
+  "count": 83,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -568,7 +570,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 17,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -631,7 +633,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 11,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -676,7 +678,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -712,11 +714,12 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 17,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-16T06:01Z",
+  "error": "FetchError: HTTP 403 from https://qualcomm.eightfold.ai/api/apply/v2/jobs?domain=qualcomm.com&start=0&num=10&query=intern&location=United%20States",
+  "fails": 1,
   "last_ok": "2026-11-16",
-  "ok": true,
+  "ok": false,
   "sig": "68ff9bbbb2"
  },
  "renesas": {
@@ -820,7 +823,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 847,
+  "count": 843,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -991,7 +994,7 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
