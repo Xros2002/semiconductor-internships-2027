@@ -27,13 +27,39 @@ _US_RE = re.compile(r"\b(united states|usa)\b|\bu\.s\.", re.I)
 _US_EXACT_RE = re.compile(r"(?:^|[\s,(\-])US(?:$|[\s,)\-])")
 _NON_US_RE = re.compile(
     r"\b(canada|ontario|quebec|british columbia|alberta|mexico|brazil|united kingdom|uk|england|"
-    r"scotland|ireland|germany|france|italy|spain|netherlands|belgium|switzerland|austria|"
-    r"poland|czech|sweden|finland|denmark|norway|israel|india|china|taiwan|japan|korea|"
-    r"singapore|malaysia|philippines|vietnam|thailand|indonesia|australia|costa rica|"
-    r"romania|hungary|portugal|turkey)\b",
+    r"scotland|wales|ireland|germany|france|italy|spain|netherlands|belgium|switzerland|austria|"
+    r"poland|czech|czechia|slovakia|slovenia|croatia|serbia|bulgaria|greece|sweden|finland|denmark|"
+    r"norway|estonia|latvia|lithuania|luxembourg|malta|ukraine|israel|india|china|taiwan|japan|korea|"
+    r"hong kong|macau|singapore|malaysia|philippines|vietnam|viet nam|thailand|indonesia|australia|"
+    r"new zealand|costa rica|argentina|chile|colombia|peru|uruguay|romania|hungary|portugal|turkey|"
+    r"türkiye|egypt|morocco|tunisia|south africa|nigeria|kenya|uae|united arab emirates|saudi arabia|"
+    r"qatar|pakistan|bangladesh|sri lanka|"
+    # cities and regions where the listed companies hire abroad
+    r"bangalore|bengaluru|hyderabad|chennai|pune|noida|gurgaon|gurugram|mumbai|delhi|kolkata|"
+    r"ahmedabad|dholera|jagiroad|penang|kulim|johor|kuala lumpur|melaka|ipoh|batam|"
+    r"nakhon ratchasima|korat|bangkok|ayutthaya|pathum thani|ho chi minh|hanoi|bac ninh|manila|"
+    r"cebu|laguna|calamba|hsinchu|taichung|tainan|kaohsiung|taipei|shanghai|shenzhen|suzhou|wuxi|"
+    r"beijing|chengdu|xi'?an|dalian|wuhan|tianjin|guangzhou|seoul|hwaseong|pyeongtaek|icheon|"
+    r"cheongju|tokyo|osaka|kumamoto|yokohama|kyoto|hiroshima|munich|münchen|dresden|regensburg|"
+    r"villach|eindhoven|veldhoven|delft|nijmegen|grenoble|crolles|rousset|cork|limerick|leixlip|"
+    r"dublin|haifa|kiryat gat|jerusalem|herzliya|tel aviv|yokneam|migdal|toronto|ottawa|montreal|"
+    r"vancouver|guadalajara|tijuana|juarez|monterrey|penang)\b",
     re.I,
 )
-
+# ISO country codes as job sites print them ("Bangalore,IND", "Nakhon Ratchasima, THA").
+# Two-letter codes that are also US state abbreviations (CA, IN, DE, IL, ...) are left out.
+_NON_US_CODE3_RE = re.compile(
+    r"(?:^|[\s,;(\-])("
+    r"IND|THA|MYS|SGP|CHN|TWN|KOR|JPN|DEU|GBR|IRL|ISR|NLD|BEL|FRA|ITA|ESP|CHE|AUT|POL|CZE|SVK|"
+    r"SWE|FIN|DNK|NOR|PHL|VNM|IDN|AUS|NZL|CRI|ROU|HUN|PRT|TUR|CAN|MEX|BRA|ARG|CHL|COL|PER|HKG|"
+    r"MAC|ARE|SAU|EGY|ZAF|UKR|HRV|SRB|BGR|GRC|EST|LVA|LTU|LUX|MLT|MAR|PAK|BGD|LKA)"
+    r"(?=$|[\s,;)\-])"
+)
+_NON_US_CODE2_RE = re.compile(
+    r"(?:^|[\s,;(\-])("
+    r"TH|MY|SG|CN|TW|KR|JP|GB|IE|NL|FR|PH|VN|MX|BR|IT|ES|CH|AT|PL|CZ|SE|FI|DK|NO|AU|HK)"
+    r"(?=$|[\s,;)\-])"
+)
 _SEASON_PAIR = re.compile(r"\b(spring|summer|fall|autumn|winter)\s*[-–/,]?\s*'?(20\d\d|\d\d)\b", re.I)
 _PAIR_SEASON = re.compile(r"\b(20\d\d)\s*[-–/,]?\s*(spring|summer|fall|autumn|winter)\b", re.I)
 _YEAR = re.compile(r"\b(20[2-3]\d)\b")
@@ -80,13 +106,20 @@ def is_us(locations: list, country: str = ""):
         return None
     verdicts = []
     for t in texts:
+        # explicit US markers win; then a foreign country in the country slot (the
+        # last part) or a three-letter country code; then a US state abbreviation,
+        # which beats foreign-sounding town names (Malta NY, Dublin CA, Vancouver WA)
         if _US_EXACT_RE.search(t) or _US_RE.search(t) or _STATE_NAME_RE.search(t):
             return True
-        if _NON_US_RE.search(t):
-            verdicts.append(True)
+        last = re.split(r"[,\-]", t.strip().rstrip(",;- "))[-1].strip()
+        if _NON_US_CODE3_RE.search(t) or (last and (_NON_US_RE.search(last) or _NON_US_CODE2_RE.search(last))):
+            verdicts.append(True)    # "Penang, MYS", "Dresden, DE, Germany"
             continue
         if _STATE_ABBR_RE.search(t):
             return True
+        if _NON_US_RE.search(t) or _NON_US_CODE2_RE.search(t):
+            verdicts.append(True)
+            continue
         verdicts.append(False)
     return False if all(verdicts) else None
 

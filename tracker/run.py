@@ -166,6 +166,11 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             for j in interns[:3]:
                 log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | "
                     f"{j.posted or '-'} | {j.url[:110]}")
+        unknown = Counter()
+        for s_, j, _ in cands:
+            if matcher.location_ok(j) is None and unknown[s_["id"]] < 4:
+                unknown[s_["id"]] += 1
+                log(f"UNKNOWN-LOC {s_['id']}: {j.title[:70]} | {'; '.join(j.all_locations())[:80] or '(none)'}")
         return {"table": table, "candidates": len(cands)}
 
     def age(job):
