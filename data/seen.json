@@ -1287,6 +1287,12 @@
 "fp": "entegris|facility technician",
 "status": "Low"
 },
+"entegris:/job/Rockrimmon-Colorado-Springs-CO/Process-Engineering-Co-Op_REQ-14485": {
+"dk": "entegris|process engineering|rockrimmoncoloradospring",
+"first": "2026-11-16T18:31Z",
+"fp": "entegris|process engineering",
+"status": "Possible"
+},
 "entegris:/job/Rockrimmon-Colorado-Springs-CO/Product-Management-Intern_REQ-15838": {
 "dk": "entegris|product management|rockrimmoncoloradospring",
 "first": "2026-11-13T17:24Z",
