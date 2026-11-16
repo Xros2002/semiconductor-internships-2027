@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 29,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 16,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 77,
+  "count": 85,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 183,
+  "count": 184,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 224,
+  "count": 225,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 830,
+  "count": 829,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -973,7 +973,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -991,7 +991,7 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 6,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
