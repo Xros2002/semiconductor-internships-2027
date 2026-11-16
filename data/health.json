@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 84,
+  "count": 85,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 116,
+  "count": 112,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -397,7 +397,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 20,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 3,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 812,
+  "count": 811,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
