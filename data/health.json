@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 82,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 147,
+  "count": 148,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 85,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 117,
+  "count": 116,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 18,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 14,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 811,
+  "count": 807,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -883,7 +883,7 @@
  },
  "sony": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -973,7 +973,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",

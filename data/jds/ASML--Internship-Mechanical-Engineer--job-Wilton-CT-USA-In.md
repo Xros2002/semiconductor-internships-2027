@@ -2,8 +2,8 @@
 
 - Company: ASML
 - Location: Wilton, CT, USA
-- Posted: Posted 16 Days Ago
-- Link: https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00355216
+- Posted: Posted Today
+- Link: https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00356811
 - Match: Strong (score 12)
 - Keywords: mechanical, finite element, mechanical design, structural, CAD, manufacturing, cleanroom, lithography
 - Flags: export-control screening
@@ -124,7 +124,7 @@ The physical demands described here are representative of those that must be met
 
 The current base hourly range for this role is currently:
 
-$18.00 to $48.00 per hour
+$17.00 to $53.00 per hour
 
 Pay scales are determined by role, level, location and alignment with market data. Individual pay is determined through interviews and an assessment of several factors that that are unique to each candidate, including but not limited to job-related skills, relevant education and experience, certifications, abilities of the candidate and pay relative to other team members
 

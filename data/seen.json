@@ -539,6 +539,12 @@
 "fp": "asml|mechanical engineer",
 "status": "Possible"
 },
+"asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00356811": {
+"dk": "asml|mechanical engineer|wiltonctusa",
+"first": "2026-11-16T20:31Z",
+"fp": "asml|mechanical engineer",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356213": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|mechatronics engineer",
@@ -3277,10 +3283,22 @@
 "fp": "nokia|pic process integration",
 "status": "Strong"
 },
+"nokia:41124": {
+"dk": "nokia|optoelectronics test development|unitedstates",
+"first": "2026-11-16T20:31Z",
+"fp": "nokia infinera|optoelectronics test development",
+"status": "Low"
+},
 "nokia:41218": {
 "first": "2026-11-13T17:24Z",
 "fp": "nokia|optical systems group",
 "status": "Low"
+},
+"nokia:41816": {
+"dk": "nokia|mechanical design|unitedstates",
+"first": "2026-11-16T20:31Z",
+"fp": "nokia infinera|mechanical design",
+"status": "Strong"
 },
 "nokia:41935": {
 "dk": "nokia|new product introduction npi specialist|unitedstates",
@@ -3386,6 +3404,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|systems engineering level plymouth mn",
 "status": "Low"
+},
+"northrop:/job/United-States-Mississippi-Ocean-Springs/XMLNAME-2027-Mechanical-Engineer-Intern---Ocean-Springs-MS_R10255000-1": {
+"dk": "northrop grumman|mechanical engineer ocean springs|unitedstatesmississippio",
+"first": "2026-11-16T20:31Z",
+"fp": "northrop grumman|mechanical engineer ocean springs",
+"status": "Possible"
 },
 "northrop:/job/United-States-Missouri-Saint-Charles/XMLNAME-2027-Wafer-Processing-Engineering-Internship---Saint-Charles-MO_R10260401": {
 "dk": "northrop grumman|wafer processing engineering saint charles mo|unitedstatesmissourisain",
@@ -3744,6 +3768,12 @@
 "samsung:/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122243": {
 "dk": "samsung|sarc acl r d multiple engineering teams|ncapitaloftexashwyaustin",
 "first": "2026-11-14T00:18Z",
+"fp": "samsung|sarc acl r d multiple engineering teams",
+"status": "Low"
+},
+"samsung:/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122278-1": {
+"dk": "samsung|sarc acl r d multiple engineering teams|ncapitaloftexashwyaustin",
+"first": "2026-11-16T20:31Z",
 "fp": "samsung|sarc acl r d multiple engineering teams",
 "status": "Low"
 },
