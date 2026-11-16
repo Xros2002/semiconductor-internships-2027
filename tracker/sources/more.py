@@ -12,6 +12,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from urllib.parse import quote, urljoin
 
+from ..match import is_us
 from ..models import Job
 from ..net import FetchError, request
 from ..textutil import html_to_text
@@ -185,6 +186,12 @@ def avature_list(src, http, search_terms):
                 chunk = page[m.end(): matches[k + 1].start() if k + 1 < len(matches) else m.end() + 3000][:3000]
                 lm = _AV_LOC.search(chunk)
                 loc = re.sub(r"<[^>]+>|\s+", " ", lm.group(1)).strip() if lm else ""
+                if not loc:
+                    for span in re.findall(r"<span[^>]*>(.*?)</span>", chunk, re.S):
+                        t = re.sub(r"<[^>]+>|\s+", " ", span).strip()
+                        if "," in t and is_us([t]) is not None:
+                            loc = t
+                            break
                 found[jid] = Job(source=src["id"], company=src["company"], job_id=jid,
                                  title=text, url=urljoin(url, href), location=loc,
                                  posted=_av_posted(chunk))
