@@ -1630,6 +1630,12 @@
 "fp": "globalfoundries|apl quantum",
 "status": "Strong"
 },
+"globalfoundries:/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604580": {
+"dk": "globalfoundries|advanced manufacturing engineering process equipment|usanewyorkmalta",
+"first": "2026-11-16T19:31Z",
+"fp": "globalfoundries|advanced manufacturing engineering process equipment",
+"status": "Strong"
+},
 "globalfoundries:/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604592": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|advanced manufacturing engineering process equipment",
@@ -3270,6 +3276,12 @@
 "fp": "nokia|optical systems group",
 "status": "Low"
 },
+"nokia:41935": {
+"dk": "nokia|new product introduction npi specialist|unitedstates",
+"first": "2026-11-16T19:31Z",
+"fp": "nokia infinera|new product introduction npi specialist",
+"status": "Low"
+},
 "northrop:/job/United-States-Arizona-Chandler/Engineering-Technician---4---Electrical-Ground-Support-Equipment_R10260399": {
 "dk": "northrop grumman|skillbridge opportunity seeking enlisted active military applicants engineering technician 4|unitedstatesarizonachand",
 "first": "2026-11-13T18:02Z",
@@ -3313,6 +3325,12 @@
 "northrop:/job/United-States-Florida-Cape-Canaveral/XMLNAME-2027-Systems-Engineer-Intern---Cape-Canaveral-FL_R10251849": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|systems engineer cape canaveral fl",
+"status": "Low"
+},
+"northrop:/job/United-States-Georgia-Warner-Robins/XMLNAME-2027-Engineering-Intern---Warner-Robins-GA_R10260895": {
+"dk": "northrop grumman|engineering warner robins ga|unitedstatesgeorgiawarne",
+"first": "2026-11-16T19:31Z",
+"fp": "northrop grumman|engineering warner robins ga",
 "status": "Low"
 },
 "northrop:/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Electromechanical-Engineer-Intern---Rolling-Meadows-IL_R10260085": {

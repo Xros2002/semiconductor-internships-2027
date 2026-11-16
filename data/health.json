@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -172,7 +172,7 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 20,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 88,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 6,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 98,
+  "count": 99,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 113,
+  "count": 116,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 28,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -505,7 +505,7 @@
  },
  "lightmatter": {
   "alerted": false,
-  "count": 13,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 88,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 19,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 12,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 227,
+  "count": 226,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -676,7 +676,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 5,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -766,7 +766,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 118,
+  "count": 117,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 821,
+  "count": 812,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",
@@ -955,7 +955,7 @@
  },
  "toshiba-gcs": {
   "alerted": false,
-  "count": 5,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-16",

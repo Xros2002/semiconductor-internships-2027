@@ -2,8 +2,8 @@
 
 - Company: GlobalFoundries
 - Location: USA - New York - Malta
-- Posted: Posted 3 Days Ago
-- Link: https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604596
+- Posted: Posted Today
+- Link: https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604580
 - Match: Strong (score 8)
 - Keywords: manufacturing, mechanical, wafer, fab, SPC, materials science
 - Flags: none
