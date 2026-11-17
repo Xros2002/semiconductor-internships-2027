@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 14,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 131,
+  "count": 130,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -154,12 +154,11 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-17T14:32Z",
-  "error": "FetchError: HTTP 503 from https://careers.celestica.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
-  "fails": 1,
+  "count": 10,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-17",
-  "ok": false,
+  "ok": true,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -290,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 16,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -371,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 115,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -380,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 186,
+  "count": 184,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -425,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 27,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -569,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 18,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 790,
+  "count": 787,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -992,7 +991,7 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 4,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -1046,7 +1045,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
