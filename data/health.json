@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 149,
+  "count": 150,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 44,
+  "count": 43,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 34,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -588,8 +588,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-11-17T11:02Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=25)",
-  "fails": 2,
+  "error": "FetchError: HTTP 500 from https://api.lever.co/v0/postings/microvision?mode=json",
+  "fails": 3,
   "last_ok": "2026-11-17",
   "ok": false,
   "sig": "c4ab9b3afe"
@@ -713,7 +713,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -821,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 797,
+  "count": 796,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
