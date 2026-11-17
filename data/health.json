@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 27,
+  "count": 85,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 152,
+  "count": 153,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 28,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 84,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 182,
+  "count": 183,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 74,
+  "count": 73,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 16,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
