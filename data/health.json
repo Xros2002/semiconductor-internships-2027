@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 130,
+  "count": 131,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -154,12 +154,11 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-17T13:33Z",
-  "error": "FetchError: HTTP 503 from https://careers.celestica.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
-  "fails": 1,
+  "count": 10,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-17",
-  "ok": false,
+  "ok": true,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -254,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 43,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -371,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 114,
+  "count": 112,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -488,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -542,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 87,
+  "count": 75,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 1,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 794,
+  "count": 791,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -992,12 +991,11 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-17T13:33Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Read timed out. (read timeout=25)",
-  "fails": 1,
+  "count": 6,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-17",
-  "ok": false,
+  "ok": true,
   "sig": "118250cf81"
  },
  "wdc": {
