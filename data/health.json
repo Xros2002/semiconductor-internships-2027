@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 153,
+  "count": 152,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -154,11 +154,12 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 9,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-17T21:35Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x7f560c5f4f50>, ",
+  "fails": 1,
   "last_ok": "2026-11-17",
-  "ok": true,
+  "ok": false,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -190,7 +191,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 18,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -541,7 +542,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 73,
+  "count": 88,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -577,7 +578,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 41,
+  "count": 39,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -631,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 0,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 779,
+  "count": 774,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -991,11 +992,12 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-17T21:35Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x7f560c5f4e10>, 'Connection ",
+  "fails": 1,
   "last_ok": "2026-11-17",
-  "ok": true,
+  "ok": false,
   "sig": "118250cf81"
  },
  "wdc": {

@@ -815,6 +815,12 @@
 "fp": "cirrus logic|layout design",
 "status": "Low"
 },
+"cisco:/job/Maynard-Massachusetts-US/Systems-Quality-Engineer-I--Co-op----United-States_2026751": {
+"dk": "cisco|systems quality engineer i united states|maynardmassachusettsus",
+"first": "2026-11-17T21:35Z",
+"fp": "cisco|systems quality engineer i united states",
+"status": "Low"
+},
 "cisco:/job/RTP-North-Carolina-US/Consulting-Engineer-I--Intern----United-States_2024816": {
 "first": "2026-11-13T18:02Z",
 "fp": "cisco|consulting engineer i united states",
@@ -3536,6 +3542,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering elkridge md",
 "status": "Possible"
+},
+"northrop:/job/United-States-Maryland-Linthicum/XMLNAME-2027-Global-Trade-Intern---Linthicum-MD_R10261149": {
+"dk": "northrop grumman|global trade linthicum md|unitedstatesmarylandlint",
+"first": "2026-11-17T21:35Z",
+"fp": "northrop grumman|global trade linthicum md",
+"status": "Low"
 },
 "northrop:/job/United-States-Minnesota-Plymouth/XMLNAME-2027-Systems-Engineering-Intern---Graduate-Level---Plymouth-MN_R10260431": {
 "dk": "northrop grumman|systems engineering level plymouth mn|unitedstatesminnesotaply",
