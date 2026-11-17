@@ -446,6 +446,12 @@
 "fp": "asml|droplet generation research",
 "status": "Strong"
 },
+"asml:/job/San-Diego-CA-USA/Internship---EUV-Optical-Metrology-Engineer_J-00358146": {
+"dk": "asml|euv optical metrology engineer|sandiegocausa",
+"first": "2026-11-17T20:32Z",
+"fp": "asml|euv optical metrology engineer",
+"status": "Strong"
+},
 "asml:/job/San-Diego-CA-USA/Internship---Material-Science--SD-Foundation_J-00351298": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|material science sd foundation",
@@ -1559,6 +1565,12 @@
 "dk": "garmin|inventory planning|olathekansas",
 "first": "2026-11-17T20:01Z",
 "fp": "garmin|inventory planning",
+"status": "Low"
+},
+"garmin:22511": {
+"dk": "garmin|product designer|olathekansas",
+"first": "2026-11-17T20:32Z",
+"fp": "garmin|product designer",
 "status": "Low"
 },
 "geappliances:/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671": {
