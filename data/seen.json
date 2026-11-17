@@ -5059,6 +5059,21 @@
 "fp": "vishay intertechnology|r d engineering",
 "status": "Low"
 },
+"wacker:1456969833": {
+"first": "2026-11-17T14:32Z",
+"fp": "wacker|environmental",
+"status": "skip:posted-earlier"
+},
+"wacker:1456972133": {
+"first": "2026-11-17T14:32Z",
+"fp": "wacker|distillation conversion asset",
+"status": "skip:posted-earlier"
+},
+"wacker:1457329933": {
+"first": "2026-11-17T14:32Z",
+"fp": "wacker|research and development",
+"status": "skip:posted-earlier"
+},
 "wacker:31736": {
 "first": "2026-11-13T18:02Z",
 "fp": "wacker|lab functional fluids",

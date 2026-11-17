@@ -154,11 +154,12 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 10,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-17T14:32Z",
+  "error": "FetchError: HTTP 503 from https://careers.celestica.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-17",
-  "ok": true,
+  "ok": false,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -307,7 +308,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 4,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -316,7 +317,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 96,
+  "count": 98,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -370,7 +371,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 112,
+  "count": 115,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -424,7 +425,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 14,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -460,7 +461,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 110,
+  "count": 111,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -487,7 +488,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 791,
+  "count": 790,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -991,7 +992,7 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 6,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
