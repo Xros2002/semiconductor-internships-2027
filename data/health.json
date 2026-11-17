@@ -46,7 +46,7 @@
  },
  "amazon": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 41,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 182,
+  "count": 183,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 27,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -505,7 +505,7 @@
  },
  "lightmatter": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 76,
+  "count": 74,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 35,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 15,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 791,
+  "count": 790,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",

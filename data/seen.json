@@ -2903,6 +2903,12 @@
 "fp": "lightmatter|packaging thermal and mechanical analysis",
 "status": "Strong"
 },
+"lightmatter:5474690008": {
+"dk": "lightmatter|product test engineering|mountainviewca",
+"first": "2026-11-17T17:31Z",
+"fp": "lightmatter|product test engineering",
+"status": "Low"
+},
 "lightmatter:5474812008": {
 "dk": "lightmatter|quality reliability|mountainviewca",
 "first": "2026-11-13T17:24Z",
@@ -4790,6 +4796,12 @@
 "dk": "skyworks|product development assembly and tuning june dec 27|newburyparkcausa",
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|product development assembly and tuning june dec 27",
+"status": "Low"
+},
+"skyworks:79108": {
+"dk": "skyworks|product line jan june 27|newburyparkcausa",
+"first": "2026-11-17T17:31Z",
+"fp": "skyworks|product line jan june 27",
 "status": "Low"
 },
 "solidigm:744000147613779": {
