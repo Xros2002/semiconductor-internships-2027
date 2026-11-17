@@ -651,6 +651,16 @@
 "fp": "bae systems|operations engineering industrial mechanical electrical",
 "status": "Strong"
 },
+"bae:131346BR": {
+"first": "2026-11-17T22:31Z",
+"fp": "bae systems|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"bae:131389BR": {
+"first": "2026-11-17T22:31Z",
+"fp": "bae systems|research engineering iii onsite",
+"status": "skip:posted-earlier"
+},
 "bosch:744000156647809": {
 "first": "2026-11-13T17:24Z",
 "fp": "bosch|steering virtual testing vm",
@@ -1920,6 +1930,12 @@
 "fp": "globalfoundries|industrial engineering",
 "status": "Low"
 },
+"globalfoundries:/job/USA---Vermont---Essex-Junction/Manufacturing-Quality-Intern--Summer-2026-_JR-2604947": {
+"dk": "globalfoundries|manufacturing quality|usavermontessexjunction",
+"first": "2026-11-17T22:31Z",
+"fp": "globalfoundries|manufacturing quality",
+"status": "Strong"
+},
 "globalfoundries:/job/USA---Vermont---Essex-Junction/SiGe-HBT-Device-Modelling-Intern--Summer-2027-_JR-2604271": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|sige hbt device modelling",
@@ -3008,6 +3024,12 @@
 "fp": "lumentum|mechanical engineer",
 "status": "Strong"
 },
+"lumentum:/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729": {
+"dk": "lumentum|sw developer support management office|usacasanjoseridder",
+"first": "2026-11-17T22:31Z",
+"fp": "lumentum|sw developer support management office",
+"status": "Low"
+},
 "lumentum:/job/USA---NC--Greensboro/Internship---MOCVD-Process-Engineer_20261460": {
 "first": "2026-11-13T18:02Z",
 "fp": "lumentum|mocvd process engineer",
@@ -3818,6 +3840,12 @@
 "dk": "panasonic north america|ranken lab technician|bridgetonmissouri",
 "first": "2026-11-13T18:02Z",
 "fp": "panasonic north america|ranken lab technician",
+"status": "Low"
+},
+"panasonic:53001": {
+"dk": "panasonic north america|pmo|sparksnevada",
+"first": "2026-11-17T22:31Z",
+"fp": "panasonic north america|pmo",
 "status": "Low"
 },
 "qnity:250032W": {
