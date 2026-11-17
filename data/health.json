@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 80,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -397,7 +397,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 73,
+  "count": 89,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 232,
+  "count": 233,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 768,
+  "count": 760,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -838,7 +838,7 @@
  },
  "skhynix-msa": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -874,7 +874,7 @@
  },
  "sonos": {
   "alerted": false,
-  "count": 3,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 81,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",

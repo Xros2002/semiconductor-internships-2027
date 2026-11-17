@@ -5100,6 +5100,12 @@
 "fp": "texas instruments|product engineering failure analysis",
 "status": "Strong"
 },
+"ti:25016343": {
+"dk": "texas instruments|systems engineering power|dallastxunitedstates",
+"first": "2026-11-17T23:31Z",
+"fp": "texas instruments|systems engineering power",
+"status": "Possible"
+},
 "ti:25017542": {
 "first": "2026-11-13T17:24Z",
 "fp": "texas instruments|systems engineering",
