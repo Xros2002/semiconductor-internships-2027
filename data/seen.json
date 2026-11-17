@@ -843,6 +843,12 @@
 "fp": "corning|purchasing",
 "status": "Low"
 },
+"corning:1431801600": {
+"dk": "corning|administrative assistant|corningnyus",
+"first": "2026-11-17T08:31Z",
+"fp": "corning|administrative assistant",
+"status": "Low"
+},
 "corning:1432275700": {
 "first": "2026-11-13T17:24Z",
 "fp": "corning|advanced process controls",

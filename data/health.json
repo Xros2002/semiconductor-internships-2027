@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 15,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 153,
+  "count": 152,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 30,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 15,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 45,
+  "count": 44,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 86,
+  "count": 85,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 185,
+  "count": 184,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 122,
+  "count": 123,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 119,
+  "count": 111,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 87,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 43,
+  "count": 40,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 14,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 226,
+  "count": 231,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 779,
+  "count": 790,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 192,
+  "count": 193,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
