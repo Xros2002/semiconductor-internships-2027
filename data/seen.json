@@ -3219,6 +3219,12 @@
 "fp": "micron|strategic category analyst",
 "status": "Low"
 },
+"micron:/job/Longmont-MAX--Office-CO/Intern---SSD-Hardware-Engineering_JR114232": {
+"dk": "micron|ssd hardware engineering|longmontmaxofficeco",
+"first": "2026-11-17T22:01Z",
+"fp": "micron|ssd hardware engineering",
+"status": "Possible"
+},
 "micron:/job/Manassas-VA----Fab-6/Intern---Equipment-Engineer_JR114818": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|equipment engineer",
@@ -3349,6 +3355,12 @@
 "microsoft:1970393557053024": {
 "first": "2026-11-13T18:02Z",
 "fp": "microsoft|research coding agents post training optimization",
+"status": "Low"
+},
+"microsoft:1970393557075074": {
+"dk": "microsoft|research frontier tuning|unitedstateswashingtonre",
+"first": "2026-11-17T22:01Z",
+"fp": "microsoft|research frontier tuning",
 "status": "Low"
 },
 "nintendo:4417163009": {
