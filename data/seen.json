@@ -3401,6 +3401,12 @@
 "fp": "northrop grumman|manufacturing engineering sunnyvale ca",
 "status": "Possible"
 },
+"northrop:/job/United-States-Florida-Apopka/XMLNAME-2027-Industrial-Engineer-Intern---Apopka-FL_R10261054": {
+"dk": "northrop grumman|industrial engineer apopka fl|unitedstatesfloridaapopk",
+"first": "2026-11-17T17:01Z",
+"fp": "northrop grumman|industrial engineer apopka fl",
+"status": "Low"
+},
 "northrop:/job/United-States-Florida-Apopka/XMLNAME-2027-Optics-Photonic-Engineering-Intern---Apopka-FL_R10260049": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|optics photonic engineering apopka fl",
@@ -3409,6 +3415,12 @@
 "northrop:/job/United-States-Florida-Cape-Canaveral/XMLNAME-2027-Systems-Engineer-Intern---Cape-Canaveral-FL_R10251849": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|systems engineer cape canaveral fl",
+"status": "Low"
+},
+"northrop:/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern---Human-Factors-Engineering_R10261097": {
+"dk": "northrop grumman|human factors engineering|unitedstatesfloridamelbo",
+"first": "2026-11-17T17:01Z",
+"fp": "northrop grumman|human factors engineering",
 "status": "Low"
 },
 "northrop:/job/United-States-Georgia-Warner-Robins/XMLNAME-2027-Engineering-Intern---Warner-Robins-GA_R10260895": {
@@ -4811,6 +4823,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "sony|analogue design",
 "status": "skip:not-us"
+},
+"sony:/job/NA--Nashville-17th-Ave-375/Intern--Licensing---Income-Tracking_JR-119918": {
+"dk": "sony|licensing income tracking|nanashvillethave",
+"first": "2026-11-17T17:01Z",
+"fp": "sony|licensing income tracking",
+"status": "Low"
 },
 "synopsys:19490": {
 "first": "2026-11-13T18:02Z",
