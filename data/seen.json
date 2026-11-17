@@ -93,6 +93,12 @@
 "fp": "analog devices|project management eng",
 "status": "Low"
 },
+"adi:/job/US-MA-Wilmington/Research-Science-Engineering-Intern---Summer-2027_R268072": {
+"dk": "analog devices|research science engineering|usmawilmington",
+"first": "2026-11-17T23:01Z",
+"fp": "analog devices|research science engineering",
+"status": "Low"
+},
 "adi:/job/US-NC-Durham/System-Integration-Engineer-Intern_R265305": {
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|system integration engineer",
@@ -414,6 +420,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "asm|ehs environment health safety",
 "status": "Low"
+},
+"asml:/job/Albany-NY-USA/Internship---Field-Service-Engineer_J-00357527": {
+"dk": "asml|field service engineer|albanynyusa",
+"first": "2026-11-17T23:01Z",
+"fp": "asml|field service engineer",
+"status": "Possible"
 },
 "asml:/job/Chandler-AZ-USA/Internship---Community-and-Employee-Engagement_J-00355581": {
 "first": "2026-11-13T18:02Z",
