@@ -1555,6 +1555,12 @@
 "fp": "garmin|global supply planner",
 "status": "Low"
 },
+"garmin:22510": {
+"dk": "garmin|inventory planning|olathekansas",
+"first": "2026-11-17T20:01Z",
+"fp": "garmin|inventory planning",
+"status": "Low"
+},
 "geappliances:/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671": {
 "first": "2026-11-13T18:02Z",
 "fp": "ge appliances|",

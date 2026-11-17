@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 85,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -172,7 +172,7 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 0,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 16,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 42,
+  "count": 43,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 51,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 22,
+  "count": 184,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 6,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 124,
+  "count": 123,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 50,
+  "count": 49,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 111,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 74,
+  "count": 88,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 40,
+  "count": 41,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 15,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 785,
+  "count": 783,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
