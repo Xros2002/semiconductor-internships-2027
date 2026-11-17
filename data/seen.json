@@ -456,6 +456,12 @@
 "fp": "asml|optical engineering non product metrology",
 "status": "Possible"
 },
+"asml:/job/San-Diego-CA-USA/Internship---Optical-Engineering_J-00355371": {
+"dk": "asml|optical engineering|sandiegocausa",
+"first": "2026-11-17T18:31Z",
+"fp": "asml|optical engineering",
+"status": "Strong"
+},
 "asml:/job/San-Jose-CA-USA/Internship---Imaging-Physics-R-D_J-00357006": {
 "dk": "asml|imaging physics r d|sanjosecausa",
 "first": "2026-11-13T18:02Z",
@@ -803,6 +809,12 @@
 },
 "cisco:/job/San-Jose-California-US/Hardware-Engineer-I--Co-op----United-States_2025369": {
 "first": "2026-11-13T18:02Z",
+"fp": "cisco|hardware engineer i united states",
+"status": "Possible"
+},
+"cisco:/job/San-Jose-California-US/Hardware-Engineer-I--Intern----United-States_2024535-1": {
+"dk": "cisco|hardware engineer i united states|sanjosecaliforniaus",
+"first": "2026-11-17T18:31Z",
 "fp": "cisco|hardware engineer i united states",
 "status": "Possible"
 },
