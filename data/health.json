@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 18,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -766,7 +766,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 118,
+  "count": 116,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 790,
+  "count": 789,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -955,7 +955,7 @@
  },
  "toshiba-gcs": {
   "alerted": false,
-  "count": 2,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -973,7 +973,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",

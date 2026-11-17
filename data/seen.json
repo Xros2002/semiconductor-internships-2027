@@ -450,6 +450,12 @@
 "fp": "asml|mechanical engineering research",
 "status": "Strong"
 },
+"asml:/job/San-Diego-CA-USA/Internship---Optical-Engineering--Non-Product-Metrology_J-00355369": {
+"dk": "asml|optical engineering non product metrology|sandiegocausa",
+"first": "2026-11-17T18:01Z",
+"fp": "asml|optical engineering non product metrology",
+"status": "Possible"
+},
 "asml:/job/San-Jose-CA-USA/Internship---Imaging-Physics-R-D_J-00357006": {
 "dk": "asml|imaging physics r d|sanjosecausa",
 "first": "2026-11-13T18:02Z",
@@ -3132,6 +3138,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "micron|process integration advanced packaging",
 "status": "Strong"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Process-Integration--Advanced-Packaging_JR115380": {
+"dk": "micron|process integration advanced packaging|boiseidmainsite",
+"first": "2026-11-17T18:01Z",
+"fp": "micron|process integration advanced packaging",
+"status": "skip:term:stale-description"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---Product-Yield-Software-Engineer_JR115864": {
 "first": "2026-11-13T18:02Z",
