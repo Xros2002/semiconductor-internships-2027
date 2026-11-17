@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -217,12 +217,11 @@
  },
  "dell": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-17T02:02Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='iawmqy.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-  "fails": 1,
+  "count": 15,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-17",
-  "ok": false,
+  "ok": true,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -317,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 98,
+  "count": 102,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -425,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 14,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 16,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -713,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 15,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 780,
+  "count": 779,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
