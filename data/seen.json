@@ -3931,6 +3931,11 @@
 "fp": "seagate|advanced media r d characterization and recording physicist",
 "status": "Possible"
 },
+"seagate:15363": {
+"first": "2026-11-17T16:01Z",
+"fp": "seagate|v",
+"status": "skip:posted-earlier"
+},
 "seagate:15373": {
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|wafer process control wet processes",
