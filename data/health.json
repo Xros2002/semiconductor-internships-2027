@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 128,
+  "count": 130,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -154,11 +154,12 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 10,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-17T13:33Z",
+  "error": "FetchError: HTTP 503 from https://careers.celestica.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-17",
-  "ok": true,
+  "ok": false,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -316,7 +317,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 103,
+  "count": 96,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -361,7 +362,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 86,
+  "count": 83,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -370,7 +371,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 113,
+  "count": 114,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -379,7 +380,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 185,
+  "count": 186,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -487,7 +488,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -631,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 12,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 796,
+  "count": 794,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -991,11 +992,12 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-17T13:33Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Read timed out. (read timeout=25)",
+  "fails": 1,
   "last_ok": "2026-11-17",
-  "ok": true,
+  "ok": false,
   "sig": "118250cf81"
  },
  "wdc": {
