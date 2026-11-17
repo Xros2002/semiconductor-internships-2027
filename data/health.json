@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 127,
+  "count": 128,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 27,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 75,
+  "count": 87,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
@@ -587,11 +587,10 @@
  "microvision": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-11-17T11:02Z",
-  "error": "FetchError: HTTP 500 from https://api.lever.co/v0/postings/microvision?mode=json",
-  "fails": 3,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-17",
-  "ok": false,
+  "ok": true,
   "sig": "c4ab9b3afe"
  },
  "murata": {
@@ -713,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-17",
