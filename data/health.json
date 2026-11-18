@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 16,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 76,
+  "count": 77,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 112,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 183,
+  "count": 184,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 124,
+  "count": 123,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 111,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 21,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 18,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -640,11 +640,12 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 233,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-18T06:31Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-11-18",
-  "ok": true,
+  "ok": false,
   "sig": "7ee8f14ad0"
  },
  "onsemi": {
@@ -766,7 +767,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 117,
+  "count": 118,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -910,7 +911,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 16,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -1045,7 +1046,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 17,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
