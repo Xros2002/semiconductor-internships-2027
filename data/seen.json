@@ -5000,6 +5000,12 @@
 "fp": "synopsys incl ansys|technical engineering memory design engineering 19750",
 "status": "skip:not-us"
 },
+"synopsys:19785": {
+"dk": "synopsys|req 19785 infrastructure|",
+"first": "2026-11-18T03:31Z",
+"fp": "synopsys incl ansys|req 19785 infrastructure",
+"status": "skip:not-us"
+},
 "te:154820": {
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|manufacturing engineering june start",

@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 28,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 26,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 17,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 72,
+  "count": 89,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 768,
+  "count": 773,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
