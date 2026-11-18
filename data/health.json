@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -316,12 +316,11 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-18T04:01Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 99,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-18",
-  "ok": false,
+  "ok": true,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -362,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 77,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -425,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 30,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 772,
+  "count": 771,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
