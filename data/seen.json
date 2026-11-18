@@ -2665,6 +2665,12 @@
 "fp": "kla university|applications engineering",
 "status": "Low"
 },
+"kla-ur:/job/Ann-Arbor-MI/Internship--Physics-Modeling-and-Simulations_2642807": {
+"dk": "kla|physics modeling and simulations|annarbormi",
+"first": "2026-11-18T00:01Z",
+"fp": "kla university|physics modeling and simulations",
+"status": "Possible"
+},
 "kla-ur:/job/Ann-Arbor-MI/Mechanical-Design-Engineer-Intern_2642150-1": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|mechanical design engineer",
@@ -2797,6 +2803,12 @@
 "first": "2026-11-13T17:24Z",
 "fp": "kla|applications engineering",
 "status": "Low"
+},
+"kla:/job/Ann-Arbor-MI/Internship--Physics-Modeling-and-Simulations_2642807-2": {
+"dk": "kla|physics modeling and simulations|annarbormi",
+"first": "2026-11-18T00:01Z",
+"fp": "kla|physics modeling and simulations",
+"status": "Possible"
 },
 "kla:/job/Ann-Arbor-MI/Mechanical-Design-Engineer-Intern_2642150-3": {
 "first": "2026-11-13T17:24Z",
