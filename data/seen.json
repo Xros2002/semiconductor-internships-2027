@@ -3044,6 +3044,12 @@
 "fp": "littelfuse|global labeling",
 "status": "skip:not-us"
 },
+"littelfuse:/job/Zhongshan/EHS-Intern_JR-113066": {
+"dk": "littelfuse|ehs|zhongshan",
+"first": "2026-11-18T08:31Z",
+"fp": "littelfuse|ehs",
+"status": "skip:not-us"
+},
 "logitech:/job/Offsite---USA---NY---Metro/Social-Commerce-Intern_146689": {
 "first": "2026-11-13T17:24Z",
 "fp": "logitech|social commerce",

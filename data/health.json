@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 83,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 153,
+  "count": 149,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 130,
+  "count": 131,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 9,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 51,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 30,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -514,7 +514,7 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 2,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 88,
+  "count": 87,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 771,
+  "count": 773,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -1045,7 +1045,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 25,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
