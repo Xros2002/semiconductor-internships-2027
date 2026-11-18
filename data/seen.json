@@ -458,6 +458,12 @@
 "fp": "asml|droplet generation research",
 "status": "Strong"
 },
+"asml:/job/San-Diego-CA-USA/Internship---Droplet-Generation-Research_J-00357536": {
+"dk": "asml|droplet generation research|sandiegocausa",
+"first": "2026-11-18T16:31Z",
+"fp": "asml|droplet generation research",
+"status": "Strong"
+},
 "asml:/job/San-Diego-CA-USA/Internship---EUV-Optical-Metrology-Engineer_J-00358146": {
 "dk": "asml|euv optical metrology engineer|sandiegocausa",
 "first": "2026-11-17T20:32Z",
@@ -5047,6 +5053,11 @@
 "first": "2026-11-14T14:04Z",
 "fp": "synopsys incl ansys|technical engineering memory design engineering 19750",
 "status": "skip:not-us"
+},
+"synopsys:19769": {
+"first": "2026-11-18T16:31Z",
+"fp": "synopsys incl ansys|master thesis thermal modeling and analysis for htol testing",
+"status": "skip:posted-earlier"
 },
 "synopsys:19785": {
 "dk": "synopsys|req 19785 infrastructure|",
