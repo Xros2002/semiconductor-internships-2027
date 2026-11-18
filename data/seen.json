@@ -62,6 +62,12 @@
 "fp": "analog devices|design evaluation engineer",
 "status": "Low"
 },
+"adi:/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R269550-1": {
+"dk": "analog devices|design evaluation engineer|usmawilmington",
+"first": "2026-11-18T17:31Z",
+"fp": "analog devices|design evaluation engineer",
+"status": "Low"
+},
 "adi:/job/US-MA-Wilmington/Healthcare-Mechanical-Engineering-Co-op--Spring-_R266691": {
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|healthcare mechanical engineering",
@@ -605,6 +611,12 @@
 "fp": "asml|mechanical engineer",
 "status": "Possible"
 },
+"asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00357157": {
+"dk": "asml|mechanical engineer|wiltonctusa",
+"first": "2026-11-18T17:31Z",
+"fp": "asml|mechanical engineer",
+"status": "Possible"
+},
 "asml:/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356213": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|mechatronics engineer",
@@ -755,6 +767,12 @@
 "cadence:/job/VALBONNE-Sophia/Intern-Mixed-Signal-IP_R56280": {
 "first": "2026-11-13T18:02Z",
 "fp": "cadence university|in advanced node process monitor design",
+"status": "skip:not-us"
+},
+"cadence:/job/VALBONNE-Sophia/Intern-R-D-Virtuoso_R57143": {
+"dk": "cadence|r d virtuoso|valbonnesophia",
+"first": "2026-11-18T17:31Z",
+"fp": "cadence university|r d virtuoso",
 "status": "skip:not-us"
 },
 "celestica:1439146033": {
