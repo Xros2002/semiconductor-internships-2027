@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 89,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 109,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 43,
+  "count": 44,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 765,
+  "count": 763,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
