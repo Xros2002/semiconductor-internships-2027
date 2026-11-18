@@ -1069,6 +1069,12 @@
 "fp": "emerson ni|environmental health safety",
 "status": "Low"
 },
+"emerson:26012734": {
+"dk": "emerson|engineering|louisvillekyunitedstates",
+"first": "2026-11-18T19:31Z",
+"fp": "emerson ni|engineering",
+"status": "Low"
+},
 "emerson:26013501": {
 "first": "2026-11-13T18:02Z",
 "fp": "emerson ni|environmental health and safety",
@@ -2773,6 +2779,12 @@
 "fp": "kla university|research scientist plasma light source characterization",
 "status": "Strong"
 },
+"kla-ur:/job/Austin-TX/PROLITH-Applications-Intern_2643111-1": {
+"dk": "kla|prolith applications|austintx",
+"first": "2026-11-18T19:31Z",
+"fp": "kla university|prolith applications",
+"status": "Strong"
+},
 "kla-ur:/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569": {
 "dk": "kla|advanced algorithm|milpitasca",
 "first": "2026-11-13T18:02Z",
@@ -2910,6 +2922,12 @@
 "kla:/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-2": {
 "first": "2026-11-13T17:24Z",
 "fp": "kla|research scientist plasma light source characterization",
+"status": "Strong"
+},
+"kla:/job/Austin-TX/PROLITH-Applications-Intern_2643111-2": {
+"dk": "kla|prolith applications|austintx",
+"first": "2026-11-18T19:31Z",
+"fp": "kla|prolith applications",
 "status": "Strong"
 },
 "kla:/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569-1": {

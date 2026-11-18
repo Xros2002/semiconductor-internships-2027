@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 88,
+  "count": 87,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 84,
+  "count": 85,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 42,
+  "count": 43,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 51,
+  "count": 53,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 111,
+  "count": 112,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 15,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 757,
+  "count": 755,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -883,7 +883,7 @@
  },
  "sony": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
