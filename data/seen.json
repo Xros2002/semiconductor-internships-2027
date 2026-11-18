@@ -1255,6 +1255,12 @@
 "fp": "entegris|continuous improvement",
 "status": "Possible"
 },
+"entegris:/job/Chaska-MN/Environmental-Health---Safety-Co-Op_REQ-14449": {
+"dk": "entegris|environmental health safety|chaskamn",
+"first": "2026-11-18T16:01Z",
+"fp": "entegris|environmental health safety",
+"status": "Low"
+},
 "entegris:/job/Chaska-MN/Manufacturing-Engineering-Co-Op_REQ-14409": {
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|manufacturing engineering",
@@ -2405,6 +2411,12 @@
 "jabil:/job/Clinton-MA/Process-Technician---Intern_J2470229": {
 "first": "2026-11-13T18:02Z",
 "fp": "jabil|process technician",
+"status": "Possible"
+},
+"jabil:/job/Devens-MA/NPI-Molding---Tooling-Intern_J2471687-1": {
+"dk": "jabil|npi molding tooling|devensma",
+"first": "2026-11-18T16:01Z",
+"fp": "jabil|npi molding tooling",
 "status": "Possible"
 },
 "jabil:/job/Florence-KY/Inventory-Control-Co-Op_J2468430": {
