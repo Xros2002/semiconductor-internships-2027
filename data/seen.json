@@ -3609,6 +3609,12 @@
 "fp": "northrop grumman|skillbridge opportunity seeking enlisted active military applicants engineering technician 4",
 "status": "Low"
 },
+"northrop:/job/United-States-California-Edwards-AFB/XMLNAME-2027-Propulsion-Test-Engineer-Intern---Edwards-AFB-CA_R10261436": {
+"dk": "northrop grumman|propulsion test engineer edwards afb ca|unitedstatescaliforniaed",
+"first": "2026-11-18T23:31Z",
+"fp": "northrop grumman|propulsion test engineer edwards afb ca",
+"status": "Possible"
+},
 "northrop:/job/United-States-California-Northridge/XMLNAME-2027-Materials---Process-Engineering-Intern---Northridge-CA_R10260526": {
 "dk": "northrop grumman|materials process engineering northridge ca|unitedstatescaliforniano",
 "first": "2026-11-13T18:02Z",
