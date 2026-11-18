@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 80,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -424,12 +424,11 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-18T02:51Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 17,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-18",
-  "ok": false,
+  "ok": true,
   "sig": "dbd2e3330f"
  },
  "keysight": {
@@ -542,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 73,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
