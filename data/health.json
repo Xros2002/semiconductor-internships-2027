@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 27,
+  "count": 87,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 81,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 153,
+  "count": 154,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -217,11 +217,12 @@
  },
  "dell": {
   "alerted": false,
-  "count": 16,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-18T02:02Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='iawmqy.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+  "fails": 1,
   "last_ok": "2026-11-18",
-  "ok": true,
+  "ok": false,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -424,7 +425,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 29,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -433,7 +434,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 123,
+  "count": 124,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -487,7 +488,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -541,7 +542,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 73,
+  "count": 89,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -568,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 1,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -766,7 +767,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 116,
+  "count": 117,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 767,
+  "count": 765,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",

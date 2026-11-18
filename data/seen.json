@@ -715,6 +715,12 @@
 "fp": "bosch|research multimodal foundation models for healthcare",
 "status": "Low"
 },
+"bosch:744000162212029": {
+"dk": "bosch|robot learning research|pittsburghpaus",
+"first": "2026-11-18T02:02Z",
+"fp": "bosch|robot learning research",
+"status": "Low"
+},
 "bose:/job/US-MA---Framingham/Product-Compliance-and-Safety-Co-op_R29255": {
 "first": "2026-11-13T18:02Z",
 "fp": "bose|product compliance and safety",
