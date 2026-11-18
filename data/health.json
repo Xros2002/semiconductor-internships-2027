@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 87,
+  "count": 88,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 154,
+  "count": 153,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -217,12 +217,11 @@
  },
  "dell": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-18T02:02Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='iawmqy.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-  "fails": 1,
+  "count": 16,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-18",
-  "ok": false,
+  "ok": true,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -416,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 81,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
