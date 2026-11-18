@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 153,
+  "count": 154,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -127,7 +127,7 @@
  },
  "bose": {
   "alerted": false,
-  "count": 12,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 43,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 12,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 185,
+  "count": 186,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 76,
+  "count": 77,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 9,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 112,
+  "count": 111,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -505,7 +505,7 @@
  },
  "lightmatter": {
   "alerted": false,
-  "count": 14,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 20,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 44,
+  "count": 45,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 15,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 753,
+  "count": 751,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
