@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 13,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 149,
+  "count": 148,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 18,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",

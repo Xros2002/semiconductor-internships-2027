@@ -924,6 +924,12 @@
 "fp": "corning|advanced process controls",
 "status": "Possible"
 },
+"corning:1441868100": {
+"dk": "corning|gg development glass ceramics|corningnyus",
+"first": "2026-11-18T09:31Z",
+"fp": "corning|gg development glass ceramics",
+"status": "Strong"
+},
 "corning:1443027200": {
 "first": "2026-11-13T17:24Z",
 "fp": "corning|innovations engineering",
