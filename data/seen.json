@@ -3189,6 +3189,12 @@
 "fp": "micron|ye electrical failure analysis engineer",
 "status": "Strong"
 },
+"micron:/job/Boise-ID---ID1/Intern---Yield-Enhancement--Engineer_JR114471": {
+"dk": "micron|yield enhancement engineer|boiseidid",
+"first": "2026-11-18T14:31Z",
+"fp": "micron|yield enhancement engineer",
+"status": "Strong"
+},
 "micron:/job/Boise-ID---ID1/Intern--YE-Physical-Failure-Analysis-Engineer_JR114537": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|ye physical failure analysis engineer",
@@ -4956,6 +4962,18 @@
 "dk": "skyworks|product line jan june 27|newburyparkcausa",
 "first": "2026-11-17T17:31Z",
 "fp": "skyworks|product line jan june 27",
+"status": "Low"
+},
+"skyworks:79122": {
+"dk": "skyworks|product engineering june dec 27|irvinecausa",
+"first": "2026-11-18T14:31Z",
+"fp": "skyworks|product engineering june dec 27",
+"status": "Low"
+},
+"skyworks:79123": {
+"dk": "skyworks|product engineering june dec 27|irvinecausa",
+"first": "2026-11-18T14:31Z",
+"fp": "skyworks|product engineering june dec 27",
 "status": "Low"
 },
 "solidigm:744000147613779": {
