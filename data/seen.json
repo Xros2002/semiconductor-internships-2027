@@ -24,6 +24,12 @@
 "fp": "analog devices|facilities operations",
 "status": "Low"
 },
+"adi:/job/US-CA-San-Jose-Rio-Robles/Product-Applications-Intern_R269555": {
+"dk": "analog devices|product applications|uscasanjoseriorobles",
+"first": "2026-11-18T19:01Z",
+"fp": "analog devices|product applications",
+"status": "Low"
+},
 "adi:/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506": {
 "dk": "analog devices|advanced algorithms research|usmaboston",
 "first": "2026-11-13T17:24Z",
@@ -43,6 +49,12 @@
 },
 "adi:/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R265319-1": {
 "first": "2026-11-13T17:24Z",
+"fp": "analog devices|process sustaining engineering",
+"status": "Strong"
+},
+"adi:/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1": {
+"dk": "analog devices|process sustaining engineering|usmachelmsfordalpha",
+"first": "2026-11-18T19:01Z",
 "fp": "analog devices|process sustaining engineering",
 "status": "Strong"
 },
@@ -67,6 +79,12 @@
 "first": "2026-11-18T17:31Z",
 "fp": "analog devices|design evaluation engineer",
 "status": "Low"
+},
+"adi:/job/US-MA-Wilmington/Equipment-Engineering-Intern_R269551": {
+"dk": "analog devices|equipment engineering|usmawilmington",
+"first": "2026-11-18T19:01Z",
+"fp": "analog devices|equipment engineering",
+"status": "Strong"
 },
 "adi:/job/US-MA-Wilmington/Healthcare-Mechanical-Engineering-Co-op--Spring-_R266691": {
 "first": "2026-11-13T17:24Z",

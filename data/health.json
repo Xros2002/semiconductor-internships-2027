@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 27,
+  "count": 88,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 184,
+  "count": 183,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 110,
+  "count": 111,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 763,
+  "count": 757,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 196,
+  "count": 195,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 82,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",

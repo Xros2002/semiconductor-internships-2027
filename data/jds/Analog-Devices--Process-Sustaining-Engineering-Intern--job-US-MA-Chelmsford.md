@@ -2,8 +2,8 @@
 
 - Company: Analog Devices
 - Location: US, MA, Chelmsford, Alpha; US, MA, Wilmington
-- Posted: Posted 30+ Days Ago
-- Link: https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R265319-1
+- Posted: Posted Today
+- Link: https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R269554-1
 - Match: Strong (score 10)
 - Keywords: manufacturing, fabrication, yield, etch, deposition, CVD
 - Flags: US citizenship / clearance
