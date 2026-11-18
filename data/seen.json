@@ -327,6 +327,11 @@
 "fp": "ametek|operational excellence",
 "status": "Low"
 },
+"ametek:1436721300": {
+"first": "2026-11-18T22:31Z",
+"fp": "ametek|mechanical engineering",
+"status": "skip:posted-earlier"
+},
 "ametek:1439324200": {
 "dk": "ametek|mechanical engineering|kentohus",
 "first": "2026-11-13T18:02Z",
@@ -522,6 +527,12 @@
 "fp": "asml|optical engineering",
 "status": "Strong"
 },
+"asml:/job/San-Diego-CA-USA/Internship---Test-and-Measurement-Facilities--Liquid-Metal-Erosion-_J-00357423": {
+"dk": "asml|test and measurement facilities liquid metal erosion|sandiegocausa",
+"first": "2026-11-18T22:31Z",
+"fp": "asml|test and measurement facilities liquid metal erosion",
+"status": "Possible"
+},
 "asml:/job/San-Jose-CA-USA/Internship---Imaging-Physics-R-D_J-00357006": {
 "dk": "asml|imaging physics r d|sanjosecausa",
 "first": "2026-11-13T18:02Z",
@@ -601,6 +612,12 @@
 "dk": "asml|engineer defectivity materials contamination analysis|wiltonctusa",
 "first": "2026-11-14T06:58Z",
 "fp": "asml|engineer defectivity materials contamination analysis",
+"status": "Strong"
+},
+"asml:/job/Wilton-CT-USA/Internship---Engineer_J-00356984": {
+"dk": "asml|engineer|wiltonctusa",
+"first": "2026-11-18T22:31Z",
+"fp": "asml|engineer",
 "status": "Strong"
 },
 "asml:/job/Wilton-CT-USA/Internship---Mechanical-Design-Engineer_J-00356215": {
