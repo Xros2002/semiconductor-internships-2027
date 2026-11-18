@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 82,
+  "count": 83,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 128,
+  "count": 129,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -424,11 +424,12 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 17,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-18T02:51Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-11-18",
-  "ok": true,
+  "ok": false,
   "sig": "dbd2e3330f"
  },
  "keysight": {
@@ -487,7 +488,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -541,7 +542,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 89,
+  "count": 73,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 765,
+  "count": 768,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
