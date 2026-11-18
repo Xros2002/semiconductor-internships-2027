@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 88,
+  "count": 89,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 129,
+  "count": 130,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 13,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 110,
+  "count": 51,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 184,
+  "count": 185,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 17,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 71,
+  "count": 88,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -640,12 +640,11 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-18T06:31Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 233,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-18",
-  "ok": false,
+  "ok": true,
   "sig": "7ee8f14ad0"
  },
  "onsemi": {
@@ -1046,7 +1045,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 23,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
