@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 76,
+  "count": 77,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 13,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",
@@ -883,7 +883,7 @@
  },
  "sony": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-18",

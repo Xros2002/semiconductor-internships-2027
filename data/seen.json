@@ -5092,6 +5092,12 @@
 "fp": "sony|analogue design",
 "status": "skip:not-us"
 },
+"sony:/job/NA--Hollywood-N-Orange-Dr-375/Intern--A-R--West-Coast-_JR-119925": {
+"dk": "sony|a r west coast|nahollywoodnorangedr",
+"first": "2026-11-18T19:32Z",
+"fp": "sony|a r west coast",
+"status": "Low"
+},
 "sony:/job/NA--Nashville-17th-Ave-375/Intern--Licensing---Income-Tracking_JR-119918": {
 "dk": "sony|licensing income tracking|nanashvillethave",
 "first": "2026-11-17T17:01Z",
