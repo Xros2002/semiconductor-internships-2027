@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 157,
+  "count": 158,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -370,11 +370,12 @@
  },
  "hp": {
   "alerted": false,
-  "count": 108,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-19T22:01Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-11-19",
-  "ok": true,
+  "ok": false,
   "sig": "0264ffcb38"
  },
  "hpe": {
@@ -541,7 +542,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 72,
+  "count": 94,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -631,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 19,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 701,
+  "count": 697,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -973,7 +974,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 9,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
