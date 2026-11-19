@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 88,
+  "count": 87,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 158,
+  "count": 157,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 131,
+  "count": 130,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 7,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -253,11 +253,12 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 42,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-19T08:02Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='hdjq.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+  "fails": 1,
   "last_ok": "2026-11-19",
-  "ok": true,
+  "ok": false,
   "sig": "e9eb688ead"
  },
  "entegris": {
@@ -370,7 +371,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 50,
+  "count": 108,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -397,7 +398,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -460,7 +461,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 111,
+  "count": 96,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -568,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 18,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -631,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 18,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -811,7 +812,7 @@
  },
  "silabs": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 713,
+  "count": 700,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -910,7 +911,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 15,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -1045,7 +1046,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 28,
+  "count": 32,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
