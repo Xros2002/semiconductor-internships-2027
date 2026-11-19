@@ -679,6 +679,12 @@
 "fp": "asml|mechatronics engineer",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357286": {
+"dk": "asml|optical engineer|wiltonctusa",
+"first": "2026-11-19T00:01Z",
+"fp": "asml|optical engineer",
+"status": "Low"
+},
 "asml:/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357417": {
 "dk": "asml|optical engineer|wiltonctusa",
 "first": "2026-11-16T22:01Z",
@@ -4007,6 +4013,12 @@
 "dk": "panasonic north america|pmo|sparksnevada",
 "first": "2026-11-17T22:31Z",
 "fp": "panasonic north america|pmo",
+"status": "Low"
+},
+"panasonic:53760": {
+"dk": "panasonic north america|customs compliance|newarknewjersey",
+"first": "2026-11-19T00:01Z",
+"fp": "panasonic north america|customs compliance",
 "status": "Low"
 },
 "qnity:250032W": {
