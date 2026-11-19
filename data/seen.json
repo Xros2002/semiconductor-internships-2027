@@ -1380,6 +1380,12 @@
 "fp": "entegris|environmental health safety",
 "status": "Low"
 },
+"entegris:/job/Chaska-MN/Manufacturing-Engineering--Co-Op_REQ-14447-1": {
+"dk": "entegris|manufacturing engineering|chaskamn",
+"first": "2026-11-19T17:01Z",
+"fp": "entegris|manufacturing engineering",
+"status": "Possible"
+},
 "entegris:/job/Chaska-MN/Manufacturing-Engineering-Co-Op_REQ-14409": {
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|manufacturing engineering",
@@ -4467,6 +4473,12 @@
 "fp": "sharkninja|control systems algorithms may to august",
 "status": "Possible"
 },
+"sharkninja:4726787006": {
+"dk": "sharkninja|employer brand june to august|needhammaunitedstates",
+"first": "2026-11-19T17:01Z",
+"fp": "sharkninja|employer brand june to august",
+"status": "Low"
+},
 "silabs:/job/Austin/Summer-2027-Internships----Design-Engineering_21049-1": {
 "first": "2026-11-13T18:02Z",
 "fp": "silicon labs|internships design engineering",
@@ -5178,6 +5190,12 @@
 "first": "2026-11-18T14:31Z",
 "fp": "skyworks|product engineering june dec 27",
 "status": "Low"
+},
+"skyworks:79129": {
+"dk": "skyworks|semiconductor packaging may aug 27|irvinecausa",
+"first": "2026-11-19T17:01Z",
+"fp": "skyworks|semiconductor packaging may aug 27",
+"status": "Strong"
 },
 "skyworks:79133": {
 "dk": "skyworks|industrial engineering|richardsonusa",
