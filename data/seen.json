@@ -1051,6 +1051,12 @@
 "fp": "corning|ops manufacturing engineering",
 "status": "Possible"
 },
+"corning:1452155300": {
+"dk": "corning|optical engineering|hickoryncus",
+"first": "2026-11-19T14:01Z",
+"fp": "corning|optical engineering",
+"status": "Possible"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",
@@ -3798,6 +3804,12 @@
 "fp": "northrop grumman|global trade linthicum md",
 "status": "Low"
 },
+"northrop:/job/United-States-Maryland-Linthicum/XMLNAME-2027-Project-management-Intern---Linthicum-MD_R10261472": {
+"dk": "northrop grumman|project management linthicum md|unitedstatesmarylandlint",
+"first": "2026-11-19T14:01Z",
+"fp": "northrop grumman|project management linthicum md",
+"status": "Low"
+},
 "northrop:/job/United-States-Minnesota-Plymouth/XMLNAME-2027-Systems-Engineering-Intern---Graduate-Level---Plymouth-MN_R10260431": {
 "dk": "northrop grumman|systems engineering level plymouth mn|unitedstatesminnesotaply",
 "first": "2026-11-13T18:02Z",
@@ -5135,6 +5147,12 @@
 "dk": "skyworks|product line jan june 27|newburyparkcausa",
 "first": "2026-11-17T17:31Z",
 "fp": "skyworks|product line jan june 27",
+"status": "Low"
+},
+"skyworks:79116": {
+"dk": "skyworks|product engineering jan june 27|irvinecausa",
+"first": "2026-11-19T14:01Z",
+"fp": "skyworks|product engineering jan june 27",
 "status": "Low"
 },
 "skyworks:79122": {

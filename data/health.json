@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 158,
+  "count": 155,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 43,
+  "count": 44,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 97,
+  "count": 95,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 72,
+  "count": 74,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 187,
+  "count": 186,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 29,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 24,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 15,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 232,
+  "count": 231,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 701,
+  "count": 699,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 196,
+  "count": 197,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -910,7 +910,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 15,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -982,7 +982,7 @@
  },
  "vishay": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
