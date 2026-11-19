@@ -390,6 +390,12 @@
 "fp": "ametek|engineering",
 "status": "Low"
 },
+"ametek:1452079200": {
+"dk": "ametek|manufacturing engineer|aurorailus",
+"first": "2026-11-19T01:26Z",
+"fp": "ametek|manufacturing engineer",
+"status": "Possible"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",

@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 85,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 12,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 28,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 42,
+  "count": 41,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 94,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 36,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 15,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 744,
+  "count": 745,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
