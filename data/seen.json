@@ -5510,6 +5510,12 @@
 "fp": "texas instruments|compute in memory system engineer",
 "status": "Low"
 },
+"ti:25016340": {
+"dk": "texas instruments|systems engineering mems|santaclaracaunitedstates",
+"first": "2026-11-19T23:31Z",
+"fp": "texas instruments|systems engineering mems",
+"status": "Strong"
+},
 "ti:25016343": {
 "dk": "texas instruments|systems engineering power|dallastxunitedstates",
 "first": "2026-11-17T23:31Z",
