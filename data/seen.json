@@ -2949,6 +2949,12 @@
 "fp": "kla university|optical engineer",
 "status": "Strong"
 },
+"kla-ur:/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844": {
+"dk": "kla|optical systems engineering|milpitasca",
+"first": "2026-11-19T22:31Z",
+"fp": "kla university|optical systems engineering",
+"status": "Strong"
+},
 "kla-ur:/job/Milpitas-CA/Packaging-Engineering-Intern_2642999": {
 "dk": "kla|packaging engineering|milpitasca",
 "first": "2026-11-13T18:02Z",
@@ -3098,6 +3104,12 @@
 "kla:/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "kla|optical engineer",
+"status": "Strong"
+},
+"kla:/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1": {
+"dk": "kla|optical systems engineering|milpitasca",
+"first": "2026-11-19T22:31Z",
+"fp": "kla|optical systems engineering",
 "status": "Strong"
 },
 "kla:/job/Milpitas-CA/Packaging-Engineering-Intern_2642999-1": {

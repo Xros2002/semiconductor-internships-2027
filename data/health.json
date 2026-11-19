@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 83,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 83,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -370,12 +370,11 @@
  },
  "hp": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-19T22:01Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 109,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-19",
-  "ok": false,
+  "ok": true,
   "sig": "0264ffcb38"
  },
  "hpe": {
@@ -452,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 54,
+  "count": 55,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -461,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 96,
+  "count": 97,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -542,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 94,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 4,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -722,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 15,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -731,7 +730,7 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 697,
+  "count": 693,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
