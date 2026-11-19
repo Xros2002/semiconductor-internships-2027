@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 129,
+  "count": 130,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -343,7 +343,7 @@
  },
  "graphcore-ec": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -361,16 +361,17 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 75,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-19T10:32Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='ibqbjb.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+  "fails": 1,
   "last_ok": "2026-11-19",
-  "ok": true,
+  "ok": false,
   "sig": "264f2102d6"
  },
  "hp": {
   "alerted": false,
-  "count": 50,
+  "count": 112,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -379,7 +380,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 186,
+  "count": 187,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -433,7 +434,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 123,
+  "count": 124,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -451,7 +452,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 53,
+  "count": 54,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -460,7 +461,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 96,
+  "count": 97,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -487,7 +488,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -523,7 +524,7 @@
  },
  "logitech": {
   "alerted": false,
-  "count": 39,
+  "count": 38,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -541,7 +542,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 72,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -559,7 +560,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -568,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 19,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -658,7 +659,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -811,7 +812,7 @@
  },
  "silabs": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 704,
+  "count": 702,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -910,7 +911,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 14,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
