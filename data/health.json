@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 157,
+  "count": 101,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 130,
+  "count": 131,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -361,17 +361,16 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-19T10:32Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='ibqbjb.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-  "fails": 1,
+  "count": 72,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-19",
-  "ok": false,
+  "ok": true,
   "sig": "264f2102d6"
  },
  "hp": {
   "alerted": false,
-  "count": 112,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -425,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 18,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -569,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 36,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 12,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -659,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 702,
+  "count": 700,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -983,11 +982,12 @@
  },
  "vishay": {
   "alerted": false,
-  "count": 9,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-19T11:01Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='vishay.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/vishay/VishayCareers/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='vishay.wd3.myworkdayjobs.com', port=443) at 0x7ca5245eb4d0>, 'Connection to vishay.",
+  "fails": 1,
   "last_ok": "2026-11-19",
-  "ok": true,
+  "ok": false,
   "sig": "3c0c62452d"
  },
  "wacker": {
