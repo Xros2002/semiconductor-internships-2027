@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 73,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 75,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -469,7 +469,7 @@
  },
  "lam": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 24,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 693,
+  "count": 692,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
