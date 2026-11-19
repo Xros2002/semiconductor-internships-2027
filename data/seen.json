@@ -3398,6 +3398,12 @@
 "fp": "micron|dram design engineer",
 "status": "Possible"
 },
+"micron:/job/Boise-ID---Main-Site/Intern---EUV---Materials-Lithography_JR108053": {
+"dk": "micron|euv materials lithography|boiseidmainsite",
+"first": "2026-11-19T19:01Z",
+"fp": "micron|euv materials lithography",
+"status": "Strong"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|hvm area manufacturing engineer ame",
