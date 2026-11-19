@@ -1593,6 +1593,12 @@
 "fp": "etched|lab operations",
 "status": "Possible"
 },
+"etched:bd570162-4143-42ac-be87-a473075749b9": {
+"dk": "etched|production|sanjose",
+"first": "2026-11-19T03:31Z",
+"fp": "etched|production",
+"status": "Low"
+},
 "etched:dacedaca-c4ca-4964-85a7-8df1738005bb": {
 "first": "2026-11-13T18:02Z",
 "fp": "etched|dv",
@@ -5129,6 +5135,12 @@
 "dk": "skyworks|product engineering june dec 27|irvinecausa",
 "first": "2026-11-18T14:31Z",
 "fp": "skyworks|product engineering june dec 27",
+"status": "Low"
+},
+"skyworks:79133": {
+"dk": "skyworks|industrial engineering|richardsonusa",
+"first": "2026-11-19T03:31Z",
+"fp": "skyworks|industrial engineering",
 "status": "Low"
 },
 "solidigm:744000147613779": {
