@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 27,
+  "count": 89,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 156,
+  "count": 157,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 28,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 95,
+  "count": 94,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 74,
+  "count": 73,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 112,
+  "count": 109,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 15,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 169,
+  "count": 151,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 705,
+  "count": 704,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 77,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",

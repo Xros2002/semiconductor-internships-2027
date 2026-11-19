@@ -68,6 +68,12 @@
 "fp": "analog devices|biomedical engineering",
 "status": "Low"
 },
+"adi:/job/US-MA-Wilmington/Biomedical-Engineering-Intern_R267570": {
+"dk": "analog devices|biomedical engineering|usmawilmington",
+"first": "2026-11-19T18:01Z",
+"fp": "analog devices|biomedical engineering",
+"status": "Low"
+},
 "adi:/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R266128": {
 "dk": "analog devices|design evaluation engineer|usmawilmington",
 "first": "2026-11-13T17:24Z",
@@ -696,6 +702,12 @@
 "first": "2026-11-14T00:18Z",
 "fp": "asml|mechatronics engineer",
 "status": "Strong"
+},
+"asml:/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356845": {
+"dk": "asml|mechatronics engineer|wiltonctusa",
+"first": "2026-11-19T18:01Z",
+"fp": "asml|mechatronics engineer",
+"status": "Possible"
 },
 "asml:/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357286": {
 "dk": "asml|optical engineer|wiltonctusa",
@@ -4643,6 +4655,11 @@
 "fp": "skydio|manufacturing software engineer",
 "status": "Possible"
 },
+"skyworks:78160": {
+"first": "2026-11-19T18:01Z",
+"fp": "skyworks|baw saw filter design",
+"status": "skip:posted-earlier"
+},
 "skyworks:78169": {
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|product development assembly tuning",
@@ -5449,6 +5466,12 @@
 "dk": "texas instruments|quality engineering santa clara|unitedstates",
 "first": "2026-11-13T17:24Z",
 "fp": "texas instruments|quality engineering santa clara",
+"status": "Low"
+},
+"ti:25020388": {
+"dk": "texas instruments|systems engineering gan|dallastxunitedstates",
+"first": "2026-11-19T18:01Z",
+"fp": "texas instruments|systems engineering gan",
 "status": "Low"
 },
 "toshiba-gcs:5251239007": {
