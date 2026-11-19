@@ -5249,6 +5249,12 @@
 "fp": "skyworks|product engineering june dec 27",
 "status": "Low"
 },
+"skyworks:79128": {
+"dk": "skyworks|baw engineering june dec 27|irvinecausa",
+"first": "2026-11-19T21:31Z",
+"fp": "skyworks|baw engineering june dec 27",
+"status": "Low"
+},
 "skyworks:79129": {
 "dk": "skyworks|semiconductor packaging may aug 27|irvinecausa",
 "first": "2026-11-19T17:01Z",
@@ -5303,6 +5309,12 @@
 "dk": "sony|a r west coast|nahollywoodnorangedr",
 "first": "2026-11-18T19:32Z",
 "fp": "sony|a r west coast",
+"status": "Low"
+},
+"sony:/job/NA--Hollywood-N-Orange-Dr-375/Intern--Creative-A-R_JR-119935-1": {
+"dk": "sony|creative a r|nahollywoodnorangedr",
+"first": "2026-11-19T21:31Z",
+"fp": "sony|creative a r",
 "status": "Low"
 },
 "sony:/job/NA--Hollywood-N-Orange-Dr-375/Intern--Film---TV-Sync_JR-119927": {
@@ -5467,6 +5479,12 @@
 "first": "2026-11-14T00:18Z",
 "fp": "texas instruments|product engineering failure analysis",
 "status": "Strong"
+},
+"ti:25016331": {
+"dk": "texas instruments|compute in memory system engineer|dallastxunitedstates",
+"first": "2026-11-19T21:31Z",
+"fp": "texas instruments|compute in memory system engineer",
+"status": "Low"
 },
 "ti:25016343": {
 "dk": "texas instruments|systems engineering power|dallastxunitedstates",
