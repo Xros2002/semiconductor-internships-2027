@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 101,
+  "count": 158,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 110,
+  "count": 50,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 78,
+  "count": 77,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 21,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 700,
+  "count": 701,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -982,12 +982,11 @@
  },
  "vishay": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-19T11:01Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='vishay.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/vishay/VishayCareers/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='vishay.wd3.myworkdayjobs.com', port=443) at 0x7ca5245eb4d0>, 'Connection to vishay.",
-  "fails": 1,
+  "count": 9,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-19",
-  "ok": false,
+  "ok": true,
   "sig": "3c0c62452d"
  },
  "wacker": {
