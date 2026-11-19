@@ -217,12 +217,11 @@
  },
  "dell": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-19T02:02Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='iawmqy.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-  "fails": 1,
+  "count": 18,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-19",
-  "ok": false,
+  "ok": true,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -254,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 41,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -569,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 21,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 744,
+  "count": 725,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
