@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 130,
+  "count": 129,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -253,12 +253,11 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-19T08:02Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='hdjq.fa.us2.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-  "fails": 1,
+  "count": 43,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-19",
-  "ok": false,
+  "ok": true,
   "sig": "e9eb688ead"
  },
  "entegris": {
@@ -362,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 76,
+  "count": 75,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -371,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 108,
+  "count": 50,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -416,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 79,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -425,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 9,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -434,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 124,
+  "count": 123,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 3,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 700,
+  "count": 704,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
