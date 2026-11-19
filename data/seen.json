@@ -2265,6 +2265,12 @@
 "fp": "hewlett packard enterprise|electrical hardware engineering",
 "status": "Low"
 },
+"hpe:/job/Chippewa-Falls-Wisconsin-United-States-of-America/HPC-Mechanical-Engineer-Intern_1213418": {
+"dk": "hewlett packard enterprise|hpc mechanical engineer|chippewafallswisconsinun",
+"first": "2026-11-19T20:31Z",
+"fp": "hewlett packard enterprise|hpc mechanical engineer",
+"status": "Strong"
+},
 "hpe:/job/Ft-Collins-Colorado-United-States-of-America/Pre-Silicon-Diagnostics-Intern_1213394": {
 "first": "2026-11-13T18:02Z",
 "fp": "hewlett packard enterprise|pre silicon diagnostics",
@@ -2398,6 +2404,12 @@
 "hpe:/job/Westford-Massachusetts-United-States-of-America/Hardware-Engineering-Intern_1214170": {
 "first": "2026-11-13T18:02Z",
 "fp": "hewlett packard enterprise|hardware engineering",
+"status": "Low"
+},
+"hpe:/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207": {
+"dk": "hewlett packard enterprise|product line manager photonics optical networking|westfordmassachusettsuni",
+"first": "2026-11-19T20:31Z",
+"fp": "hewlett packard enterprise|product line manager photonics optical networking",
 "status": "Low"
 },
 "hpiq:6114741004": {
@@ -2952,6 +2964,12 @@
 "fp": "kla university|product development engineer",
 "status": "Strong"
 },
+"kla-ur:/job/Milpitas-CA/Product-Development-Engineer-Intern_2643570": {
+"dk": "kla|product development engineer|milpitasca",
+"first": "2026-11-19T20:31Z",
+"fp": "kla university|product development engineer",
+"status": "Strong"
+},
 "kla-ur:/job/Milpitas-CA/Product-Development-Engineering-Intern_2642328": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|product development engineering",
@@ -3094,6 +3112,12 @@
 },
 "kla:/job/Milpitas-CA/Product-Development-Engineer-Intern_2641772-2": {
 "first": "2026-11-13T17:24Z",
+"fp": "kla|product development engineer",
+"status": "Strong"
+},
+"kla:/job/Milpitas-CA/Product-Development-Engineer-Intern_2643570-1": {
+"dk": "kla|product development engineer|milpitasca",
+"first": "2026-11-19T20:31Z",
 "fp": "kla|product development engineer",
 "status": "Strong"
 },

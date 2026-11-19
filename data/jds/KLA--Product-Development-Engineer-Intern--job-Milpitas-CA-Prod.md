@@ -1,11 +1,11 @@
 # Product Development Engineer Intern
 
 - Company: KLA
-- Location: Milpitas, CA; Ann Arbor, MI
-- Posted: Posted 30+ Days Ago
-- Link: https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineer-Intern_2641521-1
+- Location: Milpitas, CA
+- Posted: Posted Today
+- Link: https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineer-Intern_2643570-1
 - Match: Strong (score 10)
-- Keywords: packaging, advanced packaging, mechanical, manufacturing, wafer, etch, deposition, metrology
+- Keywords: packaging, advanced packaging, mechanical, CAD, SolidWorks, manufacturing, yield, wafer
 - Flags: none
 
 ## Job description
@@ -13,45 +13,61 @@
 To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale—faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.
 
 Group/Division
-The Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA’s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics. The Film and Scatterometry Technology (FaST) division delivers industry-leading metrology solutions essential to advanced semiconductor manufacturing. Its portfolio includes systems for measuring film thickness, critical dimensions, composition, and resistivity—key to developing and scaling next-gen IC processes. FaST partners closely with customers from early R&D through high-volume production, ensuring performance and process alignment.
+The Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA’s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics. The RAPID division leads the industry in reticle inspection solutions, helping ensure high lithography yields and cost-effective semiconductor manufacturing. Its systems support both mask shops and fabs by detecting defects early in the process, enabling faster, more reliable production.
 
 What You'll Do
 
 In this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise.
 
-Responsibilities:
+Job Summary:**
 
-In this role you will be responsible for:
+KLA Corporation is seeking a highly motivated and enthusiastic Product Development Engineer Intern to contribute to the design, development, and testing of advanced semiconductor inspection and metrology equipment for the RAPID division. This internship offers a unique opportunity to gain hands-on experience in a fast-paced, high-tech environment, working alongside experienced engineers on cutting-edge technologies that are critical to the semiconductor industry.
 
-- Assisting in the development, release and support of KLA Film metrology products.
+Job Responsibilities:**
 
-- Integral to this role is using one’s technical knowledge and skill for the development of a deep understanding on the customer applications and develop the
+* Assist in the design and development of new product features and enhancements for KLA's leading-edge inspection and metrology systems.
 
-- technologies and products to resolve the challenging problems. The successful candidate will develop the ability to collect and appropriately filter observations to generate problem statements, produce data collection plans, analyze data and prescribe corrective actions.
+* Conduct experiments, collect data, and perform analysis to evaluate product performance and identify areas for improvement.
 
-- Greatcommunication is required, including oral, writing, and publishing after action reports, meeting minutes and project summaries.
+* Participate in the testing and validation of hardware and software components, ensuring adherence to design specifications and quality standards.
 
-Qualifications:
+* Collaborate with cross-functional teams, including R&D, manufacturing, and applications, to support product lifecycle activities.
 
--
-PhD candidate with a background in Experimental Physics or Engineering (electrical, mechanical, optical, etc.)
+* Document experimental procedures, results, and findings in technical reports and presentations.
 
--
-Understanding of optical, electrical, mechanical and software systems and their interactions in the context of complex industrial equipment is a plus.
+* Contribute to the identification and resolution of technical issues during product development and validation phases.
 
--
-Enthusiastic communicator to provide detailed guidance to colleagues to solve problems, and technical summaries for internal functional teams and management.
+* Learn and apply engineering principles and methodologies to solve complex problems in a real-world industrial setting.
+
+Job Qualifications:**
+
+* Currently pursuing a Bachelor's or Master's degree in Electrical Engineering, Mechanical Engineering, Optical Engineering, Physics, Computer Science, or a related field.
+
+* Strong academic record with a solid foundation in engineering fundamentals.
+
+* Familiarity with data analysis tools (e.g., MATLAB, Python, JMP) is a plus.
+
+* Experience with CAD software (e.g., SolidWorks, AutoCAD) or simulation tools is desirable.
+
+* Basic understanding of semiconductor processing or metrology concepts is a bonus.
+
+* Excellent problem-solving skills and a strong analytical mindset.
+
+* Ability to work independently and collaboratively in a team environment.
+
+* Strong written and verbal communication skills.
+
+* Eagerness to learn and adapt to new technologies and challenges.
 
 Minimum Qualifications
-
-PhD candidate with a background in Experimental Physics or Engineering (electrical, mechanical, optical, etc.)
+Requires less than 1 year of related experience
 
 About KLA
 
 We provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us.
 
 Total Rewards
-Base Pay Range: $56.00 - $56.00 per hour based on pursuit of a Ph.D.&#xa;Primary Location: USA-CA-Milpitas-KLA
+Base Pay Range: $0.00 - $0.00 Per Hour&#xa;Primary Location: USA-CA-Milpitas-KLA
 
 KLA’s total rewards package for employees may also include participation in performance incentive programs and eligibility for additional benefits including but not limited to: medical, dental, vision, life, and other voluntary benefits, 401(K) including company matching, employee stock purchase program (ESPP), student debt assistance, tuition reimbursement program, development and career growth opportunities and programs, financial planning benefits, wellness benefits including an employee assistance program (EAP), paid time off and paid company holidays, and family care and bonding leave.
 
