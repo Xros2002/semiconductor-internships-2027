@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 74,
+  "count": 73,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 50,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 77,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 71,
+  "count": 93,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 14,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -784,7 +784,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 52,
+  "count": 53,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 699,
+  "count": 700,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 197,
+  "count": 198,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
