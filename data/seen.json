@@ -1021,6 +1021,12 @@
 "fp": "corning|product development engineer",
 "status": "Strong"
 },
+"corning:1452071000": {
+"dk": "corning|devices and systems|corningnyus",
+"first": "2026-11-19T00:31Z",
+"fp": "corning|devices and systems",
+"status": "Strong"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",
@@ -3614,6 +3620,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|skillbridge opportunity seeking enlisted active military applicants engineering technician 4",
 "status": "Low"
+},
+"northrop:/job/United-States-California-Azusa/XMLNAME-2027-Thermal-Engineer-Intern---Azusa-CA_R10261449": {
+"dk": "northrop grumman|thermal engineer azusa ca|unitedstatescaliforniaaz",
+"first": "2026-11-19T00:31Z",
+"fp": "northrop grumman|thermal engineer azusa ca",
+"status": "Strong"
 },
 "northrop:/job/United-States-California-Edwards-AFB/XMLNAME-2027-Propulsion-Test-Engineer-Intern---Edwards-AFB-CA_R10261436": {
 "dk": "northrop grumman|propulsion test engineer edwards afb ca|unitedstatescaliforniaed",
