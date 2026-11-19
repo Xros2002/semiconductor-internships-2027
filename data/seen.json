@@ -3851,6 +3851,12 @@
 "fp": "northrop grumman|systems engineering level plymouth mn",
 "status": "Low"
 },
+"northrop:/job/United-States-Mississippi-Iuka/XMLNAME-2027-Fall-Co-op-Tooling-Engineer_R10261559": {
+"dk": "northrop grumman|tooling engineer|unitedstatesmississippii",
+"first": "2026-11-19T19:31Z",
+"fp": "northrop grumman|tooling engineer",
+"status": "Low"
+},
 "northrop:/job/United-States-Mississippi-Ocean-Springs/XMLNAME-2027-Mechanical-Engineer-Intern---Ocean-Springs-MS_R10255000-1": {
 "dk": "northrop grumman|mechanical engineer ocean springs|unitedstatesmississippio",
 "first": "2026-11-16T20:31Z",
@@ -5224,6 +5230,12 @@
 "first": "2026-11-19T17:01Z",
 "fp": "skyworks|semiconductor packaging may aug 27",
 "status": "Strong"
+},
+"skyworks:79130": {
+"dk": "skyworks||austintxusa",
+"first": "2026-11-19T19:31Z",
+"fp": "skyworks|",
+"status": "Low"
 },
 "skyworks:79133": {
 "dk": "skyworks|industrial engineering|richardsonusa",

@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 89,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 48,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 18,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 47,
+  "count": 49,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 200,
+  "count": 213,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -748,7 +748,7 @@
  },
  "samsung-semi": {
   "alerted": false,
-  "count": 16,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 703,
+  "count": 702,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 198,
+  "count": 199,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
