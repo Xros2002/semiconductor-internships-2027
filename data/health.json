@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 7,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -217,11 +217,12 @@
  },
  "dell": {
   "alerted": false,
-  "count": 18,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-19T02:02Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='iawmqy.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+  "fails": 1,
   "last_ok": "2026-11-19",
-  "ok": true,
+  "ok": false,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -631,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 18,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 745,
+  "count": 744,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
