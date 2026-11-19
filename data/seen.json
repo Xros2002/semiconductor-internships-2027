@@ -1027,6 +1027,12 @@
 "fp": "corning|devices and systems",
 "status": "Strong"
 },
+"corning:1452074300": {
+"dk": "corning|ops manufacturing engineering|harrodsburgkyus",
+"first": "2026-11-19T01:01Z",
+"fp": "corning|ops manufacturing engineering",
+"status": "Possible"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",
@@ -3650,6 +3656,12 @@
 "first": "2026-11-16T23:01Z",
 "fp": "northrop grumman|mechanical engineer redondo beach ca",
 "status": "Possible"
+},
+"northrop:/job/United-States-California-Redondo-Beach/XMLNAME-2027-Structural---Electromechanical-Engineer-Intern---Redondo-Beach-CA_R10261454": {
+"dk": "northrop grumman|structural electromechanical engineer redondo beach ca|unitedstatescaliforniare",
+"first": "2026-11-19T01:01Z",
+"fp": "northrop grumman|structural electromechanical engineer redondo beach ca",
+"status": "Strong"
 },
 "northrop:/job/United-States-California-Redondo-Beach/XMLNAME-2027-Thermal---Propulsion-Engineer-Intern---Redondo-Beach-CA_R10261254": {
 "dk": "northrop grumman|thermal propulsion engineer redondo beach ca|unitedstatescaliforniare",

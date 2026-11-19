@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 21,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 14,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-19",
