@@ -2119,6 +2119,12 @@
 "fp": "globalfoundries|buildings engineer",
 "status": "Possible"
 },
+"globalfoundries:/job/USA---Vermont---Essex-Junction/Contamination-Free-Manufacturing--CFM--Intern--Summer-2027-_JR-2604644": {
+"dk": "globalfoundries|contamination free manufacturing cfm|usavermontessexjunction",
+"first": "2026-11-20T18:31Z",
+"fp": "globalfoundries|contamination free manufacturing cfm",
+"status": "Possible"
+},
 "globalfoundries:/job/USA---Vermont---Essex-Junction/Fab-Systems-Setup---Routing-Intern--Summer-2027-_JR-2604640": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|fab systems setup routing",
