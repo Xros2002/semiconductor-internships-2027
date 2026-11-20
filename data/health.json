@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 13,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 124,
+  "count": 125,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 93,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -631,12 +631,11 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-20T08:01Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 15,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-20",
-  "ok": false,
+  "ok": true,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 707,
+  "count": 733,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
