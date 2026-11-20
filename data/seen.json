@@ -3947,6 +3947,12 @@
 "fp": "northrop grumman|wafer processing engineering saint charles mo",
 "status": "skip:term:stale-description"
 },
+"northrop:/job/United-States-Remote/XMLNAME-2027-Critical-Skills-Development-Intern---Remote_R10261601": {
+"dk": "northrop grumman|critical skills development remote|unitedstatesremote",
+"first": "2026-11-20T15:31Z",
+"fp": "northrop grumman|critical skills development remote",
+"status": "Low"
+},
 "northrop:/job/United-States-Utah-Corinne/XMLNAME-2027-Propulsion-Engineering-Intern---Promontory-UT_R10260223": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|propulsion engineering promontory ut",
@@ -4335,6 +4341,12 @@
 "dk": "samsung|sarc acl r d multiple engineering teams|ncapitaloftexashwyaustin",
 "first": "2026-11-16T20:31Z",
 "fp": "samsung|sarc acl r d multiple engineering teams",
+"status": "Low"
+},
+"samsung:/job/6555-Excellence-Way-Plano-TX-USA/Product-Management-Tools-and-Automation-Intern_R122022": {
+"dk": "samsung|product management tools and automation|excellencewayplanotxusa",
+"first": "2026-11-20T15:31Z",
+"fp": "samsung|product management tools and automation",
 "status": "Low"
 },
 "samsung:/job/6555-Excellence-Way-Plano-TX-USA/RAN-System-Performance-Intern_R122138": {

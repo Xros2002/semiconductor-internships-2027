@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 81,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 19,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -505,7 +505,7 @@
  },
  "lightmatter": {
   "alerted": false,
-  "count": 23,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 15,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -730,7 +730,7 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 733,
+  "count": 727,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 81,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
