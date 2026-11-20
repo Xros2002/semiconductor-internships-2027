@@ -2658,6 +2658,12 @@
 "fp": "jabil|computer systems analyst",
 "status": "Low"
 },
+"jabil:/job/St-PetersburgTampa-FL/Global-Immigration-Intern_J2472385": {
+"dk": "jabil|global immigration|stpetersburgtampafl",
+"first": "2026-11-20T17:01Z",
+"fp": "jabil|global immigration",
+"status": "Low"
+},
 "jabil:/job/St-PetersburgTampa-FL/Industrial-Engineering-Intern_J2470894": {
 "dk": "jabil|industrial engineering|stpetersburgtampafl",
 "first": "2026-11-14T17:50Z",
@@ -5734,6 +5740,12 @@
 "wacker:31787": {
 "first": "2026-11-13T18:02Z",
 "fp": "wacker|college process engineering",
+"status": "Low"
+},
+"wacker:31904": {
+"dk": "wacker|regulatory affairs fda food|annarbormiusa",
+"first": "2026-11-20T17:01Z",
+"fp": "wacker|regulatory affairs fda food",
 "status": "Low"
 },
 "wacker:31969": {
