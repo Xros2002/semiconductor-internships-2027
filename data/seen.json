@@ -509,6 +509,12 @@
 "fp": "asml|learning operations continuous improvement",
 "status": "Low"
 },
+"asml:/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416": {
+"dk": "asml|chandler cs duv euv|chandlerazusa",
+"first": "2026-11-20T21:31Z",
+"fp": "asml|chandler cs duv euv",
+"status": "Possible"
+},
 "asml:/job/Chandler-AZ-USA/Internship--Lean--Operational-Excellence---Process-Coordinator--Co-Op-_J-00355738": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|lean operational excellence process coordinator",
@@ -1110,6 +1116,12 @@
 "first": "2026-11-19T14:01Z",
 "fp": "corning|optical engineering",
 "status": "Possible"
+},
+"corning:1452766100": {
+"dk": "corning|process engineering|paintedpostnyus",
+"first": "2026-11-20T21:31Z",
+"fp": "corning|process engineering",
+"status": "Strong"
 },
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
@@ -3723,6 +3735,12 @@
 "dk": "microsoft|research frontier tuning|unitedstateswashingtonre",
 "first": "2026-11-17T22:01Z",
 "fp": "microsoft|research frontier tuning",
+"status": "Low"
+},
+"microsoft:1970393557076525": {
+"dk": "microsoft|research quantum applications|unitedstateswashingtonre",
+"first": "2026-11-20T21:31Z",
+"fp": "microsoft|research quantum applications",
 "status": "Low"
 },
 "nintendo:4417163009": {
