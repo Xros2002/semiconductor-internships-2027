@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 158,
+  "count": 157,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 107,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 93,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -622,17 +622,16 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-20T13:02Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
-  "fails": 1,
+  "count": 18,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-20",
-  "ok": false,
+  "ok": true,
   "sig": "0968392aa2"
  },
  "northrop": {
   "alerted": false,
-  "count": 18,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -659,11 +658,12 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-20T13:32Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-11-20",
-  "ok": true,
+  "ok": false,
   "sig": "b05245df34"
  },
  "oura": {
@@ -695,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
