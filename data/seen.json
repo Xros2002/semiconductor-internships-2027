@@ -1147,6 +1147,12 @@
 "fp": "corning|environmental health safety",
 "status": "Possible"
 },
+"corning:1452796900": {
+"dk": "corning|environmental health and safety|winstonsalemncus",
+"first": "2026-11-20T23:01Z",
+"fp": "corning|environmental health and safety",
+"status": "Possible"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",
@@ -4582,6 +4588,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|hardware engineering design",
 "status": "Strong"
+},
+"seagate:15514": {
+"dk": "seagate|seagate total rewards americas|longmontcousa",
+"first": "2026-11-20T23:01Z",
+"fp": "seagate|seagate total rewards americas",
+"status": "Low"
 },
 "seagate:15524": {
 "dk": "seagate|storage systems in seagate research group|longmontcousa",
