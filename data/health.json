@@ -55,7 +55,7 @@
  },
  "amd": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 29,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 228,
+  "count": 231,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 734,
+  "count": 733,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 82,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
