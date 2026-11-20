@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 89,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 12,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 81,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 107,
+  "count": 43,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 74,
+  "count": 75,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 18,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 71,
+  "count": 92,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -676,7 +676,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 719,
+  "count": 714,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -973,7 +973,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 12,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",

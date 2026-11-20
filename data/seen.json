@@ -4188,6 +4188,11 @@
 "fp": "onto innovation|mechanical systems engineer",
 "status": "Strong"
 },
+"panasonic:50741": {
+"first": "2026-11-20T19:31Z",
+"fp": "panasonic north america|test engineering",
+"status": "skip:posted-earlier"
+},
 "panasonic:50851": {
 "first": "2026-11-13T18:02Z",
 "fp": "panasonic north america|employee health safety",
