@@ -2,10 +2,10 @@
 
 - Company: GlobalFoundries
 - Location: USA - Vermont - Essex Junction
-- Posted: Posted 3 Days Ago
-- Link: https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Fab-Systems-Setup---Routing-Intern--Summer-2027-_JR-2604640
-- Match: Possible (score 6)
-- Keywords: fab, manufacturing, yield, wafer
+- Posted: Posted Today
+- Link: https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641
+- Match: Possible (score 4)
+- Keywords: fab, manufacturing
 - Flags: none
 
 ## Job description
@@ -20,15 +20,15 @@ Our Interns & Co-ops are our entry-level talent pipeline for GF across the globe
 
 Summary of Role:
 
-This intern would manage a project or projects in the area of Yield Engineering. The project would entail collecting/analyzing electrical data to monitor performance of our factory and drive improvements.
+This intern would manage a software project or projects in the area of Fab Systems Engineering. The project would entail connecting data sources, writing scripts, querying in sql, and integrating multiple languages of our factory in order to drive transformation improvements in our process flow procedures.
 
 Essential Responsibilities include:
 
-- Collecting and analyzing data related to electrical characteristics of semiconductor wafers.
+- Understanding and writing of multiple coding languages, both compiled, and scripted.
 
-- Using data to define and drive actions that would solve a problem/drive improvement.
+- Connecting data sources to define and solve complex routing/process flow improvements.
 
-- Summarize results and findings, presenting/sharing with engineering team for their awareness and action.
+- Provide, and create documentation of code in hand over instructions to allow for support after project completion.
 
 - Seek opportunities to broadly apply learning.
 

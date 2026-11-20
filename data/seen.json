@@ -1135,6 +1135,18 @@
 "fp": "corning|process engineering",
 "status": "Strong"
 },
+"corning:1452784500": {
+"dk": "corning|environment health and safety|hickoryncus",
+"first": "2026-11-20T22:31Z",
+"fp": "corning|environment health and safety",
+"status": "Low"
+},
+"corning:1452790100": {
+"dk": "corning|environmental health safety|newtonncus",
+"first": "2026-11-20T22:31Z",
+"fp": "corning|environmental health safety",
+"status": "Possible"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",
@@ -2159,6 +2171,12 @@
 "dk": "globalfoundries|contamination free manufacturing cfm|usavermontessexjunction",
 "first": "2026-11-20T18:31Z",
 "fp": "globalfoundries|contamination free manufacturing cfm",
+"status": "Possible"
+},
+"globalfoundries:/job/USA---Vermont---Essex-Junction/Electrical-Test-Engineering-Intern--Summer-2027-_JR-2604641": {
+"dk": "globalfoundries|fab systems setup routing|usavermontessexjunction",
+"first": "2026-11-20T22:31Z",
+"fp": "globalfoundries|fab systems setup routing",
 "status": "Possible"
 },
 "globalfoundries:/job/USA---Vermont---Essex-Junction/Fab-Systems-Setup---Routing-Intern--Summer-2027-_JR-2604640": {
