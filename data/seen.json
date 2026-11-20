@@ -176,6 +176,18 @@
 "fp": "air liquide|non engineering",
 "status": "Low"
 },
+"airliquide:/job/UMC---Carrier-gases---On-site---NGY/Intern_R10105109": {
+"dk": "air liquide||umccarriergasesonsitengy",
+"first": "2026-11-20T11:31Z",
+"fp": "air liquide|",
+"status": "skip:not-us"
+},
+"airliquide:/job/VSMC---Carrier-gases---On-site/Intern_R10105110": {
+"dk": "air liquide||vsmccarriergasesonsite",
+"first": "2026-11-20T11:31Z",
+"fp": "air liquide|",
+"status": "skip:not-us"
+},
 "amat:/job/AustinTX/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Austin--TX-_R2630826": {
 "first": "2026-11-13T17:24Z",
 "fp": "applied materials|mechanical engineer or austin tx",
