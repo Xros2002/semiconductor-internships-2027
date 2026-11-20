@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 27,
+  "count": 89,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -55,7 +55,7 @@
  },
  "amd": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 7,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 3,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 93,
+  "count": 94,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 45,
+  "count": 107,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 30,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 736,
+  "count": 734,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 83,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
