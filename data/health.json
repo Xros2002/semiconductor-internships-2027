@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 158,
+  "count": 160,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 131,
+  "count": 132,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 92,
+  "count": 94,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 76,
+  "count": 75,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 18,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 72,
+  "count": 94,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 41,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 17,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -766,7 +766,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 117,
+  "count": 119,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 698,
+  "count": 704,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
