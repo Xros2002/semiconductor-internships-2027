@@ -525,6 +525,12 @@
 "fp": "asml|hbo euv sustaining",
 "status": "Low"
 },
+"asml:/job/Hillsboro-OR-USA/Internship-Field-Service-Engineer_J-00355817": {
+"dk": "asml|field service engineer|hillsboroorusa",
+"first": "2026-11-20T20:31Z",
+"fp": "asml|field service engineer",
+"status": "Possible"
+},
 "asml:/job/N-Phoenix-AZ-USA/Internship---EUV-sustaining-team_J-00354056": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|euv sustaining team",
@@ -1124,6 +1130,12 @@
 "dupont:250296W": {
 "first": "2026-11-13T18:02Z",
 "fp": "dupont|engineering opportunities",
+"status": "Low"
+},
+"dupont:250642W": {
+"dk": "dupont|dupont in performance building solutions|midlandmichiganunitedsta",
+"first": "2026-11-20T20:31Z",
+"fp": "dupont|dupont in performance building solutions",
 "status": "Low"
 },
 "emerson:26008043": {
