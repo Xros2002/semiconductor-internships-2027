@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 84,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 31,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 124,
+  "count": 123,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 72,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 723,
+  "count": 719,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -973,7 +973,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",

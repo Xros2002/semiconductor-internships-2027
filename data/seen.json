@@ -5674,6 +5674,12 @@
 "fp": "vertiv|purchasing",
 "status": "Low"
 },
+"vertiv:20279361": {
+"dk": "vertiv|manufacturing engineering|pelzerscunitedstates",
+"first": "2026-11-20T19:01Z",
+"fp": "vertiv|manufacturing engineering",
+"status": "Possible"
+},
 "vertiv:20279379": {
 "first": "2026-11-13T18:02Z",
 "fp": "vertiv|energy storage product management",
