@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 89,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 12,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 44,
+  "count": 43,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 110,
+  "count": 45,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 19,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -659,11 +659,10 @@
  "onto": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-11-20T13:32Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-20",
-  "ok": false,
+  "ok": true,
   "sig": "b05245df34"
  },
  "oura": {
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 738,
+  "count": 736,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -857,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 200,
+  "count": 199,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
