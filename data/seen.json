@@ -5403,6 +5403,12 @@
 "fp": "synopsys incl ansys|req 19785 infrastructure",
 "status": "skip:not-us"
 },
+"synopsys:19859": {
+"dk": "synopsys|technical engineering|",
+"first": "2026-11-20T09:01Z",
+"fp": "synopsys incl ansys|technical engineering",
+"status": "skip:not-us"
+},
 "te:154820": {
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|manufacturing engineering june start",

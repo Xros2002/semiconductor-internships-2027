@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 9,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 134,
+  "count": 135,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -172,7 +172,7 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 72,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 125,
+  "count": 124,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -649,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 15,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 17,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -730,7 +730,7 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
