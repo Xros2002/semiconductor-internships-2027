@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 135,
+  "count": 133,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 108,
+  "count": 107,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 191,
+  "count": 193,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 72,
+  "count": 93,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -622,11 +622,12 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 18,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-20T13:02Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+  "fails": 1,
   "last_ok": "2026-11-20",
-  "ok": true,
+  "ok": false,
   "sig": "0968392aa2"
  },
  "northrop": {
@@ -640,7 +641,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 229,
+  "count": 228,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 736,
+  "count": 738,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-20",
