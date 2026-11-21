@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 25,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 16,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 808,
+  "count": 803,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
