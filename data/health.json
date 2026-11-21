@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 35,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -253,11 +253,12 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 42,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T03:31Z",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "e9eb688ead"
  },
  "entegris": {
@@ -271,7 +272,7 @@
  },
  "etched": {
   "alerted": false,
-  "count": 15,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -568,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 42,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -631,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 19,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -640,11 +641,12 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 232,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T03:31Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "7ee8f14ad0"
  },
  "onsemi": {
@@ -694,7 +696,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -820,7 +822,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 803,
+  "count": 804,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -973,11 +975,12 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 13,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T03:31Z",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "dc7873d2a4"
  },
  "vishay": {
