@@ -4533,6 +4533,29 @@
 "fp": "samsung|ecom fulfillment final mile",
 "status": "Low"
 },
+"seagate:1442397800": {
+"first": "2026-11-21T15:31Z",
+"fp": "seagate|head disk mechanical",
+"status": "skip:posted-earlier"
+},
+"seagate:1442715300": {
+"dk": "seagate|microscopy engineer|bloomingtonmnus",
+"first": "2026-11-21T15:31Z",
+"fp": "seagate|microscopy engineer",
+"status": "Low"
+},
+"seagate:1442989100": {
+"dk": "seagate|wafer process control wet processes|bloomingtonmnus",
+"first": "2026-11-21T15:31Z",
+"fp": "seagate|wafer process control wet processes",
+"status": "Strong"
+},
+"seagate:1452797800": {
+"dk": "seagate|seagate total rewards americas|longmontcous",
+"first": "2026-11-21T15:31Z",
+"fp": "seagate|seagate total rewards americas",
+"status": "Low"
+},
 "seagate:14849": {
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|engineering maintenance engineer",
