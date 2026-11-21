@@ -64,11 +64,12 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 15,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T15:02Z",
+  "error": "FetchError: HTTP 503 from https://jobs.ametek.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "1f839aee18"
  },
  "apple": {
@@ -208,11 +209,12 @@
  },
  "corning": {
   "alerted": false,
-  "count": 12,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T15:02Z",
+  "error": "FetchError: HTTP 503 from https://corningjobs.corning.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "f05cf05e5c"
  },
  "dell": {
@@ -352,11 +354,12 @@
  },
  "hemlock": {
   "alerted": false,
-  "count": 2,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T15:02Z",
+  "error": "FetchError: HTTP 503 from https://careers.hscpoly.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "4b464f9979"
  },
  "honeywell": {
@@ -595,11 +598,12 @@
  },
  "murata": {
   "alerted": false,
-  "count": 3,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T15:02Z",
+  "error": "FetchError: HTTP 503 from https://jobs.murata.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "bd2a23079f"
  },
  "navitas": {
@@ -631,7 +635,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -766,11 +770,12 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 118,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T15:02Z",
+  "error": "FetchError: HTTP 503 from https://seagatecareers.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "257251b1b2"
  },
  "seh": {
@@ -820,7 +825,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 808,
+  "count": 809,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -856,11 +861,12 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 199,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T15:02Z",
+  "error": "FetchError: HTTP 503 from https://careers.skyworksinc.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "c0fb98330e"
  },
  "solidigm": {
@@ -893,10 +899,11 @@
  "supermicro": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-11-21T15:02Z",
+  "error": "FetchError: HTTP 503 from https://jobs.supermicro.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "cc9669b099"
  },
  "synopsys": {
@@ -910,11 +917,12 @@
  },
  "te": {
   "alerted": false,
-  "count": 14,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T15:02Z",
+  "error": "FetchError: HTTP 503 from https://careers.te.com/search/?q=co-op&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "95df78bd0e"
  },
  "tel": {
