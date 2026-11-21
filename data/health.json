@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 25,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 813,
+  "count": 820,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
