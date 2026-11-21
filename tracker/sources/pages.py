@@ -109,8 +109,12 @@ def successfactors_list(src, http, search_terms):
     terms = src.get("search", search_terms)
     try:
         return _successfactors_api(src, http, terms)
-    except FetchError:
-        pass
+    except FetchError as e:
+        # Only an older site lacks the API (401/403/404/405). Any other failure
+        # (timeout, 5xx, 429) fails this run: switching to the feed would give
+        # every posting a different ID and the feed's refresh date.
+        if not re.match(r"HTTP (401|403|404|405)\b", str(e)):
+            raise
     found, html_failed = {}, None
     for term in terms:
         try:
@@ -243,8 +247,29 @@ def _successfactors_html(src, http, term):
     return list(found.values())
 
 
+_PAGE_DATE = [
+    re.compile(r'itemprop=["\']datePosted["\'][^>]*content=["\']([^"\']+)', re.I),
+    re.compile(r'itemprop=["\']datePosted["\'][^>]*>\s*([^<]{6,40}?)\s*<', re.I),
+    re.compile(r'"datePosted"\s*:\s*"([^"]+)"'),
+    re.compile(r'data-careersite-propertyid=["\']date["\'][^>]*>\s*([^<]{6,40}?)\s*<', re.I),
+    # "Posting Start Date: </span> <span ...>10/22/26 </span>"
+    re.compile(r'(?:posting start date|posting date|date posted|posted date|posted on)\s*:?\s*(?:<[^>]+>\s*)*'
+               r'([0-9A-Za-z][^<]{4,30}?)\s*<', re.I),
+]
+
+
+def page_posted_date(page: str) -> str:
+    """The posting date a job page states, if it states one."""
+    for rx in _PAGE_DATE:
+        m = rx.search(page)
+        if m:
+            return m.group(1).strip()
+    return ""
+
+
 def successfactors_detail(src, http, job: Job):
     page = request(http, "GET", job.url, headers={"Accept": "text/html"}).text
+    job.extra["posted_detail"] = page_posted_date(page)
     for blob in re.findall(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page, re.S):
         try:
             d = json.loads(blob)

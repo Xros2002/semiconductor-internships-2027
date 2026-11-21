@@ -131,6 +131,19 @@ def is_us(locations: list, country: str = ""):
 _LOC_FIELD = re.compile(r"\b(?:job\s+|work\s+|primary\s+)?locations?\s*[:|]\s*([^\n|]{3,100})", re.I)
 
 
+def us_state(locations) -> str:
+    """Two-letter US state of the first location that names one, else ""."""
+    for t in locations or []:
+        m = _STATE_ABBR_RE.search(t or "")
+        if m:
+            return m.group(1)
+        m = _STATE_NAME_RE.search(t or "")
+        if m:
+            name = m.group(1).lower()
+            return next((k for k, v in STATES.items() if v == name), "")
+    return ""
+
+
 def us_from_text(text: str):
     """Where a job is, judged from its description when the site gives no location:
     a "Location: ..." line if there is one, else which countries the opening names.

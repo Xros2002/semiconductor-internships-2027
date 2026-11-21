@@ -120,4 +120,5 @@ def load_detail(src, http, job: Job):
         job.url = info["externalUrl"]
     if info.get("startDate"):
         job.extra["start_date"] = info["startDate"]
+        job.extra["posted_detail"] = info["startDate"]
     job.detail_loaded = True

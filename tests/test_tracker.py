@@ -174,7 +174,8 @@ class World:
                 locs = {"location": "Austin, TX", "additionalLocations": ["Gloucester, MA"]}
             if "Packaging" in path:
                 desc = "<p>Advanced packaging: warpage, underfill, FEA of solder joints.</p>"
-            return FakeResp({"jobPostingInfo": {"jobDescription": desc, **locs,
+            extra = {"startDate": ago(30)} if "Refreshed" in path else {}
+            return FakeResp({"jobPostingInfo": {"jobDescription": desc, **locs, **extra,
                                                 "externalUrl": "https://amat.wd1.myworkdayjobs.com/External" + path}})
         if "boards-api.greenhouse.io" in url:
             content = html.escape("<p>Thermal mechanical design for AI servers. CFD, heat sinks. "
@@ -390,6 +391,23 @@ class EndToEnd(unittest.TestCase):
         r = self._run()
         self.assertEqual([e[0] for e in r["health_events"]], ["recovered"])
         self.assertEqual(len(self.sent), sent_before)  # "working again" waits for the next real email
+
+    def test_reposts_and_refreshed_listings_are_not_new(self):
+        self._run()
+        sent = len(self.sent)
+        self.world.extra_amat += [
+            # the same title from the same company under a new ID: a re-post
+            ("/job/Santa-Clara-CA/Thermal-Repost_R20", "Thermal Engineering Intern", "Santa Clara, CA"),
+            # the list says today, the job page says it went up a month ago
+            ("/job/Santa-Clara-CA/Refreshed-CFD-Intern_R21", "CFD Intern", "Santa Clara, CA"),
+        ]
+        r = self._run()
+        self.assertEqual(r["new"], [])
+        self.assertEqual(len(self.sent), sent)
+        # a genuinely new title still comes through
+        self.world.extra_amat.append(("/job/Santa-Clara-CA/Heat-Transfer_R22", "Heat Transfer Intern", "Santa Clara, CA"))
+        r = self._run()
+        self.assertEqual([j.title for j in r["new"]], ["Heat Transfer Intern"])
 
     def test_missing_secrets_saves_nothing(self):
         self.env = {}

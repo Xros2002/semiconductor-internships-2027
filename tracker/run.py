@@ -16,7 +16,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import notify
-from .match import INTERN_RE, Matcher
+from .match import us_state, INTERN_RE, Matcher
 from .net import make_session
 from .sources import ADAPTERS
 from .store import Store
@@ -215,21 +215,44 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     with ThreadPoolExecutor(WORKERS) as ex:
         todo = list(ex.map(detail, todo))
 
+    # a job page may state an earlier posting date than the list did (a refreshed
+    # or re-posted listing); the earlier date counts
+    for _, job, _ in todo:
+        pd = posted_date(job.extra.get("posted_detail"), today)
+        listed = job.extra.get("posted_date")
+        if pd and (not listed or pd < datetime.fromisoformat(listed).date()):
+            job.extra["posted_date"] = pd.isoformat()
+
     # ---------------------------------------------------------------- 4. score
     new_matches, already_open, fresh_finds = [], [], set()
     alerted_before, shown = store.alerted_keys(), set()
+    earlier = store.earlier_alerts(60)
     for src, job, fp in todo:
         prev_status = (store.seen.get(job.key) or {}).get("status", "")
         reason = matcher.evaluate(job)
+        if not reason:
+            a = age(job)
+            catch_up = mode in ("recent", "rescore") or baseline or src["id"] in first_scan
+            limit = catch_up_days if catch_up else new_days + gap.get(src["id"], 0)
+            if a is not None and a > limit:
+                reason = "posted-earlier:job-page"
         status = f"skip:{reason}" if reason else job.tier
         if job.extra.get("detail_error"):
             job.flags.append("JD could not be loaded")
         dk = dup_key(job.company, job.title, (job.all_locations() or [""])[0])
-        store.record(job, status, fp, dk)
+        st = us_state(job.all_locations())
+        store.record(job, status, fp, dk, st)
         if not reason and job.tier in ("Strong", "Possible"):
             # the same role on a second board of the same company
             if dk in shown or (mode == "scan" and dk in alerted_before):
                 reasons["duplicate-listing"] += 1
+                continue
+            # the same title from the same company already sent in the last 60 days,
+            # in the same state or where a state can't be told: a re-post, not a new role
+            prior = [k for k, s_ in earlier.get((src["id"], fp), []) if k != job.key and (not st or not s_ or s_ == st)]
+            if mode == "scan" and prior and prev_status not in ("Strong", "Possible"):
+                store.record(job, "skip:repost", fp, dk, st)
+                reasons["repost"] += 1
                 continue
             shown.add(dk)
         if reason or job.tier not in ("Strong", "Possible"):
