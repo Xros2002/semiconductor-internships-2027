@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -901,11 +901,12 @@
  },
  "synopsys": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T17:31Z",
+  "error": "FetchError: ConnectionError: HTTPSConnectionPool(host='synopsys.avature.net', port=443): Max retries exceeded with url: /careers/SearchJobs/?search=intern&jobRecordsPerPage=50&jobOffset=0 (Caused by NewConnectionError(\"HTTPSConnection(host='synopsys.avature.net', port=443): Failed to establish a new",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "be72144c10"
  },
  "te": {
