@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 107,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 32,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 19,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 232,
+  "count": 233,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -1018,11 +1018,12 @@
  },
  "wolfspeed": {
   "alerted": false,
-  "count": 9,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T05:31Z",
+  "error": "FetchError: HTTP 502 from https://cree.wd108.myworkdayjobs.com/wday/cxs/cree/EXT/jobs",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "d5ed405d4e"
  },
  "xerox": {
