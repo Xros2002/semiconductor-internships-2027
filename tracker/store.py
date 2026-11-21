@@ -59,7 +59,7 @@ class Store:
         h = self.health.get(source_id) or {}
         return bool(h.get("last_ok")) and (sig is None or h.get("sig") == sig)
 
-    def record(self, job: Job, status: str, fp: str, dk: str = ""):
+    def record(self, job: Job, status: str, fp: str, dk: str = "", st: str = ""):
         prev = self.seen.get(job.key) or {}
         self.seen[job.key] = {
             "first": prev.get("first") or _now().strftime("%Y-%m-%dT%H:%MZ"),
@@ -68,7 +68,18 @@ class Store:
         }
         if dk or prev.get("dk"):
             self.seen[job.key]["dk"] = dk or prev["dk"]
+        if st or prev.get("st"):
+            self.seen[job.key]["st"] = st or prev["st"]
         self.dirty = True
+
+    def earlier_alerts(self, days: int = 60) -> dict:
+        """(source, company+title) -> states of roles alerted in the last `days` days."""
+        cutoff = (_now() - timedelta(days=days)).strftime("%Y-%m-%dT%H:%MZ")
+        out: dict = {}
+        for key, v in self.seen.items():
+            if v.get("status") in ("Strong", "Possible") and v.get("first", "") >= cutoff and v.get("fp"):
+                out.setdefault((key.split(":", 1)[0], v["fp"]), []).append((key, v.get("st", "")))
+        return out
 
     def alerted_keys(self) -> set:
         return {v["dk"] for v in self.seen.values() if v.get("dk") and v.get("status") in ("Strong", "Possible")}
