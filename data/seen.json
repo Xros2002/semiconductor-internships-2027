@@ -378,6 +378,24 @@
 "fp": "ametek|engineering",
 "status": "Possible"
 },
+"ametek:1443019200": {
+"dk": "ametek|engineering eighty four pa|eightyfourpaus",
+"first": "2026-11-21T09:30Z",
+"fp": "ametek|engineering eighty four pa",
+"status": "Low"
+},
+"ametek:1443019500": {
+"dk": "ametek|engineering hamilton precision metals|lancasterpaus",
+"first": "2026-11-21T09:30Z",
+"fp": "ametek|engineering hamilton precision metals",
+"status": "Low"
+},
+"ametek:1443123800": {
+"dk": "ametek|mechanical engineering|kentohus",
+"first": "2026-11-21T09:30Z",
+"fp": "ametek|mechanical engineering",
+"status": "Strong"
+},
 "ametek:1448824200": {
 "dk": "ametek|engineering|piercetoninus",
 "first": "2026-11-13T18:02Z",
@@ -1126,6 +1144,12 @@
 "first": "2026-11-13T17:24Z",
 "fp": "corning|innovations engineering",
 "status": "Strong"
+},
+"corning:1443028800": {
+"dk": "corning|materials and mechanics|corningnyus",
+"first": "2026-11-21T09:30Z",
+"fp": "corning|materials and mechanics",
+"status": "Possible"
 },
 "corning:1444495300": {
 "first": "2026-11-13T17:24Z",
