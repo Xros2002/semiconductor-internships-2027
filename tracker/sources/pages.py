@@ -252,6 +252,9 @@ _PAGE_DATE = [
     re.compile(r'itemprop=["\']datePosted["\'][^>]*>\s*([^<]{6,40}?)\s*<', re.I),
     re.compile(r'"datePosted"\s*:\s*"([^"]+)"'),
     re.compile(r'data-careersite-propertyid=["\']date["\'][^>]*>\s*([^<]{6,40}?)\s*<', re.I),
+    # "Posting Start Date: </span> <span ...>10/22/26 </span>"
+    re.compile(r'(?:posting start date|posting date|date posted|posted date|posted on)\s*:?\s*(?:<[^>]+>\s*)*'
+               r'([0-9A-Za-z][^<]{4,30}?)\s*<', re.I),
 ]
 
 
