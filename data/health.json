@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 87,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 37,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -199,11 +199,12 @@
  },
  "coherent": {
   "alerted": false,
-  "count": 1,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T06:31Z",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "19a04ae523"
  },
  "corning": {
@@ -361,11 +362,12 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 77,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-21T06:31Z",
+  "error": "FetchError: HTTP 503 from https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
+  "fails": 1,
   "last_ok": "2026-11-21",
-  "ok": true,
+  "ok": false,
   "sig": "264f2102d6"
  },
  "hp": {
@@ -541,7 +543,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 71,
+  "count": 92,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -577,7 +579,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 54,
+  "count": 53,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -694,7 +696,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
@@ -820,7 +822,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 805,
+  "count": 804,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-21",
