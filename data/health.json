@@ -55,7 +55,7 @@
  },
  "amd": {
   "alerted": false,
-  "count": 9,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -172,7 +172,7 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 15,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -244,7 +244,7 @@
  },
  "emd": {
   "alerted": false,
-  "count": 1,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 110,
+  "count": 107,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 17,
+  "count": 32,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 12,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 92,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",

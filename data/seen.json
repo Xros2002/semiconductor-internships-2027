@@ -340,6 +340,13 @@
 "fp": "amazon|data center infrastructure engineer east",
 "status": "Possible"
 },
+"amd:89557": {
+"dk": "amd|ai rack cluster thermal engineering|austintexas",
+"first": "2026-11-22T10:31Z",
+"fp": "amd|ai rack cluster thermal engineering",
+"st": "TX",
+"status": "Strong"
+},
 "amd:89816": {
 "dk": "amd|server power management engineering|austintexas",
 "first": "2026-11-20T15:01Z",
