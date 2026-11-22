@@ -64,11 +64,12 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 15,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-22T05:33Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='jobs.ametek.com', port=443): Read timed out. (read timeout=15)",
+  "fails": 1,
   "last_ok": "2026-11-22",
-  "ok": true,
+  "ok": false,
   "sig": "1f839aee18"
  },
  "apple": {
@@ -370,7 +371,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 107,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -568,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 25,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -631,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -703,11 +704,12 @@
  },
  "qorvo": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-22T05:33Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='careers.qorvo.com', port=443): Read timed out. (read timeout=15)",
+  "fails": 1,
   "last_ok": "2026-11-22",
-  "ok": true,
+  "ok": false,
   "sig": "a8973f7d6e"
  },
  "qualcomm": {
@@ -856,11 +858,12 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 199,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-22T05:33Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='careers.skyworksinc.com', port=443): Read timed out. (read timeout=15)",
+  "fails": 1,
   "last_ok": "2026-11-22",
-  "ok": true,
+  "ok": false,
   "sig": "c0fb98330e"
  },
  "solidigm": {
@@ -910,11 +913,12 @@
  },
  "te": {
   "alerted": false,
-  "count": 14,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-22T05:33Z",
+  "error": "FetchError: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+  "fails": 1,
   "last_ok": "2026-11-22",
-  "ok": true,
+  "ok": false,
   "sig": "95df78bd0e"
  },
  "tel": {
