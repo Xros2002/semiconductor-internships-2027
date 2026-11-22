@@ -64,12 +64,11 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-22T05:33Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='jobs.ametek.com', port=443): Read timed out. (read timeout=15)",
-  "fails": 1,
+  "count": 15,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-22",
-  "ok": false,
+  "ok": true,
   "sig": "1f839aee18"
  },
  "apple": {
@@ -110,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -371,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 110,
+  "count": 107,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -542,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 71,
+  "count": 92,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -569,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 42,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -704,12 +703,11 @@
  },
  "qorvo": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-22T05:33Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='careers.qorvo.com', port=443): Read timed out. (read timeout=15)",
-  "fails": 1,
+  "count": 6,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-22",
-  "ok": false,
+  "ok": true,
   "sig": "a8973f7d6e"
  },
  "qualcomm": {
@@ -858,12 +856,11 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-22T05:33Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='careers.skyworksinc.com', port=443): Read timed out. (read timeout=15)",
-  "fails": 1,
+  "count": 199,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-22",
-  "ok": false,
+  "ok": true,
   "sig": "c0fb98330e"
  },
  "solidigm": {
@@ -913,12 +910,11 @@
  },
  "te": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-22T05:33Z",
-  "error": "FetchError: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fails": 1,
+  "count": 14,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-22",
-  "ok": false,
+  "ok": true,
   "sig": "95df78bd0e"
  },
  "tel": {
