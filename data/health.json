@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 35,
+  "count": 33,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 32,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 92,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 7,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -649,12 +649,11 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-22T03:31Z",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 1,
+  "count": 16,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-22",
-  "ok": false,
+  "ok": true,
   "sig": "1cff27de04"
  },
  "onto": {
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
