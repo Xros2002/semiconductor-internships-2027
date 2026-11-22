@@ -4836,6 +4836,13 @@
 "fp": "silicon labs|validation engineering",
 "status": "skip:not-us"
 },
+"simplify:090826fc-fc8c-443f-8302-02afa9826799": {
+"dk": "amd|bios engineering|austintx",
+"first": "2026-11-22T11:31Z",
+"fp": "amd|bios engineering",
+"st": "TX",
+"status": "Low"
+},
 "simplify:244ece75-c37a-420d-9923-f0415e7ba302": {
 "dk": "lightmatter|hardware test engineer|mountainviewca",
 "first": "2026-11-14T00:18Z",

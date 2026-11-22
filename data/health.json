@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 164,
+  "count": 163,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 32,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 71,
+  "count": 92,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 829,
+  "count": 830,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-22",
