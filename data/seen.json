@@ -559,6 +559,13 @@
 "fp": "asml|lean operational excellence process coordinator",
 "status": "Low"
 },
+"asml:/job/Dallas-TX-USA/Internship---FSE_J-00358432": {
+"dk": "asml|fse|dallastxusa",
+"first": "2026-11-23T19:01Z",
+"fp": "asml|fse",
+"st": "TX",
+"status": "Possible"
+},
 "asml:/job/Hillsboro-OR-USA/Internship---Diagnostics-Engineer_J-00358468": {
 "dk": "asml|diagnostics engineer|hillsboroorusa",
 "first": "2026-11-23T18:01Z",
