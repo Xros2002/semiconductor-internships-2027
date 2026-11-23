@@ -4960,6 +4960,27 @@
 "fp": "seagate|development off shift engineering",
 "status": "Strong"
 },
+"seagate:15558": {
+"dk": "seagate|dna data storage research|shakopeemnusa",
+"first": "2026-11-23T20:01Z",
+"fp": "seagate|dna data storage research",
+"st": "MN",
+"status": "Low"
+},
+"seagate:15559": {
+"dk": "seagate|dna data storage research advanced degree|shakopeemnusa",
+"first": "2026-11-23T20:01Z",
+"fp": "seagate|dna data storage research advanced degree",
+"st": "MN",
+"status": "Low"
+},
+"seagate:15560": {
+"dk": "seagate|integrated photonics research advanced degrees|shakopeemnusa",
+"first": "2026-11-23T20:01Z",
+"fp": "seagate|integrated photonics research advanced degrees",
+"st": "MN",
+"status": "Possible"
+},
 "sharkninja:4713783006": {
 "first": "2026-11-13T18:02Z",
 "fp": "sharkninja|mechanical engineering opportunities jan jun",
