@@ -4216,6 +4216,12 @@
 "fp": "northrop grumman|systems engineer dulles va or mclean va",
 "status": "Low"
 },
+"nvidia:/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233": {
+"dk": "nvidia|applied research|armeniayerevan",
+"first": "2026-11-23T08:31Z",
+"fp": "nvidia|applied research",
+"status": "skip:not-us"
+},
 "nvidia:/job/Armenia-Yerevan/Performance-Testing-Engineering-Intern---2027_JR2028481-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|performance testing engineering",
