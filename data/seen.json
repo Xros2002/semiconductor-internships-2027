@@ -2491,6 +2491,13 @@
 "fp": "hewlett packard enterprise|management",
 "status": "Low"
 },
+"hpe:/job/San-Jose-California-United-States-of-America/Networking---Cybersecurity-Intern_1214058": {
+"dk": "hewlett packard enterprise|networking cybersecurity|sanjosecaliforniauniteds",
+"first": "2026-11-23T01:31Z",
+"fp": "hewlett packard enterprise|networking cybersecurity",
+"st": "CA",
+"status": "Low"
+},
 "hpe:/job/San-Jose-California-United-States-of-America/Wireless-Hardware-Engineering-Intern_1218701": {
 "first": "2026-11-13T18:02Z",
 "fp": "hewlett packard enterprise|wireless hardware engineering",
@@ -2599,6 +2606,13 @@
 "hpe:/job/Westford-Massachusetts-United-States-of-America/Hardware-Engineering-Intern_1214170": {
 "first": "2026-11-13T18:02Z",
 "fp": "hewlett packard enterprise|hardware engineering",
+"status": "Low"
+},
+"hpe:/job/Westford-Massachusetts-United-States-of-America/Networking---Cybersecurity-Intern_1214057": {
+"dk": "hewlett packard enterprise|networking cybersecurity|westfordmassachusettsuni",
+"first": "2026-11-23T01:31Z",
+"fp": "hewlett packard enterprise|networking cybersecurity",
+"st": "MA",
 "status": "Low"
 },
 "hpe:/job/Westford-Massachusetts-United-States-of-America/Product-Line-Manager-Intern---Photonics---Optical-Networking_1214207": {
