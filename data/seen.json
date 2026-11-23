@@ -2445,6 +2445,13 @@
 "fp": "hp|enterprise operations engineering",
 "status": "Possible"
 },
+"hp:/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1": {
+"dk": "hp|personal systems engineering|springtexasunitedstateso",
+"first": "2026-11-23T15:31Z",
+"fp": "hp|personal systems engineering",
+"st": "TX",
+"status": "Low"
+},
 "hp:/job/Spring-Texas-United-States-of-America/Product-Management-Intern_UNI4358-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "hp|product management",
@@ -3787,6 +3794,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "micron|system engineer hbm",
 "status": "Low"
+},
+"micron:/job/Boise-ID---Main-Site/Intern--Technology---AMAIS_JR118211": {
+"dk": "micron|technology amais|boiseidmainsite",
+"first": "2026-11-23T15:31Z",
+"fp": "micron|technology amais",
+"st": "ID",
+"status": "Strong"
 },
 "micron:/job/Boise-ID---North-Office/Intern---Front-End-Materials-Category-Supplier-Manager--CSM-_JR116161": {
 "first": "2026-11-13T18:02Z",
