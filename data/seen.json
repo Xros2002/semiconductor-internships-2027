@@ -3610,6 +3610,12 @@
 "fp": "microchip|engineering applications",
 "status": "Low"
 },
+"microchip:/job/OR---Gresham/Intern-Equipment-Technician_R4577-26": {
+"dk": "microchip|equipment technician|orgresham",
+"first": "2026-11-23T08:01Z",
+"fp": "microchip|equipment technician",
+"status": "Possible"
+},
 "microchip:/job/TX---Houston---Compaq-Center-Dr/Intern-Engineering--Applications-_R3714-26": {
 "first": "2026-11-13T17:24Z",
 "fp": "microchip|engineering applications",
@@ -4857,6 +4863,12 @@
 "dk": "silicon labs|iot applications|budapest",
 "first": "2026-11-16T16:01Z",
 "fp": "silicon labs|iot applications",
+"status": "skip:not-us"
+},
+"silabs:/job/Espoo/Summer-Internship--Module-Hardware-2027_21196-1": {
+"dk": "silicon labs|module hardware|espoo",
+"first": "2026-11-23T08:01Z",
+"fp": "silicon labs|module hardware",
 "status": "skip:not-us"
 },
 "silabs:/job/Oslo/Validation-Engineering-Summer-Internship-2027_21192": {
