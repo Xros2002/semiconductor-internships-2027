@@ -6166,6 +6166,13 @@
 "fp": "zebra|us management",
 "status": "Low"
 },
+"zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WWAN-Cellular-Engineer_JR103951": {
+"dk": "zebra|us wwan cellular engineer|holtsvillenewyork",
+"first": "2026-11-23T15:01Z",
+"fp": "zebra|us wwan cellular engineer",
+"st": "NY",
+"status": "Low"
+},
 "zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103652": {
 "first": "2026-11-13T18:02Z",
 "fp": "zebra|us product management",
