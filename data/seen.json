@@ -2433,6 +2433,12 @@
 "fp": "hewlett packard enterprise|technology consulting",
 "status": "skip:not-us"
 },
+"hpe:/job/Bengaluru-Karntaka-India/External-Intern_1215609-2": {
+"dk": "hewlett packard enterprise|external|bengalurukarntakaindia",
+"first": "2026-11-23T13:01Z",
+"fp": "hewlett packard enterprise|external",
+"status": "skip:not-us"
+},
 "hpe:/job/Bloomington-Minnesota-United-States-of-America/Infrastructure-Deployment-Automation-Intern_1213406": {
 "first": "2026-11-13T18:02Z",
 "fp": "hewlett packard enterprise|infrastructure deployment automation",
