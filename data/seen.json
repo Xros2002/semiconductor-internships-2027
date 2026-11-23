@@ -3690,6 +3690,13 @@
 "fp": "marvell|digital ic design",
 "status": "skip:not-us"
 },
+"marvell:/job/Irvine-CA/AMS-CAD-Engineer-Intern_2604571": {
+"dk": "marvell|ams cad engineer|irvineca",
+"first": "2026-11-23T20:31Z",
+"fp": "marvell|ams cad engineer",
+"st": "CA",
+"status": "Possible"
+},
 "marvell:/job/Petah-Tikva/System-Chip-Validation-Intern_2604495": {
 "first": "2026-11-13T17:24Z",
 "fp": "marvell|system chip validation",
@@ -4704,6 +4711,13 @@
 "samsung-research:7005136002": {
 "first": "2026-11-13T18:02Z",
 "fp": "samsung research america|don t see internships you are looking for",
+"status": "Low"
+},
+"samsung-research:8955802002": {
+"dk": "samsung research america|computer vision|clydeavenuemountainviewc",
+"first": "2026-11-23T20:31Z",
+"fp": "samsung research america|computer vision",
+"st": "CA",
 "status": "Low"
 },
 "samsung-semi:8046795003": {
