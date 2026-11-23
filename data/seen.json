@@ -4319,6 +4319,13 @@
 "fp": "northrop grumman|manufacturing engineer salt lake city ut",
 "status": "Possible"
 },
+"northrop:/job/United-States-Virginia-Chantilly/XMLNAME-2027-Software-Engineer-Intern---Chantilly-VA_R10255633": {
+"dk": "northrop grumman|systems engineer chantilly va|unitedstatesvirginiachan",
+"first": "2026-11-23T17:31Z",
+"fp": "northrop grumman|systems engineer chantilly va",
+"st": "VA",
+"status": "Low"
+},
 "northrop:/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Manufacturing-Engineering-Intern---Charlottesville-VA_R10260251": {
 "dk": "northrop grumman|manufacturing engineering charlottesville va|unitedstatesvirginiachar",
 "first": "2026-11-13T18:02Z",
