@@ -2776,6 +2776,13 @@
 "fp": "integra|engineering",
 "status": "Strong"
 },
+"intel:/job/US-Arizona-Phoenix/SATAS-Graduate-Research-Intern---Modeling-and-Simulation_JR0287092": {
+"dk": "intel|satas research modeling and simulation|usarizonaphoenix",
+"first": "2026-11-23T16:31Z",
+"fp": "intel|satas research modeling and simulation",
+"st": "AZ",
+"status": "Strong"
+},
 "intel:/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533": {
 "first": "2026-11-13T17:24Z",
 "fp": "intel|ai hardware engineering",
@@ -3829,6 +3836,13 @@
 "dk": "micron|ssd hardware engineering|longmontmaxofficeco",
 "first": "2026-11-17T22:01Z",
 "fp": "micron|ssd hardware engineering",
+"status": "Possible"
+},
+"micron:/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440": {
+"dk": "micron|dram pe|manassasvafab",
+"first": "2026-11-23T16:31Z",
+"fp": "micron|dram pe",
+"st": "VA",
 "status": "Possible"
 },
 "micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116717": {
