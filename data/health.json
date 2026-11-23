@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 26,
+  "count": 86,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 154,
+  "count": 153,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 96,
+  "count": 102,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 71,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 16,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 11,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 801,
+  "count": 800,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
