@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 67,
+  "count": 63,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 44,
+  "count": 109,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -730,12 +730,11 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-23T10:01Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 16,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-23",
-  "ok": false,
+  "ok": true,
   "sig": "6854f15a42"
  },
  "samsung-research": {
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 807,
+  "count": 802,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
