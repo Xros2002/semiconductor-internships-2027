@@ -30,6 +30,13 @@
 "fp": "analog devices|product applications",
 "status": "Low"
 },
+"adi:/job/US-CA-San-Jose-Rio-Robles/Robot-Learning-Engineer-Intern_R269543": {
+"dk": "analog devices|robot learning engineer|uscasanjoseriorobles",
+"first": "2026-11-23T17:01Z",
+"fp": "analog devices|robot learning engineer",
+"st": "CA",
+"status": "Low"
+},
 "adi:/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506": {
 "dk": "analog devices|advanced algorithms research|usmaboston",
 "first": "2026-11-13T17:24Z",
@@ -450,6 +457,13 @@
 "first": "2026-11-19T01:26Z",
 "fp": "ametek|manufacturing engineer",
 "status": "Possible"
+},
+"ametek:1453040800": {
+"dk": "ametek|mechanical engineering|suwaneegaus",
+"first": "2026-11-23T17:01Z",
+"fp": "ametek|mechanical engineering",
+"st": "GA",
+"status": "skip:repost"
 },
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
@@ -1387,6 +1401,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|materials solutions engineering",
 "status": "Possible"
+},
+"entegris:/job/Aurora-IL/Nanoparticle-Research-Associate-Co-Op_REQ-14493": {
+"dk": "entegris|nanoparticle research associate|aurorail",
+"first": "2026-11-23T17:01Z",
+"fp": "entegris|nanoparticle research associate",
+"st": "IL",
+"status": "Low"
 },
 "entegris:/job/Aurora-IL/Research-Associate-Co-Op---ICPS_REQ-14482": {
 "dk": "entegris|research associate icps|aurorail",
@@ -6068,6 +6089,13 @@
 "dk": "vertiv|engineering|delawareohunitedstates",
 "first": "2026-11-13T18:02Z",
 "fp": "vertiv|engineering",
+"status": "Possible"
+},
+"vertiv:20286643": {
+"dk": "vertiv|engineering dc power systems|lorainohunitedstates",
+"first": "2026-11-23T17:01Z",
+"fp": "vertiv|engineering dc power systems",
+"st": "OH",
 "status": "Possible"
 },
 "vishay:/job/Columbus-NE/Process-Engineer-Intern_JR-20358-1": {
