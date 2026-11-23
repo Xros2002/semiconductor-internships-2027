@@ -67,6 +67,8 @@ _YEAR = re.compile(r"\b(20[2-3]\d)\b")
 
 _PHD = re.compile(r"\bph\.?\s?d\b|\bdoctoral\b", re.I)
 _MASTERS = re.compile(r"\b(m\.?s\.?|master'?s?|masters|m\.?eng|graduate|mba)\b", re.I)
+# "Currently pursuing a Bachelor's degree", with no word of Master's or graduate study
+_BS_STUDENT = re.compile(r"pursuing (?:an? )?(?:bachelor'?s?|b\.?s\.?|undergraduate|associate'?s?)\b", re.I)
 _BACHELORS = re.compile(r"\b(b\.?s\.?|bachelor'?s?|bachelors|undergrad|undergraduate|b\.?tech)\b", re.I)
 
 
@@ -277,5 +279,7 @@ class Matcher:
             flags.append("matched on title only")
         if where is None:
             flags.append("location not shown – check it's in the US")
+        if self.degree == "ms" and _BS_STUDENT.search(desc or "") and not _MASTERS.search(desc or ""):
+            flags.append("asks for Bachelor's students only")
         job.flags = flags
         return None

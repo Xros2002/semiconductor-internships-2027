@@ -451,6 +451,22 @@ class Units(unittest.TestCase):
         self.assertEqual(a, dup_key("KLA (university)", "Packaging Engineering Intern", "Milpitas, CA"))
         self.assertNotEqual(a, dup_key("KLA", "Packaging Engineering Intern", "Ann Arbor, MI"))
 
+    def test_bachelors_only_description_is_flagged(self):
+        import tomllib
+        from tracker.match import Matcher
+        from tracker.models import Job
+        m = Matcher(tomllib.load(open(REPO / "config" / "profile.toml", "rb")))
+        j = Job(source="x", company="Micron", job_id="1", title="Equipment Engineer Intern", url="u",
+                location="Manassas, VA", description="Currently pursuing a Bachelor's degree in Mechanical Engineering. "
+                "Equipment reliability, vacuum systems, cleanroom, manufacturing.", detail_loaded=True)
+        m.evaluate(j)
+        self.assertIn("asks for Bachelor's students only", j.flags)
+        j2 = Job(source="x", company="Micron", job_id="2", title="Equipment Engineer Intern", url="u",
+                 location="Manassas, VA", description="Currently pursuing a Bachelor's or Master's degree. "
+                 "Equipment reliability, vacuum systems, cleanroom, manufacturing.", detail_loaded=True)
+        m.evaluate(j2)
+        self.assertNotIn("asks for Bachelor's students only", j2.flags)
+
     def test_title_gate(self):
         self.assertIsNone(self.gate("Thermal Engineering Intern"))
         self.assertIsNone(self.gate("Electrical/Mechanical Engineering Co-op"))
