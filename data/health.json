@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 133,
+  "count": 132,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -145,7 +145,7 @@
  },
  "cadence": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 78,
+  "count": 77,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 12,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 769,
+  "count": 768,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",

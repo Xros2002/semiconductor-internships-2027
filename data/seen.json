@@ -2437,6 +2437,13 @@
 "fp": "hemlock|manufacturing systems software developer",
 "status": "Low"
 },
+"honeywell:159367": {
+"dk": "honeywell|energy utilities software product design ai development or|raleighncunitedstates",
+"first": "2026-11-23T19:31Z",
+"fp": "honeywell|energy utilities software product design ai development or",
+"st": "NC",
+"status": "Possible"
+},
 "honeywell:159658": {
 "first": "2026-11-13T18:02Z",
 "fp": "honeywell|product management mba",
@@ -5785,6 +5792,13 @@
 "dk": "skyworks|industrial engineering|richardsonusa",
 "first": "2026-11-19T03:31Z",
 "fp": "skyworks|industrial engineering",
+"status": "Low"
+},
+"skyworks:79152": {
+"dk": "skyworks|product engineering june dec 27|irvinecausa",
+"first": "2026-11-23T19:31Z",
+"fp": "skyworks|product engineering june dec 27",
+"st": "CA",
 "status": "Low"
 },
 "solidigm:744000147613779": {
