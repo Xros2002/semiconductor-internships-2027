@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 86,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 31,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 80,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 62,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 70,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 25,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 8,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 794,
+  "count": 783,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 199,
+  "count": 198,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",

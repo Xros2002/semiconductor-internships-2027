@@ -3802,6 +3802,13 @@
 "st": "ID",
 "status": "Strong"
 },
+"micron:/job/Boise-ID---Main-Site/Intern--Technology---AMAIS_JR118214": {
+"dk": "micron|technology amais|boiseidmainsite",
+"first": "2026-11-23T16:01Z",
+"fp": "micron|technology amais",
+"st": "ID",
+"status": "Strong"
+},
 "micron:/job/Boise-ID---North-Office/Intern---Front-End-Materials-Category-Supplier-Manager--CSM-_JR116161": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|front end materials category supplier manager csm",
@@ -3824,6 +3831,13 @@
 "fp": "micron|ssd hardware engineering",
 "status": "Possible"
 },
+"micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116717": {
+"dk": "micron|equipment engineer vmec|manassasvafab",
+"first": "2026-11-23T16:01Z",
+"fp": "micron|equipment engineer vmec",
+"st": "VA",
+"status": "Strong"
+},
 "micron:/job/Manassas-VA----Fab-6/Intern---Equipment-Engineer_JR114818": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|equipment engineer",
@@ -3833,6 +3847,27 @@
 "first": "2026-11-13T18:02Z",
 "fp": "micron|supply management analyst",
 "status": "Low"
+},
+"micron:/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116720": {
+"dk": "micron|process engineer vmec|manassasvafab",
+"first": "2026-11-23T16:01Z",
+"fp": "micron|process engineer vmec",
+"st": "VA",
+"status": "Strong"
+},
+"micron:/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116721": {
+"dk": "micron|process engineer vmec|manassasvafab",
+"first": "2026-11-23T16:01Z",
+"fp": "micron|process engineer vmec",
+"st": "VA",
+"status": "Possible"
+},
+"micron:/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116722": {
+"dk": "micron|process engineer vmec|manassasvafab",
+"first": "2026-11-23T16:01Z",
+"fp": "micron|process engineer vmec",
+"st": "VA",
+"status": "Strong"
 },
 "micron:/job/Meridian-ID/Intern---Supply-Management-Analyst_JR115942": {
 "first": "2026-11-13T18:02Z",
