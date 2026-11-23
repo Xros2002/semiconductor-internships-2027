@@ -583,6 +583,13 @@
 "fp": "asml|field service engineer",
 "status": "Possible"
 },
+"asml:/job/Lehi-UT-USA/Internship---FSE_J-00358433": {
+"dk": "asml|fse|lehiutusa",
+"first": "2026-11-23T18:31Z",
+"fp": "asml|fse",
+"st": "UT",
+"status": "Possible"
+},
 "asml:/job/N-Phoenix-AZ-USA/Internship---EUV-sustaining-team_J-00354056": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|euv sustaining team",
@@ -6281,6 +6288,13 @@
 "zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103652": {
 "first": "2026-11-13T18:02Z",
 "fp": "zebra|us product management",
+"status": "Low"
+},
+"zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660": {
+"dk": "zebra|us product management|lincolnshireillinois",
+"first": "2026-11-23T18:31Z",
+"fp": "zebra|us product management",
+"st": "IL",
 "status": "Low"
 },
 "zebra:/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Social-Media_JR103617": {
