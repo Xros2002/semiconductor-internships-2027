@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 14,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 26,
+  "count": 87,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 155,
+  "count": 156,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 134,
+  "count": 133,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 12,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 43,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 109,
+  "count": 41,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 72,
+  "count": 73,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 15,
+  "count": 32,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -532,7 +532,7 @@
  },
  "lumentum": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 71,
+  "count": 92,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 15,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -730,7 +730,7 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 776,
+  "count": 772,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-23",
