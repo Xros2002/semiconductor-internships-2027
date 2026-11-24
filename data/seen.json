@@ -4648,6 +4648,13 @@
 "fp": "panasonic north america|customs compliance",
 "status": "Low"
 },
+"polar:/job/Bloomington-MN-USA/Project-Management-Intern_R3834": {
+"dk": "polar|project management|bloomingtonmnusa",
+"first": "2026-11-24T16:01Z",
+"fp": "polar|project management",
+"st": "MN",
+"status": "Low"
+},
 "qnity:250032W": {
 "first": "2026-11-13T18:02Z",
 "fp": "qnity dupont electronics|qnity operator machine operator",
