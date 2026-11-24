@@ -3361,6 +3361,13 @@
 "fp": "kla university|product development engineering",
 "status": "Strong"
 },
+"kla-ur:/job/Phoenix-AZ/Service-Support-Intern_2643372": {
+"dk": "kla|service support|phoenixaz",
+"first": "2026-11-24T19:31Z",
+"fp": "kla university|service support",
+"st": "AZ",
+"status": "Low"
+},
 "kla-ur:/job/USA-MI-Ann-Arbor-KLA/Human-Resource-Intern_2639645": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|human resource",
@@ -3517,6 +3524,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "kla|product development engineering",
 "status": "Strong"
+},
+"kla:/job/Phoenix-AZ/Service-Support-Intern_2643372-1": {
+"dk": "kla|service support|phoenixaz",
+"first": "2026-11-24T19:31Z",
+"fp": "kla|service support",
+"st": "AZ",
+"status": "Low"
 },
 "kla:/job/USA-MI-Ann-Arbor-KLA/Human-Resource-Intern_2639645-1": {
 "first": "2026-11-13T17:24Z",

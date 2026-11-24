@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 8,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 75,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 53,
+  "count": 54,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 93,
+  "count": 94,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 13,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -748,7 +748,7 @@
  },
  "samsung-semi": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 747,
+  "count": 746,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -937,7 +937,7 @@
  },
  "tenstorrent-u": {
   "alerted": false,
-  "count": 13,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
