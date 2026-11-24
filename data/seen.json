@@ -4338,6 +4338,13 @@
 "fp": "northrop grumman|wafer processing engineering saint charles mo",
 "status": "skip:term:stale-description"
 },
+"northrop:/job/United-States-Oklahoma-Oklahoma-City/XMLNAME-2027-Intern-Test---Evaluation-Oklahoma-City--Part-Time-_R10261915": {
+"dk": "northrop grumman|test evaluation oklahoma city part time|unitedstatesoklahomaokla",
+"first": "2026-11-24T04:01Z",
+"fp": "northrop grumman|test evaluation oklahoma city part time",
+"st": "OK",
+"status": "Low"
+},
 "northrop:/job/United-States-Remote/XMLNAME-2027-Critical-Skills-Development-Intern---Remote_R10261601": {
 "dk": "northrop grumman|critical skills development remote|unitedstatesremote",
 "first": "2026-11-20T15:31Z",
