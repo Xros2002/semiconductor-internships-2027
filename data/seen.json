@@ -4316,6 +4316,20 @@
 "fp": "northrop grumman|manufacturing engineering elkridge md",
 "status": "Possible"
 },
+"northrop:/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Intern---Linthicum-MD_R10261959": {
+"dk": "northrop grumman|computer systems linthicum md|unitedstatesmarylandlint",
+"first": "2026-11-24T17:31Z",
+"fp": "northrop grumman|computer systems linthicum md",
+"st": "MD",
+"status": "Low"
+},
+"northrop:/job/United-States-Maryland-Linthicum/XMLNAME-2027-Cybersecurity-Intern---Linthicum-MD_R10261960": {
+"dk": "northrop grumman|cybersecurity linthicum md|unitedstatesmarylandlint",
+"first": "2026-11-24T17:31Z",
+"fp": "northrop grumman|cybersecurity linthicum md",
+"st": "MD",
+"status": "Low"
+},
 "northrop:/job/United-States-Maryland-Linthicum/XMLNAME-2027-Global-Trade-Intern---Linthicum-MD_R10261149": {
 "dk": "northrop grumman|global trade linthicum md|unitedstatesmarylandlint",
 "first": "2026-11-17T21:35Z",

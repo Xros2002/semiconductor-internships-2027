@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 16,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 32,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 42,
+  "count": 41,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 77,
+  "count": 74,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 68,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 38,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 89,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 0,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 11,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 753,
+  "count": 751,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 197,
+  "count": 196,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
