@@ -4254,6 +4254,13 @@
 "fp": "northrop grumman|propulsion test engineer edwards afb ca",
 "status": "Possible"
 },
+"northrop:/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Digital-Engineer-Intern---Manhattan-Beach-CA_R10262090": {
+"dk": "northrop grumman|digital engineer manhattan beach ca|unitedstatescaliforniama",
+"first": "2026-11-24T23:31Z",
+"fp": "northrop grumman|digital engineer manhattan beach ca",
+"st": "CA",
+"status": "Low"
+},
 "northrop:/job/United-States-California-Northridge/XMLNAME-2027-Materials---Process-Engineering-Intern---Northridge-CA_R10260526": {
 "dk": "northrop grumman|materials process engineering northridge ca|unitedstatescaliforniano",
 "first": "2026-11-13T18:02Z",
