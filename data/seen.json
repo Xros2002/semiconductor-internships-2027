@@ -2910,6 +2910,12 @@
 "fp": "jabil|mechanical system architect",
 "status": "Possible"
 },
+"jabil:/job/Chihuahua/PURCHASING-INTERN-SCHOLARSHIP_J2469851": {
+"dk": "jabil|purchasing scholarship|chihuahua",
+"first": "2026-11-24T21:01Z",
+"fp": "jabil|purchasing scholarship",
+"status": "skip:not-us"
+},
 "jabil:/job/Clinton-MA/Metrology---Quality-Technician---Internship---Co-op_J2467577": {
 "first": "2026-11-13T18:02Z",
 "fp": "jabil|metrology quality technician",

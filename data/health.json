@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 20,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 26,
+  "count": 86,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 80,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 127,
+  "count": 126,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 16,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 67,
+  "count": 87,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 17,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 742,
+  "count": 741,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
