@@ -921,6 +921,11 @@
 "fp": "bae systems|contracts cedar rapids ia",
 "status": "skip:posted-earlier"
 },
+"bae:131590BR": {
+"first": "2026-11-24T22:01Z",
+"fp": "bae systems|contracts fort wayne in",
+"status": "skip:posted-earlier"
+},
 "bae:131670BR": {
 "first": "2026-11-21T06:01Z",
 "fp": "bae systems|industrial engineering ii nashua nh",
@@ -3217,6 +3222,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|applications engineering",
 "status": "Low"
+},
+"kla-ur:/job/Ann-Arbor-MI/Internship--Flow--Thermal-and-Structural-Modeling_2642808": {
+"dk": "kla|flow thermal and structural modeling|annarbormi",
+"first": "2026-11-24T22:01Z",
+"fp": "kla university|flow thermal and structural modeling",
+"st": "MI",
+"status": "Strong"
 },
 "kla-ur:/job/Ann-Arbor-MI/Internship--Physics-Modeling-and-Simulations_2642807": {
 "dk": "kla|physics modeling and simulations|annarbormi",

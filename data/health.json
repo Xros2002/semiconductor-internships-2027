@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 16,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 126,
+  "count": 125,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 40,
+  "count": 39,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 84,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 29,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 94,
+  "count": 95,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 45,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 741,
+  "count": 739,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
