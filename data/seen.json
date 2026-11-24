@@ -1220,6 +1220,13 @@
 "st": "NY",
 "status": "Low"
 },
+"corning:1443511500": {
+"dk": "corning|aviation maintenance technician|bigflatsnyus",
+"first": "2026-11-24T08:31Z",
+"fp": "corning|aviation maintenance technician",
+"st": "NY",
+"status": "Possible"
+},
 "corning:1444495300": {
 "first": "2026-11-13T17:24Z",
 "fp": "corning|packaging engineer 6 month",
@@ -5944,6 +5951,11 @@
 "first": "2026-11-18T03:31Z",
 "fp": "synopsys incl ansys|req 19785 infrastructure",
 "status": "skip:not-us"
+},
+"synopsys:19801": {
+"first": "2026-11-24T08:31Z",
+"fp": "synopsys incl ansys|materials data year in industry",
+"status": "skip:posted-earlier"
 },
 "synopsys:19808": {
 "first": "2026-11-23T13:31Z",
