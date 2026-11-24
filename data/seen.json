@@ -548,6 +548,13 @@
 "fp": "asml|learning operations continuous improvement",
 "status": "Low"
 },
+"asml:/job/Chandler-AZ-USA/Internship---Sustaining-Operations---Digital-Solutions-Specialist_J-00357869": {
+"dk": "asml|sustaining operations digital solutions specialist|chandlerazusa",
+"first": "2026-11-24T15:31Z",
+"fp": "asml|sustaining operations digital solutions specialist",
+"st": "AZ",
+"status": "Possible"
+},
 "asml:/job/Chandler-AZ-USA/Internship--Chandler-CS-DUV---EUV_J-00357416": {
 "dk": "asml|chandler cs duv euv|chandlerazusa",
 "first": "2026-11-20T21:31Z",
@@ -5951,6 +5958,11 @@
 "first": "2026-11-18T03:31Z",
 "fp": "synopsys incl ansys|req 19785 infrastructure",
 "status": "skip:not-us"
+},
+"synopsys:19787": {
+"first": "2026-11-24T15:31Z",
+"fp": "synopsys incl ansys|r amp d fracture mechanics",
+"status": "skip:posted-earlier"
 },
 "synopsys:19801": {
 "first": "2026-11-24T08:31Z",
