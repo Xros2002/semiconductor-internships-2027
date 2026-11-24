@@ -648,6 +648,13 @@
 "fp": "asml|optical engineering",
 "status": "Strong"
 },
+"asml:/job/San-Diego-CA-USA/Internship---Optical-and-Metrology-Engineering_J-00358248": {
+"dk": "asml|optical and metrology engineering|sandiegocausa",
+"first": "2026-11-24T19:01Z",
+"fp": "asml|optical and metrology engineering",
+"st": "CA",
+"status": "Possible"
+},
 "asml:/job/San-Diego-CA-USA/Internship---Test-and-Measurement-Facilities--Liquid-Metal-Erosion-_J-00357423": {
 "dk": "asml|test and measurement facilities liquid metal erosion|sandiegocausa",
 "first": "2026-11-18T22:31Z",
@@ -2257,6 +2264,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|device engineering silicon photonics",
 "status": "Possible"
+},
+"globalfoundries:/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2605131": {
+"dk": "globalfoundries|device engineering silicon photonics|usanewyorkmalta",
+"first": "2026-11-24T19:01Z",
+"fp": "globalfoundries|device engineering silicon photonics",
+"st": "NY",
+"status": "Low"
 },
 "globalfoundries:/job/USA---New-York---Malta/Environmental-Engineering-Intern--Summer-2027-_JR-2604239": {
 "first": "2026-11-13T17:24Z",
@@ -5048,6 +5062,27 @@
 "dk": "seagate|integrated photonics research advanced degrees|shakopeemnusa",
 "first": "2026-11-23T20:01Z",
 "fp": "seagate|integrated photonics research advanced degrees",
+"st": "MN",
+"status": "Possible"
+},
+"seagate:15692": {
+"dk": "seagate|optics photonics engineering|shakopeemnusa",
+"first": "2026-11-24T19:01Z",
+"fp": "seagate|optics photonics engineering",
+"st": "MN",
+"status": "Strong"
+},
+"seagate:15693": {
+"dk": "seagate|physical intelligence engineering|shakopeemnusa",
+"first": "2026-11-24T19:01Z",
+"fp": "seagate|physical intelligence engineering",
+"st": "MN",
+"status": "Low"
+},
+"seagate:15694": {
+"dk": "seagate|physical intelligence engineering|shakopeemnusa",
+"first": "2026-11-24T19:01Z",
+"fp": "seagate|physical intelligence engineering",
 "st": "MN",
 "status": "Possible"
 },
