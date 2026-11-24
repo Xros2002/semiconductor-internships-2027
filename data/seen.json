@@ -1309,6 +1309,13 @@
 "fp": "corning|environmental health and safety",
 "status": "Possible"
 },
+"corning:1453646800": {
+"dk": "corning|organic materials|corningnyus",
+"first": "2026-11-24T23:01Z",
+"fp": "corning|organic materials",
+"st": "NY",
+"status": "Low"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",

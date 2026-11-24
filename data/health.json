@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 20,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -505,7 +505,7 @@
  },
  "lightmatter": {
   "alerted": false,
-  "count": 22,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 17,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -766,7 +766,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 119,
+  "count": 118,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 738,
+  "count": 737,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
