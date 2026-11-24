@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 86,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 5,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 126,
+  "count": 127,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 182,
+  "count": 183,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 23,
+  "count": 75,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 25,
+  "count": 45,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 746,
+  "count": 742,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
@@ -901,7 +901,7 @@
  },
  "synopsys": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-24",
