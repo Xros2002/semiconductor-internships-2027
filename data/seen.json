@@ -668,6 +668,13 @@
 "fp": "asml|test and measurement facilities liquid metal erosion",
 "status": "Possible"
 },
+"asml:/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Controls_J-00358421": {
+"dk": "asml|timing and energy controls|sandiegocausa",
+"first": "2026-11-25T19:01Z",
+"fp": "asml|timing and energy controls",
+"st": "CA",
+"status": "Possible"
+},
 "asml:/job/San-Jose-CA-USA/Internship---Imaging-Physics-R-D_J-00357006": {
 "dk": "asml|imaging physics r d|sanjosecausa",
 "first": "2026-11-13T18:02Z",
