@@ -3018,6 +3018,12 @@
 "fp": "jabil|engineering internships salt lake city ut",
 "status": "Low"
 },
+"jabil:/job/Santo-Domingo/Document-Control-Intern_J2472935": {
+"dk": "jabil|document control|santodomingo",
+"first": "2026-11-25T15:01Z",
+"fp": "jabil|document control",
+"status": "skip:not-us"
+},
 "jabil:/job/St-PetersburgTampa-FL/Computer-Systems-Analyst-Intern_J2464586-1": {
 "first": "2026-11-13T18:02Z",
 "fp": "jabil|computer systems analyst",
