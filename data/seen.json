@@ -4595,6 +4595,20 @@
 "fp": "northrop grumman|systems engineer dulles va or mclean va",
 "status": "Low"
 },
+"northrop:/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262127": {
+"dk": "northrop grumman|computer systems|unitedstatesvirginiafall",
+"first": "2026-11-25T15:31Z",
+"fp": "northrop grumman|computer systems",
+"st": "VA",
+"status": "Low"
+},
+"northrop:/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Enterprise-Productivity-Solutions-Intern---Falls-Church-VA_R10262125": {
+"dk": "northrop grumman|enterprise productivity solutions falls church va|unitedstatesvirginiafall",
+"first": "2026-11-25T15:31Z",
+"fp": "northrop grumman|enterprise productivity solutions falls church va",
+"st": "VA",
+"status": "Low"
+},
 "nvidia:/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233": {
 "dk": "nvidia|applied research|armeniayerevan",
 "first": "2026-11-23T08:31Z",
@@ -5207,6 +5221,20 @@
 "fp": "seagate|integrated photonics research advanced degrees",
 "st": "MN",
 "status": "Possible"
+},
+"seagate:15683": {
+"dk": "seagate|wafer thin film development vacuum deposition|bloomingtonmnusa",
+"first": "2026-11-25T15:31Z",
+"fp": "seagate|wafer thin film development vacuum deposition",
+"st": "MN",
+"status": "Strong"
+},
+"seagate:15684": {
+"dk": "seagate|wafer thin film development plating deposition|bloomingtonmnusa",
+"first": "2026-11-25T15:31Z",
+"fp": "seagate|wafer thin film development plating deposition",
+"st": "MN",
+"status": "Strong"
 },
 "seagate:15692": {
 "dk": "seagate|optics photonics engineering|shakopeemnusa",

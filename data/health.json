@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 20,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 126,
+  "count": 125,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 73,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 83,
+  "count": 33,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 31,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 66,
+  "count": 86,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 26,
+  "count": 45,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 24,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 14,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -766,7 +766,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 118,
+  "count": 117,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 717,
+  "count": 714,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
