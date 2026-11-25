@@ -1316,6 +1316,13 @@
 "st": "NY",
 "status": "Low"
 },
+"corning:1453664700": {
+"dk": "corning|organic materials|corningnyus",
+"first": "2026-11-25T01:01Z",
+"fp": "corning|organic materials",
+"st": "NY",
+"status": "Low"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",
@@ -4174,6 +4181,13 @@
 "fp": "microsoft|research quantum applications",
 "status": "Low"
 },
+"microsoft:1970393557079445": {
+"dk": "microsoft|research cxl memory|unitedstatescaliforniamo",
+"first": "2026-11-25T01:01Z",
+"fp": "microsoft|research cxl memory",
+"st": "CA",
+"status": "Low"
+},
 "nintendo:4417163009": {
 "first": "2026-11-13T18:02Z",
 "fp": "nintendo|retail category management",
@@ -4387,6 +4401,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering annapolis md",
 "status": "Strong"
+},
+"northrop:/job/United-States-Maryland-Baltimore/XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103": {
+"dk": "northrop grumman|industrial engineering baltimore md|unitedstatesmarylandbalt",
+"first": "2026-11-25T01:01Z",
+"fp": "northrop grumman|industrial engineering baltimore md",
+"st": "MD",
+"status": "Low"
 },
 "northrop:/job/United-States-Maryland-Baltimore/XMLNAME-2027-Manufacturing-Engineer-Intern---Baltimore-MD_R10261045": {
 "dk": "northrop grumman|manufacturing engineer baltimore md|unitedstatesmarylandbalt",
