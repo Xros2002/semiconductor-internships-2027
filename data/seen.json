@@ -3264,6 +3264,13 @@
 "fp": "kla university|applications engineering",
 "status": "Low"
 },
+"kla-ur:/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325-3": {
+"dk": "kla|computational electromagnetics|annarbormi",
+"first": "2026-11-25T18:31Z",
+"fp": "kla university|computational electromagnetics",
+"st": "MI",
+"status": "Strong"
+},
 "kla-ur:/job/Ann-Arbor-MI/Internship--Flow--Thermal-and-Structural-Modeling_2642808": {
 "dk": "kla|flow thermal and structural modeling|annarbormi",
 "first": "2026-11-24T22:01Z",
@@ -3448,6 +3455,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "kla|applications engineering",
 "status": "Low"
+},
+"kla:/job/Ann-Arbor-MI/Internship--Computational---Electromagnetics_2642325": {
+"dk": "kla|computational electromagnetics|annarbormi",
+"first": "2026-11-25T18:31Z",
+"fp": "kla|computational electromagnetics",
+"st": "MI",
+"status": "Strong"
 },
 "kla:/job/Ann-Arbor-MI/Internship--Flow--Thermal-and-Structural-Modeling_2642808-2": {
 "dk": "kla|flow thermal and structural modeling|annarbormi",
