@@ -3279,6 +3279,13 @@
 "fp": "kla university|prolith applications",
 "status": "Strong"
 },
+"kla-ur:/job/Chandler-AZ/Field-Service-Internship_2643395": {
+"dk": "kla|field service|chandleraz",
+"first": "2026-11-25T00:01Z",
+"fp": "kla university|field service",
+"st": "AZ",
+"status": "Possible"
+},
 "kla-ur:/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569": {
 "dk": "kla|advanced algorithm|milpitasca",
 "first": "2026-11-13T18:02Z",
@@ -3456,6 +3463,13 @@
 "first": "2026-11-18T19:31Z",
 "fp": "kla|prolith applications",
 "status": "Strong"
+},
+"kla:/job/Chandler-AZ/Field-Service-Internship_2643395-1": {
+"dk": "kla|field service|chandleraz",
+"first": "2026-11-25T00:01Z",
+"fp": "kla|field service",
+"st": "AZ",
+"status": "Possible"
 },
 "kla:/job/Milpitas-CA/Advanced-Algorithm-Intern_2641569-1": {
 "dk": "kla|advanced algorithm|milpitasca",
@@ -4261,6 +4275,13 @@
 "st": "CA",
 "status": "Low"
 },
+"northrop:/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Electromechanical-Engineer-Intern---Manhattan-Beach-CA_R10262100": {
+"dk": "northrop grumman|electromechanical engineer manhattan beach ca|unitedstatescaliforniama",
+"first": "2026-11-25T00:01Z",
+"fp": "northrop grumman|electromechanical engineer manhattan beach ca",
+"st": "CA",
+"status": "Low"
+},
 "northrop:/job/United-States-California-Northridge/XMLNAME-2027-Materials---Process-Engineering-Intern---Northridge-CA_R10260526": {
 "dk": "northrop grumman|materials process engineering northridge ca|unitedstatescaliforniano",
 "first": "2026-11-13T18:02Z",
@@ -4354,6 +4375,13 @@
 "fp": "northrop grumman|environmental safety fire protection rolling meadows il",
 "status": "Low"
 },
+"northrop:/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Human-Resource-Intern---Rolling-Meadows-IL_R10262063": {
+"dk": "northrop grumman|human resource rolling meadows il|unitedstatesillinoisroll",
+"first": "2026-11-25T00:01Z",
+"fp": "northrop grumman|human resource rolling meadows il",
+"st": "IL",
+"status": "Low"
+},
 "northrop:/job/United-States-Maryland-Annapolis/XMLNAME-2027-Manufacturing-Engineering-Intern---Annapolis-MD_R10260385": {
 "dk": "northrop grumman|manufacturing engineering annapolis md|unitedstatesmarylandanna",
 "first": "2026-11-13T18:02Z",
@@ -4408,6 +4436,13 @@
 "dk": "northrop grumman|global trade linthicum md|unitedstatesmarylandlint",
 "first": "2026-11-17T21:35Z",
 "fp": "northrop grumman|global trade linthicum md",
+"status": "Low"
+},
+"northrop:/job/United-States-Maryland-Linthicum/XMLNAME-2027-Human-Resource-Intern---Linthicum-MD_R10262069": {
+"dk": "northrop grumman|human resource linthicum md|unitedstatesmarylandlint",
+"first": "2026-11-25T00:01Z",
+"fp": "northrop grumman|human resource linthicum md",
+"st": "MD",
 "status": "Low"
 },
 "northrop:/job/United-States-Maryland-Linthicum/XMLNAME-2027-Project-management-Intern---Linthicum-MD_R10261472": {
@@ -5311,6 +5346,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "corning|haptic metrology stylus tablet development",
 "status": "Possible"
+},
+"simplify:dae50b6f-3c3c-4e59-bfb9-a823062c400b": {
+"dk": "amazon|front end engineer|seattlewachicagoilbellev",
+"first": "2026-11-25T00:01Z",
+"fp": "amazon|front end engineer",
+"st": "WA",
+"status": "Low"
 },
 "simplify:e038b171-9e84-4c1a-af41-0c25c39b27cc": {
 "first": "2026-11-13T17:24Z",
