@@ -544,6 +544,13 @@
 "fp": "asml|field service engineer",
 "status": "Possible"
 },
+"asml:/job/Austin-TX-USA/Internship---Tool-Repair-Center_J-00358466": {
+"dk": "asml|tool repair center|austintxusa",
+"first": "2026-11-25T19:31Z",
+"fp": "asml|tool repair center",
+"st": "TX",
+"status": "Low"
+},
 "asml:/job/Chandler-AZ-USA/Internship---Community-and-Employee-Engagement_J-00355581": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|community and employee engagement",
