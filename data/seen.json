@@ -371,6 +371,13 @@
 "fp": "ametek|junior python developer",
 "status": "Low"
 },
+"ametek:1434493400": {
+"dk": "ametek|mechanical designer|lavalquebeccahva",
+"first": "2026-11-25T09:31Z",
+"fp": "ametek|mechanical designer",
+"st": "CA",
+"status": "skip:term:stale-description"
+},
 "ametek:1436721300": {
 "first": "2026-11-18T22:31Z",
 "fp": "ametek|mechanical engineering",
@@ -1245,6 +1252,13 @@
 "fp": "corning|aviation maintenance technician",
 "st": "NY",
 "status": "Possible"
+},
+"corning:1444011700": {
+"dk": "corning|environmental|paintedpostnyus",
+"first": "2026-11-25T09:31Z",
+"fp": "corning|environmental",
+"st": "NY",
+"status": "Low"
 },
 "corning:1444495300": {
 "first": "2026-11-13T17:24Z",
