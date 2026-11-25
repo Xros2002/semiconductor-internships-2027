@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 150,
+  "count": 146,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 7,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 34,
+  "count": 32,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -217,12 +217,11 @@
  },
  "dell": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-25T12:35Z",
-  "error": "FetchError: HTTP 502 from https://iawmqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
-  "fails": 1,
+  "count": 16,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-25",
-  "ok": false,
+  "ok": true,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -380,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 185,
+  "count": 186,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -434,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 124,
+  "count": 123,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -542,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 86,
+  "count": 66,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 26,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
