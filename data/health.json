@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 26,
+  "count": 86,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 7,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 98,
+  "count": 97,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 32,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 183,
+  "count": 181,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 55,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 24,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
