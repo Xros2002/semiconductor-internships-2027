@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 152,
+  "count": 154,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 83,
+  "count": 84,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 186,
+  "count": 188,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 30,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 65,
+  "count": 85,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 18,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 191,
+  "count": 236,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 709,
+  "count": 703,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 78,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-25",

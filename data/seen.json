@@ -2556,6 +2556,13 @@
 "fp": "hp|placement year uk i ps category",
 "status": "skip:not-us"
 },
+"hp:/job/Rio-Rancho-New-Mexico-United-States-of-America/HP-SalesEDGE-Rotational-Internship-Job-Description_3169060": {
+"dk": "hp|hp salesedge rotational job description|rioranchonewmexicounited",
+"first": "2026-11-25T21:31Z",
+"fp": "hp|hp salesedge rotational job description",
+"st": "NM",
+"status": "Low"
+},
 "hp:/job/Scotts-Valley-California-United-States-of-America/Audio-and-DSP-Development-Engineering-Intern_UNI4508-2": {
 "first": "2026-11-13T18:02Z",
 "fp": "hp|audio and dsp development engineering",
