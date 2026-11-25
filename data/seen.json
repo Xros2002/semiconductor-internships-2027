@@ -1173,6 +1173,13 @@
 "fp": "cisco|consulting engineer i united states",
 "status": "Low"
 },
+"cisco:/job/RTP-North-Carolina-US/Project-Specialist-I--Intern----United-States_2029711-1": {
+"dk": "cisco|project specialist i united states|rtpnorthcarolinaus",
+"first": "2026-11-25T23:01Z",
+"fp": "cisco|project specialist i united states",
+"st": "NC",
+"status": "Low"
+},
 "cisco:/job/RTP-North-Carolina-US/Splunk-Solutions-Engineer--Intern----United-States_2028084": {
 "first": "2026-11-13T18:02Z",
 "fp": "cisco|splunk solutions engineer united states",
