@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 15,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 86,
+  "count": 87,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -244,12 +244,11 @@
  },
  "emd": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-26T03:31Z",
-  "error": "FetchError: Phenom page had no search data (careers.emdgroup.com)",
-  "fails": 1,
+  "count": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-26",
-  "ok": false,
+  "ok": true,
   "sig": "e2a727ed3e"
  },
  "emerson": {
@@ -569,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 19,
+  "count": 44,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 29,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -659,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
