@@ -217,11 +217,12 @@
  },
  "dell": {
   "alerted": false,
-  "count": 16,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-26T01:01Z",
+  "error": "FetchError: HTTP 502 from https://iawmqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
+  "fails": 1,
   "last_ok": "2026-11-26",
-  "ok": true,
+  "ok": false,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -370,7 +371,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 84,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -379,7 +380,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 190,
+  "count": 189,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -424,7 +425,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 28,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -658,7 +659,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 666,
+  "count": 691,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -946,7 +947,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
