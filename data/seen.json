@@ -6268,6 +6268,11 @@
 "fp": "synopsys incl ansys|r amp d validation structural vibrations",
 "status": "skip:posted-earlier"
 },
+"synopsys:19816": {
+"first": "2026-11-26T18:31Z",
+"fp": "synopsys incl ansys|computational fluid dynamics cfd testing",
+"status": "skip:posted-earlier"
+},
 "synopsys:19859": {
 "dk": "synopsys|technical engineering|",
 "first": "2026-11-20T09:01Z",
