@@ -5407,6 +5407,11 @@
 "fp": "silicon labs|validation engineering",
 "status": "skip:not-us"
 },
+"simplify:043e1238-ba2a-410a-8bcb-baa0657e8cf4": {
+"first": "2026-11-26T15:31Z",
+"fp": "zebra|product management",
+"status": "skip:posted-earlier"
+},
 "simplify:090826fc-fc8c-443f-8302-02afa9826799": {
 "dk": "amd|bios engineering|austintx",
 "first": "2026-11-22T11:31Z",
