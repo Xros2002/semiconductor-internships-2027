@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 125,
+  "count": 124,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -217,12 +217,11 @@
  },
  "dell": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-26T01:01Z",
-  "error": "FetchError: HTTP 502 from https://iawmqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
-  "fails": 1,
+  "count": 16,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-26",
-  "ok": false,
+  "ok": true,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -425,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 21,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
@@ -542,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 85,
+  "count": 64,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-26",
