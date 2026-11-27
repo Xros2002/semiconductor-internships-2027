@@ -417,6 +417,13 @@
 "fp": "ametek|mechanical engineering",
 "status": "Strong"
 },
+"ametek:1444773000": {
+"dk": "ametek|engineering coining montvale|montvalenjus",
+"first": "2026-11-27T06:31Z",
+"fp": "ametek|engineering coining montvale",
+"st": "NJ",
+"status": "Low"
+},
 "ametek:1448824200": {
 "dk": "ametek|engineering|piercetoninus",
 "first": "2026-11-13T18:02Z",
@@ -1364,6 +1371,13 @@
 "fp": "corning|organic materials",
 "st": "NY",
 "status": "Low"
+},
+"corning:1453977400": {
+"dk": "corning|r d glass development optical fiber technologies|corningnyus",
+"first": "2026-11-27T06:31Z",
+"fp": "corning|r d glass development optical fiber technologies",
+"st": "NY",
+"status": "Possible"
 },
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
