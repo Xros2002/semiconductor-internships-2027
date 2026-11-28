@@ -29,11 +29,10 @@
  "allegro": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "3a3d0ace1e"
  },
  "amat": {
@@ -176,7 +175,7 @@
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "fbeb041a50"
@@ -192,12 +191,11 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "count": 26,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "b58957bec2"
  },
  "coherent": {
@@ -247,7 +245,7 @@
  },
  "emd": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -292,7 +290,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -310,12 +308,11 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "count": 4,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "4815763085"
  },
  "globalfoundries": {
@@ -376,8 +373,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='hp.wd5.myworkdayjobs.com', port=443): Read timed out. (read timeout=12)",
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "0264ffcb38"
@@ -387,7 +384,7 @@
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "0d0bb22318"
@@ -433,7 +430,7 @@
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "dbd2e3330f"
@@ -488,7 +485,7 @@
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "5075892abe"
@@ -534,7 +531,7 @@
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "2b36fc49e2"
@@ -544,14 +541,14 @@
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "d164348824"
  },
  "marvell": {
   "alerted": false,
-  "count": 62,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -572,7 +569,7 @@
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "6a1180378c"
@@ -654,7 +651,7 @@
   "count": 0,
   "down_since": "2026-11-28T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-11-28",
   "ok": false,
   "sig": "7ee8f14ad0"
@@ -706,7 +703,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -742,12 +739,11 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "count": 20,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "6854f15a42"
  },
  "samsung-research": {
