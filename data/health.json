@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -172,12 +172,11 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 12,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "fbeb041a50"
  },
  "cirrus": {
@@ -191,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 26,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -245,7 +244,7 @@
  },
  "emd": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -371,22 +370,20 @@
  },
  "hp": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='hp.wd5.myworkdayjobs.com', port=443): Read timed out. (read timeout=12)",
-  "fails": 4,
+  "count": 87,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "0264ffcb38"
  },
  "hpe": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 189,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "0d0bb22318"
  },
  "hpiq": {
@@ -427,12 +424,11 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 28,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "dbd2e3330f"
  },
  "keysight": {
@@ -483,11 +479,10 @@
  "lattice": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "5075892abe"
  },
  "lenovo": {
@@ -528,27 +523,25 @@
  },
  "logitech": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 35,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "2b36fc49e2"
  },
  "lumentum": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 13,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "d164348824"
  },
  "marvell": {
   "alerted": false,
-  "count": 82,
+  "count": 62,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -566,17 +559,16 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 8,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "6a1180378c"
  },
  "micron": {
   "alerted": false,
-  "count": 25,
+  "count": 48,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -648,12 +640,11 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 233,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "7ee8f14ad0"
  },
  "onsemi": {
@@ -703,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
