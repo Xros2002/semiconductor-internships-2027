@@ -127,12 +127,11 @@
  },
  "bose": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-11-28T06:31Z",
-  "error": "FetchError: HTTP 500 from https://boseallaboutme.wd503.myworkdayjobs.com/wday/cxs/boseallaboutme/Bose_Careers/jobs",
-  "fails": 1,
+  "count": 12,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-11-28",
-  "ok": false,
+  "ok": true,
   "sig": "e8b8cb09a2"
  },
  "broadcom": {
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 18,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -659,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
