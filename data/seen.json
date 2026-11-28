@@ -378,6 +378,13 @@
 "st": "CA",
 "status": "skip:term:stale-description"
 },
+"ametek:1435733800": {
+"dk": "ametek|engineering|atlantagaus",
+"first": "2026-11-28T08:31Z",
+"fp": "ametek|engineering",
+"st": "GA",
+"status": "skip:repost"
+},
 "ametek:1436721300": {
 "first": "2026-11-18T22:31Z",
 "fp": "ametek|mechanical engineering",
@@ -1235,10 +1242,31 @@
 "fp": "coherent|quality assurance metrology",
 "status": "Possible"
 },
+"corning:1425162800": {
+"dk": "corning|controls|harrodsburgkyus",
+"first": "2026-11-28T08:31Z",
+"fp": "corning|controls",
+"st": "KY",
+"status": "Possible"
+},
 "corning:1425198600": {
 "first": "2026-11-13T17:24Z",
 "fp": "corning|microscopy surface analysis",
 "status": "Low"
+},
+"corning:1425735900": {
+"dk": "corning|quality engineering|harrodsburgkyus",
+"first": "2026-11-28T08:31Z",
+"fp": "corning|quality engineering",
+"st": "KY",
+"status": "Low"
+},
+"corning:1425737000": {
+"dk": "corning|melting forming process engineering|harrodsburgkyus",
+"first": "2026-11-28T08:31Z",
+"fp": "corning|melting forming process engineering",
+"st": "KY",
+"status": "Strong"
 },
 "corning:1431248600": {
 "dk": "corning|purchasing|apodacanlemx",
