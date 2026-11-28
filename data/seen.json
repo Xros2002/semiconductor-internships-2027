@@ -5153,6 +5153,11 @@
 "fp": "seagate|factory sustainable engineering",
 "status": "Low"
 },
+"seagate:15028": {
+"first": "2026-11-28T21:20Z",
+"fp": "seagate|environmental health and safety",
+"status": "skip:absorbed"
+},
 "seagate:15052": {
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|environment social and governance esg sustainability",
@@ -5680,10 +5685,30 @@
 "fp": "skyworks|ic packaging thermal mechanical simulation january june",
 "status": "Strong"
 },
+"skyworks:78225": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|audio systems engineering",
+"status": "skip:absorbed"
+},
+"skyworks:78228": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|test engineering may aug 27",
+"status": "skip:absorbed"
+},
 "skyworks:78237": {
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|quality systems wafer fabs jan june 27",
 "status": "Possible"
+},
+"skyworks:78242": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|rfic design",
+"status": "skip:absorbed"
+},
+"skyworks:78247": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|quality engineering",
+"status": "skip:absorbed"
 },
 "skyworks:78250": {
 "first": "2026-11-13T18:02Z",
@@ -5694,6 +5719,11 @@
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|quality systems wafer fabs june dec 27",
 "status": "Possible"
+},
+"skyworks:78258": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|data engineering may aug 27",
+"status": "skip:absorbed"
 },
 "skyworks:78274": {
 "first": "2026-11-13T18:02Z",
@@ -5770,6 +5800,21 @@
 "fp": "skyworks|rfic design 12 month may 27 april 28",
 "status": "Low"
 },
+"skyworks:78403": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|timing ic validation",
+"status": "skip:absorbed"
+},
+"skyworks:78436": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|yield engineering may aug 27",
+"status": "skip:absorbed"
+},
+"skyworks:78441": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|",
+"status": "skip:absorbed"
+},
 "skyworks:78444": {
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|baw development jan june 27",
@@ -5779,6 +5824,11 @@
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|reliability lab june dec 27",
 "status": "Low"
+},
+"skyworks:78448": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|",
+"status": "skip:absorbed"
 },
 "skyworks:78449": {
 "first": "2026-11-13T18:02Z",
@@ -5840,10 +5890,20 @@
 "fp": "skyworks|acoustic filter design june dec 27",
 "status": "Low"
 },
+"skyworks:78519": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|",
+"status": "skip:absorbed"
+},
 "skyworks:78525": {
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|product engineering jun dec",
 "status": "Low"
+},
+"skyworks:78535": {
+"first": "2026-11-28T21:20Z",
+"fp": "skyworks|",
+"status": "skip:absorbed"
 },
 "skyworks:78538": {
 "dk": "skyworks||austintxusa",
@@ -6354,6 +6414,16 @@
 "fp": "synopsys incl ansys|technical engineering",
 "status": "skip:not-us"
 },
+"te:154190": {
+"first": "2026-11-28T21:20Z",
+"fp": "te connectivity|quality analyst",
+"status": "skip:absorbed"
+},
+"te:154627": {
+"first": "2026-11-28T21:20Z",
+"fp": "te connectivity|quality engineering",
+"status": "skip:absorbed"
+},
 "te:154820": {
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|manufacturing engineering june start",
@@ -6369,10 +6439,20 @@
 "fp": "te connectivity|project management",
 "status": "Low"
 },
+"te:155715": {
+"first": "2026-11-28T21:20Z",
+"fp": "te connectivity|r d product development engineering",
+"status": "skip:absorbed"
+},
 "te:155890": {
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|",
 "status": "Low"
+},
+"te:156214": {
+"first": "2026-11-28T21:20Z",
+"fp": "te connectivity|contact physics tribology plating",
+"status": "skip:absorbed"
 },
 "te:156317": {
 "first": "2026-11-13T18:02Z",
@@ -6390,10 +6470,20 @@
 "fp": "te connectivity|construction management",
 "status": "Low"
 },
+"te:157541": {
+"first": "2026-11-28T21:20Z",
+"fp": "te connectivity|mechanical engineering",
+"status": "skip:absorbed"
+},
 "te:158019": {
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|manufacturing technician",
 "status": "Low"
+},
+"te:158023": {
+"first": "2026-11-28T21:20Z",
+"fp": "te connectivity|materials development",
+"status": "skip:absorbed"
 },
 "te:158560": {
 "first": "2026-11-13T18:02Z",
@@ -6410,10 +6500,20 @@
 "fp": "te connectivity|",
 "status": "Low"
 },
+"te:160187": {
+"first": "2026-11-28T21:20Z",
+"fp": "te connectivity|product engineering",
+"status": "skip:absorbed"
+},
 "te:160745": {
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|",
 "status": "Low"
+},
+"te:160805": {
+"first": "2026-11-28T21:20Z",
+"fp": "te connectivity|r d product development engineering",
+"status": "skip:absorbed"
 },
 "te:161601": {
 "first": "2026-11-13T18:02Z",
