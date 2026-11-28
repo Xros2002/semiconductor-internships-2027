@@ -19,11 +19,12 @@
  },
  "airliquide": {
   "alerted": false,
-  "count": 28,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-11-28T12:31Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-11-28",
-  "ok": true,
+  "ok": false,
   "sig": "0db3f7c4c2"
  },
  "allegro": {
@@ -154,7 +155,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -370,7 +371,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 87,
+  "count": 85,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -424,7 +425,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 28,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -568,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 48,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -631,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 18,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 854,
+  "count": 852,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-28",
