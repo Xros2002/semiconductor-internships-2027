@@ -148,7 +148,7 @@ def _successfactors_api(src, http, terms):
     for term in terms:
         first = page(term, 0)
         pages = [first]
-        n_pages = min(-(-int(first.get("totalJobs") or 0) // 10), src.get("max_pages", 15))
+        n_pages = min(-(-int(first.get("totalJobs") or 0) // 10), src.get("max_pages", 80))
         if n_pages > 1:
             with ThreadPoolExecutor(6) as ex:
                 pages += list(ex.map(lambda n: page(term, n), range(1, n_pages)))
