@@ -5473,6 +5473,11 @@
 "fp": "northrop grumman|optics photonic engineering",
 "status": "Low"
 },
+"simplify:667e7720-4bff-494a-8eb7-6e2041fc3195": {
+"first": "2026-11-28T01:31Z",
+"fp": "nvidia|developer technology",
+"status": "skip:posted-earlier"
+},
 "simplify:8173457e-4934-4a7a-9c04-0300dc3709e3": {
 "first": "2026-11-13T18:02Z",
 "fp": "rambus|product engineer",
