@@ -157,6 +157,20 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
         if s["type"] != "simplify" or (fp not in direct_fps and fp not in known_fps)
     ]
 
+    if mode == "absorb":
+        # one-off: file every open posting of these site types as already known,
+        # without emailing, after the tracker starts reading them more fully
+        kinds = set((env.get("ABSORB_TYPES") or "successfactors").split(","))
+        n = 0
+        for s_, j, fp in cands:
+            if s_["type"] in kinds and j.key not in store.seen:
+                store.record(j, "skip:absorbed", fp)
+                n += 1
+        log(f"Absorbed {n} already-open postings from {', '.join(sorted(kinds))} sites")
+        if not dry_run:
+            store.save()
+        return {"absorbed": n}
+
     if mode == "check":
         _report(table, reasons, len(cands), 0, [], log, env)
         for src, jobs, err, _ in results:
@@ -344,8 +358,8 @@ def main(argv=None):
     dry = "--dry-run" in argv
     argv = [a for a in argv if a != "--dry-run"]
     mode = argv[0] if argv else "scan"
-    if mode not in ("scan", "check", "rescore", "recent"):
-        print("usage: python -m tracker [scan|check|rescore|recent] [--dry-run]")
+    if mode not in ("scan", "check", "rescore", "recent", "absorb"):
+        print("usage: python -m tracker [scan|check|rescore|recent|absorb] [--dry-run]")
         return 2
     result = run(mode, dry_run=dry)
     return 1 if result.get("error") else 0

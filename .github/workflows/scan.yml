@@ -10,7 +10,7 @@ on:
       mode:
         description: "scan = normal run · recent = email every match posted in the last 5 days · check = test every source, no email · rescore = re-score after editing keywords"
         type: choice
-        options: [scan, recent, check, rescore]
+        options: [scan, recent, check, rescore, absorb]
         default: scan
 
 permissions:

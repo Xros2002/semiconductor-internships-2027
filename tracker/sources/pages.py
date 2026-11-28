@@ -212,25 +212,38 @@ def _place_from_url(href: str) -> str:
 
 
 def _successfactors_html(src, http, term):
+    """Every page of an older site's search, newest first. The whole list is read
+    (not just the newest pages) because these sites re-date old postings when
+    they refresh them; a posting the tracker already knows is then not new."""
     host = src["host"]
+
+    def page(start):
+        url = (f"https://{host}/search/?q={quote(term)}&sortColumn=referencedate"
+               f"&sortDirection=desc&startrow={start}")
+        return request(http, "GET", url, headers={"Accept": "text/html"}).text
+
+    first = page(0)
+    p = _RmkRows()
+    p.feed(first)
+    pages = [p.rows]
+    size = len(p.rows)
+    m = re.search(r"Results\s*(?:<[^>]+>\s*)*\d+\s*[–-]\s*\d+\s*(?:<[^>]+>\s*)*of\s*(?:<[^>]+>\s*)*([\d,]+)", first)
+    total = int(m.group(1).replace(",", "")) if m else size
+    if size and total > size:
+        starts = list(range(size, min(total, size * src.get("max_pages", 40)), size))
+        with ThreadPoolExecutor(4) as ex:
+            for html in ex.map(page, starts):
+                q = _RmkRows()
+                q.feed(html)
+                pages.append(q.rows)
     found = {}
-    start = 0
-    for _ in range(src.get("max_pages", 4)):
-        url = (
-            f"https://{host}/search/?q={quote(term)}&sortColumn=referencedate"
-            f"&sortDirection=desc&startrow={start}"
-        )
-        page = request(http, "GET", url, headers={"Accept": "text/html"}).text
-        p = _RmkRows()
-        p.feed(page)
-        new = 0
-        for row in p.rows:
+    for rows in pages:
+        for row in rows:
             href = row["href"]
             m = re.search(r"/(\d{5,})/?(?:\?|$)", href)
             jid = m.group(1) if m else href
             if jid in found:
                 continue
-            new += 1
             found[jid] = Job(
                 source=src["id"],
                 company=src["company"],
@@ -240,10 +253,6 @@ def _successfactors_html(src, http, term):
                 location=row.get("location", "") or _place_from_url(href),
                 posted=row.get("date", ""),
             )
-        if new == 0 or len(p.rows) < 10:
-            break
-        start += len(p.rows)
-        time.sleep(0.5)
     return list(found.values())
 
 

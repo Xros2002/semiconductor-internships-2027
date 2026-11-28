@@ -409,6 +409,22 @@ class EndToEnd(unittest.TestCase):
         r = self._run()
         self.assertEqual([j.title for j in r["new"]], ["Heat Transfer Intern"])
 
+    def test_absorb_files_open_postings_without_email(self):
+        self._run()
+        seen_path = self.root / "data" / "seen.json"
+        seen = json.loads(seen_path.read_text())
+        corning = [k for k in seen if k.startswith("corning")]
+        self.assertTrue(corning)
+        for k in corning:
+            del seen[k]
+        seen_path.write_text(json.dumps(seen))
+        sent = len(self.sent)
+        r = self._run("absorb")
+        self.assertEqual(r["absorbed"], len(corning))
+        self.assertEqual(len(self.sent), sent)
+        r = self._run()
+        self.assertEqual(r["new"], [])
+
     def test_missing_secrets_saves_nothing(self):
         self.env = {}
         r = self._run()
