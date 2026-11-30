@@ -2154,6 +2154,20 @@
 "fp": "ge appliances|commercial year round may start",
 "status": "Low"
 },
+"geappliances:/job/USA-Louisville-KY/Industrial-Design-Internship--Year-Long-_REQ-27421": {
+"dk": "ge appliances|industrial design year long|usalouisvilleky",
+"first": "2026-11-30T14:31Z",
+"fp": "ge appliances|industrial design year long",
+"st": "KY",
+"status": "Low"
+},
+"geappliances:/job/USA-Louisville-KY/Interaction-Design-Internship--Year-Long-_REQ-27422": {
+"dk": "ge appliances|interaction design year long|usalouisvilleky",
+"first": "2026-11-30T14:31Z",
+"fp": "ge appliances|interaction design year long",
+"st": "KY",
+"status": "Possible"
+},
 "globalfoundries:/job/IND---Karnataka---Bengaluru---North/Intern---Fab-Engineering_JR-2404025": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|",
