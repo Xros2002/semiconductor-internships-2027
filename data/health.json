@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 20,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 77,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 133,
+  "count": 131,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 123,
+  "count": 124,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 33,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 84,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -676,7 +676,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 8,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -784,7 +784,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 56,
+  "count": 54,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 788,
+  "count": 778,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 216,
+  "count": 215,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -1045,7 +1045,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 15,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",

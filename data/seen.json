@@ -1421,6 +1421,13 @@
 "st": "NY",
 "status": "Low"
 },
+"corning:1454369800": {
+"dk": "corning|characterization sciences|corningnyus",
+"first": "2026-11-30T16:01Z",
+"fp": "corning|characterization sciences",
+"st": "NY",
+"status": "Low"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",
@@ -4926,6 +4933,20 @@
 "panasonic:51282": {
 "first": "2026-11-13T18:02Z",
 "fp": "panasonic north america|project management",
+"status": "Low"
+},
+"panasonic:51289": {
+"dk": "panasonic north america|ptg|desotokansas",
+"first": "2026-11-30T16:01Z",
+"fp": "panasonic north america|ptg",
+"st": "KS",
+"status": "Low"
+},
+"panasonic:51292": {
+"dk": "panasonic north america|facilities|desotokansas",
+"first": "2026-11-30T16:01Z",
+"fp": "panasonic north america|facilities",
+"st": "KS",
 "status": "Low"
 },
 "panasonic:51295": {
