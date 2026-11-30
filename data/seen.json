@@ -3831,6 +3831,20 @@
 "fp": "lam research|process engineering",
 "status": "Strong"
 },
+"lattice:/job/Hillsboro-OR/Intern---Product-Engineering_R-103601": {
+"dk": "lattice|product engineering|hillsboroor",
+"first": "2026-11-30T20:31Z",
+"fp": "lattice|product engineering",
+"st": "OR",
+"status": "Low"
+},
+"lattice:/job/Hillsboro-OR/Intern---Product-Engineering_R-103602": {
+"dk": "lattice|product engineering|hillsboroor",
+"first": "2026-11-30T20:31Z",
+"fp": "lattice|product engineering",
+"st": "OR",
+"status": "Low"
+},
 "lenovo:83398": {
 "first": "2026-11-13T18:02Z",
 "fp": "lenovo|benefits team",
@@ -6918,6 +6932,13 @@
 "dk": "wacker|research and development|annarbormiusa",
 "first": "2026-11-13T18:32Z",
 "fp": "wacker|research and development",
+"status": "Low"
+},
+"wacker:32179": {
+"dk": "wacker|lab technician|annarbormiusa",
+"first": "2026-11-30T20:31Z",
+"fp": "wacker|lab technician",
+"st": "MI",
 "status": "Low"
 },
 "wdc:744000149106240": {
