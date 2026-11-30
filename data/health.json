@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 15,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -127,7 +127,7 @@
  },
  "bose": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 36,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 74,
+  "count": 73,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 22,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 783,
+  "count": 780,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
@@ -856,7 +856,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 214,
+  "count": 213,
   "error": "",
   "fails": 0,
   "last_ok": "2026-11-30",
