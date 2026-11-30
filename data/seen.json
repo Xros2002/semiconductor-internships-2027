@@ -1036,6 +1036,13 @@
 "fp": "bosch|robot learning research",
 "status": "Low"
 },
+"bosch:744000164302829": {
+"dk": "bosch|painter|bethlehempaus",
+"first": "2026-11-30T14:01Z",
+"fp": "bosch|painter",
+"st": "PA",
+"status": "Low"
+},
 "bose:/job/US-MA---Framingham/Automotive-Demand-Planning-Co-Op_R29197": {
 "dk": "bose|automotive demand planning|usmaframingham",
 "first": "2026-11-19T04:31Z",
@@ -6298,6 +6305,13 @@
 "dk": "skyworks|product engineering june dec 27|irvinecausa",
 "first": "2026-11-23T19:31Z",
 "fp": "skyworks|product engineering june dec 27",
+"st": "CA",
+"status": "Low"
+},
+"skyworks:79157": {
+"dk": "skyworks|modeling engineer june dec 27|irvinecausa",
+"first": "2026-11-30T14:01Z",
+"fp": "skyworks|modeling engineer june dec 27",
 "st": "CA",
 "status": "Low"
 },
