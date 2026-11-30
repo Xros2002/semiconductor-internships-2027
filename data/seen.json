@@ -3475,6 +3475,13 @@
 "fp": "kla university|mechanical engineer",
 "status": "Strong"
 },
+"kla-ur:/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486": {
+"dk": "kla|mechanical engineering|milpitasca",
+"first": "2026-11-30T16:31Z",
+"fp": "kla university|mechanical engineering",
+"st": "CA",
+"status": "skip:repost"
+},
 "kla-ur:/job/Milpitas-CA/Mechatronics-Engineering-Internship_2641518": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|mechatronics engineering",
@@ -3666,6 +3673,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "kla|mechanical engineer",
 "status": "Strong"
+},
+"kla:/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486-1": {
+"dk": "kla|mechanical engineering|milpitasca",
+"first": "2026-11-30T16:31Z",
+"fp": "kla|mechanical engineering",
+"st": "CA",
+"status": "skip:repost"
 },
 "kla:/job/Milpitas-CA/Mechatronics-Engineering-Internship_2641518-1": {
 "first": "2026-11-13T17:24Z",
@@ -6411,6 +6425,13 @@
 "dk": "sony|licensing income tracking|nanashvillethave",
 "first": "2026-11-17T17:01Z",
 "fp": "sony|licensing income tracking",
+"status": "Low"
+},
+"sony:/job/New-York/Intern--PX-Project-Management_JR-119965": {
+"dk": "sony|px project management|newyork",
+"first": "2026-11-30T16:31Z",
+"fp": "sony|px project management",
+"st": "NY",
 "status": "Low"
 },
 "synopsys:19490": {
