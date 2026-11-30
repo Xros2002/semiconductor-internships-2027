@@ -3089,6 +3089,13 @@
 "fp": "jabil|purchasing scholarship",
 "status": "skip:not-us"
 },
+"jabil:/job/Claremont-NH/EHS-Intern_J2473256": {
+"dk": "jabil|ehs|claremontnh",
+"first": "2026-11-30T19:31Z",
+"fp": "jabil|ehs",
+"st": "NH",
+"status": "Low"
+},
 "jabil:/job/Clinton-MA/Metrology---Quality-Technician---Internship---Co-op_J2467577": {
 "first": "2026-11-13T18:02Z",
 "fp": "jabil|metrology quality technician",
@@ -6737,6 +6744,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "texas instruments|layout design dallas tx",
 "status": "Strong"
+},
+"ti:25019774": {
+"dk": "texas instruments|product test engineering|dallastxunitedstates",
+"first": "2026-11-30T19:31Z",
+"fp": "texas instruments|product test engineering",
+"st": "TX",
+"status": "Possible"
 },
 "ti:25019928": {
 "dk": "texas instruments|quality engineering santa clara|unitedstates",
