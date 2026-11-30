@@ -797,6 +797,13 @@
 "fp": "asml|engineer defectivity materials contamination analysis",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Engineer--Mechanical-Industrial-_J-00358559": {
+"dk": "asml|engineer mechanical industrial|wiltonctusa",
+"first": "2026-11-30T20:01Z",
+"fp": "asml|engineer mechanical industrial",
+"st": "CT",
+"status": "Possible"
+},
 "asml:/job/Wilton-CT-USA/Internship---Engineer_J-00356984": {
 "dk": "asml|engineer|wiltonctusa",
 "first": "2026-11-18T22:31Z",
@@ -1089,6 +1096,12 @@
 "first": "2026-11-13T18:02Z",
 "fp": "cadence university|cst data center gtm",
 "status": "Possible"
+},
+"cadence:/job/SAN-JOSE/QTM-Intern_R57343": {
+"dk": "cadence|qtm|sanjose",
+"first": "2026-11-30T20:01Z",
+"fp": "cadence university|qtm",
+"status": "Low"
 },
 "cadence:/job/VALBONNE-Sophia/Intern--AI-for-Silicon-Test-Data-Analytics---Failure-Analysis_R56810": {
 "first": "2026-11-13T18:02Z",
