@@ -2102,6 +2102,13 @@
 "fp": "garmin|mechanical designer",
 "status": "Possible"
 },
+"garmin:19918": {
+"dk": "garmin|cmf designer|olathekansas",
+"first": "2026-11-30T22:01Z",
+"fp": "garmin|cmf designer",
+"st": "KS",
+"status": "Low"
+},
 "garmin:19938": {
 "first": "2026-11-13T18:02Z",
 "fp": "garmin|user interface designer",
@@ -3413,6 +3420,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "keysight|hardware engineering ee",
 "status": "Possible"
+},
+"keysight:59379": {
+"dk": "keysight|signal monitoring signal intelligence|santarosacalifornia",
+"first": "2026-11-30T22:01Z",
+"fp": "keysight|signal monitoring signal intelligence",
+"st": "CA",
+"status": "Low"
 },
 "kla-ur:/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512": {
 "first": "2026-11-13T18:02Z",
