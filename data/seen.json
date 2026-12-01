@@ -3179,6 +3179,13 @@
 "fp": "intel|platform hardware and systems engineering",
 "status": "Possible"
 },
+"intel:/job/US-Oregon-Hillsboro/Product-Development-Engineering-Graduate-Intern_JR0287238": {
+"dk": "intel|product development engineering|usoregonhillsboro",
+"first": "2026-12-01T18:31Z",
+"fp": "intel|product development engineering",
+"st": "OR",
+"status": "Low"
+},
 "intel:/job/US-Oregon-Hillsboro/SLT-Mechanical-Design-Intern_JR0286720": {
 "first": "2026-11-13T17:24Z",
 "fp": "intel|slt mechanical design",

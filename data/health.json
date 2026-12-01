@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 20,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 28,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 134,
+  "count": 135,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 130,
+  "count": 129,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 41,
+  "count": 40,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -316,11 +316,12 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 91,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-01T18:31Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-12-01",
-  "ok": true,
+  "ok": false,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -370,7 +371,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 83,
+  "count": 85,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -397,7 +398,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 14,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -415,7 +416,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 69,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -658,7 +659,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -766,7 +767,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 157,
+  "count": 158,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 757,
+  "count": 754,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -910,7 +911,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 30,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
