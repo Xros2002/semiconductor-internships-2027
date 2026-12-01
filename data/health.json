@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 131,
+  "count": 130,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -397,7 +397,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 15,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 60,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -676,7 +676,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 11,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 758,
+  "count": 757,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -847,7 +847,7 @@
  },
  "skydio": {
   "alerted": false,
-  "count": 24,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",

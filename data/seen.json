@@ -4883,6 +4883,13 @@
 "fp": "northrop grumman|propulsion engineering promontory ut",
 "status": "Low"
 },
+"northrop:/job/United-States-Utah-Magna/XMLNAME-2027-Industrial-Safety-Engineering-Intern--Spring----Magna-UT_R10262501": {
+"dk": "northrop grumman|industrial safety engineering magna ut|unitedstatesutahmagna",
+"first": "2026-12-01T17:31Z",
+"fp": "northrop grumman|industrial safety engineering magna ut",
+"st": "UT",
+"status": "Low"
+},
 "northrop:/job/United-States-Utah-Roy/XMLNAME-2027-Cybersecurity-Engineer-Intern_R10261475": {
 "dk": "northrop grumman|cybersecurity engineer|unitedstatesutahroy",
 "first": "2026-11-19T14:31Z",
