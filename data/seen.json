@@ -1186,6 +1186,13 @@
 "fp": "celestica|student automation support development engineering",
 "status": "Possible"
 },
+"celestica:1462302333": {
+"dk": "celestica|opertaions|planotxus",
+"first": "2026-12-01T17:01Z",
+"fp": "celestica|opertaions",
+"st": "TX",
+"status": "Low"
+},
 "ciena:/job/Atlanta/Hardware-Design-Engineer-Intern--Winter-2027-_R032096": {
 "dk": "ciena|hardware design engineer|atlanta",
 "first": "2026-11-16T16:31Z",
@@ -4892,6 +4899,13 @@
 "dk": "northrop grumman|systems engineer chantilly va|unitedstatesvirginiachan",
 "first": "2026-11-23T17:31Z",
 "fp": "northrop grumman|systems engineer chantilly va",
+"st": "VA",
+"status": "Low"
+},
+"northrop:/job/United-States-Virginia-Charlottesville/XMLNAME-2027-Environmental-Health-and-Safety-Engineer-Intern---Charlottesville-VA_R10262497": {
+"dk": "northrop grumman|environmental health and safety engineer charlottesville va|unitedstatesvirginiachar",
+"first": "2026-12-01T17:01Z",
+"fp": "northrop grumman|environmental health and safety engineer charlottesville va",
 "st": "VA",
 "status": "Low"
 },
