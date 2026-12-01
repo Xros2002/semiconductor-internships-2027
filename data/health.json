@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -154,12 +154,11 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-01T21:31Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x784ab0f04910>, 'Connection to careers.celestica.com timed ",
-  "fails": 1,
+  "count": 39,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-01",
-  "ok": false,
+  "ok": true,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -364,8 +363,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-01T21:31Z",
-  "error": "FetchError: HTTP 504 from https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
-  "fails": 1,
+  "error": "FetchError: HTTP 502 from https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
+  "fails": 2,
   "last_ok": "2026-12-01",
   "ok": false,
   "sig": "264f2102d6"
@@ -435,7 +434,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 122,
+  "count": 121,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -543,7 +542,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 62,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -570,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 33,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -633,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 7,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -642,7 +641,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 231,
+  "count": 232,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -741,7 +740,7 @@
  },
  "samsung-research": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -822,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 744,
+  "count": 743,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -867,7 +866,7 @@
  },
  "solidigm": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -993,12 +992,11 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-01T21:31Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x784ab0f07890>, 'Connection to jobs.wacker.com timed out. (connect time",
-  "fails": 1,
+  "count": 8,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-01",
-  "ok": false,
+  "ok": true,
   "sig": "118250cf81"
  },
  "wdc": {
