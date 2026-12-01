@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 15,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 81,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 40,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -415,16 +415,17 @@
  },
  "intel": {
   "alerted": false,
-  "count": 68,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-01T19:31Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-12-01",
-  "ok": true,
+  "ok": false,
   "sig": "9a236f580f"
  },
  "jabil": {
   "alerted": false,
-  "count": 20,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -478,7 +479,7 @@
  },
  "lattice": {
   "alerted": false,
-  "count": 0,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -487,7 +488,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -568,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 56,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -577,7 +578,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 61,
+  "count": 62,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -613,7 +614,7 @@
  },
  "nintendo": {
   "alerted": false,
-  "count": 8,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -820,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 754,
+  "count": 752,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -856,7 +857,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 209,
+  "count": 210,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -937,7 +938,7 @@
  },
  "tenstorrent-u": {
   "alerted": false,
-  "count": 12,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -946,7 +947,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 77,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",

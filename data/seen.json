@@ -1553,6 +1553,20 @@
 "st": "NC",
 "status": "Possible"
 },
+"corning:1454879100": {
+"dk": "corning|environmental health safety|concordncus",
+"first": "2026-12-01T19:31Z",
+"fp": "corning|environmental health safety",
+"st": "NC",
+"status": "skip:repost"
+},
+"corning:1454886600": {
+"dk": "corning|environmental health safety|wilmingtonncus",
+"first": "2026-12-01T19:31Z",
+"fp": "corning|environmental health safety",
+"st": "NC",
+"status": "skip:repost"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",
@@ -4564,6 +4578,13 @@
 "st": "CA",
 "status": "Low"
 },
+"microsoft:1970393557109739": {
+"dk": "microsoft|research mind gliders|unitedstateswashingtonre",
+"first": "2026-12-01T19:31Z",
+"fp": "microsoft|research mind gliders",
+"st": "WA",
+"status": "Low"
+},
 "nintendo:4417163009": {
 "first": "2026-11-13T18:02Z",
 "fp": "nintendo|retail category management",
@@ -6598,6 +6619,13 @@
 "dk": "skyworks|modeling engineer june dec 27|irvinecausa",
 "first": "2026-11-30T14:01Z",
 "fp": "skyworks|modeling engineer june dec 27",
+"st": "CA",
+"status": "Low"
+},
+"skyworks:79185": {
+"dk": "skyworks|component engineering june dec 27|irvinecausa",
+"first": "2026-12-01T19:31Z",
+"fp": "skyworks|component engineering june dec 27",
 "st": "CA",
 "status": "Low"
 },
