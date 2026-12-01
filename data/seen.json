@@ -4940,6 +4940,13 @@
 "fp": "nvidia|cost accountant global operations and manufacturing",
 "status": "Low"
 },
+"nvidia:/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332": {
+"dk": "nvidia|developer relationship management nvidia drive automotive|uscasantaclara",
+"first": "2026-12-01T05:31Z",
+"fp": "nvidia|developer relationship management nvidia drive automotive",
+"st": "CA",
+"status": "Low"
+},
 "nvidia:/job/US-CA-Santa-Clara/Differentiable-Simulation-Research-Intern---Summer-2027_JR2027561": {
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|differentiable simulation research",

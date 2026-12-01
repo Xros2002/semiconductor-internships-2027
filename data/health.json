@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 136,
+  "count": 134,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 25,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 34,
+  "count": 33,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 77,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 13,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -523,7 +523,7 @@
  },
  "logitech": {
   "alerted": false,
-  "count": 35,
+  "count": 38,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 62,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 14,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 231,
+  "count": 234,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -766,7 +766,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 158,
+  "count": 159,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 768,
+  "count": 774,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -901,11 +901,12 @@
  },
  "synopsys": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-01T05:31Z",
+  "error": "FetchError: HTTP 404 from https://synopsys.avature.net/careers/SearchJobs/?search=intern&jobRecordsPerPage=50&jobOffset=150",
+  "fails": 1,
   "last_ok": "2026-12-01",
-  "ok": true,
+  "ok": false,
   "sig": "be72144c10"
  },
  "te": {
@@ -1045,7 +1046,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 16,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
