@@ -697,6 +697,13 @@
 "st": "CA",
 "status": "Possible"
 },
+"asml:/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232": {
+"dk": "asml|test bench automation|sandiegocausa",
+"first": "2026-12-01T16:01Z",
+"fp": "asml|test bench automation",
+"st": "CA",
+"status": "Low"
+},
 "asml:/job/San-Diego-CA-USA/Internship---Test-and-Measurement-Facilities--Liquid-Metal-Erosion-_J-00357423": {
 "dk": "asml|test and measurement facilities liquid metal erosion|sandiegocausa",
 "first": "2026-11-18T22:31Z",
