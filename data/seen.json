@@ -867,6 +867,13 @@
 "fp": "asml|mechanical engineer",
 "status": "Possible"
 },
+"asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00357863": {
+"dk": "asml|mechanical engineer|wiltonctusa",
+"first": "2026-12-01T00:01Z",
+"fp": "asml|mechanical engineer",
+"st": "CT",
+"status": "Possible"
+},
 "asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00357881": {
 "dk": "asml|mechanical engineer|wiltonctusa",
 "first": "2026-11-21T01:31Z",
@@ -2661,6 +2668,13 @@
 "honeywell:159658": {
 "first": "2026-11-13T18:02Z",
 "fp": "honeywell|product management mba",
+"status": "Low"
+},
+"honeywell:160311": {
+"dk": "honeywell|project controls|rosemontilunitedstates",
+"first": "2026-12-01T00:01Z",
+"fp": "honeywell|project controls",
+"st": "IL",
 "status": "Low"
 },
 "hp:/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1": {
