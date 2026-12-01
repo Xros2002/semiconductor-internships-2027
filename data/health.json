@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 26,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -415,12 +415,11 @@
  },
  "intel": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-01T19:31Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 68,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-01",
-  "ok": false,
+  "ok": true,
   "sig": "9a236f580f"
  },
  "jabil": {
@@ -569,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 34,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -821,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 752,
+  "count": 746,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -902,7 +901,7 @@
  },
  "synopsys": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -947,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 78,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
