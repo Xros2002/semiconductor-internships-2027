@@ -1381,10 +1381,52 @@
 "fp": "corning|microscopy surface analysis",
 "status": "Low"
 },
+"corning:1446802400": {
+"dk": "corning|process engineering|durhamncus",
+"first": "2026-12-01T09:31Z",
+"fp": "corning|process engineering",
+"st": "NC",
+"status": "skip:repost"
+},
+"corning:1446834100": {
+"dk": "corning|science technology materials modeling|corningnyus",
+"first": "2026-12-01T09:31Z",
+"fp": "corning|science technology materials modeling",
+"st": "NY",
+"status": "Strong"
+},
+"corning:1446852900": {
+"dk": "corning|science technology optical modeling|corningnyus",
+"first": "2026-12-01T09:31Z",
+"fp": "corning|science technology optical modeling",
+"st": "NY",
+"status": "Low"
+},
+"corning:1446860600": {
+"dk": "corning|haptic metrology stylus tablet development|corningnyus",
+"first": "2026-12-01T09:31Z",
+"fp": "corning|haptic metrology stylus tablet development",
+"st": "NY",
+"status": "Strong"
+},
+"corning:1446876000": {
+"dk": "corning|mechanical reliability|corningnyus",
+"first": "2026-12-01T09:31Z",
+"fp": "corning|mechanical reliability",
+"st": "NY",
+"status": "Strong"
+},
 "corning:1446890900": {
 "first": "2026-11-13T17:24Z",
 "fp": "corning|product development engineer",
 "status": "Strong"
+},
+"corning:1446924700": {
+"dk": "corning|controls engineering|durhamncus",
+"first": "2026-12-01T09:31Z",
+"fp": "corning|controls engineering",
+"st": "NC",
+"status": "Low"
 },
 "corning:1452071000": {
 "dk": "corning|devices and systems|corningnyus",
