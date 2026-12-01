@@ -4231,6 +4231,20 @@
 "fp": "microchip|engineering applications",
 "status": "Low"
 },
+"micron:/job/Boise-ID---ID1/INTERN---ATE-PROCESS-ENGINEER-ID1_JR117486": {
+"dk": "micron|ate process engineer id1|boiseidid",
+"first": "2026-12-01T22:31Z",
+"fp": "micron|ate process engineer id1",
+"st": "ID",
+"status": "Strong"
+},
+"micron:/job/Boise-ID---ID1/INTERN---ATE-PROCESS-ENGINEER-ID1_JR117498": {
+"dk": "micron|ate process engineer id1|boiseidid",
+"first": "2026-12-01T22:31Z",
+"fp": "micron|ate process engineer id1",
+"st": "ID",
+"status": "Strong"
+},
 "micron:/job/Boise-ID---ID1/Intern---Category-Supply-Management_JR110644": {
 "dk": "micron|category supply management|boiseidid",
 "first": "2026-11-13T17:24Z",
@@ -4301,6 +4315,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "micron|hvm area manufacturing engineer ame",
 "status": "Possible"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---ID1-ATE-PH-PROCESS_JR117487": {
+"dk": "micron|id1 ate ph process|boiseidmainsite",
+"first": "2026-12-01T22:31Z",
+"fp": "micron|id1 ate ph process",
+"st": "ID",
+"status": "Strong"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---NAND-Storage-Strategic-Roadmap-Planning_JR115838": {
 "first": "2026-11-13T18:02Z",
@@ -7017,6 +7038,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "toshiba global commerce solutions|industrial design",
 "status": "Possible"
+},
+"tsmc:1371150166": {
+"dk": "tsmc|tsmc dow skillbridge multiple tracks|phoenixazus",
+"first": "2026-12-01T22:31Z",
+"fp": "tsmc|tsmc dow skillbridge multiple tracks",
+"st": "AZ",
+"status": "Low"
 },
 "vertiv:20278503": {
 "first": "2026-11-13T18:02Z",

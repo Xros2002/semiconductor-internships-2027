@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 34,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -364,7 +364,7 @@
   "count": 0,
   "down_since": "2026-12-01T21:31Z",
   "error": "FetchError: HTTP 502 from https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-01",
   "ok": false,
   "sig": "264f2102d6"
@@ -569,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 0,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -632,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 2,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -821,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 743,
+  "count": 742,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -965,7 +965,7 @@
  },
  "tsmc": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
