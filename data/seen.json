@@ -3699,6 +3699,13 @@
 "fp": "kla university|product development engineering",
 "status": "Strong"
 },
+"kla-ur:/job/Milpitas-CA/Research-Scientist-Intern_2643516": {
+"dk": "kla|research scientist|milpitasca",
+"first": "2026-12-01T16:31Z",
+"fp": "kla university|research scientist",
+"st": "CA",
+"status": "Strong"
+},
 "kla-ur:/job/Phoenix-AZ/Service-Support-Intern_2643372": {
 "dk": "kla|service support|phoenixaz",
 "first": "2026-11-24T19:31Z",
@@ -3889,6 +3896,13 @@
 "kla:/job/Milpitas-CA/Product-Development-Engineering-Intern_2642439-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "kla|product development engineering",
+"status": "Strong"
+},
+"kla:/job/Milpitas-CA/Research-Scientist-Intern_2643516-1": {
+"dk": "kla|research scientist|milpitasca",
+"first": "2026-12-01T16:31Z",
+"fp": "kla|research scientist",
+"st": "CA",
 "status": "Strong"
 },
 "kla:/job/Phoenix-AZ/Service-Support-Intern_2643372-1": {
