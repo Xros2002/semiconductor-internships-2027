@@ -1469,6 +1469,13 @@
 "st": "NY",
 "status": "Low"
 },
+"corning:1454626100": {
+"dk": "corning|environmental health safety|newtonncus",
+"first": "2026-12-01T01:31Z",
+"fp": "corning|environmental health safety",
+"st": "NC",
+"status": "Possible"
+},
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
 "fp": "dell|dell technologies presales",

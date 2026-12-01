@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 7,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 33,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 23,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 55,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 1,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 723,
+  "count": 768,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
