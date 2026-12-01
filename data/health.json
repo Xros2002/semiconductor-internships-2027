@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 75,
+  "count": 73,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 37,
+  "count": 39,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 62,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 56,
+  "count": 33,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -766,7 +766,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 158,
+  "count": 159,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 746,
+  "count": 745,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -910,7 +910,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 31,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -946,7 +946,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 79,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
