@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 15,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -19,7 +19,7 @@
  },
  "airliquide": {
   "alerted": false,
-  "count": 30,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 131,
+  "count": 129,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 129,
+  "count": 131,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 24,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 6,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 79,
+  "count": 74,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 30,
+  "count": 21,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 61,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 7,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 234,
+  "count": 231,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -649,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 15,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -658,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 12,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -820,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 765,
+  "count": 759,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -973,7 +973,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 13,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
