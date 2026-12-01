@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 20,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 125,
+  "count": 124,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 69,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -364,7 +364,7 @@
   "count": 0,
   "down_since": "2026-12-01T21:31Z",
   "error": "FetchError: HTTP 502 from https://ibqbjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-01",
   "ok": false,
   "sig": "264f2102d6"
@@ -425,7 +425,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 21,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -434,7 +434,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 121,
+  "count": 122,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -632,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 8,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -695,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -821,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 742,
+  "count": 741,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-01",
@@ -1019,11 +1019,12 @@
  },
  "wolfspeed": {
   "alerted": false,
-  "count": 9,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-01T23:01Z",
+  "error": "FetchError: HTTP 429 from https://cree.wd108.myworkdayjobs.com/wday/cxs/cree/EXT/jobs",
+  "fails": 1,
   "last_ok": "2026-12-01",
-  "ok": true,
+  "ok": false,
   "sig": "d5ed405d4e"
  },
  "xerox": {

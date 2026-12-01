@@ -3341,6 +3341,13 @@
 "fp": "jabil|industrial engineering",
 "status": "Low"
 },
+"jabil:/job/St-PetersburgTampa-FL/Manufacturing-Engineer-Intern_J2471223": {
+"dk": "jabil|manufacturing engineer|stpetersburgtampafl",
+"first": "2026-12-01T23:01Z",
+"fp": "jabil|manufacturing engineer",
+"st": "FL",
+"status": "Strong"
+},
 "jabil:/job/St-PetersburgTampa-FL/Mechanical-Engineering-Intern_J2470824-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "jabil|mechanical engineering",
@@ -3355,6 +3362,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "jabil|purchasing part time",
 "status": "Low"
+},
+"jabil:/job/St-PetersburgTampa-FL/Systems-Engineering-Intern_J2472022": {
+"dk": "jabil|systems engineering|stpetersburgtampafl",
+"first": "2026-12-01T23:01Z",
+"fp": "jabil|systems engineering",
+"st": "FL",
+"status": "Possible"
 },
 "jabil:/job/Uzhhorod/Safety-Coordinator--Intern-_J2471062": {
 "first": "2026-11-13T17:24Z",
