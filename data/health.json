@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 15,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -10,12 +10,11 @@
  },
  "adi": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T17:31Z",
-  "error": "FetchError: HTTP 429 from https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-  "fails": 1,
+  "count": 81,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "657b671027"
  },
  "airliquide": {
@@ -38,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 76,
+  "count": 77,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -119,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 126,
+  "count": 125,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -146,12 +145,11 @@
  },
  "cadence": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T17:31Z",
-  "error": "FetchError: HTTP 429 from https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/Univ_Careers/jobs",
-  "fails": 1,
+  "count": 14,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "8bc4347698"
  },
  "celestica": {
@@ -174,12 +172,11 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T17:31Z",
-  "error": "FetchError: HTTP 429 from https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs",
-  "fails": 1,
+  "count": 11,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "fbeb041a50"
  },
  "cirrus": {
@@ -293,10 +290,11 @@
  "flex": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-12-02T18:01Z",
+  "error": "FetchError: HTTP 429 from https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "2331fa2b9b"
  },
  "garmin": {
@@ -319,12 +317,11 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T17:31Z",
-  "error": "FetchError: HTTP 429 from https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs",
-  "fails": 1,
+  "count": 93,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -365,7 +362,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 77,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -374,12 +371,11 @@
  },
  "hp": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T17:31Z",
-  "error": "FetchError: HTTP 429 from https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
-  "fails": 1,
+  "count": 83,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "0264ffcb38"
  },
  "hpe": {
@@ -492,7 +488,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -519,12 +515,11 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T17:31Z",
-  "error": "FetchError: HTTP 429 from https://littelfuse.wd1.myworkdayjobs.com/wday/cxs/littelfuse/Littelfuse-Careers/jobs",
-  "fails": 1,
+  "count": 4,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "5e05704eef"
  },
  "logitech": {
@@ -538,7 +533,7 @@
  },
  "lumentum": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -547,12 +542,11 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T17:31Z",
-  "error": "FetchError: HTTP 429 from https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
-  "fails": 1,
+  "count": 60,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "759abc913e"
  },
  "mersen": {
@@ -575,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 39,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -638,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 2,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -665,7 +659,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -701,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -827,7 +821,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 777,
+  "count": 774,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
