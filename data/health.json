@@ -1,11 +1,12 @@
 {
  "3m": {
   "alerted": false,
-  "count": 20,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T22:01Z",
+  "error": "FetchError: HTTP 429 from https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "476b35a48d"
  },
  "adi": {
@@ -29,20 +30,20 @@
  "allegro": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-12-02T21:31Z",
-  "error": "FetchError: HTTP 429 from https://allegromicro.wd5.myworkdayjobs.com/wday/cxs/allegromicro/allegrocareers/jobs",
-  "fails": 1,
-  "last_ok": "2026-12-02",
-  "ok": false,
-  "sig": "3a3d0ace1e"
- },
- "amat": {
-  "alerted": false,
-  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
   "ok": true,
+  "sig": "3a3d0ace1e"
+ },
+ "amat": {
+  "alerted": false,
+  "count": 0,
+  "down_since": "2026-12-02T22:01Z",
+  "error": "FetchError: HTTP 429 from https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs",
+  "fails": 1,
+  "last_ok": "2026-12-02",
+  "ok": false,
   "sig": "defeff367d"
  },
  "amazon": {
@@ -138,11 +139,10 @@
  "broadcom": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-12-02T21:01Z",
-  "error": "FetchError: HTTP 429 from https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
-  "fails": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "14c54ce1a0"
  },
  "cadence": {
@@ -193,10 +193,11 @@
  "cisco": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-12-02T22:01Z",
+  "error": "FetchError: HTTP 429 from https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "b58957bec2"
  },
  "coherent": {
@@ -291,7 +292,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 11,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -300,7 +301,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 38,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -372,21 +373,21 @@
  },
  "hp": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T21:31Z",
-  "error": "FetchError: HTTP 429 from https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
-  "fails": 1,
-  "last_ok": "2026-12-02",
-  "ok": false,
-  "sig": "0264ffcb38"
- },
- "hpe": {
-  "alerted": false,
-  "count": 22,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
   "ok": true,
+  "sig": "0264ffcb38"
+ },
+ "hpe": {
+  "alerted": false,
+  "count": 0,
+  "down_since": "2026-12-02T22:01Z",
+  "error": "FetchError: HTTP 429 from https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/jobsathpe/jobs",
+  "fails": 1,
+  "last_ok": "2026-12-02",
+  "ok": false,
   "sig": "0d0bb22318"
  },
  "hpiq": {
@@ -427,12 +428,11 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T21:01Z",
-  "error": "FetchError: HTTP 429 from https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs",
-  "fails": 2,
+  "count": 25,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "dbd2e3330f"
  },
  "keysight": {
@@ -485,7 +485,7 @@
   "count": 0,
   "down_since": "2026-12-02T21:31Z",
   "error": "FetchError: HTTP 429 from https://latticesemi.wd5.myworkdayjobs.com/wday/cxs/latticesemi/latticesemiconductorscareers/jobs",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-02",
   "ok": false,
   "sig": "5075892abe"
@@ -519,12 +519,11 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T21:31Z",
-  "error": "FetchError: HTTP 429 from https://littelfuse.wd1.myworkdayjobs.com/wday/cxs/littelfuse/Littelfuse-Careers/jobs",
-  "fails": 1,
+  "count": 4,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "5e05704eef"
  },
  "logitech": {
@@ -547,11 +546,12 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 60,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T22:01Z",
+  "error": "FetchError: HTTP 429 from https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "759abc913e"
  },
  "mersen": {
@@ -583,7 +583,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 63,
+  "count": 64,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -637,12 +637,11 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T21:31Z",
-  "error": "FetchError: HTTP 429 from https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
-  "fails": 1,
+  "count": 14,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
@@ -666,10 +665,11 @@
  "onto": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-12-02T22:01Z",
+  "error": "FetchError: HTTP 429 from https://onto.wd1.myworkdayjobs.com/wday/cxs/onto/onto_careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "b05245df34"
  },
  "oura": {
@@ -701,7 +701,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -818,17 +818,16 @@
  },
  "silabs": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T21:01Z",
-  "error": "FetchError: HTTP 429 from https://silabs.wd1.myworkdayjobs.com/wday/cxs/silabs/SiliconlabsCareers/jobs",
-  "fails": 2,
+  "count": 11,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "aab0a48073"
  },
  "simplify": {
   "alerted": false,
-  "count": 756,
+  "count": 754,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -918,7 +917,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 30,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
