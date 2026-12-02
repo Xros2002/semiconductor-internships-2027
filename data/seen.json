@@ -5941,6 +5941,13 @@
 "fp": "applied materials|metrology engineer",
 "status": "Possible"
 },
+"simplify:e501a2aa-2c41-4e32-96d8-08df2a35aeb0": {
+"dk": "synopsys|technical engineering|sunnyvaleca",
+"first": "2026-12-02T00:02Z",
+"fp": "synopsys|technical engineering",
+"st": "CA",
+"status": "Low"
+},
 "simplify:e5b662d9-e548-4694-b0ee-f89dd8ecd3a4": {
 "first": "2026-11-28T02:01Z",
 "fp": "northrop grumman|digital engineer",
