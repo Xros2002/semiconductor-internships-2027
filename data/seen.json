@@ -1717,6 +1717,13 @@
 "fp": "emerson ni|environmental health and safety",
 "status": "Low"
 },
+"emerson:26014893": {
+"dk": "emerson|mechanical engineering|pittsburghpaunitedstates",
+"first": "2026-12-02T19:03Z",
+"fp": "emerson ni|mechanical engineering",
+"st": "PA",
+"status": "Possible"
+},
 "entegris:/job/Aurora-IL/Data-Engineering-Intern---Summer-2027_REQ-15839": {
 "dk": "entegris|data engineering|aurorail",
 "first": "2026-11-13T17:24Z",
@@ -7117,6 +7124,13 @@
 "first": "2026-11-19T21:31Z",
 "fp": "texas instruments|compute in memory system engineer",
 "status": "Low"
+},
+"ti:25016337": {
+"dk": "texas instruments|systems engineering mems|dallastxunitedstates",
+"first": "2026-12-02T19:03Z",
+"fp": "texas instruments|systems engineering mems",
+"st": "TX",
+"status": "skip:repost"
 },
 "ti:25016340": {
 "dk": "texas instruments|systems engineering mems|santaclaracaunitedstates",
