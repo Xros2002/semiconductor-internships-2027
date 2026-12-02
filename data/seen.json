@@ -1003,6 +1003,16 @@
 "fp": "bae systems|electronic combat solutions operations mechanical engineering ii",
 "status": "Possible"
 },
+"bae:129369BR": {
+"first": "2026-12-02T12:33Z",
+"fp": "bae systems|additive manufacturing ii onsite",
+"status": "skip:posted-earlier"
+},
+"bae:129504BR": {
+"first": "2026-12-02T12:33Z",
+"fp": "bae systems|facilities project management onsite",
+"status": "skip:posted-earlier"
+},
 "bae:129786BR": {
 "first": "2026-11-13T18:02Z",
 "fp": "bae systems|material engineering iii or",
@@ -1013,10 +1023,20 @@
 "fp": "bae systems|engineering iii",
 "status": "skip:posted-earlier"
 },
+"bae:130468BR": {
+"first": "2026-12-02T12:33Z",
+"fp": "bae systems|facilities project management iii onsite",
+"status": "skip:posted-earlier"
+},
 "bae:130509BR": {
 "first": "2026-11-13T18:02Z",
 "fp": "bae systems|operations engineering industrial mechanical electrical",
 "status": "Strong"
+},
+"bae:131309BR": {
+"first": "2026-12-02T12:33Z",
+"fp": "bae systems|m s engineering",
+"status": "skip:posted-earlier"
 },
 "bae:131346BR": {
 "first": "2026-11-17T22:31Z",
