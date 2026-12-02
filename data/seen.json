@@ -4752,6 +4752,13 @@
 "fp": "nokia infinera|new product introduction npi specialist",
 "status": "Low"
 },
+"northrop:/job/United-States-Alabama-Huntsville/XMLNAME-2027-Information-Systems-Analyst-Intern---Huntsville-AL_R10262630": {
+"dk": "northrop grumman|information systems analyst huntsville al|unitedstatesalabamahunts",
+"first": "2026-12-02T02:01Z",
+"fp": "northrop grumman|information systems analyst huntsville al",
+"st": "AL",
+"status": "Low"
+},
 "northrop:/job/United-States-Arizona-Chandler/Engineering-Technician---4---Electrical-Ground-Support-Equipment_R10260399": {
 "dk": "northrop grumman|skillbridge opportunity seeking enlisted active military applicants engineering technician 4|unitedstatesarizonachand",
 "first": "2026-11-13T18:02Z",
@@ -4808,6 +4815,13 @@
 "dk": "northrop grumman|cost and schedule control northridge ca|unitedstatescaliforniano",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|cost and schedule control northridge ca",
+"status": "Low"
+},
+"northrop:/job/United-States-California-Redondo-Beach/XMLNAME-2027-Identity-and-Access-Management-Intern_R10262639": {
+"dk": "northrop grumman|identity and access management|unitedstatescaliforniare",
+"first": "2026-12-02T02:01Z",
+"fp": "northrop grumman|identity and access management",
+"st": "CA",
 "status": "Low"
 },
 "northrop:/job/United-States-California-Redondo-Beach/XMLNAME-2027-Mechanical-Engineer-Intern--Redondo-beach-CA_R10260955-1": {
