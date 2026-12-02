@@ -4337,6 +4337,13 @@
 "st": "ID",
 "status": "Strong"
 },
+"micron:/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347": {
+"dk": "micron|mask technology|boiseidmainsite",
+"first": "2026-12-02T00:32Z",
+"fp": "micron|mask technology",
+"st": "ID",
+"status": "Low"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---NAND-Storage-Strategic-Roadmap-Planning_JR115838": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|nand storage strategic roadmap planning",
@@ -4631,6 +4638,13 @@
 "dk": "microsoft|research mind gliders|unitedstateswashingtonre",
 "first": "2026-12-01T19:31Z",
 "fp": "microsoft|research mind gliders",
+"st": "WA",
+"status": "Low"
+},
+"microsoft:1970393557113294": {
+"dk": "microsoft|research crypto agility for hardware root of trust|unitedstateswashingtonre",
+"first": "2026-12-02T00:32Z",
+"fp": "microsoft|research crypto agility for hardware root of trust",
 "st": "WA",
 "status": "Low"
 },
