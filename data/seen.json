@@ -4785,6 +4785,12 @@
 "fp": "nokia infinera|new product introduction npi specialist",
 "status": "Low"
 },
+"nokia:42004": {
+"dk": "nokia|engineering support|unitedstates",
+"first": "2026-12-02T14:31Z",
+"fp": "nokia infinera|engineering support",
+"status": "skip:term:stale-description"
+},
 "northrop:/job/United-States-Alabama-Huntsville/XMLNAME-2027-Information-Systems-Analyst-Intern---Huntsville-AL_R10262630": {
 "dk": "northrop grumman|information systems analyst huntsville al|unitedstatesalabamahunts",
 "first": "2026-12-02T02:01Z",
