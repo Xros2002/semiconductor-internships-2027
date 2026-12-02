@@ -1,20 +1,22 @@
 {
  "3m": {
   "alerted": false,
-  "count": 20,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T11:01Z",
+  "error": "FetchError: HTTP 429 from https://3m.wd1.myworkdayjobs.com/wday/cxs/3m/Search/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "476b35a48d"
  },
  "adi": {
   "alerted": false,
-  "count": 83,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T11:01Z",
+  "error": "FetchError: HTTP 429 from https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "657b671027"
  },
  "airliquide": {
@@ -190,7 +192,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -289,7 +291,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 11,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -334,7 +336,7 @@
  },
  "graphcore": {
   "alerted": false,
-  "count": 2,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -343,7 +345,7 @@
  },
  "graphcore-ec": {
   "alerted": false,
-  "count": 2,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -451,11 +453,12 @@
  },
  "kla": {
   "alerted": false,
-  "count": 58,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T11:01Z",
+  "error": "FetchError: HTTP 429 from https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "39f9608665"
  },
  "kla-ur": {
@@ -532,11 +535,12 @@
  },
  "lumentum": {
   "alerted": false,
-  "count": 13,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T11:01Z",
+  "error": "FetchError: HTTP 429 from https://lumentum.wd5.myworkdayjobs.com/wday/cxs/lumentum/LITE/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "d164348824"
  },
  "marvell": {
@@ -568,7 +572,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 38,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -631,7 +635,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 12,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -658,7 +662,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -694,7 +698,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -820,7 +824,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 774,
+  "count": 773,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
