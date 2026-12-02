@@ -10,11 +10,12 @@
  },
  "adi": {
   "alerted": false,
-  "count": 25,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T17:31Z",
+  "error": "FetchError: HTTP 429 from https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "657b671027"
  },
  "airliquide": {
@@ -100,7 +101,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 120,
+  "count": 131,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -145,11 +146,12 @@
  },
  "cadence": {
   "alerted": false,
-  "count": 14,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T17:31Z",
+  "error": "FetchError: HTTP 429 from https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/Univ_Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "8bc4347698"
  },
  "celestica": {
@@ -172,11 +174,12 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 11,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T17:31Z",
+  "error": "FetchError: HTTP 429 from https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "fbeb041a50"
  },
  "cirrus": {
@@ -289,7 +292,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 11,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -316,11 +319,12 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 93,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T17:31Z",
+  "error": "FetchError: HTTP 429 from https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -370,11 +374,12 @@
  },
  "hp": {
   "alerted": false,
-  "count": 83,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T17:31Z",
+  "error": "FetchError: HTTP 429 from https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "0264ffcb38"
  },
  "hpe": {
@@ -415,7 +420,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 66,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -433,7 +438,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 122,
+  "count": 121,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -487,7 +492,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -514,11 +519,12 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 4,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T17:31Z",
+  "error": "FetchError: HTTP 429 from https://littelfuse.wd1.myworkdayjobs.com/wday/cxs/littelfuse/Littelfuse-Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "5e05704eef"
  },
  "logitech": {
@@ -541,11 +547,12 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 61,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-02T17:31Z",
+  "error": "FetchError: HTTP 429 from https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-02",
-  "ok": true,
+  "ok": false,
   "sig": "759abc913e"
  },
  "mersen": {
@@ -631,7 +638,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 17,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -658,7 +665,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -694,7 +701,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -712,7 +719,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -946,7 +953,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 77,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
