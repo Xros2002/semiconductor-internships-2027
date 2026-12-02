@@ -2528,6 +2528,13 @@
 "st": "NY",
 "status": "Strong"
 },
+"globalfoundries:/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604588": {
+"dk": "globalfoundries|advanced manufacturing engineering process equipment|usanewyorkmalta",
+"first": "2026-12-02T16:31Z",
+"fp": "globalfoundries|advanced manufacturing engineering process equipment",
+"st": "NY",
+"status": "Strong"
+},
 "globalfoundries:/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604592": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|advanced manufacturing engineering process equipment",
@@ -4298,6 +4305,12 @@
 "marvell:/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "marvell|ic validation engineer",
+"status": "Low"
+},
+"microchip:/job/AZ---Chandler/Intern-Engineering--HPS-_R4958-26": {
+"dk": "microchip|engineering hps|azchandler",
+"first": "2026-12-02T16:31Z",
+"fp": "microchip|engineering hps",
 "status": "Low"
 },
 "microchip:/job/CA---Roseville/Intern---Engineering--Applications-_R3880-26": {
