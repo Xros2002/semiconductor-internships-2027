@@ -270,6 +270,13 @@
 "fp": "applied materials|technical project management santa clara ca",
 "status": "Low"
 },
+"amat:/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036": {
+"dk": "applied materials|quantum technology engineer|santaclaraca",
+"first": "2026-12-02T01:31Z",
+"fp": "applied materials|quantum technology engineer",
+"st": "CA",
+"status": "Low"
+},
 "amat:/job/Santa-ClaraCA/XMLNAME-2027-Summer-Intern---Mechanical-Engineer---BS-MS-Degree---Santa-Clara-_R2629426": {
 "first": "2026-11-13T17:24Z",
 "fp": "applied materials|mechanical engineer degree santa clara",
@@ -709,6 +716,20 @@
 "first": "2026-11-18T22:31Z",
 "fp": "asml|test and measurement facilities liquid metal erosion",
 "status": "Possible"
+},
+"asml:/job/San-Diego-CA-USA/Internship---Virtual-Training-Development_J-00359208": {
+"dk": "asml|virtual training development|sandiegocausa",
+"first": "2026-12-02T01:31Z",
+"fp": "asml|virtual training development",
+"st": "CA",
+"status": "Low"
+},
+"asml:/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669": {
+"dk": "asml|operational efficiency engineer|sandiegocausa",
+"first": "2026-12-02T01:31Z",
+"fp": "asml|operational efficiency engineer",
+"st": "CA",
+"status": "Low"
 },
 "asml:/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Controls_J-00358421": {
 "dk": "asml|timing and energy controls|sandiegocausa",
@@ -2763,6 +2784,13 @@
 "fp": "hemlock|manufacturing systems software developer",
 "status": "Low"
 },
+"honeywell:158483": {
+"dk": "honeywell|chemical engineering level|allentownpaunitedstates",
+"first": "2026-12-02T01:31Z",
+"fp": "honeywell|chemical engineering level",
+"st": "PA",
+"status": "Strong"
+},
 "honeywell:159367": {
 "dk": "honeywell|energy utilities software product design ai development or|raleighncunitedstates",
 "first": "2026-11-23T19:31Z",
@@ -2780,6 +2808,13 @@
 "first": "2026-12-01T00:01Z",
 "fp": "honeywell|project controls",
 "st": "IL",
+"status": "Low"
+},
+"honeywell:160508": {
+"dk": "honeywell|strategic planning mba houston or muncie|muncieinunitedstates",
+"first": "2026-12-02T01:31Z",
+"fp": "honeywell|strategic planning mba houston or muncie",
+"st": "IN",
 "status": "Low"
 },
 "hp:/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1": {
