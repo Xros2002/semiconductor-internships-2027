@@ -10,17 +10,16 @@
  },
  "adi": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:43Z",
-  "error": "FetchError: HTTP 429 from https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-  "fails": 1,
+  "count": 25,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "657b671027"
  },
  "airliquide": {
   "alerted": false,
-  "count": 32,
+  "count": 33,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -101,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 130,
+  "count": 120,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -119,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 125,
+  "count": 126,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -416,17 +415,16 @@
  },
  "intel": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:43Z",
-  "error": "FetchError: HTTP 429 from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "fails": 1,
+  "count": 66,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "9a236f580f"
  },
  "jabil": {
   "alerted": false,
-  "count": 24,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -462,12 +460,11 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:43Z",
-  "error": "FetchError: HTTP 429 from https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/UR/jobs",
-  "fails": 1,
+  "count": 97,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "419ec111bd"
  },
  "lam": {
@@ -490,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -517,37 +514,34 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:31Z",
-  "error": "FetchError: HTTP 429 from https://littelfuse.wd1.myworkdayjobs.com/wday/cxs/littelfuse/Littelfuse-Careers/jobs",
-  "fails": 2,
+  "count": 4,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "5e05704eef"
  },
  "logitech": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:43Z",
-  "error": "FetchError: HTTP 429 from https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs",
-  "fails": 1,
+  "count": 38,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "2b36fc49e2"
  },
  "lumentum": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:43Z",
-  "error": "FetchError: HTTP 429 from https://lumentum.wd5.myworkdayjobs.com/wday/cxs/lumentum/LITE/jobs",
-  "fails": 1,
+  "count": 13,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "d164348824"
  },
  "marvell": {
   "alerted": false,
-  "count": 82,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -574,12 +568,11 @@
  },
  "micron": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:43Z",
-  "error": "FetchError: HTTP 429 from https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-  "fails": 1,
+  "count": 39,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "2105f44e52"
  },
  "microsoft": {
@@ -638,12 +631,11 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:43Z",
-  "error": "FetchError: HTTP 429 from https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
-  "fails": 1,
+  "count": 17,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
@@ -666,12 +658,11 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T16:43Z",
-  "error": "FetchError: HTTP 429 from https://onto.wd1.myworkdayjobs.com/wday/cxs/onto/onto_careers/jobs",
-  "fails": 1,
+  "count": 1,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "b05245df34"
  },
  "oura": {
@@ -703,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -721,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -829,7 +820,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 778,
+  "count": 777,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
