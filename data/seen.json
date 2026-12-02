@@ -1320,6 +1320,13 @@
 "fp": "cisco|systems quality engineer i united states",
 "status": "Low"
 },
+"cisco:/job/Maynard-Massachusetts-US/Systems-Quality-Engineer-II--Co-op----United-States_2026915": {
+"dk": "cisco|systems quality engineer ii united states|maynardmassachusettsus",
+"first": "2026-12-02T20:01Z",
+"fp": "cisco|systems quality engineer ii united states",
+"st": "MA",
+"status": "Low"
+},
 "cisco:/job/RTP-North-Carolina-US/Consulting-Engineer-I--Intern----United-States_2024816": {
 "first": "2026-11-13T18:02Z",
 "fp": "cisco|consulting engineer i united states",
@@ -3964,6 +3971,13 @@
 "fp": "kla|applications engineering",
 "status": "Strong"
 },
+"kla:/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019": {
+"dk": "kla|computer vision algorithm engineering|milpitasca",
+"first": "2026-12-02T20:01Z",
+"fp": "kla|computer vision algorithm engineering",
+"st": "CA",
+"status": "Strong"
+},
 "kla:/job/Milpitas-CA/Engineering-Intern_2642277-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "kla|engineering",
@@ -4419,6 +4433,13 @@
 "micron:/job/Boise-ID---Main-Site/Intern---DRAM-Design-Engineer_JR108468": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|dram design engineer",
+"status": "Possible"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---DRAM-PI_JR107483": {
+"dk": "micron|dram pi|boiseidmainsite",
+"first": "2026-12-02T20:01Z",
+"fp": "micron|dram pi",
+"st": "ID",
 "status": "Possible"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---EUV---Materials-Lithography_JR108053": {
@@ -5843,6 +5864,13 @@
 "fp": "seagate|integrated photonics research advanced degrees",
 "st": "MN",
 "status": "Possible"
+},
+"seagate:15673": {
+"dk": "seagate|account management|bloomingtonmnusafremontc",
+"first": "2026-12-02T20:01Z",
+"fp": "seagate|account management",
+"st": "MN",
+"status": "Low"
 },
 "seagate:15683": {
 "dk": "seagate|wafer thin film development vacuum deposition|bloomingtonmnusa",
