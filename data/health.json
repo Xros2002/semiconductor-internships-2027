@@ -19,12 +19,11 @@
  },
  "airliquide": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T12:01Z",
-  "error": "FetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExternalCareer/jobs",
-  "fails": 3,
+  "count": 32,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "0db3f7c4c2"
  },
  "allegro": {
@@ -290,12 +289,11 @@
  },
  "flex": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T12:01Z",
-  "error": "FetchError: HTTP 429 from https://flextronics.wd1.myworkdayjobs.com/wday/cxs/flextronics/Careers/jobs",
-  "fails": 3,
+  "count": 11,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "2331fa2b9b"
  },
  "garmin": {
@@ -309,12 +307,11 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T13:01Z",
-  "error": "FetchError: HTTP 429 from https://haier.wd3.myworkdayjobs.com/wday/cxs/haier/ge_appliances/jobs",
-  "fails": 1,
+  "count": 5,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "4815763085"
  },
  "globalfoundries": {
@@ -373,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 82,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -418,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 69,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -571,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 37,
+  "count": 59,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -634,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 12,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
@@ -733,12 +730,11 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T12:01Z",
-  "error": "FetchError: HTTP 429 from https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
-  "fails": 3,
+  "count": 20,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "6854f15a42"
  },
  "samsung-research": {
@@ -806,12 +802,11 @@
  },
  "sifive": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-02T12:01Z",
-  "error": "FetchError: HTTP 429 from https://sifive.wd1.myworkdayjobs.com/wday/cxs/sifive/sifivecareers/jobs",
-  "fails": 3,
+  "count": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-02",
-  "ok": false,
+  "ok": true,
   "sig": "69c20c2477"
  },
  "silabs": {
@@ -915,7 +910,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 31,
+  "count": 33,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-02",
