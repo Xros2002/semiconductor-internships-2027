@@ -37,6 +37,13 @@
 "st": "CA",
 "status": "Low"
 },
+"adi:/job/US-CO-Colorado-Springs-Centennial/Product-Applications-Intern_R267465": {
+"dk": "analog devices|product applications|uscocoloradospringscente",
+"first": "2026-12-02T21:01Z",
+"fp": "analog devices|product applications",
+"st": "CO",
+"status": "Low"
+},
 "adi:/job/US-MA-Boston/Advanced-Algorithms-Research-Intern_R268506": {
 "dk": "analog devices|advanced algorithms research|usmaboston",
 "first": "2026-11-13T17:24Z",
@@ -674,6 +681,13 @@
 "first": "2026-11-17T20:32Z",
 "fp": "asml|euv optical metrology engineer",
 "status": "Strong"
+},
+"asml:/job/San-Diego-CA-USA/Internship---Experimental-Physics---Measurement-Development--Droplet-Generator_J-00358235": {
+"dk": "asml|experimental physics measurement development droplet generator|sandiegocausa",
+"first": "2026-12-02T21:01Z",
+"fp": "asml|experimental physics measurement development droplet generator",
+"st": "CA",
+"status": "Possible"
 },
 "asml:/job/San-Diego-CA-USA/Internship---Material-Science--SD-Foundation_J-00351298": {
 "first": "2026-11-13T18:02Z",
@@ -3950,6 +3964,13 @@
 "fp": "kla|prolith applications",
 "status": "Strong"
 },
+"kla:/job/Boise-ID/Internship-Field-Service-Engineer_2643705": {
+"dk": "kla|field service engineer|boiseid",
+"first": "2026-12-02T21:01Z",
+"fp": "kla|field service engineer",
+"st": "ID",
+"status": "Low"
+},
 "kla:/job/Chandler-AZ/Field-Service-Internship_2643395-1": {
 "dk": "kla|field service|chandleraz",
 "first": "2026-11-25T00:01Z",
@@ -4853,6 +4874,18 @@
 "fp": "nokia infinera|engineering support",
 "status": "skip:term:stale-description"
 },
+"nokia:42146": {
+"dk": "nokia|opto electronic subsystems intl|unitedstates",
+"first": "2026-12-02T21:01Z",
+"fp": "nokia infinera|opto electronic subsystems intl",
+"status": "Low"
+},
+"nokia:42179": {
+"dk": "nokia|opto electronic subsystems|unitedstates",
+"first": "2026-12-02T21:01Z",
+"fp": "nokia infinera|opto electronic subsystems",
+"status": "Low"
+},
 "northrop:/job/United-States-Alabama-Huntsville/XMLNAME-2027-Information-Systems-Analyst-Intern---Huntsville-AL_R10262630": {
 "dk": "northrop grumman|information systems analyst huntsville al|unitedstatesalabamahunts",
 "first": "2026-12-02T02:01Z",
@@ -5472,6 +5505,13 @@
 "fp": "panasonic north america|customs compliance",
 "status": "Low"
 },
+"panasonic:54651": {
+"dk": "panasonic north america|doors engineering|bridgetonmissouri",
+"first": "2026-12-02T21:01Z",
+"fp": "panasonic north america|doors engineering",
+"st": "MO",
+"status": "Strong"
+},
 "polar:/job/Bloomington-MN-USA/Project-Management-Intern_R3834": {
 "dk": "polar|project management|bloomingtonmnusa",
 "first": "2026-11-24T16:01Z",
@@ -5871,6 +5911,13 @@
 "fp": "seagate|integrated photonics research advanced degrees",
 "st": "MN",
 "status": "Possible"
+},
+"seagate:15581": {
+"dk": "seagate|magnetic recording head wafer manufacturing|bloomingtonmnusa",
+"first": "2026-12-02T21:01Z",
+"fp": "seagate|magnetic recording head wafer manufacturing",
+"st": "MN",
+"status": "Strong"
 },
 "seagate:15673": {
 "dk": "seagate|account management|bloomingtonmnusafremontc",
