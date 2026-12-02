@@ -1654,6 +1654,13 @@
 "fp": "emerson ni|application engineering",
 "status": "Low"
 },
+"emerson:26008993": {
+"dk": "emerson|hardware engineering digital|austintxunitedstates",
+"first": "2026-12-02T16:01Z",
+"fp": "emerson ni|hardware engineering digital",
+"st": "TX",
+"status": "Possible"
+},
 "emerson:26009261": {
 "first": "2026-11-13T18:02Z",
 "fp": "emerson ni|icenter jan aug",
