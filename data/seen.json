@@ -2208,6 +2208,13 @@
 "fp": "entegris|mechanical engineer",
 "status": "Strong"
 },
+"entegris:/job/Round-Rock-TX/Procurement-Solutions---Process-Development-Co-Op_REQ-14456": {
+"dk": "entegris|procurement solutions process development|roundrocktx",
+"first": "2026-12-03T21:01Z",
+"fp": "entegris|procurement solutions process development",
+"st": "TX",
+"status": "Possible"
+},
 "entegris:/job/San-Luis-Obispo-CA/Designer-Drafter-Co-Op_REQ-14429": {
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|designer drafter",
@@ -3456,6 +3463,13 @@
 "jabil:/job/Clinton-MA/Mold-Process-Technician---Co-Op_J2470224": {
 "first": "2026-11-13T18:02Z",
 "fp": "jabil|mold process technician",
+"status": "Low"
+},
+"jabil:/job/Clinton-MA/Plastics-Engineering-Intern_J2474282": {
+"dk": "jabil|plastics engineering|clintonma",
+"first": "2026-12-03T21:01Z",
+"fp": "jabil|plastics engineering",
+"st": "MA",
 "status": "Low"
 },
 "jabil:/job/Clinton-MA/Process-Technician---Intern_J2470229": {
