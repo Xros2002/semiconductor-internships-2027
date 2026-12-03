@@ -6193,6 +6193,13 @@
 "st": "CA",
 "status": "Low"
 },
+"simplify:6ca248a0-0aef-43d6-b39a-2a3fef4b3775": {
+"dk": "northrop grumman|computer systems analyst|linthicumheightsmd",
+"first": "2026-12-03T17:01Z",
+"fp": "northrop grumman|computer systems analyst",
+"st": "MD",
+"status": "Low"
+},
 "simplify:8173457e-4934-4a7a-9c04-0300dc3709e3": {
 "first": "2026-11-13T18:02Z",
 "fp": "rambus|product engineer",
