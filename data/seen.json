@@ -1451,6 +1451,13 @@
 "fp": "corning|advanced process controls",
 "status": "Possible"
 },
+"corning:1437588500": {
+"dk": "corning|optical design|fairportnyus",
+"first": "2026-12-03T09:32Z",
+"fp": "corning|optical design",
+"st": "NY",
+"status": "Low"
+},
 "corning:1441868100": {
 "dk": "corning|gg development glass ceramics|corningnyus",
 "first": "2026-11-18T09:31Z",
