@@ -10,12 +10,11 @@
  },
  "adi": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:44Z",
-  "error": "FetchError: HTTP 429 from https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-  "fails": 1,
+  "count": 81,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "657b671027"
  },
  "airliquide": {
@@ -263,12 +262,11 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:44Z",
-  "error": "FetchError: HTTP 429 from https://entegris.wd1.myworkdayjobs.com/wday/cxs/entegris/entegriscareers/jobs",
-  "fails": 1,
+  "count": 63,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "bb2e2020e3"
  },
  "etched": {
@@ -372,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 25,
+  "count": 83,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -381,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 187,
+  "count": 188,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -426,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 34,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -462,12 +460,11 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:44Z",
-  "error": "FetchError: HTTP 429 from https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/UR/jobs",
-  "fails": 1,
+  "count": 98,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "419ec111bd"
  },
  "lam": {
@@ -481,12 +478,11 @@
  },
  "lattice": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:31Z",
-  "error": "FetchError: HTTP 429 from https://latticesemi.wd5.myworkdayjobs.com/wday/cxs/latticesemi/latticesemiconductorscareers/jobs",
-  "fails": 2,
+  "count": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "5075892abe"
  },
  "lenovo": {
@@ -518,37 +514,34 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:44Z",
-  "error": "FetchError: HTTP 429 from https://littelfuse.wd1.myworkdayjobs.com/wday/cxs/littelfuse/Littelfuse-Careers/jobs",
-  "fails": 1,
+  "count": 4,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "5e05704eef"
  },
  "logitech": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:44Z",
-  "error": "FetchError: HTTP 429 from https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs",
-  "fails": 1,
+  "count": 38,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "2b36fc49e2"
  },
  "lumentum": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:44Z",
-  "error": "FetchError: HTTP 429 from https://lumentum.wd5.myworkdayjobs.com/wday/cxs/lumentum/LITE/jobs",
-  "fails": 1,
+  "count": 14,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "d164348824"
  },
  "marvell": {
   "alerted": false,
-  "count": 59,
+  "count": 83,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -575,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 40,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -638,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 0,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -665,7 +658,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -701,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -1025,12 +1018,11 @@
  },
  "wolfspeed": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:31Z",
-  "error": "FetchError: HTTP 429 from https://cree.wd108.myworkdayjobs.com/wday/cxs/cree/EXT/jobs",
-  "fails": 2,
+  "count": 9,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "d5ed405d4e"
  },
  "xerox": {
@@ -1053,12 +1045,11 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T18:44Z",
-  "error": "FetchError: HTTP 429 from https://zebra.wd501.myworkdayjobs.com/wday/cxs/zebra/Zebra_careers/jobs",
-  "fails": 1,
+  "count": 15,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "46bfcec850"
  }
 }
