@@ -2902,6 +2902,13 @@
 "st": "PA",
 "status": "Strong"
 },
+"honeywell:158532": {
+"dk": "honeywell|solution development engineer atlanta ga|atlantagaunitedstates",
+"first": "2026-12-03T19:32Z",
+"fp": "honeywell|solution development engineer atlanta ga",
+"st": "GA",
+"status": "Low"
+},
 "honeywell:159367": {
 "dk": "honeywell|energy utilities software product design ai development or|raleighncunitedstates",
 "first": "2026-11-23T19:31Z",
@@ -2926,6 +2933,13 @@
 "first": "2026-12-02T01:31Z",
 "fp": "honeywell|strategic planning mba houston or muncie",
 "st": "IN",
+"status": "Low"
+},
+"honeywell:160518": {
+"dk": "honeywell|product management richardson tx|richardsontxunitedstates",
+"first": "2026-12-03T19:32Z",
+"fp": "honeywell|product management richardson tx",
+"st": "TX",
 "status": "Low"
 },
 "hp:/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1": {
@@ -7564,6 +7578,13 @@
 "fp": "western digital|material scientist thin film processes engineer",
 "st": "CA",
 "status": "Low"
+},
+"wdc:744000165115080": {
+"dk": "western digital|electroplating thin film materials hamr|sanjosecaus",
+"first": "2026-12-03T19:32Z",
+"fp": "western digital|electroplating thin film materials hamr",
+"st": "CA",
+"status": "Strong"
 },
 "wolfspeed:/job/Marcy-New-York/AOI-Intern_26-996": {
 "first": "2026-11-13T18:02Z",
