@@ -2599,6 +2599,13 @@
 "fp": "globalfoundries|advanced manufacturing engineering process equipment",
 "status": "Strong"
 },
+"globalfoundries:/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604597": {
+"dk": "globalfoundries|advanced manufacturing engineering fab capability readiness|usanewyorkmalta",
+"first": "2026-12-03T17:31Z",
+"fp": "globalfoundries|advanced manufacturing engineering fab capability readiness",
+"st": "NY",
+"status": "Strong"
+},
 "globalfoundries:/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604598": {
 "dk": "globalfoundries|advanced manufacturing engineering process equipment|usanewyorkmalta",
 "first": "2026-12-02T14:01Z",
@@ -7544,6 +7551,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "western digital|hardware engineering",
 "status": "Strong"
+},
+"wdc:744000165094193": {
+"dk": "western digital|material scientist thin film processes engineer|fremontcaus",
+"first": "2026-12-03T17:31Z",
+"fp": "western digital|material scientist thin film processes engineer",
+"st": "CA",
+"status": "Low"
 },
 "wolfspeed:/job/Marcy-New-York/AOI-Intern_26-996": {
 "first": "2026-11-13T18:02Z",
