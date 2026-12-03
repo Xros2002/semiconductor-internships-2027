@@ -507,6 +507,13 @@
 "st": "MA",
 "status": "Low"
 },
+"ametek:1455447800": {
+"dk": "ametek|engineering|rosemeadcaus",
+"first": "2026-12-03T03:31Z",
+"fp": "ametek|engineering",
+"st": "CA",
+"status": "Low"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
