@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 81,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 132,
+  "count": 133,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -137,11 +137,10 @@
  "broadcom": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-12-03T17:31Z",
-  "error": "FetchError: HTTP 429 from https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
-  "fails": 1,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "14c54ce1a0"
  },
  "cadence": {
@@ -191,11 +190,12 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 28,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-03T18:01Z",
+  "error": "FetchError: HTTP 429 from https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/cisco_careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-03",
-  "ok": true,
+  "ok": false,
   "sig": "b58957bec2"
  },
  "coherent": {
@@ -290,7 +290,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 0,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -380,7 +380,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 189,
+  "count": 188,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -452,7 +452,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 61,
+  "count": 60,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -461,7 +461,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 99,
+  "count": 98,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -488,7 +488,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -524,11 +524,12 @@
  },
  "logitech": {
   "alerted": false,
-  "count": 38,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-03T18:01Z",
+  "error": "FetchError: HTTP 429 from https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs",
+  "fails": 1,
   "last_ok": "2026-12-03",
-  "ok": true,
+  "ok": false,
   "sig": "2b36fc49e2"
  },
  "lumentum": {
@@ -569,12 +570,11 @@
  },
  "micron": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T17:01Z",
-  "error": "FetchError: HTTP 429 from https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-  "fails": 2,
+  "count": 40,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "2105f44e52"
  },
  "microsoft": {
@@ -624,7 +624,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 22,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -633,12 +633,11 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T15:31Z",
-  "error": "FetchError: HTTP 429 from https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
-  "fails": 5,
+  "count": 19,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
@@ -661,7 +660,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -823,7 +822,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 765,
+  "count": 762,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -886,12 +885,11 @@
  },
  "sony": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T15:31Z",
-  "error": "FetchError: HTTP 429 from https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs",
-  "fails": 5,
+  "count": 10,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "7db48e4fa8"
  },
  "supermicro": {
@@ -914,7 +912,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 31,
+  "count": 32,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
