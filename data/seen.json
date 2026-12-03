@@ -5552,6 +5552,13 @@
 "fp": "nvidia|systems research observability",
 "status": "Low"
 },
+"nvidia:/job/US-CA-Santa-Clara/Technical-Program-Management-Intern---Summer-2027_JR2026667": {
+"dk": "nvidia|technical management|uscasantaclara",
+"first": "2026-12-03T22:31Z",
+"fp": "nvidia|technical management",
+"st": "CA",
+"status": "Low"
+},
 "nvidia:/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799": {
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|vlsi cad timing applied ai",
@@ -7691,6 +7698,13 @@
 "dk": "x fab|general application school m f d|",
 "first": "2026-11-25T02:31Z",
 "fp": "x fab|general application school m f d",
+"status": "Low"
+},
+"zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Interior-Design_JR104246": {
+"dk": "zebra|us interior design|holtsvillenewyork",
+"first": "2026-12-03T22:31Z",
+"fp": "zebra|us interior design",
+"st": "NY",
 "status": "Low"
 },
 "zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Program-Management_JR103641": {
