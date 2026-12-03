@@ -7284,6 +7284,13 @@
 "fp": "texas instruments|product engineering failure analysis",
 "status": "Strong"
 },
+"ti:25016016": {
+"dk": "texas instruments|product test engineer atd|dallastxunitedstates",
+"first": "2026-12-03T15:31Z",
+"fp": "texas instruments|product test engineer atd",
+"st": "TX",
+"status": "Possible"
+},
 "ti:25016331": {
 "dk": "texas instruments|compute in memory system engineer|dallastxunitedstates",
 "first": "2026-11-19T21:31Z",
