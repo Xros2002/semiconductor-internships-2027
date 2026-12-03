@@ -1160,6 +1160,13 @@
 "fp": "bose|automotive demand planning",
 "status": "Low"
 },
+"bose:/job/US-MA---Framingham/Copywriter-Co-op_R29365": {
+"dk": "bose|copywriter|usmaframingham",
+"first": "2026-12-03T14:04Z",
+"fp": "bose|copywriter",
+"st": "MA",
+"status": "Low"
+},
 "bose:/job/US-MA---Framingham/Product-Compliance-and-Safety-Co-op_R29255": {
 "first": "2026-11-13T18:02Z",
 "fp": "bose|product compliance and safety",
