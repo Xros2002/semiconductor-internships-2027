@@ -6200,6 +6200,12 @@
 "fp": "sk hynix|mechanical engineer",
 "status": "Strong"
 },
+"skhynix-msa:4531669009": {
+"dk": "sk hynix|ecc design engineering|sanjose",
+"first": "2026-12-03T01:01Z",
+"fp": "sk hynix|ecc design engineering",
+"status": "Low"
+},
 "skydio:19352f5e-c30d-4184-a070-3c25b0ebc048": {
 "first": "2026-11-13T17:24Z",
 "fp": "skydio|autonomy engineer reinforcement learning hq",
