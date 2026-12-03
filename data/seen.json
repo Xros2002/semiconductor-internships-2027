@@ -88,6 +88,13 @@
 "fp": "analog devices|biomedical engineering",
 "status": "Low"
 },
+"adi:/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555": {
+"dk": "analog devices|design evaluation engineer|usmawilmington",
+"first": "2026-12-03T20:32Z",
+"fp": "analog devices|design evaluation engineer",
+"st": "MA",
+"status": "Low"
+},
 "adi:/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern_R266128": {
 "dk": "analog devices|design evaluation engineer|usmawilmington",
 "first": "2026-11-13T17:24Z",
@@ -512,6 +519,13 @@
 "first": "2026-12-03T03:31Z",
 "fp": "ametek|engineering",
 "st": "CA",
+"status": "Low"
+},
+"ametek:1455744200": {
+"dk": "ametek|engineering|westerlyrius",
+"first": "2026-12-03T20:32Z",
+"fp": "ametek|engineering",
+"st": "RI",
 "status": "Low"
 },
 "apple:200663996": {
@@ -4866,6 +4880,13 @@
 "dk": "microsoft|research crypto agility for hardware root of trust|unitedstateswashingtonre",
 "first": "2026-12-02T00:32Z",
 "fp": "microsoft|research crypto agility for hardware root of trust",
+"st": "WA",
+"status": "Low"
+},
+"microsoft:1970393557114581": {
+"dk": "microsoft|research cryptography|unitedstateswashingtonre",
+"first": "2026-12-03T20:32Z",
+"fp": "microsoft|research cryptography",
 "st": "WA",
 "status": "Low"
 },

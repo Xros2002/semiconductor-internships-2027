@@ -10,12 +10,11 @@
  },
  "adi": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T20:01Z",
-  "error": "FetchError: HTTP 429 from https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-  "fails": 1,
+  "count": 82,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "657b671027"
  },
  "airliquide": {
@@ -65,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 25,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -101,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 133,
+  "count": 132,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -110,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -263,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 61,
+  "count": 60,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -299,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 36,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -317,11 +316,12 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 94,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-03T20:31Z",
+  "error": "FetchError: HTTP 429 from https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs",
+  "fails": 1,
   "last_ok": "2026-12-03",
-  "ok": true,
+  "ok": false,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -371,11 +371,12 @@
  },
  "hp": {
   "alerted": false,
-  "count": 83,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-03T20:31Z",
+  "error": "FetchError: HTTP 429 from https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+  "fails": 1,
   "last_ok": "2026-12-03",
-  "ok": true,
+  "ok": false,
   "sig": "0264ffcb38"
  },
  "hpe": {
@@ -416,7 +417,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 67,
+  "count": 65,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -461,12 +462,11 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T20:01Z",
-  "error": "FetchError: HTTP 429 from https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/UR/jobs",
-  "fails": 1,
+  "count": 98,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "419ec111bd"
  },
  "lam": {
@@ -543,11 +543,12 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 59,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-03T20:31Z",
+  "error": "FetchError: HTTP 429 from https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-03",
-  "ok": true,
+  "ok": false,
   "sig": "759abc913e"
  },
  "mersen": {
@@ -570,17 +571,16 @@
  },
  "micron": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-03T20:01Z",
-  "error": "FetchError: HTTP 429 from https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-  "fails": 1,
+  "count": 40,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-03",
-  "ok": false,
+  "ok": true,
   "sig": "2105f44e52"
  },
  "microsoft": {
   "alerted": false,
-  "count": 64,
+  "count": 65,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -625,7 +625,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 23,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -634,11 +634,12 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 20,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-03T20:31Z",
+  "error": "FetchError: HTTP 429 from https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
+  "fails": 1,
   "last_ok": "2026-12-03",
-  "ok": true,
+  "ok": false,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
@@ -697,7 +698,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
@@ -823,7 +824,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 755,
+  "count": 754,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-03",
