@@ -368,6 +368,13 @@
 "fp": "amazon|data center infrastructure engineer east",
 "status": "Possible"
 },
+"amazon:10620592": {
+"dk": "amazon|robotics system admin engineer|austintexasusa",
+"first": "2026-12-03T23:01Z",
+"fp": "amazon|robotics system admin engineer",
+"st": "TX",
+"status": "Low"
+},
 "amd:89557": {
 "dk": "amd|ai rack cluster thermal engineering|austintexas",
 "first": "2026-11-22T10:31Z",
@@ -2713,6 +2720,13 @@
 "fp": "globalfoundries|cmos feol reliability engineering",
 "status": "Strong"
 },
+"globalfoundries:/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604261": {
+"dk": "globalfoundries|device engineering silicon photonics|usanewyorkmalta",
+"first": "2026-12-03T23:01Z",
+"fp": "globalfoundries|device engineering silicon photonics",
+"st": "NY",
+"status": "Low"
+},
 "globalfoundries:/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|device engineering silicon photonics",
@@ -3819,6 +3833,13 @@
 "first": "2026-11-18T00:01Z",
 "fp": "kla university|physics modeling and simulations",
 "status": "Possible"
+},
+"kla-ur:/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805": {
+"dk": "kla|scanning electron microscopy digital twin|annarbormi",
+"first": "2026-12-03T23:01Z",
+"fp": "kla university|scanning electron microscopy digital twin",
+"st": "MI",
+"status": "Low"
 },
 "kla-ur:/job/Ann-Arbor-MI/Mechanical-Design-Engineer-Intern_2642150-1": {
 "first": "2026-11-13T18:02Z",
