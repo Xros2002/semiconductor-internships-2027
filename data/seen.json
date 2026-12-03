@@ -6061,6 +6061,13 @@
 "fp": "zebra|product management",
 "status": "skip:posted-earlier"
 },
+"simplify:049e71f8-3beb-4b14-8569-e8b0ff0394a6": {
+"dk": "synopsys|computational mechanics meshing|sunnyvaleca",
+"first": "2026-12-03T00:01Z",
+"fp": "synopsys|computational mechanics meshing",
+"st": "CA",
+"status": "Low"
+},
 "simplify:08505e6e-b7a1-4868-a4ad-c0e7fa1769de": {
 "first": "2026-11-28T02:01Z",
 "fp": "analog devices|research science engineer",
@@ -6115,6 +6122,13 @@
 "first": "2026-11-28T01:31Z",
 "fp": "nvidia|developer technology",
 "status": "skip:posted-earlier"
+},
+"simplify:6c08af0a-4be6-4fc2-ab32-1f96a4e8ac88": {
+"dk": "synopsys|r d hav|sunnyvaleca",
+"first": "2026-12-03T00:01Z",
+"fp": "synopsys|r d hav",
+"st": "CA",
+"status": "Low"
 },
 "simplify:8173457e-4934-4a7a-9c04-0300dc3709e3": {
 "first": "2026-11-13T18:02Z",
