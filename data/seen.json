@@ -4981,6 +4981,13 @@
 "fp": "northrop grumman|facilities management san diego ca",
 "status": "Low"
 },
+"northrop:/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873": {
+"dk": "northrop grumman|process engineering san diego ca|unitedstatescaliforniasa",
+"first": "2026-12-03T01:31Z",
+"fp": "northrop grumman|process engineering san diego ca",
+"st": "CA",
+"status": "Possible"
+},
 "northrop:/job/United-States-California-Sunnyvale/XMLNAME-2027-Aeronautical-Engineering-Intern---Sunnyvale-CA_R10260488": {
 "dk": "northrop grumman|aeronautical engineering sunnyvale ca|unitedstatescaliforniasu",
 "first": "2026-11-13T18:02Z",
@@ -5120,6 +5127,13 @@
 "dk": "northrop grumman|project management linthicum md|unitedstatesmarylandlint",
 "first": "2026-11-19T14:01Z",
 "fp": "northrop grumman|project management linthicum md",
+"status": "Low"
+},
+"northrop:/job/United-States-Maryland-Sykesville/XMLNAME-2027-Test-Engineer-Intern---Sykesville-MD_R10262868": {
+"dk": "northrop grumman|test engineer sykesville md|unitedstatesmarylandsyke",
+"first": "2026-12-03T01:31Z",
+"fp": "northrop grumman|test engineer sykesville md",
+"st": "MD",
 "status": "Low"
 },
 "northrop:/job/United-States-Minnesota-Plymouth/XMLNAME-2027-Systems-Engineering-Intern---Graduate-Level---Plymouth-MN_R10260431": {
