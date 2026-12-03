@@ -1450,6 +1450,13 @@
 "fp": "coherent|quality assurance metrology",
 "status": "Possible"
 },
+"coherent:2016414": {
+"dk": "coherent|employee experience|santaclaracaunitedstates",
+"first": "2026-12-03T23:31Z",
+"fp": "coherent|employee experience",
+"st": "CA",
+"status": "Low"
+},
 "corning:1425162800": {
 "dk": "corning|controls|harrodsburgkyus",
 "first": "2026-11-28T08:31Z",
@@ -4048,11 +4055,25 @@
 "st": "MI",
 "status": "Strong"
 },
+"kla:/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2": {
+"dk": "kla|machine learning ai physics informed modeling of wafer shape and bonding induced overlay|annarbormi",
+"first": "2026-12-03T23:31Z",
+"fp": "kla|machine learning ai physics informed modeling of wafer shape and bonding induced overlay",
+"st": "MI",
+"status": "Possible"
+},
 "kla:/job/Ann-Arbor-MI/Internship--Physics-Modeling-and-Simulations_2642807-2": {
 "dk": "kla|physics modeling and simulations|annarbormi",
 "first": "2026-11-18T00:01Z",
 "fp": "kla|physics modeling and simulations",
 "status": "Possible"
+},
+"kla:/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-2": {
+"dk": "kla|scanning electron microscopy digital twin|annarbormi",
+"first": "2026-12-03T23:31Z",
+"fp": "kla|scanning electron microscopy digital twin",
+"st": "MI",
+"status": "Low"
 },
 "kla:/job/Ann-Arbor-MI/Mechanical-Design-Engineer-Intern_2642150-3": {
 "first": "2026-11-13T17:24Z",
