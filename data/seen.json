@@ -3431,6 +3431,13 @@
 "fp": "infineon|r d project specialist",
 "status": "Low"
 },
+"infineon:563808972471139": {
+"dk": "infineon|dc dc power supply application|california",
+"first": "2026-12-04T18:31Z",
+"fp": "infineon|dc dc power supply application",
+"st": "CA",
+"status": "Low"
+},
 "integra:9201248592437_1": {
 "first": "2026-11-13T18:02Z",
 "fp": "integra|engineering",
