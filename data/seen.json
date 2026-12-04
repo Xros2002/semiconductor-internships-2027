@@ -7265,6 +7265,11 @@
 "st": "NY",
 "status": "Low"
 },
+"synopsys:19350": {
+"first": "2026-12-04T15:02Z",
+"fp": "synopsys incl ansys|technical writer",
+"status": "skip:posted-earlier"
+},
 "synopsys:19490": {
 "first": "2026-11-13T18:02Z",
 "fp": "synopsys incl ansys|standard cell library engineering",
