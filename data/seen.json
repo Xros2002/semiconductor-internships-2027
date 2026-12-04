@@ -2446,6 +2446,12 @@
 "fp": "garmin|product designer",
 "status": "Low"
 },
+"geappliances:/job/Hyderabad-SAL-IN/Technology-Intern_REQ-27475": {
+"dk": "ge appliances|technology|hyderabadsalin",
+"first": "2026-12-04T10:31Z",
+"fp": "ge appliances|technology",
+"status": "skip:not-us"
+},
 "geappliances:/job/IND-Bangalore-KA/Co-op-Intern_REQ-26671": {
 "first": "2026-11-13T18:02Z",
 "fp": "ge appliances|",
