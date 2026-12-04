@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 18,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -172,11 +172,12 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 11,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-04T22:01Z",
+  "error": "FetchError: HTTP 429 from https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-04",
-  "ok": true,
+  "ok": false,
   "sig": "fbeb041a50"
  },
  "cirrus": {
@@ -190,7 +191,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 14,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -262,7 +263,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 61,
+  "count": 60,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -370,12 +371,11 @@
  },
  "hp": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-04T21:31Z",
-  "error": "FetchError: HTTP 429 from https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
-  "fails": 1,
+  "count": 83,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-04",
-  "ok": false,
+  "ok": true,
   "sig": "0264ffcb38"
  },
  "hpe": {
@@ -416,16 +416,17 @@
  },
  "intel": {
   "alerted": false,
-  "count": 61,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-04T22:01Z",
+  "error": "FetchError: HTTP 429 from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+  "fails": 1,
   "last_ok": "2026-12-04",
-  "ok": true,
+  "ok": false,
   "sig": "9a236f580f"
  },
  "jabil": {
   "alerted": false,
-  "count": 16,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -569,7 +570,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 84,
+  "count": 57,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -644,7 +645,7 @@
   "count": 0,
   "down_since": "2026-12-04T20:03Z",
   "error": "FetchError: HTTP 429 from https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-04",
   "ok": false,
   "sig": "7ee8f14ad0"
@@ -696,7 +697,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -822,7 +823,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 702,
+  "count": 701,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
