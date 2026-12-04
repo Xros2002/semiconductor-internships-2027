@@ -766,6 +766,13 @@
 "st": "CA",
 "status": "Low"
 },
+"asml:/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614": {
+"dk": "asml|repair reuse database|sandiegocausa",
+"first": "2026-12-04T18:01Z",
+"fp": "asml|repair reuse database",
+"st": "CA",
+"status": "Low"
+},
 "asml:/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669": {
 "dk": "asml|operational efficiency engineer|sandiegocausa",
 "first": "2026-12-02T01:31Z",
@@ -4458,6 +4465,12 @@
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|packaging mechanical design",
 "status": "Strong"
+},
+"littelfuse:/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1": {
+"dk": "littelfuse|new product development engineering|champaignoakstreet",
+"first": "2026-12-04T18:01Z",
+"fp": "littelfuse|new product development engineering",
+"status": "Low"
 },
 "littelfuse:/job/Suzhou/Global-Labeling-Intern_JR-112795-1": {
 "first": "2026-11-13T18:02Z",

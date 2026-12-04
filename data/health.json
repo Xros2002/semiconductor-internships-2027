@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 15,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 82,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -19,31 +19,30 @@
  },
  "airliquide": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-04T17:04Z",
-  "error": "FetchError: HTTP 429 from https://airliquidehr.wd3.myworkdayjobs.com/wday/cxs/airliquidehr/AirLiquideExternalCareer/jobs",
-  "fails": 2,
+  "count": 30,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-04",
-  "ok": false,
+  "ok": true,
   "sig": "0db3f7c4c2"
  },
  "allegro": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-12-04T16:33Z",
-  "error": "FetchError: HTTP 429 from https://allegromicro.wd5.myworkdayjobs.com/wday/cxs/allegromicro/allegrocareers/jobs",
-  "fails": 3,
-  "last_ok": "2026-12-04",
-  "ok": false,
-  "sig": "3a3d0ace1e"
- },
- "amat": {
-  "alerted": false,
-  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
   "ok": true,
+  "sig": "3a3d0ace1e"
+ },
+ "amat": {
+  "alerted": false,
+  "count": 0,
+  "down_since": "2026-12-04T18:01Z",
+  "error": "FetchError: HTTP 429 from https://amat.wd1.myworkdayjobs.com/wday/cxs/amat/External/jobs",
+  "fails": 1,
+  "last_ok": "2026-12-04",
+  "ok": false,
   "sig": "defeff367d"
  },
  "amazon": {
@@ -102,12 +101,11 @@
  },
  "asml": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-04T17:04Z",
-  "error": "FetchError: HTTP 429 from https://asml.wd3.myworkdayjobs.com/wday/cxs/asml/asmlext1/jobs",
-  "fails": 2,
+  "count": 127,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-04",
-  "ok": false,
+  "ok": true,
   "sig": "306f15dc4e"
  },
  "bae": {
@@ -193,7 +191,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 28,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -418,21 +416,21 @@
  },
  "intel": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-04T16:01Z",
-  "error": "FetchError: HTTP 429 from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "fails": 4,
-  "last_ok": "2026-12-04",
-  "ok": false,
-  "sig": "9a236f580f"
- },
- "jabil": {
-  "alerted": false,
-  "count": 15,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
   "ok": true,
+  "sig": "9a236f580f"
+ },
+ "jabil": {
+  "alerted": false,
+  "count": 0,
+  "down_since": "2026-12-04T18:01Z",
+  "error": "FetchError: HTTP 429 from https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs",
+  "fails": 1,
+  "last_ok": "2026-12-04",
+  "ok": false,
   "sig": "dbd2e3330f"
  },
  "keysight": {
@@ -518,7 +516,7 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -545,7 +543,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 59,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -647,7 +645,7 @@
   "count": 0,
   "down_since": "2026-12-04T16:33Z",
   "error": "FetchError: HTTP 429 from https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-04",
   "ok": false,
   "sig": "7ee8f14ad0"
@@ -663,7 +661,7 @@
  },
  "onto": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -699,7 +697,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -735,12 +733,11 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-04T16:33Z",
-  "error": "FetchError: HTTP 429 from https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
-  "fails": 3,
+  "count": 20,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-04",
-  "ok": false,
+  "ok": true,
   "sig": "6854f15a42"
  },
  "samsung-research": {
@@ -772,7 +769,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 160,
+  "count": 158,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -808,11 +805,12 @@
  },
  "sifive": {
   "alerted": false,
-  "count": 2,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-04T18:01Z",
+  "error": "FetchError: HTTP 429 from https://sifive.wd1.myworkdayjobs.com/wday/cxs/sifive/sifivecareers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-04",
-  "ok": true,
+  "ok": false,
   "sig": "69c20c2477"
  },
  "silabs": {
@@ -826,7 +824,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 721,
+  "count": 717,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -865,7 +863,7 @@
   "count": 0,
   "down_since": "2026-12-04T16:33Z",
   "error": "FetchError: HTTP 500 from https://careers.skyworksinc.com/services/recruiting/v1/jobs",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-04",
   "ok": false,
   "sig": "c0fb98330e"
@@ -890,12 +888,11 @@
  },
  "sony": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-04T16:33Z",
-  "error": "FetchError: HTTP 429 from https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs",
-  "fails": 3,
+  "count": 10,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-04",
-  "ok": false,
+  "ok": true,
   "sig": "7db48e4fa8"
  },
  "supermicro": {
@@ -928,11 +925,10 @@
  "tel": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-12-04T17:04Z",
-  "error": "FetchError: HTTP 429 from https://tel.wd3.myworkdayjobs.com/wday/cxs/tel/tel-careers/jobs",
-  "fails": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-04",
-  "ok": false,
+  "ok": true,
   "sig": "e9d448c5fa"
  },
  "tenstorrent": {
@@ -1027,12 +1023,11 @@
  },
  "wolfspeed": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-04T16:01Z",
-  "error": "FetchError: HTTP 429 from https://cree.wd108.myworkdayjobs.com/wday/cxs/cree/EXT/jobs",
-  "fails": 4,
+  "count": 9,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-04",
-  "ok": false,
+  "ok": true,
   "sig": "d5ed405d4e"
  },
  "xerox": {
