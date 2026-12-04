@@ -2831,9 +2831,30 @@
 "fp": "globalfoundries|silicon photonics reliability engineering",
 "status": "Possible"
 },
+"globalfoundries:/job/USA---Texas---Austin/Commercial-Data---Insights-Intern--Summer-2027-_JR-2604230": {
+"dk": "globalfoundries|commercial data insights|usatexasaustin",
+"first": "2026-12-04T00:01Z",
+"fp": "globalfoundries|commercial data insights",
+"st": "TX",
+"status": "Low"
+},
 "globalfoundries:/job/USA---Texas---Austin/Commercial-Excellence-Intern--Partner-Excellence--Summer-2027-_JR-2604228": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|commercial excellence partner excellence",
+"status": "Low"
+},
+"globalfoundries:/job/USA---Texas---Austin/Commercial-Onboarding---Enablement-Intern--Summer-2027-_JR-2604229": {
+"dk": "globalfoundries|commercial onboarding enablement|usatexasaustin",
+"first": "2026-12-04T00:01Z",
+"fp": "globalfoundries|commercial onboarding enablement",
+"st": "TX",
+"status": "Low"
+},
+"globalfoundries:/job/USA---Texas---Austin/Commercial-Systems---Automation-Intern--Summer-2027-_JR-2604231": {
+"dk": "globalfoundries|commercial systems automation|usatexasaustin",
+"first": "2026-12-04T00:01Z",
+"fp": "globalfoundries|commercial systems automation",
+"st": "TX",
 "status": "Low"
 },
 "globalfoundries:/job/USA---Texas---Austin/Design-Application-Engineering-Intern--Summer-2027-_JR-2604225": {
@@ -3832,6 +3853,13 @@
 "dk": "kla|flow thermal and structural modeling|annarbormi",
 "first": "2026-11-24T22:01Z",
 "fp": "kla university|flow thermal and structural modeling",
+"st": "MI",
+"status": "Strong"
+},
+"kla-ur:/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804": {
+"dk": "kla|machine learning ai physics informed modeling of wafer shape and bonding induced overlay|annarbormi",
+"first": "2026-12-04T00:01Z",
+"fp": "kla university|machine learning ai physics informed modeling of wafer shape and bonding induced overlay",
 "st": "MI",
 "status": "Strong"
 },
@@ -5344,6 +5372,13 @@
 "northrop:/job/United-States-Utah-Corinne/XMLNAME-2027-Propulsion-Engineering-Intern---Promontory-UT_R10260223": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|propulsion engineering promontory ut",
+"status": "Low"
+},
+"northrop:/job/United-States-Utah-Corinne/XMLNAME-2027-Test-Engineering-Intern---Promontory-UT_R10263029": {
+"dk": "northrop grumman|test engineering promontory ut|unitedstatesutahcorinne",
+"first": "2026-12-04T00:01Z",
+"fp": "northrop grumman|test engineering promontory ut",
+"st": "UT",
 "status": "Low"
 },
 "northrop:/job/United-States-Utah-Magna/XMLNAME-2027-Industrial-Safety-Engineering-Intern--Spring----Magna-UT_R10262501": {
