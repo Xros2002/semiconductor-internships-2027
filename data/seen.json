@@ -3619,6 +3619,13 @@
 "fp": "jabil|global immigration",
 "status": "Low"
 },
+"jabil:/job/St-PetersburgTampa-FL/HRIS-Intern_J2472943": {
+"dk": "jabil|hris|stpetersburgtampafl",
+"first": "2026-12-04T15:31Z",
+"fp": "jabil|hris",
+"st": "FL",
+"status": "Low"
+},
 "jabil:/job/St-PetersburgTampa-FL/Industrial-Engineering-Intern_J2470894": {
 "dk": "jabil|industrial engineering|stpetersburgtampafl",
 "first": "2026-11-14T17:50Z",
@@ -5273,6 +5280,13 @@
 "dk": "northrop grumman|human resource rolling meadows il|unitedstatesillinoisroll",
 "first": "2026-11-25T00:01Z",
 "fp": "northrop grumman|human resource rolling meadows il",
+"st": "IL",
+"status": "Low"
+},
+"northrop:/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872": {
+"dk": "northrop grumman|test engineer rolling meadows il|unitedstatesillinoisroll",
+"first": "2026-12-04T15:31Z",
+"fp": "northrop grumman|test engineer rolling meadows il",
 "st": "IL",
 "status": "Low"
 },
