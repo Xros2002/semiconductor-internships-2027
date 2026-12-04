@@ -7580,6 +7580,13 @@
 "st": "TX",
 "status": "Possible"
 },
+"ti:25016327": {
+"dk": "texas instruments|magnetics systems engineering|santaclaracaunitedstates",
+"first": "2026-12-04T22:31Z",
+"fp": "texas instruments|magnetics systems engineering",
+"st": "CA",
+"status": "Strong"
+},
 "ti:25016331": {
 "dk": "texas instruments|compute in memory system engineer|dallastxunitedstates",
 "first": "2026-11-19T21:31Z",
