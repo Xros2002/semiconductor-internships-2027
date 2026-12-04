@@ -4109,6 +4109,13 @@
 "st": "CA",
 "status": "Strong"
 },
+"kla-ur:/job/Milpitas-CA/Systems-Engineering-Intern_2643782-1": {
+"dk": "kla|systems engineering|milpitasca",
+"first": "2026-12-04T21:31Z",
+"fp": "kla university|systems engineering",
+"st": "CA",
+"status": "Low"
+},
 "kla-ur:/job/Phoenix-AZ/Service-Support-Intern_2643372": {
 "dk": "kla|service support|phoenixaz",
 "first": "2026-11-24T19:31Z",
@@ -4342,6 +4349,13 @@
 "fp": "kla|research scientist",
 "st": "CA",
 "status": "Strong"
+},
+"kla:/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2": {
+"dk": "kla|systems engineering|milpitasca",
+"first": "2026-12-04T21:31Z",
+"fp": "kla|systems engineering",
+"st": "CA",
+"status": "Low"
 },
 "kla:/job/Phoenix-AZ/Service-Support-Intern_2643372-1": {
 "dk": "kla|service support|phoenixaz",
