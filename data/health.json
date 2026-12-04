@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 18,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 69,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -137,10 +137,11 @@
  "broadcom": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-12-04T18:55Z",
+  "error": "FetchError: HTTP 429 from https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+  "fails": 1,
   "last_ok": "2026-12-04",
-  "ok": true,
+  "ok": false,
   "sig": "14c54ce1a0"
  },
  "cadence": {
@@ -190,7 +191,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 28,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -262,7 +263,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 61,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -289,7 +290,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 10,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -316,12 +317,11 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-04T18:31Z",
-  "error": "FetchError: HTTP 429 from https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs",
-  "fails": 1,
+  "count": 92,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-04",
-  "ok": false,
+  "ok": true,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -362,7 +362,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 76,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -380,11 +380,12 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 190,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-04T18:55Z",
+  "error": "FetchError: HTTP 429 from https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/jobsathpe/jobs",
+  "fails": 1,
   "last_ok": "2026-12-04",
-  "ok": true,
+  "ok": false,
   "sig": "0d0bb22318"
  },
  "hpiq": {
@@ -398,7 +399,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 15,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -419,14 +420,14 @@
   "count": 0,
   "down_since": "2026-12-04T18:31Z",
   "error": "FetchError: HTTP 429 from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-04",
   "ok": false,
   "sig": "9a236f580f"
  },
  "jabil": {
   "alerted": false,
-  "count": 28,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -453,7 +454,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 64,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -573,7 +574,7 @@
   "count": 0,
   "down_since": "2026-12-04T18:31Z",
   "error": "FetchError: HTTP 429 from https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-04",
   "ok": false,
   "sig": "2105f44e52"
@@ -634,11 +635,12 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 2,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-04T18:55Z",
+  "error": "FetchError: HTTP 429 from https://ngc.wd1.myworkdayjobs.com/wday/cxs/ngc/Northrop_Grumman_External_Site/jobs",
+  "fails": 1,
   "last_ok": "2026-12-04",
-  "ok": true,
+  "ok": false,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
@@ -661,11 +663,12 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-04T18:55Z",
+  "error": "FetchError: HTTP 429 from https://onto.wd1.myworkdayjobs.com/wday/cxs/onto/onto_careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-04",
-  "ok": true,
+  "ok": false,
   "sig": "b05245df34"
  },
  "oura": {
@@ -679,7 +682,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -697,7 +700,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -715,7 +718,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 17,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -772,7 +775,7 @@
   "count": 0,
   "down_since": "2026-12-04T18:31Z",
   "error": "FetchError: HTTP 500 from https://seagatecareers.com/services/recruiting/v1/jobs",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-04",
   "ok": false,
   "sig": "257251b1b2"
@@ -824,7 +827,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 711,
+  "count": 709,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-04",
@@ -917,7 +920,7 @@
   "count": 0,
   "down_since": "2026-12-04T18:31Z",
   "error": "FetchError: HTTP 500 from https://careers.te.com/services/recruiting/v1/jobs",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-04",
   "ok": false,
   "sig": "95df78bd0e"
@@ -1053,7 +1056,7 @@
   "count": 0,
   "down_since": "2026-12-04T18:31Z",
   "error": "FetchError: HTTP 429 from https://zebra.wd501.myworkdayjobs.com/wday/cxs/zebra/Zebra_careers/jobs",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-04",
   "ok": false,
   "sig": "46bfcec850"

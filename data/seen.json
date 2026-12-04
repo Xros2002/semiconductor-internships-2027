@@ -284,6 +284,13 @@
 "fp": "applied materials|technical project management santa clara ca",
 "status": "Low"
 },
+"amat:/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526": {
+"dk": "applied materials|systems engineering optics santa clara ca|santaclaraca",
+"first": "2026-12-04T18:55Z",
+"fp": "applied materials|systems engineering optics santa clara ca",
+"st": "CA",
+"status": "Strong"
+},
 "amat:/job/Santa-ClaraCA/XMLNAME-2027-Summer---Quantum-Technology-Engineer-Intern_R2635036": {
 "dk": "applied materials|quantum technology engineer|santaclaraca",
 "first": "2026-12-02T01:31Z",
@@ -3003,6 +3010,13 @@
 "dk": "honeywell|solution development engineer atlanta ga|atlantagaunitedstates",
 "first": "2026-12-03T19:32Z",
 "fp": "honeywell|solution development engineer atlanta ga",
+"st": "GA",
+"status": "Low"
+},
+"honeywell:159289": {
+"dk": "honeywell|data eng|atlantagaunitedstates",
+"first": "2026-12-04T18:55Z",
+"fp": "honeywell|data eng",
 "st": "GA",
 "status": "Low"
 },
