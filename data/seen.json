@@ -6428,6 +6428,13 @@
 "fp": "globalfoundries|systems engineer",
 "status": "Low"
 },
+"simplify:ffe8ec63-4d83-4263-bed1-c73d1eaf56c3": {
+"dk": "synopsys|research and development|marlboroughma",
+"first": "2026-12-04T01:02Z",
+"fp": "synopsys|research and development",
+"st": "MA",
+"status": "Low"
+},
 "skhynix-msa:4450999009": {
 "first": "2026-11-13T18:02Z",
 "fp": "sk hynix|quality assurance test engineer",
