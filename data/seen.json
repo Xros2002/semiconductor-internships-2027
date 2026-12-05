@@ -3063,6 +3063,13 @@
 "fp": "hp|electrical hardware engineering",
 "status": "Possible"
 },
+"hp:/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1": {
+"dk": "hp|engineering modeling analysis group thermal fluidics modeling|corvallisoregonunitedsta",
+"first": "2026-12-05T03:01Z",
+"fp": "hp|engineering modeling analysis group thermal fluidics modeling",
+"st": "OR",
+"status": "Strong"
+},
 "hp:/job/Fort-Collins-Colorado-United-States-of-America/Performance-Engineering-Co-op_UNI4986-2": {
 "first": "2026-11-13T17:24Z",
 "fp": "hp|performance engineering",
@@ -6405,6 +6412,13 @@
 "first": "2026-11-22T11:31Z",
 "fp": "amd|bios engineering",
 "st": "TX",
+"status": "Low"
+},
+"simplify:1ef13ad3-5d4b-4911-8d51-49546d1b1efa": {
+"dk": "applied materials|product line management|santaclaraca",
+"first": "2026-12-05T03:01Z",
+"fp": "applied materials|product line management",
+"st": "CA",
 "status": "Low"
 },
 "simplify:244ece75-c37a-420d-9923-f0415e7ba302": {
