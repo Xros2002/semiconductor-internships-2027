@@ -6768,6 +6768,13 @@
 "fp": "skyworks|timing ic validation",
 "status": "skip:absorbed"
 },
+"skyworks:78424": {
+"dk": "skyworks|test engineering may aug 27|hillsboroorusa",
+"first": "2026-12-05T00:01Z",
+"fp": "skyworks|test engineering may aug 27",
+"st": "OR",
+"status": "Low"
+},
 "skyworks:78436": {
 "first": "2026-11-28T21:20Z",
 "fp": "skyworks|yield engineering may aug 27",
