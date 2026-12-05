@@ -1616,6 +1616,13 @@
 "st": "NC",
 "status": "Low"
 },
+"corning:1448758500": {
+"dk": "corning|reliability and inspection|corningnyus",
+"first": "2026-12-05T09:31Z",
+"fp": "corning|reliability and inspection",
+"st": "NY",
+"status": "Strong"
+},
 "corning:1452071000": {
 "dk": "corning|devices and systems|corningnyus",
 "first": "2026-11-19T00:31Z",
