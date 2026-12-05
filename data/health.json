@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 41,
+  "count": 40,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-05",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-05",
@@ -424,11 +424,12 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 35,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-05T23:31Z",
+  "error": "FetchError: HTTP 429 from https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-05",
-  "ok": true,
+  "ok": false,
   "sig": "dbd2e3330f"
  },
  "keysight": {
@@ -514,11 +515,12 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 5,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-05T23:31Z",
+  "error": "FetchError: HTTP 429 from https://littelfuse.wd1.myworkdayjobs.com/wday/cxs/littelfuse/Littelfuse-Careers/jobs",
+  "fails": 1,
   "last_ok": "2026-12-05",
-  "ok": true,
+  "ok": false,
   "sig": "5e05704eef"
  },
  "logitech": {
@@ -568,11 +570,12 @@
  },
  "micron": {
   "alerted": false,
-  "count": 52,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-05T23:31Z",
+  "error": "FetchError: HTTP 429 from https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
+  "fails": 1,
   "last_ok": "2026-12-05",
-  "ok": true,
+  "ok": false,
   "sig": "2105f44e52"
  },
  "microsoft": {
