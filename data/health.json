@@ -4,7 +4,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "476b35a48d"
@@ -14,7 +14,7 @@
   "count": 0,
   "down_since": "2026-12-05T06:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 5,
+  "fails": 6,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "657b671027"
@@ -24,7 +24,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "0db3f7c4c2"
@@ -32,11 +32,10 @@
  "allegro": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-12-05T07:02Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-05",
-  "ok": false,
+  "ok": true,
   "sig": "3a3d0ace1e"
  },
  "amat": {
@@ -44,7 +43,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "defeff367d"
@@ -108,7 +107,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "306f15dc4e"
@@ -145,7 +144,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "14c54ce1a0"
@@ -155,7 +154,7 @@
   "count": 0,
   "down_since": "2026-12-05T06:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 5,
+  "fails": 6,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "8bc4347698"
@@ -180,12 +179,11 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-05T07:02Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "count": 11,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-05",
-  "ok": false,
+  "ok": true,
   "sig": "fbeb041a50"
  },
  "cirrus": {
@@ -202,7 +200,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "b58957bec2"
@@ -275,7 +273,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "bb2e2020e3"
@@ -303,7 +301,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "2331fa2b9b"
@@ -322,7 +320,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "4815763085"
@@ -332,7 +330,7 @@
   "count": 0,
   "down_since": "2026-12-05T06:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 5,
+  "fails": 6,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "6621f8837b"
@@ -387,7 +385,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "0264ffcb38"
@@ -397,7 +395,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "0d0bb22318"
@@ -434,7 +432,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "9a236f580f"
@@ -444,7 +442,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "dbd2e3330f"
@@ -472,7 +470,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "39f9608665"
@@ -482,7 +480,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "419ec111bd"
@@ -498,12 +496,11 @@
  },
  "lattice": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-05T07:31Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "count": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-05",
-  "ok": false,
+  "ok": true,
   "sig": "5075892abe"
  },
  "lenovo": {
@@ -537,8 +534,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "error": "FetchError: HTTP 429 from https://littelfuse.wd1.myworkdayjobs.com/wday/cxs/littelfuse/Littelfuse-Careers/jobs",
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "5e05704eef"
@@ -547,8 +544,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-05T06:31Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 5,
+  "error": "FetchError: HTTP 429 from https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/jobs",
+  "fails": 6,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "2b36fc49e2"
@@ -558,7 +555,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "d164348824"
@@ -568,7 +565,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "759abc913e"
@@ -584,12 +581,11 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-05T07:31Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "count": 10,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-05",
-  "ok": false,
+  "ok": true,
   "sig": "6a1180378c"
  },
  "micron": {
@@ -597,7 +593,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "2105f44e52"
@@ -661,7 +657,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "d8052cf1e2"
@@ -671,7 +667,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "7ee8f14ad0"
@@ -690,7 +686,7 @@
   "count": 0,
   "down_since": "2026-12-05T06:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 5,
+  "fails": 6,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "b05245df34"
@@ -724,7 +720,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-05",
@@ -763,7 +759,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "6854f15a42"
@@ -836,7 +832,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "69c20c2477"
@@ -846,7 +842,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "aab0a48073"
@@ -910,7 +906,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:31Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "80aea00860"
@@ -920,7 +916,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "7db48e4fa8"
@@ -957,7 +953,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "e9d448c5fa"
@@ -1021,7 +1017,7 @@
   "count": 0,
   "down_since": "2026-12-05T07:02Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 4,
+  "fails": 5,
   "last_ok": "2026-12-05",
   "ok": false,
   "sig": "3c0c62452d"
