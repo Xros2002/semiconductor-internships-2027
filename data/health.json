@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-06",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 27,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-06",
@@ -460,12 +460,11 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-06T10:01Z",
-  "error": "FetchError: HTTP 429 from https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/UR/jobs",
-  "fails": 1,
+  "count": 106,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-06",
-  "ok": false,
+  "ok": true,
   "sig": "419ec111bd"
  },
  "lam": {
@@ -542,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 82,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-06",
@@ -713,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 15,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-06",
@@ -803,12 +802,11 @@
  },
  "sifive": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-06T10:01Z",
-  "error": "FetchError: HTTP 429 from https://sifive.wd1.myworkdayjobs.com/wday/cxs/sifive/sifivecareers/jobs",
-  "fails": 1,
+  "count": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-06",
-  "ok": false,
+  "ok": true,
   "sig": "69c20c2477"
  },
  "silabs": {
@@ -876,12 +874,11 @@
  },
  "sonos": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-06T10:01Z",
-  "error": "FetchError: HTTP 429 from https://sonos.wd1.myworkdayjobs.com/wday/cxs/sonos/Sonos/jobs",
-  "fails": 1,
+  "count": 1,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-06",
-  "ok": false,
+  "ok": true,
   "sig": "80aea00860"
  },
  "sony": {
