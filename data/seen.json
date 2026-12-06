@@ -6476,6 +6476,11 @@
 "fp": "amazon|robotics applied scientist 2 robotics",
 "status": "Low"
 },
+"simplify:4c947273-9fa5-49c6-b1be-7624b5c32182": {
+"first": "2026-12-06T11:33Z",
+"fp": "skyworks|component engineering",
+"status": "skip:posted-earlier"
+},
 "simplify:550703d5-4325-4941-864f-5e518447d573": {
 "dk": "littelfuse|r d engineering|rapidcitysd",
 "first": "2026-11-21T16:31Z",
