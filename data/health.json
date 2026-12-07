@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 6,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 29,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 90,
+  "count": 91,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 162,
+  "count": 163,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 654,
+  "count": 653,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
