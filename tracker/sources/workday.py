@@ -193,4 +193,10 @@ def load_detail(src, http, job: Job):
     if info.get("startDate"):
         job.extra["start_date"] = info["startDate"]
         job.extra["posted_detail"] = info["startDate"]
+    # RTX posts for all its businesses on one site: name the one the description
+    # mentions first (its "About RTX" boilerplate, which names all, comes later)
+    low = job.description.lower()
+    hits = sorted((low.find(n.lower()), n) for n in src.get("business_names") or [] if n.lower() in low)
+    if hits:
+        job.company = f"{src['company']} – {hits[0][1]}"
     job.detail_loaded = True

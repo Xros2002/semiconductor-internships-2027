@@ -1144,3 +1144,17 @@ companies = [
   "Yield Engineering Systems",
   "Zebra Technologies",
 ]
+
+# Added at the user's request (referral pending): RTX and its businesses
+# (Collins Aerospace, Pratt & Whitney, Raytheon) share one Workday site.
+[[source]]
+id = "rtx"
+type = "workday"
+company = "RTX"
+host = "globalhr.wd5.myworkdayjobs.com"
+tenant = "globalhr"
+site = "REC_RTX_Ext_Gateway"
+covers = ["RTX"]
+business_names = ["Collins Aerospace", "Pratt & Whitney", "Raytheon"]
+catch_up_days = 1   # first look: only roles posted today or yesterday
+

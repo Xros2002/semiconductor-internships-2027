@@ -212,7 +212,8 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             # already open are taken as old, and later undated ones count as new
             store.record(j, "skip:undated", fp)
             reasons["undated-on-first-look"] += 1
-        elif a is not None and a > (catch_up_days if catch_up else new_days + gap.get(s["id"], 0)):
+        elif a is not None and a > (int(s.get("catch_up_days", catch_up_days)) if catch_up
+                                    else new_days + gap.get(s["id"], 0)):
             store.record(j, "skip:posted-earlier", fp)
             reasons["posted-earlier"] += 1
         else:
@@ -252,7 +253,12 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
         if not reason:
             a = age(job)
             catch_up = mode in ("recent", "rescore") or baseline or src["id"] in first_scan
-            limit = catch_up_days if catch_up else new_days + gap.get(src["id"], 0)
+            if mode in ("recent", "rescore"):
+                limit = catch_up_days
+            elif catch_up:
+                limit = int(src.get("catch_up_days", catch_up_days))
+            else:
+                limit = new_days + gap.get(src["id"], 0)
             if a is not None and a > limit:
                 reason = "posted-earlier:job-page"
         status = f"skip:{reason}" if reason else job.tier
