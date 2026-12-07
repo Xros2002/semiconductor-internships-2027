@@ -6620,6 +6620,11 @@
 "fp": "seagate|heat assisted magnetic recording hamr media research",
 "status": "Possible"
 },
+"seagate:15255": {
+"first": "2026-12-07T19:01Z",
+"fp": "seagate|iii",
+"status": "skip:posted-earlier"
+},
 "seagate:15256": {
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|mechanical design for atomic layer processing fixtures",

@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 13,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 59,
+  "count": 60,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 103,
+  "count": 104,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 27,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 67,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 94,
+  "count": 93,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -757,7 +757,7 @@
  },
  "samsung-semi": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 661,
+  "count": 657,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
