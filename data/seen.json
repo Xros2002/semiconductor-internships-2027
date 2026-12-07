@@ -9,6 +9,13 @@
 "fp": "3m|packaging solutions",
 "status": "Strong"
 },
+"3m:/job/US-Minnesota-Maplewood/Reliability-Engineer-Intern--Mechanical-Engineering-Intern-_R01175026": {
+"dk": "3m|reliability engineer mechanical engineering|usminnesotamaplewood",
+"first": "2026-12-07T19:34Z",
+"fp": "3m|reliability engineer mechanical engineering",
+"st": "MN",
+"status": "Possible"
+},
 "adi:/job/Ireland-Limerick/FY27-Intern-Opportunities_R265819": {
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|fy27 opportunities",
@@ -1057,6 +1064,13 @@
 "first": "2026-11-16T22:01Z",
 "fp": "asml|optical engineer",
 "status": "Low"
+},
+"asml:/job/Wilton-CT-USA/Internship---Process-Engineer_J-00359472": {
+"dk": "asml|process engineer|wiltonctusa",
+"first": "2026-12-07T19:34Z",
+"fp": "asml|process engineer",
+"st": "CT",
+"status": "Strong"
 },
 "asml:/job/Wilton-CT-USA/Internship---Supplier-Quality-Engineer_J-00357508": {
 "dk": "asml|supplier quality engineer|wiltonctusa",
@@ -6430,6 +6444,13 @@
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|systems engineering onsite",
 "status": "skip:posted-earlier"
+},
+"rtx:/job/US-MA-ANDOVER-AN1--350-Lowell-St--AN1-ESSEX-BLDG/Operations-Engineering-Specialist-Co-Op--Onsite-_01874745": {
+"dk": "rtx raytheon|operations engineering specialist onsite|usmaandoveranlowellstane",
+"first": "2026-12-07T19:34Z",
+"fp": "rtx|operations engineering specialist onsite",
+"st": "MA",
+"status": "Possible"
 },
 "rtx:/job/US-MA-ANDOVER-AR2--362-Lowell-St--AR2-PLYMOUTH-BLDG/Semiconductor-Foundry-Intern--Summer-2027-_01875840": {
 "first": "2026-12-07T07:30Z",

@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 18,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 128,
+  "count": 129,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 116,
+  "count": 117,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 123,
+  "count": 122,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 70,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 657,
+  "count": 654,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
