@@ -4681,6 +4681,11 @@
 "fp": "microchip|engineering applications",
 "status": "Low"
 },
+"micron:/job/Albany-NY/Intern---Semiconductor-Research---Technology-Development_JR110876": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|semiconductor research technology development",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Boise-ID---ID1/INTERN---ATE-PROCESS-ENGINEER-ID1_JR117486": {
 "dk": "micron|ate process engineer id1|boiseidid",
 "first": "2026-12-01T22:31Z",
@@ -4695,6 +4700,16 @@
 "st": "ID",
 "status": "Strong"
 },
+"micron:/job/Boise-ID---ID1/Intern---ATE-Process-Engineer-ID1_JR113040": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|ate process engineer id1",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---ID1/Intern---CMOS-Process-Integration_JR114110": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|cmos process integration",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Boise-ID---ID1/Intern---Category-Supply-Management_JR110644": {
 "dk": "micron|category supply management|boiseidid",
 "first": "2026-11-13T17:24Z",
@@ -4707,11 +4722,36 @@
 "fp": "micron|dram device engineer",
 "status": "Possible"
 },
+"micron:/job/Boise-ID---ID1/Intern---ID1-ATE-PI-Engineer_JR114304": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|id1 ate pi engineer",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---ID1/Intern---ID1-Equipment-Engineer_JR113286": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|id1 equipment engineer",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---ID1/Intern---ID1-Manufacturing-Engineer_JR113287": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|id1 manufacturing engineer",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---ID1/Intern---ID1-Process-Engineer_JR113284": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|id1 process engineer",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Boise-ID---ID1/Intern---Metrology-Applications_JR115691": {
 "dk": "micron|metrology applications|boiseidid",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|metrology applications",
 "status": "Strong"
+},
+"micron:/job/Boise-ID---ID1/Intern---Process-Integration-Engineer_JR114654": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|process integration engineer",
+"status": "skip:posted-earlier"
 },
 "micron:/job/Boise-ID---ID1/Intern---YE-Electrical-Failure-Analysis-Engineer_JR114538": {
 "first": "2026-11-13T18:02Z",
@@ -4724,6 +4764,16 @@
 "fp": "micron|yield enhancement engineer",
 "status": "Strong"
 },
+"micron:/job/Boise-ID---ID1/Intern--Equipment-Technician_JR111002": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|technician fab equipment",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---ID1/Intern--Technician--Process_JR112005": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|technician process",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Boise-ID---ID1/Intern--YE-Physical-Failure-Analysis-Engineer_JR114537": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|ye physical failure analysis engineer",
@@ -4734,6 +4784,16 @@
 "first": "2026-11-13T17:24Z",
 "fp": "micron|physical failure analysis technician 6 month",
 "status": "Possible"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---ATE-Process-Engineer-ID1_JR113953": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|ate process engineer id1",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Advanced-DRAM-Process-Integration_JR107205": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|advanced dram process integration",
+"status": "skip:posted-earlier"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---Advanced-Packaging-TD_JR115368": {
 "first": "2026-11-13T18:02Z",
@@ -4762,11 +4822,26 @@
 "st": "ID",
 "status": "Possible"
 },
+"micron:/job/Boise-ID---Main-Site/Intern---DRAM-Process-Integration_JR110655": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|dram process integration",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---DRAM-Technology-DTCO---PPA-Assessment-Engineer_JR109582": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|dram technology dtco ppa assessment engineer",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---EUV---Materials-Lithography_JR108053": {
 "dk": "micron|euv materials lithography|boiseidmainsite",
 "first": "2026-11-19T19:01Z",
 "fp": "micron|euv materials lithography",
 "status": "Strong"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---EUV-Lithography_JR107843": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|euv lithography",
+"status": "skip:posted-earlier"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168": {
 "first": "2026-11-13T18:02Z",
@@ -4792,11 +4867,31 @@
 "fp": "micron|nand storage strategic roadmap planning",
 "status": "Low"
 },
+"micron:/job/Boise-ID---Main-Site/Intern---Photolithography-Process_JR107508": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|photolithography process",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--3D-DRAM-CMP_JR107848": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|process development engineer 3d dram cmp",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--3D-DRAM-Dry-Etch_JR107330": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|process development engineer 3d dram dry etch",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--Dry-Etch_JR107326": {
 "dk": "micron|process development engineer dry etch|boiseidmainsite",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|process development engineer dry etch",
 "status": "Strong"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Process-Development-Engineer--Planar-DRAM-CMP_JR108060": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|process development engineer planar dram cmp",
+"status": "skip:posted-earlier"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---Process-Integration---Advanced-Packaging_JR115378": {
 "first": "2026-11-13T18:02Z",
@@ -4819,10 +4914,25 @@
 "fp": "micron|process integration advanced packaging",
 "status": "skip:term:stale-description"
 },
+"micron:/job/Boise-ID---Main-Site/Intern---Process-Pathfinding--DRAM-Dry-Etch_JR107347": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|process pathfinding dram dry etch",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Process-Safety-Engineer_JR115035": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|process safety engineer",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---Product-Yield-Software-Engineer_JR115864": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|product yield software engineer",
 "status": "Possible"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Realtime-Defect-Analysis--RDA--Yield-Technology_JR109054": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|realtime defect analysis rda yield technology",
+"status": "skip:posted-earlier"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---Revenue-Operations_JR117383": {
 "dk": "micron|revenue operations|boiseidmainsite",
@@ -4834,6 +4944,16 @@
 "first": "2026-11-13T18:02Z",
 "fp": "micron|system engineer hbm",
 "status": "Low"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Wet-Etch-Process-Development-Engineer_JR108050": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|wet etch process development engineer",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Yield-Technology-Equipment_JR109069": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|yield technology equipment",
+"status": "skip:posted-earlier"
 },
 "micron:/job/Boise-ID---Main-Site/Intern--Technology---AMAIS_JR118211": {
 "dk": "micron|technology amais|boiseidmainsite",
@@ -4858,6 +4978,11 @@
 "first": "2026-11-13T18:02Z",
 "fp": "micron|strategic category analyst",
 "status": "Low"
+},
+"micron:/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|next gen hbm platform arch",
+"status": "skip:posted-earlier"
 },
 "micron:/job/Hyderabad---Phoenix-Aquila-India/Intern_JR108596": {
 "dk": "micron||hyderabadphoenixaquilain",
@@ -4890,6 +5015,11 @@
 "fp": "micron|equipment engineer",
 "status": "Strong"
 },
+"micron:/job/Manassas-VA----Fab-6/Intern---Fab-Equipment-Maintenance-Technician_JR114722": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|fab equipment maintenance technician",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Manassas-VA----Fab-6/Intern---Supply-Management-Analyst_JR116339": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|supply management analyst",
@@ -4921,17 +5051,52 @@
 "fp": "micron|supply management analyst",
 "status": "Low"
 },
+"micron:/job/Richardson-TX/Intern---Design-Engineer--HBM_JR110452": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|design engineer hbm",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Richardson-TX/Intern---Design-Engineer--HBM_JR111814": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|design engineer hbm",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Richardson-TX/Intern---Design-Engineer--HBM_JR111821": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|design engineer hbm",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Richardson-TX/Intern---Design-Engineer--HBM_JR112545": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|design engineer hbm",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Richardson-TX/Intern---Design-Engineer--HBM_JR117336": {
 "dk": "micron|design engineer hbm|richardsontx",
 "first": "2026-11-18T22:01Z",
 "fp": "micron|design engineer hbm",
 "status": "Low"
 },
+"micron:/job/Richardson-TX/Intern---Engineer--HIG-HBM-DTPCO_JR113618": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|engineer hig hbm dtpco",
+"status": "skip:posted-earlier"
+},
 "micron:/job/Richardson-TX/Intern---HIG-HBM-DTPCO_JR116993": {
 "dk": "micron|hig hbm dtpco|richardsontx",
 "first": "2026-11-13T17:24Z",
 "fp": "micron|hig hbm dtpco",
 "status": "Possible"
+},
+"micron:/job/Richardson-TX/Intern---SMS-Pathfinding-Engineering_JR115034": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|sms pathfinding engineering",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Richardson-TX/Intern-Design-Engineer---HIG-HBM_JR112516": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|design engineer hig hbm",
+"status": "skip:posted-earlier"
 },
 "micron:/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941": {
 "first": "2026-11-13T18:02Z",
@@ -4942,6 +5107,16 @@
 "first": "2026-11-13T18:02Z",
 "fp": "micron|memory performance and power modeling",
 "status": "Low"
+},
+"micron:/job/San-Jose-CA/Intern---Micron-Ventures_JR114649": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|micron ventures",
+"status": "skip:posted-earlier"
+},
+"micron:/job/Taichung---Fab-16-Taiwan/XMLNAME-2027-Semester-Internship_JR110924": {
+"first": "2026-12-07T01:00Z",
+"fp": "micron|semester",
+"status": "skip:posted-earlier"
 },
 "microsoft:1970393556986141": {
 "dk": "microsoft|applied science opportunities redmond|unitedstateswashingtonre",
