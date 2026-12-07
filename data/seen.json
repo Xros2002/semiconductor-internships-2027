@@ -6130,6 +6130,293 @@
 "fp": "renesas electronics|equipment maintenance technician",
 "status": "Possible"
 },
+"rtx:/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Structural-Systems-Intern-12-Months-Starting-Fall-2027_01876358": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|structural systems 12 months starting",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/CO-DC-BOGOTA-9A26-CUST--Cl-95-9A-26--CL-95-External-Site/Intern--Field-Svc_01802976": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|field svc",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-AZ-TUCSON-9020--9020-S-Rita-Rd--BLDG-9020/Skillbridge--Lab-Lead-Intern_01889400": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|skillbridge lab lead",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-AZ-TUCSON-9022--9022-S-Rita-Rd--BLDG-9022/Skillbridge--Tomahawk-Material-Program-Intern_01890874": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|skillbridge tomahawk material",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-Time-Systems-Engineer-Co-Op--Remote-_01883862": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|part time systems engineer remote",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-Time-Systems-Engineer-Co-Op--Remote-_01883866": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|part time systems engineer remote",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-Time-Systems-Engineer-Co-Op--Remote-_01886102": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|part time systems engineer remote",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/TMS-lube-systems-Intern--Summer-2027----Onsite_01879869": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|tms lube systems onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Advanced-Measurement-Str-Data-Recording-Summer-Intern--Onsite-_01872890": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|advanced measurement str data recording onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/DO-Process-Engineering-Internship---Summer-2027--Onsite-_01872686": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|do process engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Data-Recording-Intern--Onsite-_01872055": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|data recording onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886467": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|manufacturing engineering ops",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-FL-ST-PETERSBURG-381BD--7401-22nd-Ave-N--BLDG-D/Systems-Engineer-Intern_01884409": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineer",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-FL-ST-PETERSBURG-381BD--7401-22nd-Ave-N--BLDG-D/Systems-Engineering-Co-op_01884435": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-104--400-Collins-Rd-NE--BLDG-104/Systems-Engineering-Co-op---Open-Systems-Solutions--Summer-Fall-2027---Onsite_01887901": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering open systems solutions onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-104--400-Collins-Rd-NE--BLDG-104/Systems-Engineering-Intern---Open-Systems-Solutions---Summer-2027---Onsite_01887900": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering open systems solutions onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Co-op--Systems-Engineering-Co-op--Summer-Fall-2027----Onsite_01873973": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Systems-Engineering---Summer-Intern-2027---Onsite_01873971": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Systems-Engineering-Co-Op--Summer-Fall-2027-_01873117": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Systems-Engineering-Co-op--Summer-Fall-2027----Onsite_01874003": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Systems-Engineering-Intern--Summer-2027----Onsite_01889105": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/Display-Systems-Engineering-Co-Op--Summer-Fall-2027----Onsite_01868917": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|display systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/XMLNAME-2027-Co-Op---Summer-Fall-Systems-Engineer---Onsite_01871438": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineer onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-106--400-Collins-Rd-NE--BLDG-106/XMLNAME-2027-Co-op-Spring-Summer-Systems-Engineer---Onsite_01871432": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineer onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-109--400-Collins-Rd-NE--BLDG-109/Manufacturing-Electrical-Engineering-Co-Op--Spring-Summer-2027-_01871448": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|manufacturing electrical engineering",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Avionics-Test-Engineering--Systems-Engineer-Intern--Onsite-_01876518": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|avionics test engineering systems engineer onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-112--400-Collins-Rd-NE--BLDG-112/Next-Gen-Systems---Intern-Summer-2027---Onsite_01887587": {
+"dk": "rtx collins aerospace|next gen systems onsite|usiacedarrapidscollinsrd",
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|next gen systems onsite",
+"st": "IA",
+"status": "skip:posted-earlier:job-page"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op----Open-Systems-Solutions---Summer-Fall-2027---Onsite_01887902": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering open systems solutions onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Co-op--Summer-Fall-2027----Onsite_01872651": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Intern---Open-Systems-Solutions---Summer-2027---Onsite_01887898": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering open systems solutions onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/A2G-2027-Summer-Fall-Co-op---Systems-Engineering---Onsite_01869258": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|a2g systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Systems-Engineer---Summer-Fall-Co-op-2027----Onsite-_01871508": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineer onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/Systems-Engineering-Co-op---Boeing-Platforms-Displays--Summer-Fall-_01871761": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering boeing platforms displays",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/XMLNAME-2027-Summer-Fall-Co-op---Systems-Engineering--Onsite-_01868438": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Systems-Engineer-Intern--Summer-2027-----Tac-Comm---Onsite_01886283": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineer tac comm onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Systems-Engineering-Intern--Summer-2027----Onsite_01869961": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/XMLNAME-2027-Summer-Fall-Co-op---Secure-Systems--Onsite-_01877633": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|secure systems onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/CH-53K-Systems-Engineering-Co-Op---Summer-Fall-2027---Onsite_01872672": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|ch 53k systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/CH-53K-Systems-Engineering-Co-Op---Summer-Fall-2027---Onsite_01872917": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|ch 53k systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineer-Co-Op--Spring-Summer-2027----Onsite_01873686": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineer onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineer-Co-Op--Summer-Fall-2027----Onsite_01879966": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineer onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineering-Co-Op--2027-Summer-Fall----SOA-CAAS-Mainline-Platform--Onsite-_01879934": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering soa caas mainline platform onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Systems-Engineering-Co-op---Systems-Integration--Summer-Fall-2027----Onsite_01871552": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering systems integration onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/XMLNAME-2027-Summer-Fall-Co-Op---Systems-Engineer---AVI-MIL-FMS-DAS--Onsite-_01872240": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineer avi mil fms das onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/XMLNAME-2027-Systems-Engineering-Co-op---Special-Operations-Aviation-Mainline--Onsite-_01870331": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering special operations aviation mainline onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Avionics-Computer-Systems-Engineering-Co-op--Summer-Fall-2027----Onsite_01872715": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|avionics computer systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-193--1120-Collins-Rd-NE--BLDG193/Flight-Controls-Systems-Intern--Summer-2027----Onsite_01871125": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|flight controls systems onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-MANCHESTER-185--901-S-10th-St--S-10TH/Manufacturing-Electrical-Engineering-Co-Op--Summer-Fall-2027-_01883114": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|manufacturing electrical engineering",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-IN-INDIANAPOLIS-206--3939-Priority-Way-S-Dr--PRIORITY-BLDG-6/Systems-Engineering-Intern-2027---Onsite_01878041": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-MA-ANDOVER-AR2--362-Lowell-St--AR2-PLYMOUTH-BLDG/Semiconductor-Foundry-Intern--Summer-2027-_01875840": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|semiconductor foundry",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892807": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|mechanical engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-OR-WILSONVILLE-596--27500-SW-Parkway-Ave--BLDG-596/Head-up-Guidance-Systems-Engineering-Co-op--Summer-Fall-2027----Onsite_01872243": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|head up guidance systems engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-RI-MIDDLETOWN-201--127-John-Clarke-Rd--BBN-MIDDLETOWN-Ste-3/System-Administrator-Intern--Summer-2027-_01879679": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|system administrator",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-RI-MIDDLETOWN-201--127-John-Clarke-Rd--BBN-MIDDLETOWN-Ste-3/Technical-Intern-Summer-2027---Onsite_01882365": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|technical onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-RI-PORTSMOUTH-PS3--1847-W-Main-Rd--NIMITZ-WEST-BLDG/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892549": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|mechanical engineering onsite",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-VA-ARLINGTON-108--1100-Wilson-Blvd--ROSSLYN-HQ/Collins-Aerospace-Strategy---Business-Development-Intern--Summer-2027-_01893122": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|collins aerospace strategy business development",
+"status": "skip:posted-earlier"
+},
+"rtx:/job/US-VA-ARLINGTON-111--1300-17Th-St-N--BBN-ARLINGTON/Spectrum-Dominance-Intern--Summer-2027-_01890683": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|spectrum dominance",
+"status": "skip:posted-earlier"
+},
 "samsung-research:7005136002": {
 "first": "2026-11-13T18:02Z",
 "fp": "samsung research america|don t see internships you are looking for",
@@ -6711,6 +6998,11 @@
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|math libraries",
 "status": "Low"
+},
+"simplify:aed46626-2965-4146-92df-87f285778d61": {
+"first": "2026-12-07T07:30Z",
+"fp": "rtx|engineering",
+"status": "skip:posted-earlier"
 },
 "simplify:b2d11e7f-5df2-478b-bced-42cf9f6b3b8f": {
 "first": "2026-11-13T17:24Z",
