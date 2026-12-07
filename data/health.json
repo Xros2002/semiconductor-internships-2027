@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 129,
+  "count": 131,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 70,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 122,
+  "count": 121,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 207,
+  "count": 206,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",

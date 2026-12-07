@@ -5531,10 +5531,24 @@
 "fp": "northrop grumman|thermal propulsion engineer redondo beach ca",
 "status": "Strong"
 },
+"northrop:/job/United-States-California-San-Diego/XMLNAME-2027-Industrial-Engineering-Intern---San-Diego-CA_R10263245": {
+"dk": "northrop grumman|industrial engineering san diego ca|unitedstatescaliforniasa",
+"first": "2026-12-07T21:30Z",
+"fp": "northrop grumman|industrial engineering san diego ca",
+"st": "CA",
+"status": "Low"
+},
 "northrop:/job/United-States-California-San-Diego/XMLNAME-2027-Intern-Facilities-Management---San-Diego-CA_R10258075": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|facilities management san diego ca",
 "status": "Low"
+},
+"northrop:/job/United-States-California-San-Diego/XMLNAME-2027-Manufacturing-Engineering-Intern---San-Diego-CA_R10263238": {
+"dk": "northrop grumman|manufacturing engineering san diego ca|unitedstatescaliforniasa",
+"first": "2026-12-07T21:30Z",
+"fp": "northrop grumman|manufacturing engineering san diego ca",
+"st": "CA",
+"status": "Possible"
 },
 "northrop:/job/United-States-California-San-Diego/XMLNAME-2027-Process-Engineering-Intern---San-Diego-CA_R10262873": {
 "dk": "northrop grumman|process engineering san diego ca|unitedstatescaliforniasa",
