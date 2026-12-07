@@ -73,6 +73,8 @@ def source_sig(src: dict) -> str:
 def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
         session_factory=make_session, sender=notify.send, env=None, log=print):
     env = os.environ if env is None else env
+    from .sources import workday as _wd
+    _wd.reset()
     root = Path(root or Path(__file__).resolve().parent.parent)
     sources_cfg, profile = load_config(root)
     terms = sources_cfg.get("defaults", {}).get("search", ["intern", "co-op"])
@@ -180,6 +182,9 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             for j in interns[:3]:
                 log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | "
                     f"{j.posted or '-'} | {j.url[:110]}")
+        from .sources import workday as _wd
+        for sid, how in sorted(_wd.STATS.items()):
+            log(f"WORKDAY {sid}: {how}")
         unknown = Counter()
         for s_, j, _ in cands:
             if matcher.location_ok(j) is None and unknown[s_["id"]] < 4:

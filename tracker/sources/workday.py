@@ -4,40 +4,42 @@ Uses the JSON endpoints the career page itself calls:
   POST https://{host}/wday/cxs/{tenant}/{site}/jobs          (search)
   GET  https://{host}/wday/cxs/{tenant}/{site}{externalPath}  (job detail)
 
-Result pages after the first are fetched in parallel, so even a site with
-~900 matching postings is read in a few seconds.
 """
 from __future__ import annotations
 
 import re
 import threading
 import time
-from concurrent.futures import ThreadPoolExecutor
 
 from ..models import Job
 from ..net import FetchError, request
 from ..textutil import html_to_text
 
 PAGE = 20            # Workday's maximum page size
-PAGE_WORKERS = 6     # parallel page requests per site
-MAX_PAGES = 50
-# Workday rate-limits bursts (HTTP 429), so requests to one Workday data
-# centre (wd1, wd5, ...) are capped, whichever company they are for.
-PER_DATACENTRE = 6
-_gates: dict = {}
-_gates_lock = threading.Lock()
+# Workday sits behind Cloudflare, which answers HTTP 429 once one address sends
+# too many requests across all Workday sites. So the tracker asks for as little
+# as it can: it narrows each site to US internship postings with the site's own
+# filters (found on the first page of results), reads pages one at a time, and
+# stops asking Workday for the rest of the run once several sites are refused.
+MAX_CONCURRENT = 3   # Workday requests in flight at once, all sites together
+PAUSE = 0.25         # seconds between one site's requests
+MAX_PAGES = 15       # pages per search when a site has no internship filter
+REFUSALS_TO_STOP = 4
+_slots = threading.BoundedSemaphore(MAX_CONCURRENT)
+_refused = {"n": 0}
+_lock = threading.Lock()
+STATS: dict = {}     # site id -> how it was read (shown by "check")
 
-
-def _gate(src):
-    dc = re.search(r"\.(wd\d+)\.", src.get("host", "") or "")
-    key = dc.group(1) if dc else src.get("host", "")
-    with _gates_lock:
-        return _gates.setdefault(key, threading.BoundedSemaphore(PER_DATACENTRE))
-
-
-BUDGET = 12          # seconds per site; results are relevance-sorted, so real intern titles come first
 # Some tenants reject a full browser Accept-Language list ("en-US,en;q=0.9") with HTTP 422.
 HDR = {"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"}
+_US = re.compile(r"^\s*(united states( of america)?|usa|us)\s*$", re.I)
+_INTERN = re.compile(r"\b(intern|interns|internship|co-?op|student|trainee)\b", re.I)
+
+
+def reset():
+    """Called at the start of each run."""
+    _refused["n"] = 0
+    STATS.clear()
 
 
 def _api(src) -> str:
@@ -50,65 +52,109 @@ def _public(src, path: str) -> str:
     return f"https://{src['host']}/en-US/{src['site']}{path}"
 
 
-def _search(src, http, headers, term, offset):
-    body = {"appliedFacets": src.get("facets", {}), "limit": PAGE, "offset": offset, "searchText": term}
-    with _gate(src):
-        r = request(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers, timeout=12, retries=2)
+def _call(http, method, url, **kw):
+    if _refused["n"] >= REFUSALS_TO_STOP:
+        raise FetchError("HTTP 429: Workday is refusing requests from this run; trying again next run")
+    with _slots:
+        try:
+            r = request(http, method, url, timeout=12, retries=1, **kw)
+        except FetchError as e:
+            if "HTTP 429" in str(e):
+                with _lock:
+                    _refused["n"] += 1
+            raise
+        time.sleep(PAUSE)
+    return r
+
+
+def _search(src, http, headers, term, offset, facets):
+    body = {"appliedFacets": {**src.get("facets", {}), **facets}, "limit": PAGE, "offset": offset, "searchText": term}
+    r = _call(http, "POST", f"{_api(src)}/jobs", json=body, headers=headers)
     if "json" not in (r.headers.get("content-type") or ""):
+        if r.status_code == 200 and "cloudflare" in (r.headers.get("server") or "").lower() and "429" in r.text[:2000]:
+            raise FetchError("HTTP 429 from Workday (Cloudflare)")
         raise FetchError("Workday is showing a maintenance page instead of job data")
     return r.json()
 
 
 def _first_page(src, http, headers, term, state):
     try:
-        return _search(src, http, headers, term, 0)
+        return _search(src, http, headers, term, 0, {})
     except FetchError as e:
         # Some tenants only answer once the browser has loaded the site and
         # holds its session cookie. Load it once and try again.
         if state.get("warmed") or not any(c in str(e) for c in ("HTTP 400", "HTTP 403", "HTTP 422")):
             raise
         state["warmed"] = True
-        request(http, "GET", _public(src, ""), headers={"Accept": "text/html"})
-        return _search(src, http, headers, term, 0)
+        _call(http, "GET", _public(src, ""), headers={"Accept": "text/html"})
+        return _search(src, http, headers, term, 0, {})
+
+
+def _filters(facets):
+    """The site's own filters for US locations and for internship postings."""
+    us = intern = None
+    stack = [(f.get("facetParameter"), f.get("values") or []) for f in facets or []]
+    while stack:
+        param, values = stack.pop(0)
+        for v in values:
+            if v.get("values"):
+                stack.append((v.get("facetParameter") or param, v["values"]))
+            d = v.get("descriptor") or ""
+            if us is None and _US.match(d) and v.get("id"):
+                us = (param, v["id"])
+            if param in ("workerSubType", "Worker_Sub_Type", "workerType", "timeType", "Time_Type") and _INTERN.search(d) and v.get("id"):
+                if intern is None or intern[0] == param:
+                    intern = (param, (intern[1] if intern else []) + [v["id"]])
+    return us, intern
+
+
+def _pages(src, http, headers, term, facets, first=None, max_pages=MAX_PAGES):
+    data = first or _search(src, http, headers, term, 0, facets)
+    out = [data]
+    total = data.get("total") or 0
+    for off in range(PAGE, min(total, PAGE * max_pages), PAGE):
+        out.append(_search(src, http, headers, term, off, facets))
+    return out
 
 
 def list_jobs(src, http, search_terms):
     found: dict[str, Job] = {}
     headers = {**HDR, "Referer": _public(src, "").rstrip("/")}
-    state: dict = {"t0": time.time()}
-    for term in src.get("search", search_terms):
-        first = _first_page(src, http, headers, term, state)
-        total = first.get("total") or 0
-        limit = PAGE * src.get("max_pages", MAX_PAGES)
-        offsets = list(range(PAGE, min(total, limit), PAGE))
-        pages = [first]
-        if offsets:
-            with ThreadPoolExecutor(PAGE_WORKERS) as ex:
-                for i in range(0, len(offsets), PAGE_WORKERS * 2):
-                    if time.time() - state.setdefault("t0", time.time()) > src.get("budget", BUDGET):
-                        break
-                    batch = offsets[i: i + PAGE_WORKERS * 2]
-                    pages += list(ex.map(lambda o: _search(src, http, headers, term, o), batch))
-        for data in pages:
-            for p in data.get("jobPostings") or []:
-                path = p.get("externalPath")
-                if not path or path in found:
-                    continue
-                found[path] = Job(
-                    source=src["id"],
-                    company=src["company"],
-                    job_id=path,
-                    title=(p.get("title") or "").strip(),
-                    url=_public(src, path),
-                    location=p.get("locationsText") or "",
-                    posted=p.get("postedOn") or "",
-                )
+    state: dict = {}
+    first = _first_page(src, http, headers, "intern", state)
+    us, intern = _filters(first.get("facets"))
+    us_f = {us[0]: [us[1]]} if us else {}
+    pages = [first]
+    if intern:
+        # every posting the site files as an internship or co-op, in the US
+        pages += _pages(src, http, headers, "", {**us_f, intern[0]: intern[1]})
+        # plus the best "intern" matches, for postings filed under another type
+        pages += _pages(src, http, headers, "intern", us_f, max_pages=2)
+        how = f"internship filter{' + US filter' if us else ''}"
+    else:
+        for term in src.get("search", search_terms):
+            pages += _pages(src, http, headers, term, us_f, max_pages=MAX_PAGES if term == "intern" else 3)
+        how = "search" + (" + US filter" if us else "")
+    STATS[src["id"]] = f"{how}, {len(pages)} requests"
+    for data in pages:
+        for p in data.get("jobPostings") or []:
+            path = p.get("externalPath")
+            if not path or path in found:
+                continue
+            found[path] = Job(
+                source=src["id"],
+                company=src["company"],
+                job_id=path,
+                title=(p.get("title") or "").strip(),
+                url=_public(src, path),
+                location=p.get("locationsText") or "",
+                posted=p.get("postedOn") or "",
+            )
     return list(found.values())
 
 
 def load_detail(src, http, job: Job):
-    with _gate(src):
-        data = request(http, "GET", _api(src) + job.job_id, headers={"Accept": "application/json", "Accept-Language": "en-US"}).json()
+    data = _call(http, "GET", _api(src) + job.job_id, headers={"Accept": "application/json", "Accept-Language": "en-US"}).json()
     info = data.get("jobPostingInfo") or {}
     job.description = html_to_text(info.get("jobDescription"))
     locs = [info.get("location")] + list(info.get("additionalLocations") or [])

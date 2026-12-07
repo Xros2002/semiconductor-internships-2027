@@ -108,6 +108,10 @@ THERMAL_JD = (
 
 
 
+import tracker.sources.workday as _workday  # noqa: E402
+_workday.PAUSE = 0
+
+
 def ago(days, fmt="%Y-%m-%d"):
     """A date `days` before today, as a careers site might print it."""
     return (date.today() - timedelta(days=days)).strftime(fmt)
@@ -482,6 +486,21 @@ class Units(unittest.TestCase):
                  "Equipment reliability, vacuum systems, cleanroom, manufacturing.", detail_loaded=True)
         m.evaluate(j2)
         self.assertNotIn("asks for Bachelor's students only", j2.flags)
+
+    def test_workday_filters(self):
+        from tracker.sources.workday import _filters
+        facets = [
+            {"facetParameter": "Country", "values": [{"descriptor": "India", "id": "in1"},
+                                                      {"descriptor": "United States of America", "id": "us1"}]},
+            {"facetParameter": "workerSubType", "values": [{"descriptor": "Regular", "id": "r"},
+                                                           {"descriptor": "Intern (Fixed Term)", "id": "i1"},
+                                                           {"descriptor": "Co-Op", "id": "c1"}]},
+            {"facetParameter": "locationMainGroup", "values": [
+                {"facetParameter": "locationHierarchy1", "values": [{"descriptor": "United States", "id": "us2"}]}]},
+        ]
+        us, intern = _filters(facets)
+        self.assertEqual(us, ("Country", "us1"))
+        self.assertEqual(intern, ("workerSubType", ["i1", "c1"]))
 
     def test_title_gate(self):
         self.assertIsNone(self.gate("Thermal Engineering Intern"))
