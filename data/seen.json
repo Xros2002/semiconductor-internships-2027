@@ -3499,6 +3499,13 @@
 "fp": "infineon|r d project specialist",
 "status": "Low"
 },
+"infineon:563808972409766": {
+"dk": "infineon|environmental health and safety|leominsterma",
+"first": "2026-12-07T20:01Z",
+"fp": "infineon|environmental health and safety",
+"st": "MA",
+"status": "Low"
+},
 "infineon:563808972471139": {
 "dk": "infineon|dc dc power supply application|california",
 "first": "2026-12-04T18:31Z",
@@ -5362,6 +5369,12 @@
 "nintendo:4418266009": {
 "first": "2026-11-13T18:02Z",
 "fp": "nintendo|sustainability",
+"status": "Low"
+},
+"nokia:36549": {
+"dk": "nokia|corporate development|unitedstates",
+"first": "2026-12-07T20:01Z",
+"fp": "nokia infinera|corporate development",
 "status": "Low"
 },
 "nokia:41022": {

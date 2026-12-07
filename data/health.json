@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -397,7 +397,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 68,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 23,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 7,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 654,
+  "count": 651,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 208,
+  "count": 207,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 16,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
