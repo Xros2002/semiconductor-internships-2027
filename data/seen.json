@@ -7839,6 +7839,27 @@
 "st": "CA",
 "status": "Low"
 },
+"skyworks:79220": {
+"dk": "skyworks|engineering jan june 27|newburyparkcausa",
+"first": "2026-12-07T18:01Z",
+"fp": "skyworks|engineering jan june 27",
+"st": "CA",
+"status": "Low"
+},
+"skyworks:79221": {
+"dk": "skyworks|engineering june dec 27|newburyparkcausa",
+"first": "2026-12-07T18:01Z",
+"fp": "skyworks|engineering june dec 27",
+"st": "CA",
+"status": "Low"
+},
+"skyworks:79224": {
+"dk": "skyworks|product engineering jun dec|newburyparkcausa",
+"first": "2026-12-07T18:01Z",
+"fp": "skyworks|product engineering jun dec",
+"st": "CA",
+"status": "Low"
+},
 "solidigm:744000147613779": {
 "first": "2026-11-13T18:02Z",
 "fp": "solidigm|hardware validation and product engineering internships us",
