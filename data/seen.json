@@ -5299,6 +5299,13 @@
 "st": "WA",
 "status": "Low"
 },
+"microsoft:1970393557114189": {
+"dk": "microsoft|product design|unitedstateswashingtonre",
+"first": "2026-12-07T18:30Z",
+"fp": "microsoft|product design",
+"st": "WA",
+"status": "Low"
+},
 "microsoft:1970393557114581": {
 "dk": "microsoft|research cryptography|unitedstateswashingtonre",
 "first": "2026-12-03T20:32Z",
@@ -5411,6 +5418,13 @@
 "dk": "northrop grumman|skillbridge opportunity seeking enlisted active military applicants engineering technician 4|unitedstatesarizonachand",
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|skillbridge opportunity seeking enlisted active military applicants engineering technician 4",
+"status": "Low"
+},
+"northrop:/job/United-States-Arizona-Chandler/SkillBridge-Internships--Active-Duty-or-EOS-Applicants-Only----Engineering-Technician---4_R10263181": {
+"dk": "northrop grumman|skillbridge internships active duty or eos applicants only engineering technician 4|unitedstatesarizonachand",
+"first": "2026-12-07T18:30Z",
+"fp": "northrop grumman|skillbridge internships active duty or eos applicants only engineering technician 4",
+"st": "AZ",
 "status": "Low"
 },
 "northrop:/job/United-States-Arizona-Chandler/XMLNAME-2027-Guidance-Navigation-and-Controls-Intern---Chandler-AZ_R10262021": {
@@ -7857,6 +7871,13 @@
 "dk": "skyworks|product engineering jun dec|newburyparkcausa",
 "first": "2026-12-07T18:01Z",
 "fp": "skyworks|product engineering jun dec",
+"st": "CA",
+"status": "Low"
+},
+"skyworks:79226": {
+"dk": "skyworks|test engineering june dec 27|irvinecausa",
+"first": "2026-12-07T18:30Z",
+"fp": "skyworks|test engineering june dec 27",
 "st": "CA",
 "status": "Low"
 },
