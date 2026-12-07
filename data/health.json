@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 37,
+  "count": 38,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 37,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 71,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 649,
+  "count": 648,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
