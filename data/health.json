@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 59,
+  "count": 58,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 651,
+  "count": 649,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
