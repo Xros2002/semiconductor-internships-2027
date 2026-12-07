@@ -7924,6 +7924,16 @@
 "fp": "synopsys incl ansys|technical engineering",
 "status": "skip:not-us"
 },
+"synopsys:19956": {
+"first": "2026-12-07T09:00Z",
+"fp": "synopsys incl ansys|technical engineering memory design engineering 19956",
+"status": "skip:posted-earlier"
+},
+"synopsys:19957": {
+"first": "2026-12-07T09:00Z",
+"fp": "synopsys incl ansys|technical engineering memory design engineering 19957",
+"status": "skip:posted-earlier"
+},
 "te:154190": {
 "first": "2026-11-28T21:20Z",
 "fp": "te connectivity|quality analyst",
