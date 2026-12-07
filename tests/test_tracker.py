@@ -162,14 +162,14 @@ class World:
                 for p, t, l, *rest in base]
 
     def __call__(self, method, url, kw):
-        if "amat.wd1" in url and self.workday_down:
+        if ("amat.wd1" in url or "/cxs/amat/" in url) and self.workday_down:
             return FakeResp(text="<!DOCTYPE html><html><body>Down for maintenance</body></html>")
-        if "amat.wd1" in url and url.endswith("/jobs"):
+        if ("amat.wd1" in url or "/cxs/amat/" in url) and url.endswith("/jobs"):
             body = kw["json"]
             posts = self.amat_postings()
             page = posts[body["offset"]: body["offset"] + body["limit"]]
             return FakeResp({"total": len(posts), "jobPostings": page})
-        if "amat.wd1" in url:
+        if ("amat.wd1" in url or "/cxs/amat/" in url):
             path = url.split("/External", 1)[1]
             desc = THERMAL_JD
             locs = {"location": "Santa Clara, CA", "additionalLocations": []}

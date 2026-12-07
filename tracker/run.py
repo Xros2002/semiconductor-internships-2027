@@ -65,7 +65,7 @@ ADAPTER_VERSION = 2
 
 
 def source_sig(src: dict) -> str:
-    keep = {k: v for k, v in src.items() if k not in ("covers", "company", "enabled", "budget")}
+    keep = {k: v for k, v in src.items() if k not in ("covers", "company", "enabled", "budget") and not k.startswith("_")}
     raw = json.dumps(keep, sort_keys=True, default=str) + f"|{ADAPTER_VERSION}"
     return hashlib.sha1(raw.encode()).hexdigest()[:10]
 

@@ -45,7 +45,15 @@ def reset():
 
 
 def _api(src) -> str:
-    return f"https://{src['host']}/wday/cxs/{src['tenant']}/{src['site']}"
+    """Workday answers the same API on two hostnames. Cloudflare refuses most
+    requests from GitHub's servers to company.wdN.myworkdayjobs.com but not to
+    wdN.myworkdaysite.com, so the latter is used unless a site lacks it."""
+    host = src["host"]
+    if not src.get("_api_on_own_host"):
+        m = re.search(r"(?:^|\.)(wd\d+)\.myworkday(?:jobs|site)\.com$", host)
+        if m:
+            host = f"{m.group(1)}.myworkdaysite.com"
+    return f"https://{host}/wday/cxs/{src['tenant']}/{src['site']}"
 
 
 def _public(src, path: str) -> str:
@@ -97,6 +105,9 @@ def _first_page(src, http, headers, term, state):
     try:
         return _search(src, http, headers, term, 0, {})
     except FetchError as e:
+        if not src.get("_api_on_own_host") and "HTTP 429" not in str(e):
+            src["_api_on_own_host"] = True     # this site answers only on its own hostname
+            return _first_page(src, http, headers, term, state)
         # Some tenants only answer once the browser has loaded the site and
         # holds its session cookie. Load it once and try again.
         if state.get("warmed") or not any(c in str(e) for c in ("HTTP 400", "HTTP 403", "HTTP 422")):
