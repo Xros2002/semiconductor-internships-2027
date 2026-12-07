@@ -22,8 +22,8 @@ PAGE = 20            # Workday's maximum page size
 # request is retried a few times after a short pause, and the tracker keeps the
 # number of requests small: it narrows each site to US internship postings with
 # the site's own filters (found on the first page of results).
-MAX_CONCURRENT = 4   # Workday requests in flight at once, all sites together
-PAUSE = 0.25         # seconds after each request
+MAX_CONCURRENT = 10  # Workday requests in flight at once, all sites together
+PAUSE = 0.05         # seconds after each request
 TRIES = 5            # attempts per request when Workday refuses it
 MAX_PAGES = 15       # pages per search when a site has no internship filter
 REFUSALS_TO_STOP = 80
