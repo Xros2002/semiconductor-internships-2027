@@ -37,6 +37,13 @@
 "st": "CA",
 "status": "Low"
 },
+"adi:/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868": {
+"dk": "analog devices|test engineering|uscasanjoseriorobles",
+"first": "2026-12-07T16:01Z",
+"fp": "analog devices|test engineering",
+"st": "CA",
+"status": "Low"
+},
 "adi:/job/US-CO-Colorado-Springs-Centennial/Product-Applications-Intern_R267465": {
 "dk": "analog devices|product applications|uscocoloradospringscente",
 "first": "2026-12-02T21:01Z",
@@ -800,6 +807,13 @@
 "fp": "asml|imaging physics r d",
 "status": "Low"
 },
+"asml:/job/San-Jose-CA-USA/Internship---Thermal-design_J-00360184": {
+"dk": "asml|thermal design|sanjosecausa",
+"first": "2026-12-07T16:01Z",
+"fp": "asml|thermal design",
+"st": "CA",
+"status": "Strong"
+},
 "asml:/job/San-Jose-CA-USA/Internship--Computational-imaging-and-metrology-summer_J-00355102": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|computational imaging and metrology",
@@ -1194,6 +1208,13 @@
 "first": "2026-11-30T14:01Z",
 "fp": "bosch|painter",
 "st": "PA",
+"status": "Low"
+},
+"bosch:744000165785707": {
+"dk": "bosch|quality engineering|pinevillencus",
+"first": "2026-12-07T16:01Z",
+"fp": "bosch|quality engineering",
+"st": "NC",
 "status": "Low"
 },
 "bose:/job/US-MA---Framingham/Automotive-Demand-Planning-Co-Op_R29197": {
