@@ -7,6 +7,7 @@ Uses the JSON endpoints the career page itself calls:
 """
 from __future__ import annotations
 
+import random
 import re
 import threading
 import time
@@ -16,15 +17,16 @@ from ..net import FetchError, request
 from ..textutil import html_to_text
 
 PAGE = 20            # Workday's maximum page size
-# Workday sits behind Cloudflare, which answers HTTP 429 once one address sends
-# too many requests across all Workday sites. So the tracker asks for as little
-# as it can: it narrows each site to US internship postings with the site's own
-# filters (found on the first page of results), reads pages one at a time, and
-# stops asking Workday for the rest of the run once several sites are refused.
-MAX_CONCURRENT = 3   # Workday requests in flight at once, all sites together
-PAUSE = 0.25         # seconds between one site's requests
+# Workday sits behind Cloudflare, which refuses (HTTP 429) roughly a third of
+# requests from GitHub's servers, however slowly they are sent. A refused
+# request is retried a few times after a short pause, and the tracker keeps the
+# number of requests small: it narrows each site to US internship postings with
+# the site's own filters (found on the first page of results).
+MAX_CONCURRENT = 4   # Workday requests in flight at once, all sites together
+PAUSE = 0.25         # seconds after each request
+TRIES = 5            # attempts per request when Workday refuses it
 MAX_PAGES = 15       # pages per search when a site has no internship filter
-REFUSALS_TO_STOP = 4
+REFUSALS_TO_STOP = 80
 _slots = threading.BoundedSemaphore(MAX_CONCURRENT)
 _refused = {"n": 0}
 _lock = threading.Lock()
@@ -52,19 +54,33 @@ def _public(src, path: str) -> str:
     return f"https://{src['host']}/en-US/{src['site']}{path}"
 
 
+def _refusal(r) -> bool:
+    if r.status_code == 429:
+        return True
+    ct = (r.headers.get("content-type") or "").lower()
+    return (r.status_code == 200 and "html" in ct and "cloudflare" in (r.headers.get("server") or "").lower()
+            and "429" in r.text[:3000])
+
+
 def _call(http, method, url, **kw):
-    if _refused["n"] >= REFUSALS_TO_STOP:
-        raise FetchError("HTTP 429: Workday is refusing requests from this run; trying again next run")
-    with _slots:
-        try:
-            r = request(http, method, url, timeout=12, retries=1, **kw)
-        except FetchError as e:
-            if "HTTP 429" in str(e):
-                with _lock:
-                    _refused["n"] += 1
-            raise
-        time.sleep(PAUSE)
-    return r
+    for attempt in range(TRIES):
+        if _refused["n"] >= REFUSALS_TO_STOP:
+            raise FetchError("HTTP 429: Workday is refusing requests from this run; trying again next run")
+        with _slots:
+            try:
+                r = http.request(method, url, timeout=12, **kw)
+            except Exception as e:  # noqa: BLE001 - network hiccup: retry like a refusal
+                r, err = None, e
+            time.sleep(PAUSE)
+        if r is not None and not _refusal(r):
+            if r.status_code >= 400:
+                raise FetchError(f"HTTP {r.status_code} from {url[:90]}")
+            return r
+        with _lock:
+            _refused["n"] += 1
+        if attempt < TRIES - 1:
+            time.sleep(1.5 + attempt * 1.5 + random.random())
+    raise FetchError(f"HTTP 429 from {url[:90]} after {TRIES} tries" if r is not None else f"{type(err).__name__}: {err}")
 
 
 def _search(src, http, headers, term, offset, facets):
@@ -126,16 +142,15 @@ def list_jobs(src, http, search_terms):
     us_f = {us[0]: [us[1]]} if us else {}
     pages = [first]
     if intern:
-        # every posting the site files as an internship or co-op, in the US
+        # every posting the site files as an internship or co-op, in the US; the
+        # first page (best "intern" matches) also covers ones filed under another type
         pages += _pages(src, http, headers, "", {**us_f, intern[0]: intern[1]})
-        # plus the best "intern" matches, for postings filed under another type
-        pages += _pages(src, http, headers, "intern", us_f, max_pages=2)
         how = f"internship filter{' + US filter' if us else ''}"
     else:
         for term in src.get("search", search_terms):
             pages += _pages(src, http, headers, term, us_f, max_pages=MAX_PAGES if term == "intern" else 3)
         how = "search" + (" + US filter" if us else "")
-    STATS[src["id"]] = f"{how}, {len(pages)} requests"
+    STATS[src["id"]] = f"{how}, {len(pages)} pages"
     for data in pages:
         for p in data.get("jobPostings") or []:
             path = p.get("externalPath")
