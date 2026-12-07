@@ -35,6 +35,9 @@ strong = [
   "semiconductor packaging", "package design", "package integration",
   "heterogeneous integration", "warpage", "solder joint", "die attach", "underfill",
   "flip chip", "thermal test", "thermal characterization",
+  # aerospace thermal (RTX: Pratt & Whitney, Collins Aerospace)
+  "gas turbine", "turbine cooling", "film cooling", "aerothermal", "heat exchanger",
+  "combustor", "combustion",
 ]
 # Mechanical / manufacturing / semiconductor process: also wanted
 medium = [
@@ -51,6 +54,7 @@ medium = [
   "fluid mechanics", "fluids", "enclosure", "sheet metal", "injection molding",
   "additive manufacturing", "MEMS", "opto-mechanical", "optomechanical", "chiplet",
   "substrate", "interposer", "wire bond", "mold compound",
+  "turbine", "propulsion", "aerodynamics", "airfoil", "aerospace", "jet engine", "aero engine",
 ]
 
 [title]
@@ -61,7 +65,7 @@ exclude = [
   "design verification", "verification", "silicon validation", "post-silicon",
   "physical design", "VLSI", "analog", "mixed-signal", "digital design", "circuit",
   "PCB", "mask layout", "IC layout", "signal integrity", "power integrity", "SerDes", "RF", "electrical",
-  "electronics", "data science", "data scientist", "data analyst", "data engineer",
+  "electronics", "data science", "data scientist", "data analyst", "data engineer", "analytics", "statistics",
   "analytics", "machine learning", "deep learning", "AI", "ML", "LLM", "compiler",
   "kernel", "DevOps", "cloud", "IT", "information technology", "cyber", "security",
   "network", "web", "frontend", "backend", "full stack", "mobile", "iOS", "Android",
