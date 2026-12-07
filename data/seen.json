@@ -5434,6 +5434,12 @@
 "fp": "nokia infinera|opto electronic subsystems",
 "status": "Low"
 },
+"nokia:42619": {
+"dk": "nokia|optics mfg industrial engineering|unitedstates",
+"first": "2026-12-07T23:30Z",
+"fp": "nokia infinera|optics mfg industrial engineering",
+"status": "Low"
+},
 "northrop:/job/United-States-Alabama-Huntsville/XMLNAME-2027-Information-Systems-Analyst-Intern---Huntsville-AL_R10262630": {
 "dk": "northrop grumman|information systems analyst huntsville al|unitedstatesalabamahunts",
 "first": "2026-12-02T02:01Z",

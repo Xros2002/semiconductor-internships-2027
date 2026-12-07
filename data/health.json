@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 58,
+  "count": 57,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -559,7 +559,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 24,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 73,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 163,
+  "count": 162,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -793,7 +793,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 55,
+  "count": 54,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 643,
+  "count": 630,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-07",
