@@ -1817,6 +1817,11 @@
 "fp": "emerson ni|quality",
 "status": "Low"
 },
+"emerson:26010587": {
+"first": "2026-12-07T17:01Z",
+"fp": "emerson ni|project engineering opportunities",
+"status": "skip:posted-earlier"
+},
 "emerson:26010800": {
 "first": "2026-11-13T18:02Z",
 "fp": "emerson ni|systems integration",
@@ -4815,6 +4820,13 @@
 "first": "2026-12-07T01:00Z",
 "fp": "micron|advanced dram process integration",
 "status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Advanced-Packaging-TD--Package-Health_JR119553": {
+"dk": "micron|advanced packaging td package health|boiseidmainsite",
+"first": "2026-12-07T17:01Z",
+"fp": "micron|advanced packaging td package health",
+"st": "ID",
+"status": "Strong"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---Advanced-Packaging-TD_JR115368": {
 "first": "2026-11-13T18:02Z",
