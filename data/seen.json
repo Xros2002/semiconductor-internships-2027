@@ -5992,6 +5992,13 @@
 "fp": "nvidia|product management mba laptop",
 "status": "Low"
 },
+"nvidia:/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Nemotron---Summer-2027_JR2030440": {
+"dk": "nvidia|product management mba nemotron|uscasantaclara",
+"first": "2026-12-08T00:01Z",
+"fp": "nvidia|product management mba nemotron",
+"st": "CA",
+"status": "Low"
+},
 "nvidia:/job/US-CA-Santa-Clara/Product-Management-Space-Compute-MBA-Intern---Summer-2027_JR2029628": {
 "dk": "nvidia|product management space compute mba|uscasantaclara",
 "first": "2026-11-13T17:24Z",
@@ -7123,6 +7130,13 @@
 "dk": "honeywell aerospace|semiconductor engineer|unitedstates",
 "first": "2026-11-20T08:23Z",
 "fp": "honeywell aerospace|semiconductor engineer",
+"status": "Low"
+},
+"simplify:920d6c23-e71a-43bf-8d5a-c347be69d38a": {
+"dk": "marvell|synthesis and sta|santaclaraca",
+"first": "2026-12-08T00:01Z",
+"fp": "marvell|synthesis and sta",
+"st": "CA",
 "status": "Low"
 },
 "simplify:9bf07bc4-4118-4283-b715-d53f7129e10f": {
