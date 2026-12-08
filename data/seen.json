@@ -788,6 +788,13 @@
 "st": "CA",
 "status": "Possible"
 },
+"asml:/job/San-Diego-CA-USA/Internship---Technical-Author-Knowledge-Management_J-00359009": {
+"dk": "asml|technical author knowledge management|sandiegocausa",
+"first": "2026-12-08T19:43Z",
+"fp": "asml|technical author knowledge management",
+"st": "CA",
+"status": "Low"
+},
 "asml:/job/San-Diego-CA-USA/Internship---Test-Bench-Automation_J-00359232": {
 "dk": "asml|test bench automation|sandiegocausa",
 "first": "2026-12-01T16:01Z",
