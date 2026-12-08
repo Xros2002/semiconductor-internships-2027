@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 23,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 36,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 70,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 14,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
