@@ -3248,6 +3248,13 @@
 "fp": "hewlett packard enterprise|pre silicon diagnostics",
 "status": "Low"
 },
+"hpe:/job/Houston-Texas-United-States-of-America/Systems-Engineering-Intern_1213649": {
+"dk": "hewlett packard enterprise|systems engineering|houstontexasunitedstates",
+"first": "2026-12-08T01:30Z",
+"fp": "hewlett packard enterprise|systems engineering",
+"st": "TX",
+"status": "Low"
+},
 "hpe:/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930": {
 "dk": "hewlett packard enterprise|hpe labs research associate|milpitascaliforniaunited",
 "first": "2026-12-04T02:01Z",
