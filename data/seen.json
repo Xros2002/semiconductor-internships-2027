@@ -6479,6 +6479,13 @@
 "fp": "rtx|data recording onsite",
 "status": "skip:posted-earlier"
 },
+"rtx:/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Tool-Design-Engineering-Intern--Summer-2027-_01893061": {
+"dk": "rtx collins aerospace|tool design engineering|usctwindsorlocksbhamilto",
+"first": "2026-12-08T23:00Z",
+"fp": "rtx|tool design engineering",
+"st": "CT",
+"status": "Strong"
+},
 "rtx:/job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886467": {
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|manufacturing engineering ops",
