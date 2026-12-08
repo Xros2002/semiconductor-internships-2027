@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 61,
+  "count": 62,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 35,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -244,7 +244,7 @@
  },
  "emd": {
   "alerted": false,
-  "count": 1,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 191,
+  "count": 190,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 208,
+  "count": 207,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -676,7 +676,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 14,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 169,
+  "count": 170,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
