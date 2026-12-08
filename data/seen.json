@@ -622,6 +622,13 @@
 "fp": "asm|ehs environment health safety",
 "status": "Low"
 },
+"asm:5071807101": {
+"dk": "asm|asm global internships|usarizonaphoenix",
+"first": "2026-12-08T02:30Z",
+"fp": "asm|asm global internships",
+"st": "AZ",
+"status": "Strong"
+},
 "asml:/job/Albany-NY-USA/Internship---Field-Service-Engineer_J-00357527": {
 "dk": "asml|field service engineer|albanynyusa",
 "first": "2026-11-17T23:01Z",
@@ -1059,6 +1066,13 @@
 "fp": "asml|mechatronics engineer",
 "st": "CT",
 "status": "Possible"
+},
+"asml:/job/Wilton-CT-USA/Internship---Optical-Alignment---Metrology-Competency-Engineer_J-00358860": {
+"dk": "asml|optical alignment metrology competency engineer|wiltonctusa",
+"first": "2026-12-08T02:30Z",
+"fp": "asml|optical alignment metrology competency engineer",
+"st": "CT",
+"status": "Strong"
 },
 "asml:/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357286": {
 "dk": "asml|optical engineer|wiltonctusa",
