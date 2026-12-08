@@ -860,6 +860,13 @@
 "fp": "asml|configuration management",
 "status": "Low"
 },
+"asml:/job/San-Jose-CA-USA/Internship--Design-Engineer_J-00359216": {
+"dk": "asml|design engineer|sanjosecausa",
+"first": "2026-12-08T21:00Z",
+"fp": "asml|design engineer",
+"st": "CA",
+"status": "Possible"
+},
 "asml:/job/San-Jose-CA-USA/Internship--Imaging-product-engineer_J-00355220": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|imaging product engineer",
@@ -5538,6 +5545,12 @@
 "fp": "nokia infinera|opto electronic subsystems",
 "status": "Low"
 },
+"nokia:42523": {
+"dk": "nokia|technical documentation writer|unitedstates",
+"first": "2026-12-08T21:00Z",
+"fp": "nokia infinera|technical documentation writer",
+"status": "Low"
+},
 "nokia:42619": {
 "dk": "nokia|optics mfg industrial engineering|unitedstates",
 "first": "2026-12-07T23:30Z",
@@ -8736,6 +8749,13 @@
 "dk": "wacker|research and development|annarbormiusa",
 "first": "2026-11-13T18:32Z",
 "fp": "wacker|research and development",
+"status": "Low"
+},
+"wacker:32079": {
+"dk": "wacker|bioprocess development|sandiegocausa",
+"first": "2026-12-08T21:00Z",
+"fp": "wacker|bioprocess development",
+"st": "CA",
 "status": "Low"
 },
 "wacker:32179": {
