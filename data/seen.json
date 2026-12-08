@@ -649,6 +649,13 @@
 "st": "TX",
 "status": "Low"
 },
+"asml:/job/Austin-TX-USA/Internship-US-CS-UIR_J-00360556": {
+"dk": "asml|us cs uir|austintxusa",
+"first": "2026-12-08T23:30Z",
+"fp": "asml|us cs uir",
+"st": "TX",
+"status": "Possible"
+},
 "asml:/job/Chandler-AZ-USA/Internship---Community-and-Employee-Engagement_J-00355581": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|community and employee engagement",
@@ -5641,6 +5648,13 @@
 "fp": "northrop grumman|identity and access management",
 "st": "CA",
 "status": "Low"
+},
+"northrop:/job/United-States-California-Redondo-Beach/XMLNAME-2027-Material-Process-Engineer-Intern--Redondo-Beach-CA_R10263434": {
+"dk": "northrop grumman|material process engineer redondo beach ca|unitedstatescaliforniare",
+"first": "2026-12-08T23:30Z",
+"fp": "northrop grumman|material process engineer redondo beach ca",
+"st": "CA",
+"status": "Possible"
 },
 "northrop:/job/United-States-California-Redondo-Beach/XMLNAME-2027-Mechanical-Engineer-Intern--Redondo-beach-CA_R10260955-1": {
 "dk": "northrop grumman|mechanical engineer redondo beach ca|unitedstatescaliforniare",
