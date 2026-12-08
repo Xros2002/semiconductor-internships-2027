@@ -1114,6 +1114,13 @@
 "st": "CT",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449": {
+"dk": "asml|proto operations engineer|wiltonctusa",
+"first": "2026-12-08T17:01Z",
+"fp": "asml|proto operations engineer",
+"st": "CT",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Supplier-Quality-Engineer_J-00357508": {
 "dk": "asml|supplier quality engineer|wiltonctusa",
 "first": "2026-11-16T16:31Z",
@@ -5489,6 +5496,12 @@
 "fp": "nokia infinera|optics mfg industrial engineering",
 "status": "Low"
 },
+"nokia:42628": {
+"dk": "nokia|bell labs radio systems 6g|unitedstates",
+"first": "2026-12-08T17:01Z",
+"fp": "nokia infinera|bell labs radio systems 6g",
+"status": "Low"
+},
 "northrop:/job/United-States-Alabama-Huntsville/XMLNAME-2027-Information-Systems-Analyst-Intern---Huntsville-AL_R10262630": {
 "dk": "northrop grumman|information systems analyst huntsville al|unitedstatesalabamahunts",
 "first": "2026-12-02T02:01Z",
@@ -6307,6 +6320,13 @@
 "fp": "renesas electronics|equipment maintenance technician",
 "st": "FL",
 "status": "Possible"
+},
+"renesas:744000166023959": {
+"dk": "renesas electronics|process engineer|palmbayfloridaus",
+"first": "2026-12-08T17:01Z",
+"fp": "renesas electronics|process engineer",
+"st": "FL",
+"status": "Strong"
 },
 "rtx:/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Structural-Systems-Intern-12-Months-Starting-Fall-2027_01876358": {
 "first": "2026-12-07T07:30Z",
@@ -8356,6 +8376,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "tenstorrent university|systems validation software design architecture packaging usa",
 "status": "Strong"
+},
+"ti:25013575": {
+"dk": "texas instruments|product test eng|santaclaracaunitedstates",
+"first": "2026-12-08T17:01Z",
+"fp": "texas instruments|product test eng",
+"st": "CA",
+"status": "Possible"
 },
 "ti:25013674": {
 "first": "2026-11-13T17:24Z",

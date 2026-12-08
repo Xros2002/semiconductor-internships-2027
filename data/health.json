@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 133,
+  "count": 135,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -244,7 +244,7 @@
  },
  "emd": {
   "alerted": false,
-  "count": 1,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 71,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 57,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 16,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 209,
+  "count": 208,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 25,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 94,
+  "count": 95,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 699,
+  "count": 710,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -964,7 +964,7 @@
  },
  "toshiba-gcs": {
   "alerted": false,
-  "count": 1,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
