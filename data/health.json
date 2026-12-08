@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 62,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 119,
+  "count": 121,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 120,
+  "count": 122,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 170,
+  "count": 171,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 16,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",

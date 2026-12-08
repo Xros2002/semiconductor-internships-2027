@@ -1287,6 +1287,13 @@
 "st": "NC",
 "status": "Low"
 },
+"bosch:744000166047202": {
+"dk": "bosch|mechanical design engineering|fortlauderdaleflus",
+"first": "2026-12-08T19:01Z",
+"fp": "bosch|mechanical design engineering",
+"st": "FL",
+"status": "skip:repost"
+},
 "bose:/job/US-MA---Framingham/Automotive-Demand-Planning-Co-Op_R29197": {
 "dk": "bose|automotive demand planning|usmaframingham",
 "first": "2026-11-19T04:31Z",
@@ -4004,6 +4011,13 @@
 "fp": "keysight|hardware engineering ee",
 "status": "Possible"
 },
+"keysight:58524": {
+"dk": "keysight|radar test innovation|santarosacalifornia",
+"first": "2026-12-08T19:01Z",
+"fp": "keysight|radar test innovation",
+"st": "CA",
+"status": "Low"
+},
 "keysight:59379": {
 "dk": "keysight|signal monitoring signal intelligence|santarosacalifornia",
 "first": "2026-11-30T22:01Z",
@@ -4573,6 +4587,13 @@
 "first": "2026-12-01T21:31Z",
 "fp": "lenovo|product management",
 "st": "IL",
+"status": "Low"
+},
+"lenovo:84762": {
+"dk": "lenovo|investment analyst|unitedstatesofamericacal",
+"first": "2026-12-08T19:01Z",
+"fp": "lenovo|investment analyst",
+"st": "CA",
 "status": "Low"
 },
 "lightmatter:5425407008": {
@@ -7007,6 +7028,13 @@
 "fp": "seagate|nft optimization in comsol",
 "st": "MN",
 "status": "Strong"
+},
+"seagate:15675": {
+"dk": "seagate|recording subsystem modeling and optimization|bloomingtonmnusa",
+"first": "2026-12-08T19:01Z",
+"fp": "seagate|recording subsystem modeling and optimization",
+"st": "MN",
+"status": "Low"
 },
 "seagate:15683": {
 "dk": "seagate|wafer thin film development vacuum deposition|bloomingtonmnusa",
