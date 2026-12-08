@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -244,7 +244,7 @@
  },
  "emd": {
   "alerted": false,
-  "count": 2,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 70,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -424,12 +424,11 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-08T13:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 16,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-08",
-  "ok": false,
+  "ok": true,
   "sig": "dbd2e3330f"
  },
  "keysight": {
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -713,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 17,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -776,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 165,
+  "count": 166,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -794,7 +793,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 54,
+  "count": 55,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
