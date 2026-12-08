@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 62,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 137,
+  "count": 133,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 118,
+  "count": 119,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 24,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 28,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 189,
+  "count": 190,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -424,16 +424,17 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 14,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-08T13:30Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-12-08",
-  "ok": true,
+  "ok": false,
   "sig": "dbd2e3330f"
  },
  "keysight": {
   "alerted": false,
-  "count": 121,
+  "count": 120,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -541,7 +542,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 28,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -559,7 +560,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 6,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -568,7 +569,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 208,
+  "count": 209,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -577,7 +578,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 69,
+  "count": 66,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -595,7 +596,7 @@
  },
  "murata": {
   "alerted": false,
-  "count": 2,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -640,7 +641,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 93,
+  "count": 94,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -721,7 +722,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -730,7 +731,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 71,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -775,7 +776,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 162,
+  "count": 165,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -829,7 +830,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 697,
+  "count": 694,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -865,7 +866,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 206,
+  "count": 205,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -919,7 +920,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 32,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -955,7 +956,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 79,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -991,7 +992,7 @@
  },
  "vishay": {
   "alerted": false,
-  "count": 9,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
