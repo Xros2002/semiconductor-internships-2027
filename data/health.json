@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 135,
+  "count": 136,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 68,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -748,7 +748,7 @@
  },
  "samsung-research": {
   "alerted": false,
-  "count": 10,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 709,
+  "count": 707,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 81,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",

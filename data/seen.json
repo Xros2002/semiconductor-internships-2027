@@ -757,6 +757,13 @@
 "fp": "asml|material science sd foundation",
 "status": "Possible"
 },
+"asml:/job/San-Diego-CA-USA/Internship---Mechanical-Engineer_J-00359645": {
+"dk": "asml|mechanical engineer|sandiegocausa",
+"first": "2026-12-08T19:30Z",
+"fp": "asml|mechanical engineer",
+"st": "CA",
+"status": "skip:repost"
+},
 "asml:/job/San-Diego-CA-USA/Internship---Mechanical-Engineering-Research_J-00355587": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|mechanical engineering research",
@@ -6715,6 +6722,20 @@
 "first": "2026-11-25T17:31Z",
 "fp": "samsung research america|6g cellular standardization",
 "status": "Low"
+},
+"samsung-research:8963051002": {
+"dk": "samsung research america|computational designer 3d specialist|spearstreetsanfranciscoc",
+"first": "2026-12-08T19:30Z",
+"fp": "samsung research america|computational designer 3d specialist",
+"st": "CA",
+"status": "Strong"
+},
+"samsung-research:8975329002": {
+"dk": "samsung research america|computational designer|spearstreetsanfranciscoc",
+"first": "2026-12-08T19:30Z",
+"fp": "samsung research america|computational designer",
+"st": "CA",
+"status": "Possible"
 },
 "samsung-semi:8046795003": {
 "first": "2026-11-13T18:02Z",
