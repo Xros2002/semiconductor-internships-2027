@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 45,
+  "count": 46,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 22,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 38,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -235,7 +235,7 @@
  },
  "dupont": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 0,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 190,
+  "count": 191,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 15,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 7,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 166,
+  "count": 170,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -793,7 +793,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 55,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 694,
+  "count": 699,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -919,7 +919,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 35,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -982,7 +982,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
