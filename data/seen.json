@@ -121,6 +121,13 @@
 "fp": "analog devices|design evaluation engineer",
 "status": "Low"
 },
+"adi:/job/US-MA-Wilmington/Enterprise-Applications-Management-Intern_R268553": {
+"dk": "analog devices|enterprise applications management|usmawilmington",
+"first": "2026-12-08T17:30Z",
+"fp": "analog devices|enterprise applications management",
+"st": "MA",
+"status": "Low"
+},
 "adi:/job/US-MA-Wilmington/Equipment-Engineering-Intern_R269551": {
 "dk": "analog devices|equipment engineering|usmawilmington",
 "first": "2026-11-18T19:01Z",
@@ -6212,6 +6219,13 @@
 "st": "MO",
 "status": "Strong"
 },
+"panasonic:55377": {
+"dk": "panasonic north america|product management device solutions|newarknewjersey",
+"first": "2026-12-08T17:30Z",
+"fp": "panasonic north america|product management device solutions",
+"st": "NJ",
+"status": "Low"
+},
 "polar:/job/Bloomington-MN-USA/Project-Management-Intern_R3834": {
 "dk": "polar|project management|bloomingtonmnusa",
 "first": "2026-11-24T16:01Z",
@@ -8226,6 +8240,11 @@
 "synopsys:19957": {
 "first": "2026-12-07T09:00Z",
 "fp": "synopsys incl ansys|technical engineering memory design engineering 19957",
+"status": "skip:posted-earlier"
+},
+"synopsys:19962": {
+"first": "2026-12-08T17:30Z",
+"fp": "synopsys incl ansys|r amp d zebu emulation",
 "status": "skip:posted-earlier"
 },
 "te:154190": {
