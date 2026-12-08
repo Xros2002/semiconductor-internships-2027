@@ -5642,6 +5642,13 @@
 "st": "IL",
 "status": "Low"
 },
+"northrop:/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10263275": {
+"dk": "northrop grumman|test engineer rolling meadows il|unitedstatesillinoisroll",
+"first": "2026-12-08T00:30Z",
+"fp": "northrop grumman|test engineer rolling meadows il",
+"st": "IL",
+"status": "Low"
+},
 "northrop:/job/United-States-Maryland-Annapolis/XMLNAME-2027-Manufacturing-Engineering-Intern---Annapolis-MD_R10260385": {
 "dk": "northrop grumman|manufacturing engineering annapolis md|unitedstatesmarylandanna",
 "first": "2026-11-13T18:02Z",
@@ -7106,6 +7113,13 @@
 "first": "2026-11-28T01:31Z",
 "fp": "nvidia|developer technology",
 "status": "skip:posted-earlier"
+},
+"simplify:688323ab-1780-40c6-9d48-6c0f34aad34d": {
+"dk": "samsung research america|memory and personalization|mountainviewca",
+"first": "2026-12-08T00:30Z",
+"fp": "samsung research america|memory and personalization",
+"st": "CA",
+"status": "Low"
 },
 "simplify:6c08af0a-4be6-4fc2-ab32-1f96a4e8ac88": {
 "dk": "synopsys|r d hav|sunnyvaleca",
