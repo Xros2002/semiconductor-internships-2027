@@ -4780,6 +4780,12 @@
 "fp": "microchip|engineering applications",
 "status": "Low"
 },
+"microchip:/job/MA---Lawrence/Intern---Technician--Yield-and-Product-Engineering-_R5093-26": {
+"dk": "microchip|technician yield and product engineering|malawrence",
+"first": "2026-12-08T18:01Z",
+"fp": "microchip|technician yield and product engineering",
+"status": "Possible"
+},
 "microchip:/job/OR---Gresham/Intern-Equipment-Technician_R4577-26": {
 "dk": "microchip|equipment technician|orgresham",
 "first": "2026-11-23T08:01Z",
@@ -6123,6 +6129,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|vlsi cad timing applied ai",
 "status": "Possible"
+},
+"nvidia:/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436": {
+"dk": "nvidia|research monai physio|usncdurham",
+"first": "2026-12-08T18:01Z",
+"fp": "nvidia|research monai physio",
+"st": "NC",
+"status": "Low"
 },
 "onsemi:2506292": {
 "first": "2026-11-13T17:24Z",
