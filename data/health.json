@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 134,
+  "count": 137,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 117,
+  "count": 118,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 12,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 696,
+  "count": 697,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
