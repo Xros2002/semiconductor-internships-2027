@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 133,
+  "count": 134,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 119,
+  "count": 117,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 68,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 71,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 691,
+  "count": 696,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-08",
