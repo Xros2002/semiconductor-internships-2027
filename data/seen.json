@@ -4376,6 +4376,13 @@
 "st": "CA",
 "status": "Low"
 },
+"kla-ur:/job/Milpitas-CA/Systems-Engineering-Intern_2643794": {
+"dk": "kla|systems engineering|milpitasca",
+"first": "2026-12-09T22:00Z",
+"fp": "kla university|systems engineering",
+"st": "CA",
+"status": "Strong"
+},
 "kla-ur:/job/Phoenix-AZ/LKS-Training-Development-Intern---NPI-Products_2643692": {
 "dk": "kla|lks training development npi products|phoenixaz",
 "first": "2026-12-09T01:30Z",
@@ -4637,6 +4644,13 @@
 "fp": "kla|systems engineering",
 "st": "CA",
 "status": "Low"
+},
+"kla:/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1": {
+"dk": "kla|systems engineering|milpitasca",
+"first": "2026-12-09T22:00Z",
+"fp": "kla|systems engineering",
+"st": "CA",
+"status": "Strong"
 },
 "kla:/job/Phoenix-AZ/LKS-Training-Development-Intern---NPI-Products_2643692-1": {
 "dk": "kla|lks training development npi products|phoenixaz",
