@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 121,
+  "count": 120,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 29,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 190,
+  "count": 189,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 55,
+  "count": 54,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 14,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 209,
+  "count": 208,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 714,
+  "count": 716,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -929,10 +929,11 @@
  "tel": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-12-09T03:30Z",
+  "error": "FetchError: HTTP 429 from https://tel.wd3.myworkdayjobs.com/wday/cxs/tel/tel-careers/jobs after 5 tries",
+  "fails": 1,
   "last_ok": "2026-12-09",
-  "ok": true,
+  "ok": false,
   "sig": "e9d448c5fa"
  },
  "tenstorrent": {
@@ -1054,7 +1055,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 15,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
