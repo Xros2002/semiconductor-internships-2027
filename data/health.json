@@ -64,11 +64,12 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 23,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-09T01:00Z",
+  "error": "FetchError: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+  "fails": 1,
   "last_ok": "2026-12-09",
-  "ok": true,
+  "ok": false,
   "sig": "1f839aee18"
  },
  "apple": {
@@ -109,7 +110,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -190,7 +191,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 24,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -559,7 +560,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -649,7 +650,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -748,7 +749,7 @@
  },
  "samsung-research": {
   "alerted": false,
-  "count": 12,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -775,7 +776,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 171,
+  "count": 170,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -829,7 +830,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 720,
+  "count": 728,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
