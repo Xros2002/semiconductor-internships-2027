@@ -75,6 +75,13 @@
 "fp": "analog devices|wet lab sensor research",
 "status": "Low"
 },
+"adi:/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924": {
+"dk": "analog devices|manufacturing test engineering|usmachelmsfordalpha",
+"first": "2026-12-09T21:01Z",
+"fp": "analog devices|manufacturing test engineering",
+"st": "MA",
+"status": "Possible"
+},
 "adi:/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R265319-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|process sustaining engineering",
