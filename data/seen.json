@@ -5870,6 +5870,13 @@
 "st": "CA",
 "status": "Possible"
 },
+"northrop:/job/United-States-California-San-Diego/XMLNAME-2027-Supplier-Quality-Engineering-Intern---San-Diego-CA_R10263613": {
+"dk": "northrop grumman|supplier quality engineering san diego ca|unitedstatescaliforniasa",
+"first": "2026-12-09T23:30Z",
+"fp": "northrop grumman|supplier quality engineering san diego ca",
+"st": "CA",
+"status": "Low"
+},
 "northrop:/job/United-States-California-Sunnyvale/XMLNAME-2027-Aeronautical-Engineering-Intern---Sunnyvale-CA_R10260488": {
 "dk": "northrop grumman|aeronautical engineering sunnyvale ca|unitedstatescaliforniasu",
 "first": "2026-11-13T18:02Z",
