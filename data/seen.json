@@ -1482,6 +1482,20 @@
 "st": "CA",
 "status": "Low"
 },
+"cerebras:088ea695-e264-447a-a5ce-b1534b0bac6b": {
+"dk": "cerebras|system engineer|sunnyvaleca",
+"first": "2026-12-09T17:31Z",
+"fp": "cerebras|system engineer",
+"st": "CA",
+"status": "Possible"
+},
+"cerebras:fa3909e6-fae5-4c10-a7c1-2d0a02f7db75": {
+"dk": "cerebras|si pi|sunnyvaleca",
+"first": "2026-12-09T17:31Z",
+"fp": "cerebras|si pi",
+"st": "CA",
+"status": "Low"
+},
 "ciena:/job/Atlanta/Hardware-Design-Engineer-Intern--Winter-2027-_R032096": {
 "dk": "ciena|hardware design engineer|atlanta",
 "first": "2026-11-16T16:31Z",
@@ -5871,6 +5885,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|manufacturing engineering annapolis md",
 "status": "Strong"
+},
+"northrop:/job/United-States-Maryland-Baltimore/XMLNAME-2027-Facilities-Industrial-Engineer-Intern---Baltimore-MD_R10263252": {
+"dk": "northrop grumman|facilities industrial engineer baltimore md|unitedstatesmarylandbalt",
+"first": "2026-12-09T17:31Z",
+"fp": "northrop grumman|facilities industrial engineer baltimore md",
+"st": "MD",
+"status": "Low"
 },
 "northrop:/job/United-States-Maryland-Baltimore/XMLNAME-2027-Industrial-Engineering-Internship---Baltimore-MD_R10262103": {
 "dk": "northrop grumman|industrial engineering baltimore md|unitedstatesmarylandbalt",
