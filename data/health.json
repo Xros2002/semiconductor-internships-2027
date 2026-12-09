@@ -64,12 +64,11 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-09T01:00Z",
-  "error": "FetchError: ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-  "fails": 1,
+  "count": 23,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-09",
-  "ok": false,
+  "ok": true,
   "sig": "1f839aee18"
  },
  "apple": {
@@ -110,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -425,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 11,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -452,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 60,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -461,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 104,
+  "count": 106,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -542,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 28,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -569,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 204,
+  "count": 205,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -650,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -776,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 170,
+  "count": 169,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -830,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 728,
+  "count": 723,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -866,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 203,
+  "count": 202,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
