@@ -403,6 +403,13 @@
 "st": "TX",
 "status": "Low"
 },
+"amazon:10623992": {
+"dk": "amazon|applied scientist prime air flight sciences vehicle design modeling test vehicle design test prime air dev|seattlewashingtonusa",
+"first": "2026-12-09T00:00Z",
+"fp": "amazon|applied scientist prime air flight sciences vehicle design modeling test vehicle design test prime air dev",
+"st": "WA",
+"status": "Possible"
+},
 "amd:89557": {
 "dk": "amd|ai rack cluster thermal engineering|austintexas",
 "first": "2026-11-22T10:31Z",
