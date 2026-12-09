@@ -1149,6 +1149,13 @@
 "fp": "asml|optical engineer",
 "status": "Low"
 },
+"asml:/job/Wilton-CT-USA/Internship---Optical-Sensor-Researcher_J-00358394": {
+"dk": "asml|optical sensor researcher|wiltonctusa",
+"first": "2026-12-09T16:31Z",
+"fp": "asml|optical sensor researcher",
+"st": "CT",
+"status": "Low"
+},
 "asml:/job/Wilton-CT-USA/Internship---Process-Engineer_J-00359472": {
 "dk": "asml|process engineer|wiltonctusa",
 "first": "2026-12-07T19:34Z",
@@ -4136,6 +4143,13 @@
 "fp": "kla university|mechatronics",
 "status": "Strong"
 },
+"kla-ur:/job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502": {
+"dk": "kla|operations research simulation|annarbormi",
+"first": "2026-12-09T16:31Z",
+"fp": "kla university|operations research simulation",
+"st": "MI",
+"status": "Possible"
+},
 "kla-ur:/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|optical engineering",
@@ -4299,6 +4313,13 @@
 "st": "CA",
 "status": "Strong"
 },
+"kla-ur:/job/Milpitas-CA/System-Engineering-Intern_2642445": {
+"dk": "kla|system engineering|milpitasca",
+"first": "2026-12-09T16:31Z",
+"fp": "kla university|system engineering",
+"st": "CA",
+"status": "Strong"
+},
 "kla-ur:/job/Milpitas-CA/Systems-Engineering-Intern_2643782-1": {
 "dk": "kla|systems engineering|milpitasca",
 "first": "2026-12-04T21:31Z",
@@ -4390,6 +4411,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "kla|mechatronics",
 "status": "Strong"
+},
+"kla:/job/Ann-Arbor-MI/Operations-Research---Simulation-Intern_2643502-1": {
+"dk": "kla|operations research simulation|annarbormi",
+"first": "2026-12-09T16:31Z",
+"fp": "kla|operations research simulation",
+"st": "MI",
+"status": "Possible"
 },
 "kla:/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2": {
 "first": "2026-11-13T17:24Z",
@@ -4544,6 +4572,13 @@
 "dk": "kla|research scientist|milpitasca",
 "first": "2026-12-01T16:31Z",
 "fp": "kla|research scientist",
+"st": "CA",
+"status": "Strong"
+},
+"kla:/job/Milpitas-CA/System-Engineering-Intern_2642445-1": {
+"dk": "kla|system engineering|milpitasca",
+"first": "2026-12-09T16:31Z",
+"fp": "kla|system engineering",
 "st": "CA",
 "status": "Strong"
 },
@@ -6753,6 +6788,13 @@
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|mechanical engineering onsite",
 "status": "skip:posted-earlier"
+},
+"rtx:/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750": {
+"dk": "rtx raytheon|advanced technology aiss engineering onsite|usmatewksburytbapplehill",
+"first": "2026-12-09T16:31Z",
+"fp": "rtx|advanced technology aiss engineering onsite",
+"st": "MA",
+"status": "Low"
 },
 "rtx:/job/US-NC-REMOTE/Contracts-Intern--Summer-2027-_01891220-1": {
 "dk": "rtx collins aerospace|contracts|usncremote",
