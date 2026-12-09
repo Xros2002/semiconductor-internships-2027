@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 96,
+  "count": 95,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 169,
+  "count": 168,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -931,7 +931,7 @@
   "count": 0,
   "down_since": "2026-12-09T03:30Z",
   "error": "FetchError: HTTP 429 from https://tel.wd3.myworkdayjobs.com/wday/cxs/tel/tel-careers/jobs after 5 tries",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-09",
   "ok": false,
   "sig": "e9d448c5fa"
