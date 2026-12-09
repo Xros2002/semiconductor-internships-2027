@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 140,
+  "count": 141,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -649,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 67,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 713,
+  "count": 716,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
