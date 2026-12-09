@@ -5199,6 +5199,13 @@
 "fp": "micron|ssd hardware engineering",
 "status": "Possible"
 },
+"micron:/job/MTI---WASHINGTON--DC---25-Mass---Office/Intern---Government---Public-Affairs--Global-Policy-_JR120077": {
+"dk": "micron|government public affairs global policy|mtiwashingtondcmassoffic",
+"first": "2026-12-09T15:01Z",
+"fp": "micron|government public affairs global policy",
+"st": "WA",
+"status": "Low"
+},
 "micron:/job/Manassas-VA----Fab-6/DRAM-PE-Intern_JR117440": {
 "dk": "micron|dram pe|manassasvafab",
 "first": "2026-11-23T16:31Z",
