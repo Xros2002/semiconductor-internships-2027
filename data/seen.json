@@ -4789,6 +4789,13 @@
 "fp": "lightmatter|packaging mechanical design",
 "status": "Strong"
 },
+"lightmatter:5506048008": {
+"dk": "lightmatter|laser development|mountainviewca",
+"first": "2026-12-09T20:30Z",
+"fp": "lightmatter|laser development",
+"st": "CA",
+"status": "Low"
+},
 "littelfuse:/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1": {
 "dk": "littelfuse|new product development engineering|champaignoakstreet",
 "first": "2026-12-04T18:01Z",
@@ -6553,6 +6560,20 @@
 "st": "FL",
 "status": "Strong"
 },
+"renesas:744000166304909": {
+"dk": "renesas electronics|failure analysis engineering|palmbayfloridaus",
+"first": "2026-12-09T20:30Z",
+"fp": "renesas electronics|failure analysis engineering",
+"st": "FL",
+"status": "Possible"
+},
+"renesas:744000166307190": {
+"dk": "renesas electronics|reliability stress lab engineering|palmbayfloridaus",
+"first": "2026-12-09T20:30Z",
+"fp": "renesas electronics|reliability stress lab engineering",
+"st": "FL",
+"status": "Possible"
+},
 "rtx:/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Structural-Systems-Intern-12-Months-Starting-Fall-2027_01876358": {
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|structural systems 12 months starting",
@@ -7233,6 +7254,13 @@
 "fp": "seagate|magnetic recording head wafer manufacturing",
 "st": "MN",
 "status": "Strong"
+},
+"seagate:15609": {
+"dk": "seagate|manufacturing execution systems|bloomingtonmnusa",
+"first": "2026-12-09T20:30Z",
+"fp": "seagate|manufacturing execution systems",
+"st": "MN",
+"status": "Possible"
 },
 "seagate:15673": {
 "dk": "seagate|account management|bloomingtonmnusafremontc",
