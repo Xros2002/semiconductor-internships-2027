@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 118,
+  "count": 117,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 28,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 49,
+  "count": 48,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 28,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 702,
+  "count": 698,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -982,7 +982,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",

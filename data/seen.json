@@ -3307,6 +3307,13 @@
 "fp": "hp|product management",
 "status": "Low"
 },
+"hp:/job/Vancouver-Washington-United-States-of-America/Manufacturing-Engineering-Intern_UNI4603-1": {
+"dk": "hp|manufacturing engineering|vancouverwashingtonunite",
+"first": "2026-12-09T19:30Z",
+"fp": "hp|manufacturing engineering",
+"st": "WA",
+"status": "Possible"
+},
 "hpe:/job/Aguadilla-Puerto-Rico-Puerto-Rico/Data-Sience-internship_1214255": {
 "first": "2026-11-13T18:02Z",
 "fp": "hewlett packard enterprise|data sience",
@@ -5662,6 +5669,13 @@
 "dk": "nokia|bell labs radio systems 6g|unitedstates",
 "first": "2026-12-08T17:01Z",
 "fp": "nokia infinera|bell labs radio systems 6g",
+"status": "Low"
+},
+"northrop:/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427": {
+"dk": "northrop grumman|skillbridge systems engineer 2|unitedstatesalabamahunts",
+"first": "2026-12-09T19:30Z",
+"fp": "northrop grumman|skillbridge systems engineer 2",
+"st": "AL",
 "status": "Low"
 },
 "northrop:/job/United-States-Alabama-Huntsville/XMLNAME-2027-Information-Systems-Analyst-Intern---Huntsville-AL_R10262630": {
@@ -8794,6 +8808,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "vertiv|engineering lab focus",
 "status": "Strong"
+},
+"vertiv:20283408": {
+"dk": "vertiv|test engineering|huntsvillealunitedstates",
+"first": "2026-12-09T19:30Z",
+"fp": "vertiv|test engineering",
+"st": "AL",
+"status": "Low"
 },
 "vertiv:20285130": {
 "dk": "vertiv|engineering|delawareohunitedstates",
