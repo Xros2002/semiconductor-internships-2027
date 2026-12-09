@@ -1215,6 +1215,11 @@
 "fp": "bae systems|operations engineering industrial mechanical electrical",
 "status": "Strong"
 },
+"bae:131044BR": {
+"first": "2026-12-09T09:30Z",
+"fp": "bae systems|quality engineering iii endicott ny",
+"status": "skip:posted-earlier"
+},
 "bae:131309BR": {
 "first": "2026-12-02T12:33Z",
 "fp": "bae systems|m s engineering",
@@ -1253,6 +1258,11 @@
 "bae:131672BR": {
 "first": "2026-11-21T06:01Z",
 "fp": "bae systems|manufacturing engineering ii",
+"status": "skip:posted-earlier"
+},
+"bae:131945BR": {
+"first": "2026-12-09T09:30Z",
+"fp": "bae systems|f 35 quality engineer iii nashua nh",
 "status": "skip:posted-earlier"
 },
 "bae:131949BR": {
