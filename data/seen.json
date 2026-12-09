@@ -577,6 +577,13 @@
 "st": "RI",
 "status": "Low"
 },
+"ametek:1457392800": {
+"dk": "ametek|engineering|newbedfordmaus",
+"first": "2026-12-09T22:30Z",
+"fp": "ametek|engineering",
+"st": "MA",
+"status": "Low"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
