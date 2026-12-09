@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 61,
+  "count": 62,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 205,
+  "count": 209,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 723,
+  "count": 714,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
