@@ -650,6 +650,12 @@
 "fp": "asm|ehs environment health safety",
 "status": "Low"
 },
+"asm:5071806101": {
+"dk": "asm|asm global internships|singapore",
+"first": "2026-12-09T23:00Z",
+"fp": "asm|asm global internships",
+"status": "skip:repost"
+},
 "asm:5071807101": {
 "dk": "asm|asm global internships|usarizonaphoenix",
 "first": "2026-12-08T02:30Z",
