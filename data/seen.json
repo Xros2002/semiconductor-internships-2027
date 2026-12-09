@@ -2665,6 +2665,13 @@
 "fp": "ge appliances|university relations",
 "status": "Low"
 },
+"geappliances:/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--January-2027-Start-_REQ-26923-1": {
+"dk": "ge appliances|commercial year round january start|usalouisvilleky",
+"first": "2026-12-09T20:00Z",
+"fp": "ge appliances|commercial year round january start",
+"st": "KY",
+"status": "Low"
+},
 "geappliances:/job/USA-Louisville-KY/Commercial-Year-Round-Co-Op--May-2027-Start-_REQ-26924": {
 "first": "2026-11-13T18:02Z",
 "fp": "ge appliances|commercial year round may start",
@@ -5560,6 +5567,13 @@
 "st": "WA",
 "status": "Strong"
 },
+"microsoft:1970393557132052": {
+"dk": "microsoft|research pathfinding engineer for thermo mechanical solutions in future server platforms|unitedstateswashingtonre",
+"first": "2026-12-09T20:00Z",
+"fp": "microsoft|research pathfinding engineer for thermo mechanical solutions in future server platforms",
+"st": "WA",
+"status": "Strong"
+},
 "nintendo:4417163009": {
 "first": "2026-11-13T18:02Z",
 "fp": "nintendo|retail category management",
@@ -6593,6 +6607,13 @@
 "fp": "rtx|tms lube systems onsite",
 "status": "skip:posted-earlier"
 },
+"rtx:/job/US-CT-FARMINGTON-0004--4-Farm-Springs-Rd--4-FARM-SPRINGS/Application-Resiliency---Governance-Intern--Summer-2027-_01892718": {
+"dk": "rtx|application resiliency governance|usctfarmingtonfarmspring",
+"first": "2026-12-09T20:00Z",
+"fp": "rtx|application resiliency governance",
+"st": "CT",
+"status": "Low"
+},
 "rtx:/job/US-CT-MIDDLETOWN-220A--Aircraft-Rd--BLDG-220A/Advanced-Measurement-Str-Data-Recording-Summer-Intern--Onsite-_01872890": {
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|advanced measurement str data recording onsite",
@@ -6834,6 +6855,13 @@
 "rtx:/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893750": {
 "dk": "rtx raytheon|advanced technology aiss engineering onsite|usmatewksburytbapplehill",
 "first": "2026-12-09T16:31Z",
+"fp": "rtx|advanced technology aiss engineering onsite",
+"st": "MA",
+"status": "Low"
+},
+"rtx:/job/US-MA-TEWKSBURY-TB2--50-Apple-Hill-Dr--SUDBURY-BLDG-Tewksbury-Tb2-200-Sudbury/Advanced-Technology-AISS-Engineering-Intern--Summer-2027---Onsite-_01893757": {
+"dk": "rtx raytheon|advanced technology aiss engineering onsite|usmatewksburytbapplehill",
+"first": "2026-12-09T20:00Z",
 "fp": "rtx|advanced technology aiss engineering onsite",
 "st": "MA",
 "status": "Low"

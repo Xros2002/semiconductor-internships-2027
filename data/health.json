@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 187,
+  "count": 186,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 122,
+  "count": 123,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 66,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 68,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -748,7 +748,7 @@
  },
  "samsung-research": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 698,
+  "count": 697,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
