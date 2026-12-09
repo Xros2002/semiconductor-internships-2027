@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 142,
+  "count": 143,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 37,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 5,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 69,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 696,
+  "count": 695,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-09",
