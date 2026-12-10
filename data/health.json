@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 23,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -469,7 +469,7 @@
  },
  "lam": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 67,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 736,
+  "count": 747,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",

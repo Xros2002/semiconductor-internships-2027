@@ -5622,6 +5622,13 @@
 "st": "WA",
 "status": "Strong"
 },
+"microsoft:1970393557132215": {
+"dk": "microsoft|research quantum error correction|unitedstateswashingtonre",
+"first": "2026-12-10T01:30Z",
+"fp": "microsoft|research quantum error correction",
+"st": "WA",
+"status": "Low"
+},
 "nintendo:4417163009": {
 "first": "2026-11-13T18:02Z",
 "fp": "nintendo|retail category management",
