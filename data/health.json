@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 16,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 701,
+  "count": 736,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",

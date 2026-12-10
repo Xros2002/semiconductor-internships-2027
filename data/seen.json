@@ -7506,6 +7506,12 @@
 "st": "TX",
 "status": "Low"
 },
+"simplify:1c3549b4-fd19-45a3-8a51-a7f7e9fdee03": {
+"dk": "skyworks|risc 5 processing|unitedstates",
+"first": "2026-12-10T00:30Z",
+"fp": "skyworks|risc 5 processing",
+"status": "Low"
+},
 "simplify:1ef13ad3-5d4b-4911-8d51-49546d1b1efa": {
 "dk": "applied materials|product line management|santaclaraca",
 "first": "2026-12-05T03:01Z",
@@ -7525,6 +7531,12 @@
 "fp": "kla|materials science data analytics r d",
 "st": "CA",
 "status": "Possible"
+},
+"simplify:2ff4c042-63fa-4942-9c02-aea4aff84285": {
+"dk": "skyworks|systems modeling|unitedstates",
+"first": "2026-12-10T00:30Z",
+"fp": "skyworks|systems modeling",
+"status": "Low"
 },
 "simplify:300bff18-a855-45ba-a091-cac4b99a1e29": {
 "first": "2026-11-13T17:24Z",
@@ -7638,6 +7650,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "corning|haptic metrology stylus tablet development",
 "status": "Possible"
+},
+"simplify:b39b1077-d8af-4575-a05a-1ca04348f33b": {
+"dk": "emerson collective|data|chicagoil",
+"first": "2026-12-10T00:30Z",
+"fp": "emerson collective|data",
+"st": "IL",
+"status": "Low"
 },
 "simplify:dae50b6f-3c3c-4e59-bfb9-a823062c400b": {
 "dk": "amazon|front end engineer|seattlewachicagoilbellev",
