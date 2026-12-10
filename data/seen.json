@@ -6831,6 +6831,13 @@
 "fp": "rtx|systems engineer onsite",
 "status": "skip:posted-earlier"
 },
+"rtx:/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/Factory-Enablement-Engineering-Intern--Summer-2027-_01893911": {
+"dk": "rtx|factory enablement engineering|usiacedarrapidscollinsrd",
+"first": "2026-12-10T18:00Z",
+"fp": "rtx|factory enablement engineering",
+"st": "IA",
+"status": "Low"
+},
 "rtx:/job/US-IA-CEDAR-RAPIDS-108--400-Collins-Rd-NE--BLDG-108/Industrial-Engineering-Co-Op--Spring-Summer-2027-_01879706": {
 "dk": "rtx|industrial engineering|usiacedarrapidscollinsrd",
 "first": "2026-12-07T21:01Z",
@@ -7440,6 +7447,12 @@
 "fp": "seagate|physical intelligence engineering",
 "st": "MN",
 "status": "Possible"
+},
+"seagate:15760": {
+"dk": "seagate|desktop support specialist fremont ca|fremontusaresearchcenter",
+"first": "2026-12-10T18:00Z",
+"fp": "seagate|desktop support specialist fremont ca",
+"status": "Low"
 },
 "sharkninja:4713783006": {
 "first": "2026-11-13T18:02Z",
