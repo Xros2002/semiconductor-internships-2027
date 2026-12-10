@@ -877,6 +877,13 @@
 "st": "CA",
 "status": "Possible"
 },
+"asml:/job/San-Jose-CA-USA/Internship---High-Performance-Computing-Engineer_J-00360732": {
+"dk": "asml|high performance computing engineer|sanjosecausa",
+"first": "2026-12-10T18:30Z",
+"fp": "asml|high performance computing engineer",
+"st": "CA",
+"status": "Low"
+},
 "asml:/job/San-Jose-CA-USA/Internship---Imaging-Physics-R-D_J-00357006": {
 "dk": "asml|imaging physics r d|sanjosecausa",
 "first": "2026-11-13T18:02Z",
