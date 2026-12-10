@@ -591,6 +591,13 @@
 "st": "MA",
 "status": "Low"
 },
+"ametek:1457785100": {
+"dk": "ametek|engineering|collegevillepaus",
+"first": "2026-12-10T22:30Z",
+"fp": "ametek|engineering",
+"st": "PA",
+"status": "Low"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
@@ -6540,6 +6547,20 @@
 "first": "2026-11-13T18:02Z",
 "fp": "panasonic north america|project management",
 "status": "Low"
+},
+"panasonic:51632": {
+"dk": "panasonic north america|controls engineering|sparksnevada",
+"first": "2026-12-10T22:30Z",
+"fp": "panasonic north america|controls engineering",
+"st": "NV",
+"status": "Low"
+},
+"panasonic:51633": {
+"dk": "panasonic north america|manufacturing engineering|sparksnevada",
+"first": "2026-12-10T22:30Z",
+"fp": "panasonic north america|manufacturing engineering",
+"st": "NV",
+"status": "Possible"
 },
 "panasonic:51641": {
 "first": "2026-11-13T18:02Z",
