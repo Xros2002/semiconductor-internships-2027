@@ -1408,6 +1408,20 @@
 "st": "FL",
 "status": "skip:repost"
 },
+"bosch:744000166533729": {
+"dk": "bosch|a i integration|albioninus",
+"first": "2026-12-10T21:30Z",
+"fp": "bosch|a i integration",
+"st": "IN",
+"status": "Low"
+},
+"bosch:744000166537239": {
+"dk": "bosch|motorsport engineering|farmingtonhillsmius",
+"first": "2026-12-10T21:30Z",
+"fp": "bosch|motorsport engineering",
+"st": "MI",
+"status": "Possible"
+},
 "bose:/job/US-MA---Framingham/Automotive-Demand-Planning-Co-Op_R29197": {
 "dk": "bose|automotive demand planning|usmaframingham",
 "first": "2026-11-19T04:31Z",

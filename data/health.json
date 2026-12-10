@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 120,
+  "count": 122,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 66,
+  "count": 63,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 68,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 73,
+  "count": 74,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
