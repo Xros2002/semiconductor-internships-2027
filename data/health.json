@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -289,12 +289,11 @@
  },
  "flex": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-10T05:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "count": 8,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-10",
-  "ok": false,
+  "ok": true,
   "sig": "2331fa2b9b"
  },
  "garmin": {
@@ -380,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 184,
+  "count": 183,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -416,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 49,
+  "count": 48,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -452,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 65,
+  "count": 64,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -461,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 109,
+  "count": 108,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -488,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -632,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 16,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -731,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 69,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -956,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 81,
+  "count": 80,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
