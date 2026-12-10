@@ -5472,6 +5472,13 @@
 "fp": "micron|cmbu product management",
 "status": "Low"
 },
+"micron:/job/San-Jose-CA/Intern---Design-Engineer_JR120379": {
+"dk": "micron|design engineer|sanjoseca",
+"first": "2026-12-10T20:30Z",
+"fp": "micron|design engineer",
+"st": "CA",
+"status": "Possible"
+},
 "micron:/job/San-Jose-CA/Intern---Memory-Performance-and-Power-Modeling_JR112542": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|memory performance and power modeling",

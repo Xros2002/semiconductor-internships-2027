@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 60,
+  "count": 59,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 143,
+  "count": 144,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 57,
+  "count": 58,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 70,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 180,
+  "count": 179,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 47,
+  "count": 46,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 28,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 200,
+  "count": 201,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -595,7 +595,7 @@
  },
  "murata": {
   "alerted": false,
-  "count": 4,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 27,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 99,
+  "count": 100,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 736,
+  "count": 731,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
