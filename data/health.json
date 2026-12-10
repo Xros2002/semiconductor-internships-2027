@@ -172,7 +172,7 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 182,
+  "count": 181,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 68,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 198,
+  "count": 197,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
