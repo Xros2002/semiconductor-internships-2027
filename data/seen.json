@@ -9220,6 +9220,13 @@
 "st": "NY",
 "status": "Low"
 },
+"zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648": {
+"dk": "zebra|us product management advanced data capture|holtsvillenewyork",
+"first": "2026-12-10T16:30Z",
+"fp": "zebra|us product management advanced data capture",
+"st": "NY",
+"status": "Low"
+},
 "zebra:/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Program-Management_JR103641": {
 "first": "2026-11-13T18:02Z",
 "fp": "zebra|us management",

@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 120,
+  "count": 121,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 6,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -820,7 +820,7 @@
  },
  "silabs": {
   "alerted": false,
-  "count": 6,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 735,
+  "count": 742,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 18,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
