@@ -1045,6 +1045,13 @@
 "fp": "asml|mechanical engineer",
 "status": "Possible"
 },
+"asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00356680": {
+"dk": "asml|mechanical engineer|wiltonctusa",
+"first": "2026-12-10T17:30Z",
+"fp": "asml|mechanical engineer",
+"st": "CT",
+"status": "Possible"
+},
 "asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00356811": {
 "dk": "asml|mechanical engineer|wiltonctusa",
 "first": "2026-11-16T20:31Z",
@@ -5160,6 +5167,13 @@
 "first": "2026-12-07T01:00Z",
 "fp": "micron|dram process integration",
 "status": "skip:posted-earlier"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---DRAM-Product-Engineer_JR119794": {
+"dk": "micron|dram product engineer|boiseidmainsite",
+"first": "2026-12-10T17:30Z",
+"fp": "micron|dram product engineer",
+"st": "ID",
+"status": "Possible"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---DRAM-Technology-DTCO---PPA-Assessment-Engineer_JR109582": {
 "first": "2026-12-07T01:00Z",
