@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 143,
+  "count": 137,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 117,
+  "count": 119,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 26,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 35,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 69,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -397,7 +397,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 48,
+  "count": 47,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -514,7 +514,7 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 205,
+  "count": 202,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 24,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 14,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -820,7 +820,7 @@
  },
  "silabs": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 745,
+  "count": 741,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
