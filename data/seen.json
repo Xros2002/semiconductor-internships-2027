@@ -1185,6 +1185,13 @@
 "st": "CT",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Optical-Design-Engineer_J-00358233": {
+"dk": "asml|optical design engineer|wiltonctusa",
+"first": "2026-12-10T19:01Z",
+"fp": "asml|optical design engineer",
+"st": "CT",
+"status": "Possible"
+},
 "asml:/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357286": {
 "dk": "asml|optical engineer|wiltonctusa",
 "first": "2026-11-19T00:01Z",
@@ -6990,6 +6997,13 @@
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|semiconductor foundry",
 "status": "skip:posted-earlier"
+},
+"rtx:/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546": {
+"dk": "rtx|networking research engineer|usmacambridgebbnmoultons",
+"first": "2026-12-10T19:01Z",
+"fp": "rtx|networking research engineer",
+"st": "MA",
+"status": "Low"
 },
 "rtx:/job/US-MA-MARLBOROUGH-MA1--1001-Boston-Post-Rd--BLDG-1/Mechanical-Engineering-Intern--Summer-2027---Onsite-_01892807": {
 "first": "2026-12-07T07:30Z",
