@@ -7721,6 +7721,13 @@
 "fp": "globalfoundries|systems engineer",
 "status": "Low"
 },
+"simplify:f2bde32f-842d-4782-9dd7-eca0e954172b": {
+"dk": "nokia|quantum information research|newprovidencenj",
+"first": "2026-12-10T12:00Z",
+"fp": "nokia|quantum information research",
+"st": "NJ",
+"status": "Low"
+},
 "simplify:ffe8ec63-4d83-4263-bed1-c73d1eaf56c3": {
 "dk": "synopsys|research and development|marlboroughma",
 "first": "2026-12-04T01:02Z",
