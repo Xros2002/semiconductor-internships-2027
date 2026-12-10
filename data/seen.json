@@ -3868,6 +3868,12 @@
 "fp": "jabil|engineering internships salt lake city ut",
 "status": "Low"
 },
+"jabil:/job/Santo-Domingo/Document-Control-Coordinator-Intern_J2474309": {
+"dk": "jabil|document control coordinator|santodomingo",
+"first": "2026-12-10T13:30Z",
+"fp": "jabil|document control coordinator",
+"status": "skip:not-us"
+},
 "jabil:/job/Santo-Domingo/Document-Control-Intern_J2472935": {
 "dk": "jabil|document control|santodomingo",
 "first": "2026-11-25T15:01Z",
