@@ -6724,6 +6724,13 @@
 "fp": "rtx|skillbridge tomahawk material",
 "status": "skip:posted-earlier"
 },
+"rtx:/job/US-CA-CARLSBAD-582--2752-Loker-Ave-W--LOKER/Mechanical-Engineering-Intern--Summer-2027-_01894191": {
+"dk": "rtx collins aerospace|mechanical engineering|uscacarlsbadlokeravewlok",
+"first": "2026-12-10T21:00Z",
+"fp": "rtx|mechanical engineering",
+"st": "CA",
+"status": "Strong"
+},
 "rtx:/job/US-CO-AURORA-S75--16800-E-Centretech-Pkwy--BLDG-S75/Part-Time-Systems-Engineer-Co-Op--Remote-_01883862": {
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|part time systems engineer remote",
@@ -6816,6 +6823,13 @@
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|systems engineering onsite",
 "status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Manufacturing-Execution-System--MES--Co-Op--Spring-Summer-2027-_01885556": {
+"dk": "rtx|manufacturing execution system mes|usiacedarrapidscollinsrd",
+"first": "2026-12-10T21:00Z",
+"fp": "rtx|manufacturing execution system mes",
+"st": "IA",
+"status": "Possible"
 },
 "rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Systems-Engineering---Summer-Intern-2027---Onsite_01873971": {
 "first": "2026-12-07T07:30Z",
