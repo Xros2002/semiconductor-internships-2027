@@ -82,6 +82,13 @@
 "st": "MA",
 "status": "Possible"
 },
+"adi:/job/US-MA-Chelmsford-Alpha/Process-Development-Engineering-Intern_R269925": {
+"dk": "analog devices|process development engineering|usmachelmsfordalpha",
+"first": "2026-12-10T16:01Z",
+"fp": "analog devices|process development engineering",
+"st": "MA",
+"status": "Strong"
+},
 "adi:/job/US-MA-Chelmsford-Alpha/Process-Sustaining-Engineering-Intern_R265319-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|process sustaining engineering",
