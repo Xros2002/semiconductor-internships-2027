@@ -8867,6 +8867,13 @@
 "fp": "texas instruments|facilities civil structural architectural",
 "status": "Possible"
 },
+"ti:25016014": {
+"dk": "texas instruments|digital failure analysis lehi ut|lehiutunitedstates",
+"first": "2026-12-10T17:00Z",
+"fp": "texas instruments|digital failure analysis lehi ut",
+"st": "UT",
+"status": "Possible"
+},
 "ti:25016015": {
 "dk": "texas instruments|product engineering failure analysis|dallastxunitedstates",
 "first": "2026-11-14T00:18Z",

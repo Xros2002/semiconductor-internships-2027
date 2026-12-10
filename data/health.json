@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 138,
+  "count": 140,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -127,7 +127,7 @@
  },
  "bose": {
   "alerted": false,
-  "count": 14,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 19,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -559,7 +559,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 19,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 742,
+  "count": 746,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 197,
+  "count": 196,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-10",
