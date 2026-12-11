@@ -3453,6 +3453,13 @@
 "fp": "hewlett packard enterprise|automation",
 "status": "skip:not-us"
 },
+"hpe:/job/Chippewa-Falls-Wisconsin-United-States-of-America/Automation-Engineering-Intern_1213075": {
+"dk": "hewlett packard enterprise|automation engineering|chippewafallswisconsinun",
+"first": "2026-12-11T01:30Z",
+"fp": "hewlett packard enterprise|automation engineering",
+"st": "WI",
+"status": "Low"
+},
 "hpe:/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electric-Hardware-Engineering-Intern_1213414": {
 "first": "2026-11-13T18:02Z",
 "fp": "hewlett packard enterprise|electric hardware engineering",
