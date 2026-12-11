@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 123,
+  "count": 122,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -523,7 +523,7 @@
  },
  "logitech": {
   "alerted": false,
-  "count": 19,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 75,
+  "count": 76,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 745,
+  "count": 785,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",

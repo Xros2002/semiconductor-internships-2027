@@ -7676,6 +7676,13 @@
 "fp": "lightmatter|hardware test engineer",
 "status": "Low"
 },
+"simplify:2a142876-b34d-44b0-8946-a1e19d9e86bd": {
+"dk": "zebra|product management advanced data capture|holtsvilleny",
+"first": "2026-12-11T00:31Z",
+"fp": "zebra|product management advanced data capture",
+"st": "NY",
+"status": "Low"
+},
 "simplify:2a7fb60b-e897-4591-9976-b78f81952ffc": {
 "dk": "kla|materials science data analytics r d|milpitasca",
 "first": "2026-12-06T00:01Z",
@@ -7821,6 +7828,13 @@
 "first": "2026-12-08T03:00Z",
 "fp": "nvidia|product management mba",
 "st": "CA",
+"status": "Low"
+},
+"simplify:df226923-4497-4c73-a072-c750cebc6585": {
+"dk": "amazon|applied scientist|seattlewa",
+"first": "2026-12-11T00:31Z",
+"fp": "amazon|applied scientist",
+"st": "WA",
 "status": "Low"
 },
 "simplify:e038b171-9e84-4c1a-af41-0c25c39b27cc": {
