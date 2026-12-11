@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 50,
+  "count": 51,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 69,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -1003,7 +1003,7 @@
   "count": 0,
   "down_since": "2026-12-11T22:30Z",
   "error": "FetchError: HTTP 500 from https://jobs.wacker.com/services/recruiting/v1/jobs",
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-11",
   "ok": false,
   "sig": "118250cf81"

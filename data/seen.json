@@ -135,6 +135,13 @@
 "fp": "analog devices|design evaluation engineer",
 "status": "Low"
 },
+"adi:/job/US-MA-Wilmington/Design-Evaluation-Engineering-Intern_R267483": {
+"dk": "analog devices|design evaluation engineering|usmawilmington",
+"first": "2026-12-11T23:30Z",
+"fp": "analog devices|design evaluation engineering",
+"st": "MA",
+"status": "Low"
+},
 "adi:/job/US-MA-Wilmington/Enterprise-Applications-Management-Intern_R268553": {
 "dk": "analog devices|enterprise applications management|usmawilmington",
 "first": "2026-12-08T17:30Z",
@@ -2001,6 +2008,13 @@
 "fp": "corning|environmental health safety",
 "st": "NC",
 "status": "skip:repost"
+},
+"dell:297775": {
+"dk": "dell|isg product management|roundrocktxunitedstates",
+"first": "2026-12-11T23:30Z",
+"fp": "dell|isg product management",
+"st": "TX",
+"status": "Low"
 },
 "dell:298213": {
 "first": "2026-11-13T18:02Z",
@@ -5772,6 +5786,13 @@
 "dk": "microsoft|research quantum error correction|unitedstateswashingtonre",
 "first": "2026-12-10T01:30Z",
 "fp": "microsoft|research quantum error correction",
+"st": "WA",
+"status": "Low"
+},
+"microsoft:1970393557136624": {
+"dk": "microsoft|research onedrive and sharepoint|unitedstateswashingtonre",
+"first": "2026-12-11T23:30Z",
+"fp": "microsoft|research onedrive and sharepoint",
 "st": "WA",
 "status": "Low"
 },
