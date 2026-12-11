@@ -3360,6 +3360,13 @@
 "fp": "hp|wholesalers",
 "status": "skip:not-us"
 },
+"hp:/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770-1": {
+"dk": "hp|personal systems trends cmf|paloaltocaliforniaunited",
+"first": "2026-12-11T18:30Z",
+"fp": "hp|personal systems trends cmf",
+"st": "CA",
+"status": "Low"
+},
 "hp:/job/Reading-Berkshire-United-Kingdom/Placement-Year---UK-I-PS-Category-Intern_UNI4899-2": {
 "first": "2026-11-13T17:24Z",
 "fp": "hp|placement year uk i ps category",
