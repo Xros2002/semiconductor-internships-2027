@@ -752,6 +752,13 @@
 "fp": "asml|euv cscm uir",
 "status": "Low"
 },
+"asml:/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929": {
+"dk": "asml|euv end to end industrialization|hillsboroorusa",
+"first": "2026-12-11T20:00Z",
+"fp": "asml|euv end to end industrialization",
+"st": "OR",
+"status": "Low"
+},
 "asml:/job/Hillsboro-OR-USA/Internship---HBO-EUV-sustaining_J-00357476": {
 "dk": "asml|hbo euv sustaining|hillsboroorusa",
 "first": "2026-11-16T23:01Z",
