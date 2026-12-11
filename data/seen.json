@@ -5271,6 +5271,13 @@
 "fp": "micron|dram technology dtco ppa assessment engineer",
 "status": "skip:posted-earlier"
 },
+"micron:/job/Boise-ID---Main-Site/Intern---DRAM-Test-Structure-Design-and-Layout-Engineering_JR110341": {
+"dk": "micron|dram test structure design and layout engineering|boiseidmainsite",
+"first": "2026-12-11T19:31Z",
+"fp": "micron|dram test structure design and layout engineering",
+"st": "ID",
+"status": "Low"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---EUV---Materials-Lithography_JR108053": {
 "dk": "micron|euv materials lithography|boiseidmainsite",
 "first": "2026-11-19T19:01Z",
