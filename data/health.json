@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 66,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 110,
+  "count": 111,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 101,
+  "count": 103,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 847,
+  "count": 846,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
