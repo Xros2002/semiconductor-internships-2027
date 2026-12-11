@@ -5826,6 +5826,12 @@
 "fp": "nokia infinera|opto electronic subsystems",
 "status": "Low"
 },
+"nokia:42217": {
+"dk": "nokia|optical sensing hardware dev|unitedstates",
+"first": "2026-12-11T17:01Z",
+"fp": "nokia infinera|optical sensing hardware dev",
+"status": "Low"
+},
 "nokia:42523": {
 "dk": "nokia|technical documentation writer|unitedstates",
 "first": "2026-12-08T21:00Z",

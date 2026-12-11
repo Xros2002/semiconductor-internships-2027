@@ -1,7 +1,7 @@
 {
  "3m": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -172,7 +172,7 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 35,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 26,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 67,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 26,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 204,
+  "count": 202,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 25,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -676,7 +676,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 14,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 71,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 830,
+  "count": 849,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
