@@ -55,7 +55,7 @@
  },
  "amd": {
   "alerted": false,
-  "count": 4,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 146,
+  "count": 133,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -127,7 +127,7 @@
  },
  "bose": {
   "alerted": false,
-  "count": 12,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -145,7 +145,7 @@
  },
  "cadence": {
   "alerted": false,
-  "count": 12,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 0,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -172,7 +172,7 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 7,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 25,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 33,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 57,
+  "count": 53,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 68,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 181,
+  "count": 179,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 44,
+  "count": 45,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 120,
+  "count": 118,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 65,
+  "count": 66,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 109,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -505,7 +505,7 @@
  },
  "lightmatter": {
   "alerted": false,
-  "count": 23,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -559,7 +559,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 200,
+  "count": 204,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 21,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 12,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 76,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -820,7 +820,7 @@
  },
  "silabs": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 818,
+  "count": 830,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -919,7 +919,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 35,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 81,
+  "count": 83,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -982,7 +982,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 16,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
