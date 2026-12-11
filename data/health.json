@@ -46,7 +46,7 @@
  },
  "amazon": {
   "alerted": false,
-  "count": 17,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 144,
+  "count": 146,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 36,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 45,
+  "count": 44,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 119,
+  "count": 120,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 813,
+  "count": 818,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
