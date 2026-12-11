@@ -8668,6 +8668,13 @@
 "st": "OR",
 "status": "Low"
 },
+"skyworks:79208": {
+"dk": "skyworks|applications engineering|woburnmausa",
+"first": "2026-12-11T17:58Z",
+"fp": "skyworks|applications engineering",
+"st": "MA",
+"status": "Low"
+},
 "skyworks:79220": {
 "dk": "skyworks|engineering jan june 27|newburyparkcausa",
 "first": "2026-12-07T18:01Z",
@@ -8701,6 +8708,13 @@
 "first": "2026-12-09T18:48Z",
 "fp": "skyworks|validation automation",
 "st": "OR",
+"status": "Low"
+},
+"skyworks:79239": {
+"dk": "skyworks|rfic design 6 month june 27 dec 27|andovermausa",
+"first": "2026-12-11T17:58Z",
+"fp": "skyworks|rfic design 6 month june 27 dec 27",
+"st": "MA",
 "status": "Low"
 },
 "solidigm:744000147613779": {
