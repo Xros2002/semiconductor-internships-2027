@@ -598,6 +598,13 @@
 "st": "PA",
 "status": "Low"
 },
+"ametek:1458100700": {
+"dk": "ametek|cnc student|milfordnhus",
+"first": "2026-12-11T22:00Z",
+"fp": "ametek|cnc student",
+"st": "NH",
+"status": "Low"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",

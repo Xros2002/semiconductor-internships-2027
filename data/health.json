@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 27,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 135,
+  "count": 136,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 34,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 179,
+  "count": 178,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 67,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 111,
+  "count": 112,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 203,
+  "count": 202,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -1000,7 +1000,7 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-11",
