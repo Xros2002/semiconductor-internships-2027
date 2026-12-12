@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 39,
+  "count": 40,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -775,11 +775,12 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 175,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T04:30Z",
+  "error": "FetchError: HTTP 500 from https://seagatecareers.com/services/recruiting/v1/jobs",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "257251b1b2"
  },
  "seh": {
@@ -829,7 +830,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 890,
+  "count": 897,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -1054,7 +1055,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 14,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
