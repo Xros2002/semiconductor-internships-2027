@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 18,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 897,
+  "count": 896,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -865,12 +865,11 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T05:00Z",
-  "error": "FetchError: HTTP 500 from https://careers.skyworksinc.com/services/recruiting/v1/jobs",
-  "fails": 2,
+  "count": 198,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "c0fb98330e"
  },
  "solidigm": {
@@ -923,7 +922,7 @@
   "count": 0,
   "down_since": "2026-12-12T05:00Z",
   "error": "FetchError: HTTP 500 from https://careers.te.com/services/recruiting/v1/jobs",
-  "fails": 2,
+  "fails": 3,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "95df78bd0e"
