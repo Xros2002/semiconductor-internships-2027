@@ -1,47 +1,52 @@
 {
  "3m": {
   "alerted": false,
-  "count": 18,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "476b35a48d"
  },
  "adi": {
   "alerted": false,
-  "count": 51,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "657b671027"
  },
  "airliquide": {
   "alerted": false,
-  "count": 13,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "0db3f7c4c2"
  },
  "allegro": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "3a3d0ace1e"
  },
  "amat": {
   "alerted": false,
-  "count": 59,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "defeff367d"
  },
  "amazon": {
@@ -100,11 +105,12 @@
  },
  "asml": {
   "alerted": false,
-  "count": 136,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "306f15dc4e"
  },
  "bae": {
@@ -127,29 +133,32 @@
  },
  "bose": {
   "alerted": false,
-  "count": 13,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "e8b8cb09a2"
  },
  "broadcom": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "14c54ce1a0"
  },
  "cadence": {
   "alerted": false,
-  "count": 10,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "8bc4347698"
  },
  "celestica": {
@@ -172,11 +181,12 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 4,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "fbeb041a50"
  },
  "cirrus": {
@@ -190,11 +200,12 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 22,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "b58957bec2"
  },
  "coherent": {
@@ -262,11 +273,12 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 52,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "bb2e2020e3"
  },
  "etched": {
@@ -289,11 +301,12 @@
  },
  "flex": {
   "alerted": false,
-  "count": 7,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "2331fa2b9b"
  },
  "garmin": {
@@ -307,20 +320,22 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 4,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "4815763085"
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 63,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "6621f8837b"
  },
  "gopro": {
@@ -370,20 +385,22 @@
  },
  "hp": {
   "alerted": false,
-  "count": 29,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "0264ffcb38"
  },
  "hpe": {
   "alerted": false,
-  "count": 178,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "0d0bb22318"
  },
  "hpiq": {
@@ -415,20 +432,22 @@
  },
  "intel": {
   "alerted": false,
-  "count": 46,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "9a236f580f"
  },
  "jabil": {
   "alerted": false,
-  "count": 10,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "dbd2e3330f"
  },
  "keysight": {
@@ -451,20 +470,22 @@
  },
  "kla": {
   "alerted": false,
-  "count": 68,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "39f9608665"
  },
  "kla-ur": {
   "alerted": false,
-  "count": 112,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "419ec111bd"
  },
  "lam": {
@@ -478,16 +499,17 @@
  },
  "lattice": {
   "alerted": false,
-  "count": 2,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "5075892abe"
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -514,38 +536,42 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 4,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "5e05704eef"
  },
  "logitech": {
   "alerted": false,
-  "count": 20,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "2b36fc49e2"
  },
  "lumentum": {
   "alerted": false,
-  "count": 12,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "d164348824"
  },
  "marvell": {
   "alerted": false,
-  "count": 26,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "759abc913e"
  },
  "mersen": {
@@ -559,20 +585,22 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 7,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "6a1180378c"
  },
  "micron": {
   "alerted": false,
-  "count": 202,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "2105f44e52"
  },
  "microsoft": {
@@ -631,20 +659,22 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 17,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "d8052cf1e2"
  },
  "nvidia": {
   "alerted": false,
-  "count": 103,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "7ee8f14ad0"
  },
  "onsemi": {
@@ -658,11 +688,12 @@
  },
  "onto": {
   "alerted": false,
-  "count": 1,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "b05245df34"
  },
  "oura": {
@@ -685,16 +716,17 @@
  },
  "polar": {
   "alerted": false,
-  "count": 1,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "2a822d297c"
  },
  "qnity": {
   "alerted": false,
-  "count": 5,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -730,20 +762,22 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 68,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "7f95e1096a"
  },
  "samsung": {
   "alerted": false,
-  "count": 20,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "6854f15a42"
  },
  "samsung-research": {
@@ -811,20 +845,22 @@
  },
  "sifive": {
   "alerted": false,
-  "count": 2,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "69c20c2477"
  },
  "silabs": {
   "alerted": false,
-  "count": 4,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "aab0a48073"
  },
  "simplify": {
@@ -883,20 +919,22 @@
  },
  "sonos": {
   "alerted": false,
-  "count": 1,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "80aea00860"
  },
  "sony": {
   "alerted": false,
-  "count": 9,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "7db48e4fa8"
  },
  "supermicro": {
@@ -929,10 +967,11 @@
  "tel": {
   "alerted": false,
   "count": 0,
-  "error": "",
-  "fails": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "e9d448c5fa"
  },
  "tenstorrent": {
@@ -991,11 +1030,12 @@
  },
  "vishay": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "3c0c62452d"
  },
  "wacker": {
@@ -1027,11 +1067,12 @@
  },
  "wolfspeed": {
   "alerted": false,
-  "count": 9,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "d5ed405d4e"
  },
  "xerox": {
@@ -1054,11 +1095,12 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 13,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T07:30Z",
+  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "46bfcec850"
  }
 }
