@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 896,
+  "count": 892,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -919,12 +919,11 @@
  },
  "te": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T05:00Z",
-  "error": "FetchError: HTTP 500 from https://careers.te.com/services/recruiting/v1/jobs",
-  "fails": 3,
+  "count": 38,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "95df78bd0e"
  },
  "tel": {
