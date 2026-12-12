@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 23,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 40,
+  "count": 39,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 70,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -775,12 +775,11 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T04:30Z",
-  "error": "FetchError: HTTP 500 from https://seagatecareers.com/services/recruiting/v1/jobs",
-  "fails": 1,
+  "count": 175,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "257251b1b2"
  },
  "seh": {
@@ -866,11 +865,12 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 198,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T05:00Z",
+  "error": "FetchError: HTTP 500 from https://careers.skyworksinc.com/services/recruiting/v1/jobs",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "c0fb98330e"
  },
  "solidigm": {
@@ -920,11 +920,12 @@
  },
  "te": {
   "alerted": false,
-  "count": 38,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-12T05:00Z",
+  "error": "FetchError: HTTP 500 from https://careers.te.com/services/recruiting/v1/jobs",
+  "fails": 1,
   "last_ok": "2026-12-12",
-  "ok": true,
+  "ok": false,
   "sig": "95df78bd0e"
  },
  "tel": {
