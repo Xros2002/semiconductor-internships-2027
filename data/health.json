@@ -4,7 +4,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "476b35a48d"
@@ -14,7 +14,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "657b671027"
@@ -24,7 +24,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "0db3f7c4c2"
@@ -34,7 +34,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "3a3d0ace1e"
@@ -44,7 +44,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "defeff367d"
@@ -108,14 +108,14 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "306f15dc4e"
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -133,12 +133,11 @@
  },
  "bose": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "count": 13,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "e8b8cb09a2"
  },
  "broadcom": {
@@ -146,7 +145,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "14c54ce1a0"
@@ -156,7 +155,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "8bc4347698"
@@ -184,7 +183,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "fbeb041a50"
@@ -203,7 +202,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "b58957bec2"
@@ -276,7 +275,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "bb2e2020e3"
@@ -304,7 +303,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "2331fa2b9b"
@@ -323,7 +322,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "4815763085"
@@ -333,7 +332,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "6621f8837b"
@@ -387,8 +386,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "0264ffcb38"
@@ -398,7 +397,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "0d0bb22318"
@@ -435,7 +434,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "9a236f580f"
@@ -445,7 +444,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "dbd2e3330f"
@@ -472,8 +471,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "39f9608665"
@@ -483,7 +482,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "419ec111bd"
@@ -502,7 +501,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "5075892abe"
@@ -539,7 +538,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "5e05704eef"
@@ -549,7 +548,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "2b36fc49e2"
@@ -559,7 +558,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "d164348824"
@@ -569,7 +568,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "759abc913e"
@@ -588,7 +587,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "6a1180378c"
@@ -598,7 +597,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "2105f44e52"
@@ -662,7 +661,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "d8052cf1e2"
@@ -671,8 +670,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "7ee8f14ad0"
@@ -691,7 +690,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "b05245df34"
@@ -716,17 +715,16 @@
  },
  "polar": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "count": 1,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "2a822d297c"
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -744,7 +742,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 17,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -765,7 +763,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "7f95e1096a"
@@ -774,8 +772,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "6854f15a42"
@@ -848,7 +846,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "69c20c2477"
@@ -858,7 +856,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "aab0a48073"
@@ -922,7 +920,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "80aea00860"
@@ -932,7 +930,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "7db48e4fa8"
@@ -968,8 +966,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "e9d448c5fa"
@@ -1033,7 +1031,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "3c0c62452d"
@@ -1067,12 +1065,11 @@
  },
  "wolfspeed": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "count": 9,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "d5ed405d4e"
  },
  "xerox": {
@@ -1098,7 +1095,7 @@
   "count": 0,
   "down_since": "2026-12-12T07:30Z",
   "error": "FetchError: HTTP 429: Workday is refusing requests from this run; trying again next run",
-  "fails": 1,
+  "fails": 2,
   "last_ok": "2026-12-12",
   "ok": false,
   "sig": "46bfcec850"
