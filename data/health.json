@@ -19,12 +19,11 @@
  },
  "airliquide": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 7,
+  "count": 13,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "0db3f7c4c2"
  },
  "allegro": {
@@ -101,12 +100,11 @@
  },
  "asml": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 7,
+  "count": 136,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "306f15dc4e"
  },
  "bae": {
@@ -309,12 +307,11 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 7,
+  "count": 4,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "4815763085"
  },
  "globalfoundries": {
@@ -697,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -742,12 +739,11 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 7,
+  "count": 20,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "6854f15a42"
  },
  "samsung-research": {
@@ -933,11 +929,10 @@
  "tel": {
   "alerted": false,
   "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 7,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "e9d448c5fa"
  },
  "tenstorrent": {
@@ -996,12 +991,11 @@
  },
  "vishay": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-12T07:30Z",
-  "error": "FetchError: Workday is showing a maintenance page instead of job data",
-  "fails": 7,
+  "count": 6,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-12",
-  "ok": false,
+  "ok": true,
   "sig": "3c0c62452d"
  },
  "wacker": {
