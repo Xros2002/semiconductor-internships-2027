@@ -7984,6 +7984,13 @@
 "st": "NJ",
 "status": "Low"
 },
+"simplify:fe6d6a59-ab0d-4138-8ada-dd855a6396d5": {
+"dk": "microsoft|research onedrive sharepoint|redmondwa",
+"first": "2026-12-12T00:30Z",
+"fp": "microsoft|research onedrive sharepoint",
+"st": "WA",
+"status": "Low"
+},
 "simplify:ffe8ec63-4d83-4263-bed1-c73d1eaf56c3": {
 "dk": "synopsys|research and development|marlboroughma",
 "first": "2026-12-04T01:02Z",

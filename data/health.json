@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 861,
+  "count": 890,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-12",
@@ -1000,12 +1000,11 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-11T22:30Z",
-  "error": "FetchError: HTTP 500 from https://jobs.wacker.com/services/recruiting/v1/jobs",
-  "fails": 4,
-  "last_ok": "2026-12-11",
-  "ok": false,
+  "count": 8,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-12",
+  "ok": true,
   "sig": "118250cf81"
  },
  "wdc": {
