@@ -220,7 +220,7 @@
   "count": 0,
   "down_since": "2026-12-13T03:30Z",
   "error": "FetchError: HTTP 503 from https://iawmqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
-  "fails": 5,
+  "fails": 6,
   "last_ok": "2026-12-13",
   "ok": false,
   "sig": "681a22dd27"
@@ -695,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -830,7 +830,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 894,
+  "count": 893,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -956,7 +956,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 83,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
