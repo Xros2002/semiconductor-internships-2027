@@ -1666,6 +1666,12 @@
 "fp": "cirrus logic|layout design",
 "status": "Low"
 },
+"cisco:/job/Caesarea-Israel/DFT-Intern--ETR--Israel_2034508": {
+"dk": "cisco|dft etr israel|caesareaisrael",
+"first": "2026-12-13T20:00Z",
+"fp": "cisco|dft etr israel",
+"status": "skip:not-us"
+},
 "cisco:/job/Maynard-Massachusetts-US/Systems-Quality-Engineer-I--Co-op----United-States_2026751": {
 "dk": "cisco|systems quality engineer i united states|maynardmassachusettsus",
 "first": "2026-11-17T21:35Z",

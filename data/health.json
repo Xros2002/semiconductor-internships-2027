@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 22,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 68,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 893,
+  "count": 894,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
