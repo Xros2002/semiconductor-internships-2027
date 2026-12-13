@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -220,7 +220,7 @@
   "count": 0,
   "down_since": "2026-12-13T03:30Z",
   "error": "FetchError: HTTP 503 from https://iawmqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
-  "fails": 3,
+  "fails": 4,
   "last_ok": "2026-12-13",
   "ok": false,
   "sig": "681a22dd27"
@@ -632,7 +632,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 16,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
