@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 17,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -982,12 +982,11 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-13T06:30Z",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 1,
+  "count": 8,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-13",
-  "ok": false,
+  "ok": true,
   "sig": "dc7873d2a4"
  },
  "vishay": {
