@@ -217,12 +217,11 @@
  },
  "dell": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-13T03:30Z",
-  "error": "FetchError: HTTP 503 from https://iawmqy.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requi",
-  "fails": 6,
+  "count": 17,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-13",
-  "ok": false,
+  "ok": true,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -488,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-13",
@@ -983,11 +982,12 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 8,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-13T06:30Z",
+  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "fails": 1,
   "last_ok": "2026-12-13",
-  "ok": true,
+  "ok": false,
   "sig": "dc7873d2a4"
  },
  "vishay": {
