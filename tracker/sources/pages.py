@@ -232,12 +232,12 @@ def _successfactors_html(src, http, term):
     if size and total > size:
         starts = list(range(size, min(total, size * src.get("max_pages", 40)), size))
         # Newest pages first, four at a time. A slow site (Celestica can take two
-        # minutes for its full list) stops after the time budget: what's left are
+        # minutes for its full list) stops after a 12-second budget: what's left are
         # older postings the tracker has already read on earlier runs.
         t0 = time.time()
         with ThreadPoolExecutor(4) as ex:
             for i in range(0, len(starts), 4):
-                if time.time() - t0 > src.get("budget", 20):
+                if time.time() - t0 > src.get("budget", 12):
                     break
                 for html in ex.map(page, starts[i:i + 4]):
                     q = _RmkRows()
