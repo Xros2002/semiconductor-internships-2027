@@ -718,6 +718,13 @@
 "fp": "asml|field service engineer",
 "status": "Possible"
 },
+"asml:/job/Austin-TX-USA/Internship---CS-EUV-Sustaining_J-00360153": {
+"dk": "asml|cs euv sustaining|austintxusa",
+"first": "2026-12-14T21:32Z",
+"fp": "asml|cs euv sustaining",
+"st": "TX",
+"status": "Possible"
+},
 "asml:/job/Austin-TX-USA/Internship---Tool-Repair-Center_J-00358466": {
 "dk": "asml|tool repair center|austintxusa",
 "first": "2026-11-25T19:31Z",
