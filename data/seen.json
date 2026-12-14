@@ -619,6 +619,13 @@
 "st": "NH",
 "status": "Low"
 },
+"ametek:1458446800": {
+"dk": "ametek|mechanical engineering|franklinmaus",
+"first": "2026-12-14T19:01Z",
+"fp": "ametek|mechanical engineering",
+"st": "MA",
+"status": "skip:repost"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
@@ -5291,6 +5298,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "micron|advanced process control r2r",
 "status": "Possible"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---Compute-System-Compatibility-Engineer_JR113627": {
+"dk": "micron|compute system compatibility engineer|boiseidmainsite",
+"first": "2026-12-14T19:01Z",
+"fp": "micron|compute system compatibility engineer",
+"st": "ID",
+"status": "Low"
 },
 "micron:/job/Boise-ID---Main-Site/Intern---Corporate-Development_JR115817": {
 "first": "2026-11-13T18:02Z",
