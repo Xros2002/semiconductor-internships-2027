@@ -704,6 +704,13 @@
 "st": "TX",
 "status": "Low"
 },
+"asml:/job/Austin-TX-USA/Internship--CS-DUV-Field-Service-Engineer_J-00359936": {
+"dk": "asml|cs duv field service engineer|austintxusa",
+"first": "2026-12-14T04:30Z",
+"fp": "asml|cs duv field service engineer",
+"st": "TX",
+"status": "Possible"
+},
 "asml:/job/Austin-TX-USA/Internship-US-CS-UIR_J-00360556": {
 "dk": "asml|us cs uir|austintxusa",
 "first": "2026-12-08T23:30Z",
