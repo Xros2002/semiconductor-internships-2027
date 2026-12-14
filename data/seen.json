@@ -4291,6 +4291,13 @@
 "st": "CA",
 "status": "Low"
 },
+"keysight:61623": {
+"dk": "keysight|r d hardware engineering|santaclaracalifornia",
+"first": "2026-12-14T20:02Z",
+"fp": "keysight|r d hardware engineering",
+"st": "CA",
+"status": "Possible"
+},
 "kla-ur:/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|algorithm engineering",
