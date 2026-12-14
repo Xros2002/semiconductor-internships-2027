@@ -172,7 +172,7 @@
  },
  "ciena": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 52,
+  "count": 53,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 176,
+  "count": 175,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 44,
+  "count": 43,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -559,7 +559,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 102,
+  "count": 101,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
