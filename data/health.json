@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 123,
+  "count": 122,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -154,12 +154,11 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-14T18:01Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x7150da167ed0>, 'Connection to careers.celestica.com timed ",
-  "fails": 1,
+  "count": 35,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-14",
-  "ok": false,
+  "ok": true,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -416,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 43,
+  "count": 44,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -488,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -623,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 27,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -641,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 101,
+  "count": 100,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -731,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 72,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -830,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 876,
+  "count": 872,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -920,7 +919,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 38,
+  "count": 36,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -1001,12 +1000,11 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-14T18:01Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x7150d02e0cd0>, 'Connection to jobs.wacker.com timed out. (connect time",
-  "fails": 1,
+  "count": 8,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-14",
-  "ok": false,
+  "ok": true,
   "sig": "118250cf81"
  },
  "wdc": {
