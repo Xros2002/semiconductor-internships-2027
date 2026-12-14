@@ -725,6 +725,13 @@
 "st": "TX",
 "status": "Possible"
 },
+"asml:/job/Austin-TX-USA/Internship---Mechanical-Install_J-00360213": {
+"dk": "asml|mechanical install|austintxusa",
+"first": "2026-12-14T22:01Z",
+"fp": "asml|mechanical install",
+"st": "TX",
+"status": "Strong"
+},
 "asml:/job/Austin-TX-USA/Internship---Tool-Repair-Center_J-00358466": {
 "dk": "asml|tool repair center|austintxusa",
 "first": "2026-11-25T19:31Z",
@@ -5856,6 +5863,13 @@
 "first": "2026-12-11T23:30Z",
 "fp": "microsoft|research onedrive and sharepoint",
 "st": "WA",
+"status": "Low"
+},
+"microsoft:1970393557138196": {
+"dk": "microsoft|research data accelerator pathfinding|unitedstatesoregonhillsb",
+"first": "2026-12-14T22:01Z",
+"fp": "microsoft|research data accelerator pathfinding",
+"st": "OR",
 "status": "Low"
 },
 "nintendo:4417163009": {

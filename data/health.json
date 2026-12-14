@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 57,
+  "count": 58,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 136,
+  "count": 137,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -154,7 +154,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 35,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 69,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 68,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 69,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 72,
+  "count": 73,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 883,
+  "count": 879,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
