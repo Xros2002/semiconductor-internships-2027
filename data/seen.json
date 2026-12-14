@@ -6682,6 +6682,13 @@
 "fp": "onsemi|module technician",
 "status": "Low"
 },
+"onsemi:2507493": {
+"dk": "onsemi|campaigns support|scottsdaleazunitedstates",
+"first": "2026-12-14T20:31Z",
+"fp": "onsemi|campaigns support",
+"st": "AZ",
+"status": "Low"
+},
 "onto:/job/Bloomington-MN/Mechanical-Systems-Engineer-Intern_R-5723": {
 "first": "2026-11-13T18:02Z",
 "fp": "onto innovation|mechanical systems engineer",
