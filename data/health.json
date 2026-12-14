@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 70,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 169,
+  "count": 170,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 886,
+  "count": 884,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 80,
+  "count": 79,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",

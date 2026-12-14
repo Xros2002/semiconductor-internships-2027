@@ -6008,6 +6008,13 @@
 "st": "AZ",
 "status": "Low"
 },
+"northrop:/job/United-States-Arizona-Gilbert/XMLNAME-2027-Guidance-Navigation-Control-Engineer-Intern---Gilbert-AZ_R10264104": {
+"dk": "northrop grumman|guidance navigation control engineer gilbert az|unitedstatesarizonagilbe",
+"first": "2026-12-14T21:01Z",
+"fp": "northrop grumman|guidance navigation control engineer gilbert az",
+"st": "AZ",
+"status": "Possible"
+},
 "northrop:/job/United-States-California-Azusa/XMLNAME-2027-Thermal-Engineer-Intern---Azusa-CA_R10261449": {
 "dk": "northrop grumman|thermal engineer azusa ca|unitedstatescaliforniaaz",
 "first": "2026-11-19T00:31Z",
@@ -7672,6 +7679,13 @@
 "dk": "seagate|magnetic recording head wafer manufacturing|bloomingtonmnusa",
 "first": "2026-12-02T21:01Z",
 "fp": "seagate|magnetic recording head wafer manufacturing",
+"st": "MN",
+"status": "Strong"
+},
+"seagate:15605": {
+"dk": "seagate|equipment support group esg engineer|bloomingtonmnusa",
+"first": "2026-12-14T21:01Z",
+"fp": "seagate|equipment support group esg engineer",
 "st": "MN",
 "status": "Strong"
 },
