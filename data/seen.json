@@ -431,6 +431,13 @@
 "st": "WA",
 "status": "Possible"
 },
+"amazon:10628401": {
+"dk": "amazon|aerospace manufacturing engineer|kirklandwashingtonusa",
+"first": "2026-12-14T17:30Z",
+"fp": "amazon|aerospace manufacturing engineer",
+"st": "WA",
+"status": "Strong"
+},
 "amd:89557": {
 "dk": "amd|ai rack cluster thermal engineering|austintexas",
 "first": "2026-11-22T10:31Z",
@@ -6967,6 +6974,13 @@
 "fp": "rtx|data recording onsite",
 "status": "skip:posted-earlier"
 },
+"rtx:/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Plant-Engineering-Intern--Summer-2027-_01893041": {
+"dk": "rtx|plant engineering|usctwindsorlocksbhamilto",
+"first": "2026-12-14T17:30Z",
+"fp": "rtx|plant engineering",
+"st": "CT",
+"status": "Possible"
+},
 "rtx:/job/US-CT-WINDSOR-LOCKS-B1--1-Hamilton-Rd--BLDG-1/Tool-Design-Engineering-Intern--Summer-2027-_01893061": {
 "dk": "rtx collins aerospace|tool design engineering|usctwindsorlocksbhamilto",
 "first": "2026-12-08T23:00Z",
@@ -7461,6 +7475,11 @@
 "first": "2026-11-13T18:02Z",
 "fp": "seagate|head disk mechanical",
 "status": "Possible"
+},
+"seagate:15267": {
+"first": "2026-12-14T17:30Z",
+"fp": "seagate|",
+"status": "skip:posted-earlier"
 },
 "seagate:15268": {
 "first": "2026-11-13T18:02Z",

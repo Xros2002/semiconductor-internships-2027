@@ -46,7 +46,7 @@
  },
  "amazon": {
   "alerted": false,
-  "count": 18,
+  "count": 19,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -127,7 +127,7 @@
  },
  "bose": {
   "alerted": false,
-  "count": 12,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 70,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 874,
+  "count": 880,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
