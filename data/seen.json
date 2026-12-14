@@ -6890,6 +6890,13 @@
 "fp": "rtx|skillbridge tomahawk material",
 "status": "skip:posted-earlier"
 },
+"rtx:/job/US-AZ-TUCSON-M02--1151-E-Hermans-Rd--BLDG-M02/Chemical-Analysis-Intern--Summer-2027---On-Site-_01893966": {
+"dk": "rtx raytheon|chemical analysis on site|usaztucsonmehermansrdbld",
+"first": "2026-12-14T16:30Z",
+"fp": "rtx|chemical analysis on site",
+"st": "AZ",
+"status": "Low"
+},
 "rtx:/job/US-CA-CARLSBAD-582--2752-Loker-Ave-W--LOKER/Mechanical-Engineering-Intern--Summer-2027-_01894191": {
 "dk": "rtx collins aerospace|mechanical engineering|uscacarlsbadlokeravewlok",
 "first": "2026-12-10T21:00Z",
