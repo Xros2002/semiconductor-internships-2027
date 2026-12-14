@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 136,
+  "count": 135,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 22,
+  "count": 20,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 60,
+  "count": 61,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 179,
+  "count": 177,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 43,
+  "count": 44,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 69,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -460,7 +460,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 112,
+  "count": 111,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 214,
+  "count": 213,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -676,7 +676,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 12,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 67,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 170,
+  "count": 171,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 850,
+  "count": 848,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 196,
+  "count": 195,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",
@@ -991,7 +991,7 @@
  },
  "vishay": {
   "alerted": false,
-  "count": 6,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-14",

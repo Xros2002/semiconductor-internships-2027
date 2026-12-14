@@ -7204,6 +7204,13 @@
 "fp": "rtx|mechanical engineering onsite",
 "status": "skip:posted-earlier"
 },
+"rtx:/job/US-MA-MARLBOROUGH-MA3--1001-Boston-Post-Rd--BLDG-3/Manufacturing-Engineering-Intern--Summer-2027-_01888337": {
+"dk": "rtx|manufacturing engineering|usmamarlboroughmabostonp",
+"first": "2026-12-14T15:00Z",
+"fp": "rtx|manufacturing engineering",
+"st": "MA",
+"status": "Strong"
+},
 "rtx:/job/US-MA-PITTSFIELD-540-CUST--540-Merrill-Rd--MERRILL-External-Site/Trident-General-Engineering-Intern_01893871": {
 "dk": "rtx raytheon|trident general engineering|usmapittsfieldcustmerril",
 "first": "2026-12-10T14:30Z",
@@ -7599,6 +7606,13 @@
 "fp": "seagate|magnetic recording head wafer manufacturing",
 "st": "MN",
 "status": "Strong"
+},
+"seagate:15606": {
+"dk": "seagate|engineering technical storage product analysis|longmontcousashakopeemnu",
+"first": "2026-12-14T15:00Z",
+"fp": "seagate|engineering technical storage product analysis",
+"st": "CO",
+"status": "Low"
 },
 "seagate:15609": {
 "dk": "seagate|manufacturing execution systems|bloomingtonmnusa",
