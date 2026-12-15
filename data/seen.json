@@ -8210,6 +8210,13 @@
 "fp": "skydio|manufacturing",
 "status": "Possible"
 },
+"skydio:d0434556-f668-45f5-a20f-8cebc9565a52": {
+"dk": "skydio|camera systems engineering|sanmateocaliforniaunited",
+"first": "2026-12-15T01:00Z",
+"fp": "skydio|camera systems engineering",
+"st": "CA",
+"status": "Possible"
+},
 "skydio:d39c46ce-a4e9-45d2-99bf-17e3b7dac34b": {
 "first": "2026-11-13T17:24Z",
 "fp": "skydio|autonomy engineer",

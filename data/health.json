@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 138,
+  "count": 137,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 6,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 43,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -478,7 +478,7 @@
  },
  "lattice": {
   "alerted": false,
-  "count": 3,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -793,7 +793,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 52,
+  "count": 51,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 852,
+  "count": 905,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -856,7 +856,7 @@
  },
  "skydio": {
   "alerted": false,
-  "count": 23,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
