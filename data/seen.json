@@ -2071,6 +2071,20 @@
 "st": "ME",
 "status": "Possible"
 },
+"corning:1458650500": {
+"dk": "corning|chemical engineering|kennebunkmeusmore",
+"first": "2026-12-15T05:30Z",
+"fp": "corning|chemical engineering",
+"st": "ME",
+"status": "Low"
+},
+"corning:1458651700": {
+"dk": "corning|chemical engineering|kennebunkmeusmore",
+"first": "2026-12-15T05:30Z",
+"fp": "corning|chemical engineering",
+"st": "ME",
+"status": "Low"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",

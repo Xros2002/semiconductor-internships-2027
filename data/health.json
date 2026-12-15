@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 43,
+  "count": 45,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 919,
+  "count": 922,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
