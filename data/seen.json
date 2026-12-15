@@ -5079,6 +5079,12 @@
 "fp": "littelfuse|new product development engineering",
 "status": "Low"
 },
+"littelfuse:/job/Dole/Controlling-Intern_JR-113192": {
+"dk": "littelfuse|controlling|dole",
+"first": "2026-12-15T09:00Z",
+"fp": "littelfuse|controlling",
+"status": "skip:not-us"
+},
 "littelfuse:/job/Suzhou/Global-Labeling-Intern_JR-112795-1": {
 "first": "2026-11-13T18:02Z",
 "fp": "littelfuse|global labeling",

@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 137,
+  "count": 138,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 17,
+  "count": 16,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 68,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 29,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 176,
+  "count": 177,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 117,
+  "count": 118,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -451,7 +451,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 69,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -487,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -514,7 +514,7 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 71,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -649,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 9,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 169,
+  "count": 168,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 920,
+  "count": 921,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -919,7 +919,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 36,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 79,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
