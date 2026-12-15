@@ -154,12 +154,11 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-15T19:01Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x7358b8a11090>, 'Connection to careers.celestica.com timed ",
-  "fails": 1,
+  "count": 35,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-15",
-  "ok": false,
+  "ok": true,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -209,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 45,
+  "count": 47,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -263,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 52,
+  "count": 51,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -488,7 +487,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -569,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 220,
+  "count": 221,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -650,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -695,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -866,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 190,
+  "count": 187,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -1001,12 +1000,11 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-15T19:01Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x7358b8092ad0>, 'Connection to jobs.wacker.com timed out. (connect time",
-  "fails": 1,
+  "count": 8,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-15",
-  "ok": false,
+  "ok": true,
   "sig": "118250cf81"
  },
  "wdc": {

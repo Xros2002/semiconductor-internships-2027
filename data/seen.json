@@ -5448,6 +5448,13 @@
 "fp": "micron|euv lithography",
 "status": "skip:posted-earlier"
 },
+"micron:/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814": {
+"dk": "micron|hig pse component validation|boiseidmainsite",
+"first": "2026-12-15T19:30Z",
+"fp": "micron|hig pse component validation",
+"st": "ID",
+"status": "Low"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---HVM-Area-Manufacturing-Engineer--AME-_JR116168": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|hvm area manufacturing engineer ame",
@@ -6783,6 +6790,13 @@
 "onsemi:2506815": {
 "first": "2026-11-13T17:24Z",
 "fp": "onsemi|module technician",
+"status": "Low"
+},
+"onsemi:2507474": {
+"dk": "onsemi|mask design automation|allentxunitedstates",
+"first": "2026-12-15T19:30Z",
+"fp": "onsemi|mask design automation",
+"st": "TX",
 "status": "Low"
 },
 "onsemi:2507493": {
