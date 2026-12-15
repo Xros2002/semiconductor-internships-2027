@@ -262,7 +262,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 51,
+  "count": 50,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 27,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 946,
+  "count": 944,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 188,
+  "count": 187,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
