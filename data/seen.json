@@ -1721,6 +1721,13 @@
 "fp": "cisco|dft etr israel",
 "status": "skip:not-us"
 },
+"cisco:/job/Maynard-Massachusetts-US/Mechanical-Engineer-II--Co-op----United-States_2026912": {
+"dk": "cisco|mechanical engineer ii united states|maynardmassachusettsus",
+"first": "2026-12-15T15:30Z",
+"fp": "cisco|mechanical engineer ii united states",
+"st": "MA",
+"status": "Possible"
+},
 "cisco:/job/Maynard-Massachusetts-US/Systems-Quality-Engineer-I--Co-op----United-States_2026751": {
 "dk": "cisco|systems quality engineer i united states|maynardmassachusettsus",
 "first": "2026-11-17T21:35Z",
