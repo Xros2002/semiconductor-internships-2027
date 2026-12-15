@@ -1430,6 +1430,11 @@
 "fp": "bae systems|manufacturing engineering iii greenlawn ny",
 "status": "skip:posted-earlier"
 },
+"bae:132614BR": {
+"first": "2026-12-15T20:00Z",
+"fp": "bae systems|programmer analyst",
+"status": "skip:posted-earlier"
+},
 "bosch:744000156647809": {
 "first": "2026-11-13T17:24Z",
 "fp": "bosch|steering virtual testing vm",
@@ -7035,6 +7040,12 @@
 "fp": "renesas electronics|reliability stress lab engineering",
 "st": "FL",
 "status": "Possible"
+},
+"rtx:/job/CA-ON-MIDLAND-450--450-Leitz-Rd--BLDG-450/A-T-Co-op-Student_01878711": {
+"dk": "rtx raytheon|a t student|caonmidlandleitzrdbldg",
+"first": "2026-12-15T20:00Z",
+"fp": "rtx|a t student",
+"status": "skip:not-us"
 },
 "rtx:/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Structural-Systems-Intern-12-Months-Starting-Fall-2027_01876358": {
 "first": "2026-12-07T07:30Z",

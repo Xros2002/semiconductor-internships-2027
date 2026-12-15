@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 47,
+  "count": 46,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 68,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 118,
+  "count": 119,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 69,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -793,7 +793,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 51,
+  "count": 49,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 919,
+  "count": 926,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
