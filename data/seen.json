@@ -9399,6 +9399,13 @@
 "fp": "texas instruments|systems engineering power",
 "status": "Possible"
 },
+"ti:25017537": {
+"dk": "texas instruments|applications engineering|dallastxunitedstates",
+"first": "2026-12-15T15:01Z",
+"fp": "texas instruments|applications engineering",
+"st": "TX",
+"status": "Low"
+},
 "ti:25017542": {
 "first": "2026-11-13T17:24Z",
 "fp": "texas instruments|systems engineering",
