@@ -8110,6 +8110,12 @@
 "st": "CA",
 "status": "Low"
 },
+"simplify:e5421150-b48e-4973-ae00-29a8448020da": {
+"dk": "nokia|photonic test|nyc",
+"first": "2026-12-15T03:30Z",
+"fp": "nokia|photonic test",
+"status": "Low"
+},
 "simplify:e5b662d9-e548-4694-b0ee-f89dd8ecd3a4": {
 "first": "2026-11-28T02:01Z",
 "fp": "northrop grumman|digital engineer",
