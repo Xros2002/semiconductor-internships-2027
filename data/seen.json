@@ -1193,6 +1193,13 @@
 "fp": "asml|mechanical engineer",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00360020": {
+"dk": "asml|mechanical engineer|wiltonctusa",
+"first": "2026-12-15T22:00Z",
+"fp": "asml|mechanical engineer",
+"st": "CT",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Mechatronics---Test-Competency-Engineer_J-00358877": {
 "dk": "asml|mechatronics test competency engineer|wiltonctusa",
 "first": "2026-12-08T02:00Z",
@@ -1428,6 +1435,11 @@
 "bae:131949BR": {
 "first": "2026-11-21T06:01Z",
 "fp": "bae systems|manufacturing engineering iii greenlawn ny",
+"status": "skip:posted-earlier"
+},
+"bae:131950BR": {
+"first": "2026-12-15T22:00Z",
+"fp": "bae systems|industrial engineering iii greenlawn ny",
 "status": "skip:posted-earlier"
 },
 "bae:132614BR": {
@@ -7920,6 +7932,12 @@
 "fp": "seagate|physical intelligence engineering",
 "st": "MN",
 "status": "Possible"
+},
+"seagate:15705": {
+"dk": "seagate|semiconductor equipment engineering|normandaleunitedstates",
+"first": "2026-12-15T22:00Z",
+"fp": "seagate|semiconductor equipment engineering",
+"status": "Strong"
 },
 "seagate:15760": {
 "dk": "seagate|desktop support specialist fremont ca|fremontusaresearchcenter",
