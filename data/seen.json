@@ -5989,6 +5989,12 @@
 "fp": "nokia infinera|bell labs radio systems 6g",
 "status": "Low"
 },
+"nokia:42685": {
+"dk": "nokia|photonic test|unitedstates",
+"first": "2026-12-15T00:00Z",
+"fp": "nokia infinera|photonic test",
+"status": "Low"
+},
 "nokia:42688": {
 "dk": "nokia|quantum information research|unitedstates",
 "first": "2026-12-10T10:30Z",
