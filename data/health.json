@@ -154,11 +154,12 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 35,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-15T19:01Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x7358b8a11090>, 'Connection to careers.celestica.com timed ",
+  "fails": 1,
   "last_ok": "2026-12-15",
-  "ok": true,
+  "ok": false,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -208,7 +209,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 46,
+  "count": 45,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -361,7 +362,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 69,
+  "count": 68,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -397,7 +398,7 @@
  },
  "infineon": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -577,7 +578,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 68,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -694,7 +695,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +830,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 923,
+  "count": 919,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -856,7 +857,7 @@
  },
  "skydio": {
   "alerted": false,
-  "count": 25,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -865,7 +866,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 193,
+  "count": 190,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -1000,11 +1001,12 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 8,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-15T19:01Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x7358b8092ad0>, 'Connection to jobs.wacker.com timed out. (connect time",
+  "fails": 1,
   "last_ok": "2026-12-15",
-  "ok": true,
+  "ok": false,
   "sig": "118250cf81"
  },
  "wdc": {

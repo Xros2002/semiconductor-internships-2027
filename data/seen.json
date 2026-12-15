@@ -2106,6 +2106,13 @@
 "st": "ME",
 "status": "Possible"
 },
+"corning:1458870100": {
+"dk": "corning|measurement engineering|hickoryncus",
+"first": "2026-12-15T19:01Z",
+"fp": "corning|measurement engineering",
+"st": "NC",
+"status": "Possible"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
