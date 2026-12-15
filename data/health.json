@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 42,
+  "count": 43,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 213,
+  "count": 220,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 9,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -1009,7 +1009,7 @@
  },
  "wdc": {
   "alerted": false,
-  "count": 24,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 13,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
