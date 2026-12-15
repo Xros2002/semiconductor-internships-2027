@@ -3941,6 +3941,13 @@
 "fp": "intel|automation and servicenow",
 "status": "Low"
 },
+"intel:/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1": {
+"dk": "intel|technical foundry construction engineering|usarizonaphoenix",
+"first": "2026-12-15T22:30Z",
+"fp": "intel|technical foundry construction engineering",
+"st": "AZ",
+"status": "Possible"
+},
 "intel:/job/US-Arizona-Phoenix/SATAS-Graduate-Research-Intern---Modeling-and-Simulation_JR0287092": {
 "dk": "intel|satas research modeling and simulation|usarizonaphoenix",
 "first": "2026-11-23T16:31Z",
