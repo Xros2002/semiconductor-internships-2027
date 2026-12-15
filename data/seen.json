@@ -6283,6 +6283,13 @@
 "fp": "northrop grumman|manufacturing engineering sunnyvale ca",
 "status": "Possible"
 },
+"northrop:/job/United-States-California-Woodland-Hills/XMLNAME-2027-Mechanical-Engineer-Intern---Woodland-Hills-CA_R10249483": {
+"dk": "northrop grumman|mechanical engineer woodland hills ca|unitedstatescaliforniawo",
+"first": "2026-12-15T23:00Z",
+"fp": "northrop grumman|mechanical engineer woodland hills ca",
+"st": "CA",
+"status": "Strong"
+},
 "northrop:/job/United-States-Florida-Apopka/XMLNAME-2027-H-W-Mechanical-Engineering-Intern---Apopka-FL_R10263114": {
 "dk": "northrop grumman|h w mechanical engineering apopka fl|unitedstatesfloridaapopk",
 "first": "2026-12-10T06:00Z",
