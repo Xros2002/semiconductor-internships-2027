@@ -9061,6 +9061,12 @@
 "fp": "sonos|user experience",
 "status": "Low"
 },
+"sony:/job/Culver-City/Creative-Merchandise-Intern_JR-120009": {
+"dk": "sony|creative merchandise|culvercity",
+"first": "2026-12-15T18:30Z",
+"fp": "sony|creative merchandise",
+"status": "Low"
+},
 "sony:/job/Culver-City/Localization-Production-Intern_JR-119857": {
 "dk": "sony|localization production|culvercity",
 "first": "2026-11-13T18:02Z",
@@ -9176,6 +9182,11 @@
 "first": "2026-11-20T11:01Z",
 "fp": "synopsys incl ansys|technical engineering",
 "status": "skip:not-us"
+},
+"synopsys:19907": {
+"first": "2026-12-15T18:30Z",
+"fp": "synopsys incl ansys|mechanical solver testing",
+"status": "skip:posted-earlier"
 },
 "synopsys:19939": {
 "first": "2026-12-15T06:01Z",
