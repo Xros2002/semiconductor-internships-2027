@@ -4392,6 +4392,13 @@
 "st": "CA",
 "status": "Possible"
 },
+"keysight:63504": {
+"dk": "keysight|wireless engineer|santarosacalifornia",
+"first": "2026-12-15T23:30Z",
+"fp": "keysight|wireless engineer",
+"st": "CA",
+"status": "Low"
+},
 "kla-ur:/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|algorithm engineering",

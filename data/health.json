@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 119,
+  "count": 120,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 34,
+  "count": 33,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -757,7 +757,7 @@
  },
  "samsung-semi": {
   "alerted": false,
-  "count": 14,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 937,
+  "count": 924,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
