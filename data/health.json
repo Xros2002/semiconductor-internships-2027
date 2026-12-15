@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 122,
+  "count": 121,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 41,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 170,
+  "count": 169,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 918,
+  "count": 919,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
