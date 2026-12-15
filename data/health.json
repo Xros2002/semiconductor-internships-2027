@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 45,
+  "count": 46,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -514,7 +514,7 @@
  },
  "littelfuse": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 220,
+  "count": 221,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 6,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 73,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 922,
+  "count": 920,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",

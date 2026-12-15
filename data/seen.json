@@ -2085,6 +2085,13 @@
 "st": "ME",
 "status": "Low"
 },
+"corning:1458653400": {
+"dk": "corning|controls engineering|kennebunkmeusmore",
+"first": "2026-12-15T06:01Z",
+"fp": "corning|controls engineering",
+"st": "ME",
+"status": "Possible"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
@@ -9128,6 +9135,11 @@
 "first": "2026-11-20T11:01Z",
 "fp": "synopsys incl ansys|technical engineering",
 "status": "skip:not-us"
+},
+"synopsys:19939": {
+"first": "2026-12-15T06:01Z",
+"fp": "synopsys incl ansys|applications engineering emulation amp hav",
+"status": "skip:posted-earlier"
 },
 "synopsys:19956": {
 "first": "2026-12-07T09:00Z",
