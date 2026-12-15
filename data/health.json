@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 68,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 179,
+  "count": 180,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 5,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -793,7 +793,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 52,
+  "count": 51,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 911,
+  "count": 917,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
