@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 11,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 26,
+  "count": 47,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 33,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 220,
+  "count": 221,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -649,7 +649,7 @@
  },
  "onsemi": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 71,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 935,
+  "count": 946,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 187,
+  "count": 188,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",

@@ -5562,6 +5562,13 @@
 "fp": "micron|system engineer hbm",
 "status": "Low"
 },
+"micron:/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137": {
+"dk": "micron|tse dram|boiseidmainsite",
+"first": "2026-12-15T21:01Z",
+"fp": "micron|tse dram",
+"st": "ID",
+"status": "Low"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---Wet-Etch-Process-Development-Engineer_JR108050": {
 "first": "2026-12-07T01:00Z",
 "fp": "micron|wet etch process development engineer",
@@ -6779,6 +6786,13 @@
 "first": "2026-12-08T18:01Z",
 "fp": "nvidia|research monai physio",
 "st": "NC",
+"status": "Low"
+},
+"onsemi:2506291": {
+"dk": "onsemi|device and layout engineering|scottsdaleazunitedstates",
+"first": "2026-12-15T21:01Z",
+"fp": "onsemi|device and layout engineering",
+"st": "AZ",
 "status": "Low"
 },
 "onsemi:2506292": {
@@ -8366,6 +8380,13 @@
 "skyworks:78169": {
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|product development assembly tuning",
+"status": "Low"
+},
+"skyworks:78179": {
+"dk": "skyworks|operations jun dec|milpitascausa",
+"first": "2026-12-15T21:01Z",
+"fp": "skyworks|operations jun dec",
+"st": "CA",
 "status": "Low"
 },
 "skyworks:78205": {
