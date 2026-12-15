@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 46,
+  "count": 41,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 28,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 180,
+  "count": 181,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -631,7 +631,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -685,7 +685,7 @@
  },
  "polar": {
   "alerted": false,
-  "count": 1,
+  "count": 0,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 71,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -739,7 +739,7 @@
  },
  "samsung": {
   "alerted": false,
-  "count": 21,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 917,
+  "count": 922,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-15",
