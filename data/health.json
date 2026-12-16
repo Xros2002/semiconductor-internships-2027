@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 50,
+  "count": 47,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 27,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 12,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 12,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 939,
+  "count": 937,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -928,7 +928,7 @@
  },
  "tel": {
   "alerted": false,
-  "count": 0,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",

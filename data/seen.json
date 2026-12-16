@@ -633,6 +633,13 @@
 "st": "MA",
 "status": "skip:repost"
 },
+"ametek:1459389000": {
+"dk": "ametek|manufacturing|edgewoodnyus",
+"first": "2026-12-16T22:30Z",
+"fp": "ametek|manufacturing",
+"st": "NY",
+"status": "Possible"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
@@ -4071,6 +4078,13 @@
 "fp": "jabil|ehs",
 "st": "NH",
 "status": "Low"
+},
+"jabil:/job/Claremont-NH/Engineering-Intern_J2472167": {
+"dk": "jabil|engineering|claremontnh",
+"first": "2026-12-16T22:30Z",
+"fp": "jabil|engineering",
+"st": "NH",
+"status": "Possible"
 },
 "jabil:/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651": {
 "dk": "jabil|automation engineer mdc|clintonma",
