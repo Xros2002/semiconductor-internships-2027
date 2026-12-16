@@ -7732,6 +7732,13 @@
 "st": "CA",
 "status": "Low"
 },
+"samsung-research:8983715002": {
+"dk": "samsung research america|speech research voice isolation|clydeavenuemountainviewc",
+"first": "2026-12-16T21:00Z",
+"fp": "samsung research america|speech research voice isolation",
+"st": "CA",
+"status": "Low"
+},
 "samsung-research:8983802002": {
 "dk": "samsung research america|speech research asr interpretability|clydeavenuemountainviewc",
 "first": "2026-12-16T19:31Z",
