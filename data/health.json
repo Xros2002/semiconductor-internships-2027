@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 46,
+  "count": 47,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -478,7 +478,7 @@
  },
  "lattice": {
   "alerted": false,
-  "count": 4,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 109,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 907,
+  "count": 906,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",

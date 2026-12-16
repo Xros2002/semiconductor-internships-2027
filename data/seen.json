@@ -2137,6 +2137,13 @@
 "st": "NC",
 "status": "Possible"
 },
+"corning:1459060600": {
+"dk": "corning|optical physics|corningnyus",
+"first": "2026-12-16T04:30Z",
+"fp": "corning|optical physics",
+"st": "NY",
+"status": "Strong"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
