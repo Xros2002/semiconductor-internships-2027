@@ -6174,6 +6174,30 @@
 "fp": "nokia infinera|bell labs fiber optics intl",
 "status": "Low"
 },
+"nokia:42883": {
+"dk": "nokia|bell labs fiber optics|unitedstates",
+"first": "2026-12-16T16:00Z",
+"fp": "nokia infinera|bell labs fiber optics",
+"status": "Low"
+},
+"nokia:42884": {
+"dk": "nokia|bell labs fiber optics|unitedstates",
+"first": "2026-12-16T16:00Z",
+"fp": "nokia infinera|bell labs fiber optics",
+"status": "Low"
+},
+"nokia:42888": {
+"dk": "nokia|photonics and optics international|unitedstates",
+"first": "2026-12-16T16:00Z",
+"fp": "nokia infinera|photonics and optics international",
+"status": "Low"
+},
+"nokia:42889": {
+"dk": "nokia|photonics and optics|unitedstates",
+"first": "2026-12-16T16:00Z",
+"fp": "nokia infinera|photonics and optics",
+"status": "Low"
+},
 "northrop:/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427": {
 "dk": "northrop grumman|skillbridge systems engineer 2|unitedstatesalabamahunts",
 "first": "2026-12-09T19:30Z",

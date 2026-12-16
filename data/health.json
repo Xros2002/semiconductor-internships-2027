@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 113,
+  "count": 114,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -145,7 +145,7 @@
  },
  "cadence": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 21,
+  "count": 22,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 70,
+  "count": 69,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 41,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 32,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 35,
+  "count": 38,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 185,
+  "count": 186,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
