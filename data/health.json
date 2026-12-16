@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 12,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 113,
+  "count": 112,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -217,7 +217,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 16,
+  "count": 15,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -253,7 +253,7 @@
  },
  "emerson": {
   "alerted": false,
-  "count": 23,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 33,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 12,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 904,
+  "count": 907,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -919,7 +919,7 @@
  },
  "te": {
   "alerted": false,
-  "count": 35,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",

@@ -8302,6 +8302,13 @@
 "fp": "rtx|engineering",
 "status": "skip:posted-earlier"
 },
+"simplify:afb0e1f7-4994-4672-bbec-8ba7e0a5d904": {
+"dk": "asml|diagnostics and data intelligence diagnostics and data intelligence|austintx",
+"first": "2026-12-16T03:00Z",
+"fp": "asml|diagnostics and data intelligence diagnostics and data intelligence",
+"st": "TX",
+"status": "Low"
+},
 "simplify:b2d11e7f-5df2-478b-bced-42cf9f6b3b8f": {
 "first": "2026-11-13T17:24Z",
 "fp": "corning|haptic metrology stylus tablet development",
