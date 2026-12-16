@@ -4058,6 +4058,13 @@
 "st": "NH",
 "status": "Low"
 },
+"jabil:/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651": {
+"dk": "jabil|automation engineer mdc|clintonma",
+"first": "2026-12-16T19:31Z",
+"fp": "jabil|automation engineer mdc",
+"st": "MA",
+"status": "Low"
+},
 "jabil:/job/Clinton-MA/Metrology---Quality-Technician---Internship---Co-op_J2467577": {
 "first": "2026-11-13T18:02Z",
 "fp": "jabil|metrology quality technician",
@@ -4541,6 +4548,13 @@
 "fp": "kla university|research scientist plasma light source characterization",
 "status": "Strong"
 },
+"kla-ur:/job/Austin-TX/Field-Service-Internship_2643690": {
+"dk": "kla|field service|austintx",
+"first": "2026-12-16T19:31Z",
+"fp": "kla university|field service",
+"st": "TX",
+"status": "Possible"
+},
 "kla-ur:/job/Austin-TX/PROLITH-Applications-Intern_2643111-1": {
 "dk": "kla|prolith applications|austintx",
 "first": "2026-11-18T19:31Z",
@@ -4830,6 +4844,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "kla|research scientist plasma light source characterization",
 "status": "Strong"
+},
+"kla:/job/Austin-TX/Field-Service-Internship_2643690-1": {
+"dk": "kla|field service|austintx",
+"first": "2026-12-16T19:31Z",
+"fp": "kla|field service",
+"st": "TX",
+"status": "Possible"
 },
 "kla:/job/Austin-TX/PROLITH-Applications-Intern_2643111-2": {
 "dk": "kla|prolith applications|austintx",
@@ -7704,6 +7725,20 @@
 "st": "CA",
 "status": "Low"
 },
+"samsung-research:8981580002": {
+"dk": "samsung research america|tech incubation acceleration|clydeavenuemountainviewc",
+"first": "2026-12-16T19:31Z",
+"fp": "samsung research america|tech incubation acceleration",
+"st": "CA",
+"status": "Low"
+},
+"samsung-research:8983802002": {
+"dk": "samsung research america|speech research asr interpretability|clydeavenuemountainviewc",
+"first": "2026-12-16T19:31Z",
+"fp": "samsung research america|speech research asr interpretability",
+"st": "CA",
+"status": "Low"
+},
 "samsung-semi:8046795003": {
 "first": "2026-11-13T18:02Z",
 "fp": "samsung|power thermal simulation software engineer",
@@ -9225,6 +9260,13 @@
 "dk": "skyworks|industrial engineering|richardsonusa",
 "first": "2026-11-19T03:31Z",
 "fp": "skyworks|industrial engineering",
+"status": "Low"
+},
+"skyworks:79141": {
+"dk": "skyworks||austintxusa",
+"first": "2026-12-16T19:31Z",
+"fp": "skyworks|",
+"st": "TX",
 "status": "Low"
 },
 "skyworks:79152": {
