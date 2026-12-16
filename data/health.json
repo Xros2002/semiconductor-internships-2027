@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 114,
+  "count": 113,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -424,7 +424,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 8,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 31,
+  "count": 30,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 221,
+  "count": 222,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -721,7 +721,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 12,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 940,
+  "count": 939,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
