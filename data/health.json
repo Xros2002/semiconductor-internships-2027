@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 140,
+  "count": 141,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 12,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 173,
+  "count": 175,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 43,
+  "count": 42,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 122,
+  "count": 121,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -559,7 +559,7 @@
  },
  "microchip": {
   "alerted": false,
-  "count": 4,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 70,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -982,7 +982,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -1027,7 +1027,7 @@
  },
  "wolfspeed": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
