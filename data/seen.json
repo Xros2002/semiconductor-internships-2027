@@ -8305,6 +8305,13 @@
 "st": "CA",
 "status": "Possible"
 },
+"simplify:2b25bc66-c236-4ad6-a4aa-04f781a6f467": {
+"dk": "synopsys|r d engineering|sunnyvaleca",
+"first": "2026-12-16T20:00Z",
+"fp": "synopsys|r d engineering",
+"st": "CA",
+"status": "Low"
+},
 "simplify:2ff4c042-63fa-4942-9c02-aea4aff84285": {
 "dk": "skyworks|systems modeling|unitedstates",
 "first": "2026-12-10T00:30Z",
@@ -9519,6 +9526,11 @@
 "synopsys:19962": {
 "first": "2026-12-08T17:30Z",
 "fp": "synopsys incl ansys|r amp d zebu emulation",
+"status": "skip:posted-earlier"
+},
+"synopsys:20028": {
+"first": "2026-12-16T20:00Z",
+"fp": "synopsys incl ansys|r amp d engineering",
 "status": "skip:posted-earlier"
 },
 "te:154190": {

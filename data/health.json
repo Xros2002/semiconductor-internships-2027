@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 51,
+  "count": 50,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 138,
+  "count": 139,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 52,
+  "count": 51,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 109,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 905,
+  "count": 913,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -856,7 +856,7 @@
  },
  "skydio": {
   "alerted": false,
-  "count": 24,
+  "count": 25,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
