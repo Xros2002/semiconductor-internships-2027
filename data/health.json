@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 28,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 53,
+  "count": 50,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -316,7 +316,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 61,
+  "count": 58,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -343,7 +343,7 @@
  },
  "graphcore-ec": {
   "alerted": false,
-  "count": 3,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -415,7 +415,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 42,
+  "count": 43,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 222,
+  "count": 221,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -577,7 +577,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 69,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 38,
+  "count": 39,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 901,
+  "count": 910,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -865,7 +865,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 186,
+  "count": 185,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 83,
+  "count": 82,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -1000,7 +1000,7 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -1054,7 +1054,7 @@
  },
  "zebra": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",

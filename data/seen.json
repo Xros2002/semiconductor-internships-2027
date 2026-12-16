@@ -3955,6 +3955,13 @@
 "fp": "intel|automation and servicenow",
 "status": "Low"
 },
+"intel:/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975": {
+"dk": "intel|facilities technician|usarizonaphoenix",
+"first": "2026-12-16T17:30Z",
+"fp": "intel|facilities technician",
+"st": "AZ",
+"status": "Low"
+},
 "intel:/job/US-Arizona-Phoenix/Graduate-Technical-Intern---Foundry-Construction-Engineering_JR0290004-1": {
 "dk": "intel|technical foundry construction engineering|usarizonaphoenix",
 "first": "2026-12-15T22:30Z",
