@@ -6755,6 +6755,27 @@
 "fp": "nvidia|differentiable simulation research",
 "status": "Possible"
 },
+"nvidia:/job/US-CA-Santa-Clara/Flow-Network-Modeling-and-CFD-Digital-Twins-Intern--Summer-2027---Heat-Rejection_JR2031622": {
+"dk": "nvidia|flow network modeling and cfd digital twins heat rejection|uscasantaclara",
+"first": "2026-12-16T01:00Z",
+"fp": "nvidia|flow network modeling and cfd digital twins heat rejection",
+"st": "CA",
+"status": "Strong"
+},
+"nvidia:/job/US-CA-Santa-Clara/Heat-Recovery-and-Acoustics-Intern---Summer-2027_JR2031619": {
+"dk": "nvidia|heat recovery and acoustics|uscasantaclara",
+"first": "2026-12-16T01:00Z",
+"fp": "nvidia|heat recovery and acoustics",
+"st": "CA",
+"status": "Strong"
+},
+"nvidia:/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
+"dk": "nvidia|materials testing and validation liquid cooling lab|uscasantaclara",
+"first": "2026-12-16T01:00Z",
+"fp": "nvidia|materials testing and validation liquid cooling lab",
+"st": "CA",
+"status": "Strong"
+},
 "nvidia:/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449": {
 "first": "2026-11-13T17:24Z",
 "fp": "nvidia|math libraries cuest",
@@ -8111,6 +8132,13 @@
 "first": "2026-12-09T00:30Z",
 "fp": "synopsys|dme",
 "st": "PA",
+"status": "Low"
+},
+"simplify:0861f586-7d0d-4c46-ade9-d28532d058ad": {
+"dk": "onsemi|semiconductor device engineering|scottsdaleaz",
+"first": "2026-12-16T01:00Z",
+"fp": "onsemi|semiconductor device engineering",
+"st": "AZ",
 "status": "Low"
 },
 "simplify:090826fc-fc8c-443f-8302-02afa9826799": {
