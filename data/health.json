@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 142,
+  "count": 144,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -235,7 +235,7 @@
  },
  "dupont": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -676,7 +676,7 @@
  },
  "panasonic": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 70,
+  "count": 72,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 931,
+  "count": 920,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",

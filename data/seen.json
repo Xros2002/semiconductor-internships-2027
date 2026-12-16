@@ -872,6 +872,13 @@
 "fp": "asml|euv sustaining team",
 "status": "Possible"
 },
+"asml:/job/N-Phoenix-AZ-USA/Internship---Field-Service-Engineer_J-00360715": {
+"dk": "asml|field service engineer|nphoenixazusa",
+"first": "2026-12-16T23:30Z",
+"fp": "asml|field service engineer",
+"st": "AZ",
+"status": "skip:repost"
+},
 "asml:/job/San-Diego-CA-USA/Internship---Droplet-Generation-Research_J-00355379": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|droplet generation research",
@@ -977,6 +984,13 @@
 "dk": "asml|timing and energy controls|sandiegocausa",
 "first": "2026-11-25T19:01Z",
 "fp": "asml|timing and energy controls",
+"st": "CA",
+"status": "Possible"
+},
+"asml:/job/San-Jose-CA-USA/Internship---E-Beam-Inspection-Algorithm_J-00360937": {
+"dk": "asml|e beam inspection algorithm|sanjosecausa",
+"first": "2026-12-16T23:30Z",
+"fp": "asml|e beam inspection algorithm",
 "st": "CA",
 "status": "Possible"
 },
@@ -7441,6 +7455,13 @@
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|systems engineering onsite",
 "status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/IMAT-Systems-Engineering-Co-op--Summer-Fall-2027-_01895078": {
+"dk": "rtx collins aerospace|imat systems engineering|usiacedarrapidscollinsrd",
+"first": "2026-12-16T23:30Z",
+"fp": "rtx|imat systems engineering",
+"st": "IA",
+"status": "Low"
 },
 "rtx:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Manufacturing-Execution-System--MES--Co-Op--Spring-Summer-2027-_01885556": {
 "dk": "rtx|manufacturing execution system mes|usiacedarrapidscollinsrd",
