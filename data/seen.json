@@ -4399,6 +4399,13 @@
 "st": "CA",
 "status": "Low"
 },
+"keysight:63867": {
+"dk": "keysight|wireless engineer|santarosacalifornia",
+"first": "2026-12-16T00:00Z",
+"fp": "keysight|wireless engineer",
+"st": "CA",
+"status": "Low"
+},
 "kla-ur:/job/Ann-Arbor-MI/Algorithm-Engineering-Intern_2641512": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|algorithm engineering",
@@ -8249,6 +8256,13 @@
 "first": "2026-12-10T00:30Z",
 "fp": "emerson collective|data",
 "st": "IL",
+"status": "Low"
+},
+"simplify:cefe88a3-ffe6-49bd-90c6-8f3c1e5a3b1b": {
+"dk": "nokia|trx engineer|dallastx",
+"first": "2026-12-16T00:00Z",
+"fp": "nokia|trx engineer",
+"st": "TX",
 "status": "Low"
 },
 "simplify:dae50b6f-3c3c-4e59-bfb9-a823062c400b": {
