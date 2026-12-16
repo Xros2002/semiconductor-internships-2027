@@ -116,6 +116,13 @@
 "fp": "analog devices|biomedical engineering",
 "status": "Low"
 },
+"adi:/job/US-MA-Wilmington/Corporate-Development-Intern--M-A-_R2610080": {
+"dk": "analog devices|corporate development m a|usmawilmington",
+"first": "2026-12-16T23:00Z",
+"fp": "analog devices|corporate development m a",
+"st": "MA",
+"status": "Low"
+},
 "adi:/job/US-MA-Wilmington/Design-Evaluation-Engineer-Intern---Summer-2027_R268555": {
 "dk": "analog devices|design evaluation engineer|usmawilmington",
 "first": "2026-12-03T20:32Z",
@@ -1019,6 +1026,13 @@
 "asml:/job/San-Jose-CA-USA/Internship--Product-Engineer-Computational-Model_J-00355245": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|product engineer computational model",
+"status": "Low"
+},
+"asml:/job/San-Jose-CA-USA/Internship--optical-engineer_J-00355461": {
+"dk": "asml|optical engineer|sanjosecausa",
+"first": "2026-12-16T23:00Z",
+"fp": "asml|optical engineer",
+"st": "CA",
 "status": "Low"
 },
 "asml:/job/San-Jose-CA-USA/Internship-Optical-Imaging-Product-Engineer_J-00355188": {
@@ -7515,6 +7529,13 @@
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|systems engineering open systems solutions onsite",
 "status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Internship_01895101": {
+"dk": "rtx collins aerospace|systems engineering|usiacedarrapidscavenebld",
+"first": "2026-12-16T23:00Z",
+"fp": "rtx|systems engineering",
+"st": "IA",
+"status": "Low"
 },
 "rtx:/job/US-IA-CEDAR-RAPIDS-131--5450-C-Ave-NE--BLDG-131/A2G-2027-Summer-Fall-Co-op---Systems-Engineering---Onsite_01869258": {
 "first": "2026-12-07T07:30Z",
