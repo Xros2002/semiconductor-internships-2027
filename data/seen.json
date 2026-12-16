@@ -6769,6 +6769,13 @@
 "st": "CA",
 "status": "Strong"
 },
+"nvidia:/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977": {
+"dk": "nvidia|industrial automation and simulation omniverse product management|uscasantaclara",
+"first": "2026-12-16T02:00Z",
+"fp": "nvidia|industrial automation and simulation omniverse product management",
+"st": "CA",
+"status": "Low"
+},
 "nvidia:/job/US-CA-Santa-Clara/Materials-Testing-and-Validation-Intern--Liquid-Cooling-Lab---Summer-2027_JR2031621-1": {
 "dk": "nvidia|materials testing and validation liquid cooling lab|uscasantaclara",
 "first": "2026-12-16T01:00Z",
