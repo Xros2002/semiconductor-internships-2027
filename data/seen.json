@@ -712,6 +712,18 @@
 "st": "AZ",
 "status": "Strong"
 },
+"asm:5071808101": {
+"dk": "asm|asm global internships|netherlandsalmere",
+"first": "2026-12-16T18:30Z",
+"fp": "asm|asm global internships",
+"status": "skip:repost"
+},
+"asm:5071809101": {
+"dk": "asm|asm global internships|southkoreaicheon",
+"first": "2026-12-16T18:30Z",
+"fp": "asm|asm global internships",
+"status": "skip:repost"
+},
 "asml:/job/Albany-NY-USA/Internship---Field-Service-Engineer_J-00357527": {
 "dk": "asml|field service engineer|albanynyusa",
 "first": "2026-11-17T23:01Z",
@@ -7273,6 +7285,13 @@
 "first": "2026-12-15T14:32Z",
 "fp": "rtx|system engineering remote",
 "st": "CO",
+"status": "Possible"
+},
+"rtx:/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/F135-EDSI-SRI-IEG-Summer-Intern_01888022": {
+"dk": "rtx|f135 edsi sri ieg onsite|uscteasthartfordetcmains",
+"first": "2026-12-16T18:30Z",
+"fp": "rtx|f135 edsi sri ieg onsite",
+"st": "CT",
 "status": "Possible"
 },
 "rtx:/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern--Quality-Engineering--Summer-2027-_01868898": {

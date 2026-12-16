@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 59,
+  "count": 58,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -91,7 +91,7 @@
  },
  "asm": {
   "alerted": false,
-  "count": 15,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -190,7 +190,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 22,
+  "count": 23,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -208,7 +208,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 50,
+  "count": 53,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 28,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -379,7 +379,7 @@
  },
  "hpe": {
   "alerted": false,
-  "count": 175,
+  "count": 173,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 123,
+  "count": 122,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -595,7 +595,7 @@
  },
  "murata": {
   "alerted": false,
-  "count": 3,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -730,7 +730,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 69,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 910,
+  "count": 907,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
