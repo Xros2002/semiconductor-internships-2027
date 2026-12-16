@@ -5654,6 +5654,13 @@
 "st": "ID",
 "status": "Strong"
 },
+"micron:/job/Boise-ID---Main-Site/Intern-TSE-KEG-Engineer_JR119358": {
+"dk": "micron|tse keg engineer|boiseidmainsite",
+"first": "2026-12-16T15:30Z",
+"fp": "micron|tse keg engineer",
+"st": "ID",
+"status": "Strong"
+},
 "micron:/job/Boise-ID---North-Office/Intern---Front-End-Materials-Category-Supplier-Manager--CSM-_JR116161": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|front end materials category supplier manager csm",
@@ -6159,6 +6166,12 @@
 "dk": "nokia|nokia bell labs rfic research|unitedstates",
 "first": "2026-12-16T15:01Z",
 "fp": "nokia infinera|nokia bell labs rfic research",
+"status": "Low"
+},
+"nokia:42880": {
+"dk": "nokia|bell labs fiber optics intl|unitedstates",
+"first": "2026-12-16T15:30Z",
+"fp": "nokia infinera|bell labs fiber optics intl",
 "status": "Low"
 },
 "northrop:/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427": {
@@ -9308,6 +9321,13 @@
 "first": "2026-11-30T16:31Z",
 "fp": "sony|px project management",
 "st": "NY",
+"status": "Low"
+},
+"sony:/job/Remote---Virginia/Research-Intern---Self-evolving-Multimodal-Foundation-Models_JR-120022": {
+"dk": "sony|research self evolving multimodal foundation models|remotevirginia",
+"first": "2026-12-16T15:30Z",
+"fp": "sony|research self evolving multimodal foundation models",
+"st": "VA",
 "status": "Low"
 },
 "synopsys:19350": {

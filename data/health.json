@@ -37,7 +37,7 @@
  },
  "amat": {
   "alerted": false,
-  "count": 58,
+  "count": 59,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 4,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 71,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -541,7 +541,7 @@
  },
  "marvell": {
   "alerted": false,
-  "count": 33,
+  "count": 32,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -568,7 +568,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 221,
+  "count": 222,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -622,7 +622,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 34,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -892,7 +892,7 @@
  },
  "sony": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
