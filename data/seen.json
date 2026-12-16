@@ -6149,6 +6149,18 @@
 "fp": "nokia infinera|quantum information research",
 "status": "Low"
 },
+"nokia:42821": {
+"dk": "nokia|nokia bell labs thermal research|unitedstates",
+"first": "2026-12-16T15:01Z",
+"fp": "nokia infinera|nokia bell labs thermal research",
+"status": "Strong"
+},
+"nokia:42879": {
+"dk": "nokia|nokia bell labs rfic research|unitedstates",
+"first": "2026-12-16T15:01Z",
+"fp": "nokia infinera|nokia bell labs rfic research",
+"status": "Low"
+},
 "northrop:/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427": {
 "dk": "northrop grumman|skillbridge systems engineer 2|unitedstatesalabamahunts",
 "first": "2026-12-09T19:30Z",
