@@ -725,6 +725,13 @@
 "st": "TX",
 "status": "Possible"
 },
+"asml:/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195": {
+"dk": "asml|diagnostics and data intelligence|austintxusa",
+"first": "2026-12-16T00:31Z",
+"fp": "asml|diagnostics and data intelligence",
+"st": "TX",
+"status": "Possible"
+},
 "asml:/job/Austin-TX-USA/Internship---Mechanical-Install_J-00360213": {
 "dk": "asml|mechanical install|austintxusa",
 "first": "2026-12-14T22:01Z",
@@ -4402,6 +4409,20 @@
 "keysight:63867": {
 "dk": "keysight|wireless engineer|santarosacalifornia",
 "first": "2026-12-16T00:00Z",
+"fp": "keysight|wireless engineer",
+"st": "CA",
+"status": "Low"
+},
+"keysight:63868": {
+"dk": "keysight|wireless engineer|santaclaracalifornia",
+"first": "2026-12-16T00:31Z",
+"fp": "keysight|wireless engineer",
+"st": "CA",
+"status": "Low"
+},
+"keysight:63869": {
+"dk": "keysight|wireless engineer|sandiegocalifornia",
+"first": "2026-12-16T00:31Z",
 "fp": "keysight|wireless engineer",
 "st": "CA",
 "status": "Low"

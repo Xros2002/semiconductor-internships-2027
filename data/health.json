@@ -100,7 +100,7 @@
  },
  "asml": {
   "alerted": false,
-  "count": 139,
+  "count": 140,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -433,7 +433,7 @@
  },
  "keysight": {
   "alerted": false,
-  "count": 121,
+  "count": 123,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -712,7 +712,7 @@
  },
  "qualcomm": {
   "alerted": false,
-  "count": 14,
+  "count": 17,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 887,
+  "count": 899,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-16",
