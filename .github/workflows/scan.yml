@@ -25,7 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # Check out the branch as it is now, not the commit the run was queued at:
+      # a run that waited for the previous one must start from that one's state.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       # The runner's built-in Python 3.12 is used directly (no setup step) to keep
       # each run under one billed minute.
