@@ -4801,6 +4801,13 @@
 "fp": "kla university|product development engineering",
 "status": "Strong"
 },
+"kla-ur:/job/Milpitas-CA/Product-Development-Engineering-intern_2643797": {
+"dk": "kla|product development engineering|milpitasca",
+"first": "2026-12-17T21:04Z",
+"fp": "kla university|product development engineering",
+"st": "CA",
+"status": "skip:repost"
+},
 "kla-ur:/job/Milpitas-CA/Reliability-Intern_2642011": {
 "dk": "kla|reliability|milpitasca",
 "first": "2026-12-11T15:30Z",
@@ -5090,6 +5097,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "kla|product development engineering",
 "status": "Strong"
+},
+"kla:/job/Milpitas-CA/Product-Development-Engineering-intern_2643797-1": {
+"dk": "kla|product development engineering|milpitasca",
+"first": "2026-12-17T21:04Z",
+"fp": "kla|product development engineering",
+"st": "CA",
+"status": "skip:repost"
 },
 "kla:/job/Milpitas-CA/Reliability-Intern_2642011-1": {
 "dk": "kla|reliability|milpitasca",

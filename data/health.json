@@ -57,8 +57,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x799798",
-  "fails": 10,
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fb580",
+  "fails": 11,
   "last_ok": "2026-12-17",
   "ok": false,
   "sig": "eda323498d"
@@ -302,7 +302,7 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='careers.garmin.com', port=443): Read timed out. (read timeout=25)",
-  "fails": 10,
+  "fails": 11,
   "last_ok": "2026-12-17",
   "ok": false,
   "sig": "c5afbc30f0"
@@ -318,7 +318,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 59,
+  "count": 58,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -426,7 +426,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 13,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -437,8 +437,8 @@
   "alerted": false,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x79",
-  "fails": 10,
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.keysight.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.keysight.com', port=443) at 0x7f",
+  "fails": 11,
   "last_ok": "2026-12-17",
   "ok": false,
   "sig": "b8930304f0"
@@ -454,7 +454,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 69,
+  "count": 70,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -463,7 +463,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 113,
+  "count": 114,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -682,7 +682,7 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.na.panasonic.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.na.panasonic.com', por",
-  "fails": 10,
+  "fails": 11,
   "last_ok": "2026-12-17",
   "ok": false,
   "sig": "5610b247b2"
@@ -698,7 +698,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -752,7 +752,7 @@
  },
  "samsung-research": {
   "alerted": false,
-  "count": 19,
+  "count": 18,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -833,7 +833,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 954,
+  "count": 958,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
