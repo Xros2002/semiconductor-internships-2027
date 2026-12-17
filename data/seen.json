@@ -9924,6 +9924,13 @@
 "fp": "texas instruments|systems engineering gan",
 "status": "Low"
 },
+"ti:25020908": {
+"dk": "texas instruments|magnetics systems engineering|dallastxunitedstates",
+"first": "2026-12-17T05:30Z",
+"fp": "texas instruments|magnetics systems engineering",
+"st": "TX",
+"status": "Strong"
+},
 "toshiba-gcs:5251239007": {
 "first": "2026-11-13T18:02Z",
 "fp": "toshiba global commerce solutions|qa automation",
