@@ -3505,6 +3505,13 @@
 "fp": "globalfoundries|technician",
 "status": "Low"
 },
+"globalfoundries:/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656": {
+"dk": "globalfoundries|us advanced manufacturing equipment engineering junior|usavermontessexjunction",
+"first": "2026-12-17T19:04Z",
+"fp": "globalfoundries|us advanced manufacturing equipment engineering junior",
+"st": "VT",
+"status": "skip:repost"
+},
 "globalfoundries:/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604666": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|us advanced manufacturing equipment engineering junior",
