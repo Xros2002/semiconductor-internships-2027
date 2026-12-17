@@ -34,9 +34,13 @@ def request(session, method: str, url: str, *, retries: int = 2, timeout: int = 
     last = None
     for attempt in range(retries + 1):
         try:
-            r = session.request(method, url, timeout=timeout, **kw)
+            # a short connect timeout: a site that drops connections fails in
+            # seconds instead of tying up the run for minutes
+            r = session.request(method, url, timeout=(6, timeout) if isinstance(timeout, (int, float)) else timeout, **kw)
         except requests.RequestException as e:  # network trouble
             last = f"{type(e).__name__}: {e}"
+            if isinstance(e, requests.ConnectTimeout) and attempt >= 1:
+                break
         else:
             if r.status_code < 400:
                 return r
