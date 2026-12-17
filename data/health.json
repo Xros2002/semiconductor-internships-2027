@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 50,
+  "count": 49,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -118,7 +118,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 115,
+  "count": 117,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -289,7 +289,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -298,7 +298,7 @@
  },
  "garmin": {
   "alerted": false,
-  "count": 27,
+  "count": 26,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -361,7 +361,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 69,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -370,7 +370,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 28,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -775,7 +775,7 @@
  },
  "seagate": {
   "alerted": false,
-  "count": 165,
+  "count": 164,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 919,
+  "count": 915,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -955,7 +955,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 83,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -982,7 +982,7 @@
  },
  "vertiv": {
   "alerted": false,
-  "count": 7,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
