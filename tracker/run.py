@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -94,6 +95,22 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     baseline = store.is_empty and mode == "scan"
     sessions = _Sessions(session_factory)
 
+    # A site that has refused connections for over an hour is tried once an
+    # hour instead of every run, so it doesn't slow every run down; it comes
+    # back by itself once the site answers again.
+    resting = set()
+    if mode in ("scan", "recent", "rescore"):
+        now_utc = datetime.now(timezone.utc)
+        for x in srcs:
+            h = store.health.get(x["id"]) or {}
+            if h.get("ok") is False and re.search(r"Timeout|ConnectionError", h.get("error", "")) and h.get("last_try"):
+                since_down = (now_utc - datetime.strptime(h.get("down_since"), "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc))
+                since_try = (now_utc - datetime.strptime(h["last_try"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc))
+                if since_down.total_seconds() > 3600 and since_try.total_seconds() < 3300:
+                    resting.add(x["id"])
+        if resting:
+            log(f"Resting unreachable sites this run: {', '.join(sorted(resting))}")
+
     # ---------------------------------------------------------------- 1. list postings
     def fetch(src):
         t0 = time.time()
@@ -104,7 +121,7 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             return src, [], f"{type(e).__name__}: {e}"[:300], time.time() - t0
 
     with ThreadPoolExecutor(WORKERS) as ex:
-        results = list(ex.map(fetch, srcs))
+        results = list(ex.map(fetch, [x for x in srcs if x["id"] not in resting]))
 
     health_events, failing, table = [], [], []
     first_scan, gap = set(), {}
