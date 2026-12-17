@@ -8522,6 +8522,13 @@
 "st": "IL",
 "status": "Low"
 },
+"simplify:b58e9869-58c1-41a3-9bb0-d192835a5a06": {
+"dk": "synopsys|s d design computational geometry|boulderco",
+"first": "2026-12-17T00:30Z",
+"fp": "synopsys|s d design computational geometry",
+"st": "CO",
+"status": "Low"
+},
 "simplify:cefe88a3-ffe6-49bd-90c6-8f3c1e5a3b1b": {
 "dk": "nokia|trx engineer|dallastx",
 "first": "2026-12-16T00:00Z",
@@ -8590,6 +8597,13 @@
 "first": "2026-12-10T12:00Z",
 "fp": "nokia|quantum information research",
 "st": "NJ",
+"status": "Low"
+},
+"simplify:f7ce737f-9b53-45ae-9e59-b01f08423af0": {
+"dk": "amazon|nlp engineer artificial general intelligence|bostonma",
+"first": "2026-12-17T00:30Z",
+"fp": "amazon|nlp engineer artificial general intelligence",
+"st": "MA",
 "status": "Low"
 },
 "simplify:fd9e1693-e838-40ed-8911-18dcdc7fff91": {

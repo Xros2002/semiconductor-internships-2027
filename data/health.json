@@ -640,7 +640,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 110,
+  "count": 112,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -694,7 +694,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 883,
+  "count": 909,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
