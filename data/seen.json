@@ -100,6 +100,13 @@
 "fp": "analog devices|process sustaining engineering",
 "status": "Strong"
 },
+"adi:/job/US-MA-Chelmsford-Elizabeth/Mechanical-Engineering-Intern_R267571": {
+"dk": "analog devices|mechanical engineering|usmachelmsfordelizabeth",
+"first": "2026-12-17T12:30Z",
+"fp": "analog devices|mechanical engineering",
+"st": "MA",
+"status": "Strong"
+},
 "adi:/job/US-MA-Wilmington/Algorithm-Development-Engineer-Intern_R265306-1": {
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|algorithm development engineer",
