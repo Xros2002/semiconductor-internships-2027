@@ -654,6 +654,13 @@
 "st": "NY",
 "status": "Possible"
 },
+"ametek:1459499500": {
+"dk": "ametek|manufacturing engineering|woodstocknyus",
+"first": "2026-12-17T14:11Z",
+"fp": "ametek|manufacturing engineering",
+"st": "NY",
+"status": "Strong"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",

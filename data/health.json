@@ -64,7 +64,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 28,
+  "count": 29,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -109,7 +109,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -307,7 +307,7 @@
  },
  "geappliances": {
   "alerted": false,
-  "count": 3,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
@@ -829,7 +829,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 920,
+  "count": 919,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-17",
