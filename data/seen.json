@@ -1398,6 +1398,13 @@
 "st": "CT",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Process-Engineer_J-00360156": {
+"dk": "asml|process engineer|wiltonctusa",
+"first": "2026-12-18T03:01Z",
+"fp": "asml|process engineer",
+"st": "CT",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Production-Engineer--Contamination-Control_J-00360687": {
 "dk": "asml|production engineer contamination control|wiltonctusa",
 "first": "2026-12-18T00:01Z",
@@ -5343,6 +5350,18 @@
 "dk": "littelfuse|controlling|dole",
 "first": "2026-12-15T09:00Z",
 "fp": "littelfuse|controlling",
+"status": "skip:not-us"
+},
+"littelfuse:/job/Dongguan/Planner-Intern_JR-113204": {
+"dk": "littelfuse|planner|dongguan",
+"first": "2026-12-18T03:01Z",
+"fp": "littelfuse|planner",
+"status": "skip:not-us"
+},
+"littelfuse:/job/Dongguan/Planner-Intern_JR-113205": {
+"dk": "littelfuse|planner|dongguan",
+"first": "2026-12-18T03:01Z",
+"fp": "littelfuse|planner",
 "status": "skip:not-us"
 },
 "littelfuse:/job/Suzhou/Global-Labeling-Intern_JR-112795-1": {
