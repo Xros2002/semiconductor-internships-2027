@@ -1405,6 +1405,13 @@
 "st": "CT",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360696": {
+"dk": "asml|production engineer|wiltonctusa",
+"first": "2026-12-18T02:01Z",
+"fp": "asml|production engineer",
+"st": "CT",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449": {
 "dk": "asml|proto operations engineer|wiltonctusa",
 "first": "2026-12-08T17:01Z",
@@ -9881,6 +9888,12 @@
 "dk": "te connectivity|s2p with german f m d|krakowmapol",
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|s2p with german f m d",
+"status": "Low"
+},
+"te:163168": {
+"dk": "te connectivity|warehouse|",
+"first": "2026-12-18T02:01Z",
+"fp": "te connectivity|warehouse",
 "status": "Low"
 },
 "tel:/job/Austin-RiverSouth/Research-Scientist---ATG-Optical-Sensor-Development-Intern--Summer-2027-_R26-02311": {
