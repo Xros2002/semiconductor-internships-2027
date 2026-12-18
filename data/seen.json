@@ -2268,6 +2268,13 @@
 "st": "MI",
 "status": "Possible"
 },
+"corning:1459881700": {
+"dk": "corning|quality engineering|hemlockmius",
+"first": "2026-12-18T14:31Z",
+"fp": "corning|quality engineering",
+"st": "MI",
+"status": "Possible"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
