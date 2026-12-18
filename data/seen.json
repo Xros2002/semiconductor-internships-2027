@@ -1379,6 +1379,13 @@
 "st": "CT",
 "status": "Possible"
 },
+"asml:/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271": {
+"dk": "asml|optical engineer|wiltonctusa",
+"first": "2026-12-18T17:01Z",
+"fp": "asml|optical engineer",
+"st": "CT",
+"status": "skip:repost"
+},
 "asml:/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357286": {
 "dk": "asml|optical engineer|wiltonctusa",
 "first": "2026-11-19T00:01Z",
@@ -2287,6 +2294,13 @@
 "first": "2026-12-18T15:01Z",
 "fp": "corning|process engineer",
 "st": "MI",
+"status": "Strong"
+},
+"corning:1459959400": {
+"dk": "corning|mechanical engineering|cantonnyus",
+"first": "2026-12-18T17:01Z",
+"fp": "corning|mechanical engineering",
+"st": "NY",
 "status": "Strong"
 },
 "dell:297775": {
