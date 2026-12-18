@@ -2275,6 +2275,13 @@
 "st": "MI",
 "status": "Possible"
 },
+"corning:1459904000": {
+"dk": "corning|process engineer|hemlockmius",
+"first": "2026-12-18T15:01Z",
+"fp": "corning|process engineer",
+"st": "MI",
+"status": "Strong"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
