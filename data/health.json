@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 58,
+  "fails": 59,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-18T19:31Z",
+  "last_try": "2026-12-18T19:39Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -365,7 +365,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 67,
+  "count": 66,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -628,7 +628,7 @@
  },
  "nokia": {
   "alerted": false,
-  "count": 50,
+  "count": 51,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -729,7 +729,7 @@
  },
  "renesas": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 941,
+  "count": 950,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",

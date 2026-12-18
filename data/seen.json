@@ -6459,6 +6459,11 @@
 "fp": "nokia infinera|nokia bell labs thermal research",
 "status": "Strong"
 },
+"nokia:42824": {
+"first": "2026-12-18T19:39Z",
+"fp": "nokia infinera|nbl opto electronic integration research",
+"status": "skip:posted-earlier"
+},
 "nokia:42879": {
 "dk": "nokia|nokia bell labs rfic research|unitedstates",
 "first": "2026-12-16T15:01Z",
@@ -7544,6 +7549,13 @@
 "st": "FL",
 "status": "Possible"
 },
+"renesas:744000167955439": {
+"dk": "renesas electronics|application engineering|palmbayfloridaus",
+"first": "2026-12-18T19:39Z",
+"fp": "renesas electronics|application engineering",
+"st": "FL",
+"status": "Low"
+},
 "rtx:/job/CA-ON-MIDLAND-450--450-Leitz-Rd--BLDG-450/A-T-Co-op-Student_01878711": {
 "dk": "rtx raytheon|a t student|caonmidlandleitzrdbldg",
 "first": "2026-12-15T20:00Z",
@@ -8611,6 +8623,13 @@
 "st": "TX",
 "status": "Low"
 },
+"simplify:0a131b9d-dbf2-483f-a235-c9a140b80920": {
+"dk": "nokia|rfic design|newprovidencenj",
+"first": "2026-12-18T19:39Z",
+"fp": "nokia|rfic design",
+"st": "NJ",
+"status": "Low"
+},
 "simplify:1c3549b4-fd19-45a3-8a51-a7f7e9fdee03": {
 "dk": "skyworks|risc 5 processing|unitedstates",
 "first": "2026-12-10T00:30Z",
@@ -8668,6 +8687,13 @@
 "first": "2026-11-13T17:24Z",
 "fp": "tesla|product management product management megapack services 3",
 "status": "Low"
+},
+"simplify:378ad903-eedd-421e-96b0-5179809b1c42": {
+"dk": "synopsys|s a mechanical|canonsburgpa",
+"first": "2026-12-18T19:39Z",
+"fp": "synopsys|s a mechanical",
+"st": "PA",
+"status": "Possible"
 },
 "simplify:42828f60-4e94-49ac-9c56-a0d2ef5bbfe7": {
 "dk": "applied materials|systems engineering optics|santaclaraca",
