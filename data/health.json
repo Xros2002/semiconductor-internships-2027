@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 12,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -264,7 +264,7 @@
  },
  "entegris": {
   "alerted": false,
-  "count": 49,
+  "count": 48,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -291,7 +291,7 @@
  },
  "flex": {
   "alerted": false,
-  "count": 0,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 64,
+  "fails": 65,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-18T22:31Z",
+  "last_try": "2026-12-18T23:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -583,7 +583,7 @@
  },
  "microsoft": {
   "alerted": false,
-  "count": 70,
+  "count": 71,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 979,
+  "count": 974,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -963,7 +963,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 82,
+  "count": 81,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
