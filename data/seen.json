@@ -2345,6 +2345,13 @@
 "st": "AZ",
 "status": "skip:term:stale-description"
 },
+"corning:1460066000": {
+"dk": "corning|mechanical engineering|cantonnyus",
+"first": "2026-12-18T20:31Z",
+"fp": "corning|mechanical engineering",
+"st": "NY",
+"status": "Strong"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
@@ -6452,6 +6459,12 @@
 "first": "2026-12-10T10:30Z",
 "fp": "nokia infinera|quantum information research",
 "status": "Low"
+},
+"nokia:42800": {
+"dk": "nokia|topological quantum computing|unitedstates",
+"first": "2026-12-18T20:31Z",
+"fp": "nokia infinera|topological quantum computing",
+"status": "Possible"
 },
 "nokia:42821": {
 "dk": "nokia|nokia bell labs thermal research|unitedstates",
