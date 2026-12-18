@@ -2338,6 +2338,13 @@
 "st": "NY",
 "status": "Possible"
 },
+"corning:1460037900": {
+"dk": "corning|mw process engineering|glendaleazus",
+"first": "2026-12-18T19:31Z",
+"fp": "corning|mw process engineering",
+"st": "AZ",
+"status": "skip:term:stale-description"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
@@ -10238,6 +10245,13 @@
 "first": "2026-11-13T18:02Z",
 "fp": "vertiv|purchasing",
 "status": "Low"
+},
+"vertiv:20279288": {
+"dk": "vertiv|technical innovation|columbusohunitedstates",
+"first": "2026-12-18T19:31Z",
+"fp": "vertiv|technical innovation",
+"st": "OH",
+"status": "Possible"
 },
 "vertiv:20279361": {
 "dk": "vertiv|manufacturing engineering|pelzerscunitedstates",
