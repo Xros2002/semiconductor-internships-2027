@@ -1225,6 +1225,13 @@
 "st": "CT",
 "status": "Possible"
 },
+"asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00356698": {
+"dk": "asml|mechanical engineer|wiltonctusa",
+"first": "2026-12-18T14:01Z",
+"fp": "asml|mechanical engineer",
+"st": "CT",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00356811": {
 "dk": "asml|mechanical engineer|wiltonctusa",
 "first": "2026-11-16T20:31Z",
@@ -7154,6 +7161,13 @@
 "st": "CA",
 "status": "Low"
 },
+"nvidia:/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578": {
+"dk": "nvidia|technical management nemotron|uscasantaclara",
+"first": "2026-12-18T14:01Z",
+"fp": "nvidia|technical management nemotron",
+"st": "CA",
+"status": "Low"
+},
 "nvidia:/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Tools-Automation-and-Agentic-Workflows---Summer-2027_JR2031055": {
 "dk": "nvidia|technical management tools automation and agentic workflows|uscasantaclara",
 "first": "2026-12-11T19:01Z",
@@ -9794,6 +9808,11 @@
 "synopsys:20028": {
 "first": "2026-12-16T20:00Z",
 "fp": "synopsys incl ansys|r amp d engineering",
+"status": "skip:posted-earlier"
+},
+"synopsys:20126": {
+"first": "2026-12-18T14:01Z",
+"fp": "synopsys incl ansys|simulation amp analysis r amp d engineering",
 "status": "skip:posted-earlier"
 },
 "te:154190": {
