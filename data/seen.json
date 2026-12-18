@@ -1398,6 +1398,13 @@
 "st": "CT",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Production-Engineer--Contamination-Control_J-00360687": {
+"dk": "asml|production engineer contamination control|wiltonctusa",
+"first": "2026-12-18T00:01Z",
+"fp": "asml|production engineer contamination control",
+"st": "CT",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449": {
 "dk": "asml|proto operations engineer|wiltonctusa",
 "first": "2026-12-08T17:01Z",
