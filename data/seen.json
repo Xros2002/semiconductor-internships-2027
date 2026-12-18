@@ -2303,6 +2303,13 @@
 "st": "NY",
 "status": "Strong"
 },
+"corning:1459976100": {
+"dk": "corning|mw process engineering|glendaleazus",
+"first": "2026-12-18T17:30Z",
+"fp": "corning|mw process engineering",
+"st": "AZ",
+"status": "Strong"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
@@ -6451,6 +6458,12 @@
 "dk": "nokia|photonics and optics|unitedstates",
 "first": "2026-12-16T16:00Z",
 "fp": "nokia infinera|photonics and optics",
+"status": "Low"
+},
+"nokia:43011": {
+"dk": "nokia|bell labs rfic design|unitedstates",
+"first": "2026-12-18T17:30Z",
+"fp": "nokia infinera|bell labs rfic design",
 "status": "Low"
 },
 "northrop:/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427": {
