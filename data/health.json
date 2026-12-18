@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -210,7 +210,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 53,
+  "count": 54,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 60,
+  "fails": 61,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-18T20:31Z",
+  "last_try": "2026-12-18T21:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -365,7 +365,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 66,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -493,7 +493,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -574,7 +574,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 214,
+  "count": 212,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 4,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 971,
+  "count": 986,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-18",

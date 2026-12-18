@@ -1689,6 +1689,13 @@
 "st": "MI",
 "status": "Possible"
 },
+"bosch:744000167960469": {
+"dk": "bosch|video production diablo tools|atlantagaus",
+"first": "2026-12-18T21:01Z",
+"fp": "bosch|video production diablo tools",
+"st": "GA",
+"status": "Low"
+},
 "bose:/job/US-MA---Framingham/Automotive-Demand-Planning-Co-Op_R29197": {
 "dk": "bose|automotive demand planning|usmaframingham",
 "first": "2026-11-19T04:31Z",
@@ -2351,6 +2358,13 @@
 "fp": "corning|mechanical engineering",
 "st": "NY",
 "status": "Strong"
+},
+"corning:1460096700": {
+"dk": "corning|devices and systems|corningnyus",
+"first": "2026-12-18T21:01Z",
+"fp": "corning|devices and systems",
+"st": "NY",
+"status": "Possible"
 },
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
