@@ -6790,6 +6790,20 @@
 "fp": "northrop grumman|wafer processing engineering saint charles mo",
 "status": "skip:term:stale-description"
 },
+"northrop:/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805": {
+"dk": "northrop grumman|s w digital buffalo ny|unitedstatesnewyorkbuffa",
+"first": "2026-12-18T06:31Z",
+"fp": "northrop grumman|s w digital buffalo ny",
+"st": "NY",
+"status": "Low"
+},
+"northrop:/job/United-States-New-York-Buffalo/XMLNAME-2027-Systems-Engineering-Intern---Buffalo-NY_R10264797": {
+"dk": "northrop grumman|systems engineering buffalo ny|unitedstatesnewyorkbuffa",
+"first": "2026-12-18T06:31Z",
+"fp": "northrop grumman|systems engineering buffalo ny",
+"st": "NY",
+"status": "Low"
+},
 "northrop:/job/United-States-Oklahoma-Oklahoma-City/XMLNAME-2027-Contract-Administration-Intern---Oklahoma-City--OK-_R10263466": {
 "dk": "northrop grumman|contract administration oklahoma city ok|unitedstatesoklahomaokla",
 "first": "2026-12-12T13:30Z",
