@@ -1412,6 +1412,13 @@
 "st": "CT",
 "status": "Low"
 },
+"asml:/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00359632": {
+"dk": "asml|process engineer metrology inspection and qc|wiltonctusa",
+"first": "2026-12-18T18:31Z",
+"fp": "asml|process engineer metrology inspection and qc",
+"st": "CT",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Process-Engineer_J-00359472": {
 "dk": "asml|process engineer|wiltonctusa",
 "first": "2026-12-07T19:34Z",
@@ -2309,6 +2316,13 @@
 "fp": "corning|mw process engineering",
 "st": "AZ",
 "status": "Strong"
+},
+"corning:1460003200": {
+"dk": "corning|mechanical testing materials and mechanics|corningnyus",
+"first": "2026-12-18T18:31Z",
+"fp": "corning|mechanical testing materials and mechanics",
+"st": "NY",
+"status": "Possible"
 },
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
@@ -10390,6 +10404,13 @@
 "fp": "western digital|electroplating thin film materials hamr",
 "st": "CA",
 "status": "Strong"
+},
+"wdc:744000167945329": {
+"dk": "western digital|signal processing engineer|rochestermnus",
+"first": "2026-12-18T18:31Z",
+"fp": "western digital|signal processing engineer",
+"st": "MN",
+"status": "Low"
 },
 "wolfspeed:/job/Marcy-New-York/AOI-Intern_26-996": {
 "first": "2026-11-13T18:02Z",
