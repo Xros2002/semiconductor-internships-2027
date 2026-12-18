@@ -668,6 +668,13 @@
 "st": "NY",
 "status": "Strong"
 },
+"ametek:1459933500": {
+"dk": "ametek|engineering hamilton precision metals|lancasterpaus",
+"first": "2026-12-18T16:01Z",
+"fp": "ametek|engineering hamilton precision metals",
+"st": "PA",
+"status": "Low"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
@@ -5297,6 +5304,13 @@
 "st": "CA",
 "status": "Low"
 },
+"lenovo:84990": {
+"dk": "lenovo|isg system|unitedstatesofamericanor",
+"first": "2026-12-18T16:01Z",
+"fp": "lenovo|isg system",
+"st": "NC",
+"status": "Low"
+},
 "lightmatter:5425407008": {
 "first": "2026-11-13T17:24Z",
 "fp": "lightmatter|silicon hardware photonics engineering",
@@ -9822,6 +9836,21 @@
 "synopsys:20028": {
 "first": "2026-12-16T20:00Z",
 "fp": "synopsys incl ansys|r amp d engineering",
+"status": "skip:posted-earlier"
+},
+"synopsys:20114": {
+"first": "2026-12-18T16:01Z",
+"fp": "synopsys incl ansys|master thesis design and implementation of a self cascoded folded cascode amplifier for ldo applications",
+"status": "skip:posted-earlier"
+},
+"synopsys:20116": {
+"first": "2026-12-18T16:01Z",
+"fp": "synopsys incl ansys|master thesis lc vco gain calibration",
+"status": "skip:posted-earlier"
+},
+"synopsys:20117": {
+"first": "2026-12-18T16:01Z",
+"fp": "synopsys incl ansys|master thesis a physically unclonable function puf",
 "status": "skip:posted-earlier"
 },
 "synopsys:20126": {
