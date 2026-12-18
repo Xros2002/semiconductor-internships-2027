@@ -5890,6 +5890,13 @@
 "fp": "micron|supply management analyst",
 "status": "Low"
 },
+"micron:/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718": {
+"dk": "micron|process engineer vmec|manassasvafab",
+"first": "2026-12-18T00:30Z",
+"fp": "micron|process engineer vmec",
+"st": "VA",
+"status": "Strong"
+},
 "micron:/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116720": {
 "dk": "micron|process engineer vmec|manassasvafab",
 "first": "2026-11-23T16:01Z",
