@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-19",
@@ -201,13 +201,11 @@
  },
  "coherent": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-19T06:31Z",
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 1,
+  "count": 2,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-19",
-  "last_try": "2026-12-19T06:31Z",
-  "ok": false,
+  "ok": true,
   "sig": "19a04ae523"
  },
  "corning": {
@@ -305,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 82,
+  "fails": 83,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-19T06:31Z",
+  "last_try": "2026-12-19T07:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -704,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-19",
@@ -839,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 982,
+  "count": 980,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-19",
