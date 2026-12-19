@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 12,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-19",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 106,
+  "fails": 107,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-19T17:31Z",
+  "last_try": "2026-12-19T18:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -918,11 +918,13 @@
  },
  "synopsys": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-19T18:01Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='synopsys.avature.net', port=443): Read timed out. (read timeout=25)",
+  "fails": 1,
   "last_ok": "2026-12-19",
-  "ok": true,
+  "last_try": "2026-12-19T18:01Z",
+  "ok": false,
   "sig": "be72144c10"
  },
  "te": {
