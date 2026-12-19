@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 12,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-19",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 100,
+  "fails": 101,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-19T14:32Z",
+  "last_try": "2026-12-19T15:00Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
