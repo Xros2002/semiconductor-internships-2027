@@ -8745,6 +8745,11 @@
 "fp": "amazon|robotics applied scientist 2 robotics",
 "status": "Low"
 },
+"simplify:4b1ac9bf-c179-484a-9d8e-e3a0944754dd": {
+"first": "2026-12-19T10:31Z",
+"fp": "nokia|opto electronic integration research",
+"status": "skip:posted-earlier"
+},
 "simplify:4c947273-9fa5-49c6-b1be-7624b5c32182": {
 "first": "2026-12-06T11:33Z",
 "fp": "skyworks|component engineering",
