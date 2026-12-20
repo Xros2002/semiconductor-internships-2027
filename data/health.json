@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 146,
+  "fails": 147,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-20T11:31Z",
+  "last_try": "2026-12-20T11:58Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-20",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 975,
+  "count": 972,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-20",
