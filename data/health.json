@@ -156,13 +156,11 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-20T17:10Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x7f9b182b7890>, 'Connection to careers.celestica.com timed ",
-  "fails": 2,
+  "count": 34,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-20",
-  "last_try": "2026-12-20T17:31Z",
-  "ok": false,
+  "ok": true,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -305,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 160,
+  "fails": 161,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-20T17:31Z",
+  "last_try": "2026-12-20T18:00Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -1010,13 +1008,11 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-20T17:10Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x7f9b083b8a50>, 'Connection to jobs.wacker.com timed out. (connect time",
-  "fails": 2,
+  "count": 6,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-20",
-  "last_try": "2026-12-20T17:31Z",
-  "ok": false,
+  "ok": true,
   "sig": "118250cf81"
  },
  "wdc": {
