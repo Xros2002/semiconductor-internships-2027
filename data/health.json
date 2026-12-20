@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 131,
+  "fails": 132,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-20T04:31Z",
+  "last_try": "2026-12-20T05:00Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -493,7 +493,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-20",
