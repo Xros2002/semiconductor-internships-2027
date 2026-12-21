@@ -682,6 +682,13 @@
 "st": "PA",
 "status": "Low"
 },
+"ametek:1460543100": {
+"dk": "ametek|integrated production services design|pasadenacaus",
+"first": "2026-12-21T22:56Z",
+"fp": "ametek|integrated production services design",
+"st": "CA",
+"status": "Low"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
