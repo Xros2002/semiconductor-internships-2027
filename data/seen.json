@@ -689,6 +689,13 @@
 "st": "CA",
 "status": "Low"
 },
+"ametek:1460552700": {
+"dk": "ametek|qa engineer|sandiegocaus",
+"first": "2026-12-21T23:31Z",
+"fp": "ametek|qa engineer",
+"st": "CA",
+"status": "Possible"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
@@ -1177,6 +1184,13 @@
 "dk": "asml|optical alignment metrology competency engineer|wiltonctusa",
 "first": "2026-12-08T03:00Z",
 "fp": "asml|optical alignment metrology competency engineer",
+"st": "CT",
+"status": "Strong"
+},
+"asml:/job/Wilton-CT-USA/Internship----Production-Engineer--Optical-Mechanical-_J-00359993": {
+"dk": "asml|production engineer optical mechanical|wiltonctusa",
+"first": "2026-12-21T23:31Z",
+"fp": "asml|production engineer optical mechanical",
 "st": "CT",
 "status": "Strong"
 },
