@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 208,
+  "fails": 209,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-21T16:01Z",
+  "last_try": "2026-12-21T16:02Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 4,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -738,11 +738,13 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 68,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-21T16:02Z",
+  "error": "FetchError: Workday is showing a maintenance page instead of job data",
+  "fails": 1,
   "last_ok": "2026-12-21",
-  "ok": true,
+  "last_try": "2026-12-21T16:02Z",
+  "ok": false,
   "sig": "7f95e1096a"
  },
  "samsung": {
