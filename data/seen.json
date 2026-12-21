@@ -6013,6 +6013,13 @@
 "st": "VA",
 "status": "Possible"
 },
+"micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116573": {
+"dk": "micron|equipment engineer vmec|manassasvafab",
+"first": "2026-12-21T16:01Z",
+"fp": "micron|equipment engineer vmec",
+"st": "VA",
+"status": "Strong"
+},
 "micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116717": {
 "dk": "micron|equipment engineer vmec|manassasvafab",
 "first": "2026-11-23T16:01Z",
