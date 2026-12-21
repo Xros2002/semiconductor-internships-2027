@@ -712,6 +712,12 @@
 "fp": "apple|mba internships",
 "status": "Low"
 },
+"apple:200683925": {
+"dk": "apple|esci safer design manufacturing|cupertino",
+"first": "2026-12-21T22:31Z",
+"fp": "apple|esci safer design manufacturing",
+"status": "Low"
+},
 "arista:744000151659973": {
 "first": "2026-11-13T18:02Z",
 "fp": "arista networks|hardware",
@@ -1015,6 +1021,13 @@
 "st": "CA",
 "status": "Low"
 },
+"asml:/job/San-Diego-CA-USA/Internship--Society---Community-Engagement_J-00361968": {
+"dk": "asml|society community engagement|sandiegocausa",
+"first": "2026-12-21T22:31Z",
+"fp": "asml|society community engagement",
+"st": "CA",
+"status": "Low"
+},
 "asml:/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669": {
 "dk": "asml|operational efficiency engineer|sandiegocausa",
 "first": "2026-12-02T01:31Z",
@@ -1082,6 +1095,13 @@
 "asml:/job/San-Jose-CA-USA/Internship--Product-Engineer-Computational-Model_J-00355245": {
 "first": "2026-11-13T18:02Z",
 "fp": "asml|product engineer computational model",
+"status": "Low"
+},
+"asml:/job/San-Jose-CA-USA/Internship--Society---Community-Engagement_J-00361971": {
+"dk": "asml|society community engagement|sanjosecausa",
+"first": "2026-12-21T22:31Z",
+"fp": "asml|society community engagement",
+"st": "CA",
 "status": "Low"
 },
 "asml:/job/San-Jose-CA-USA/Internship--optical-engineer_J-00355461": {
@@ -5649,6 +5669,12 @@
 "dk": "microchip|engineering hps|azchandler",
 "first": "2026-12-02T16:31Z",
 "fp": "microchip|engineering hps",
+"status": "Low"
+},
+"microchip:/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26": {
+"dk": "microchip|engineering product validation|azchandler",
+"first": "2026-12-21T22:31Z",
+"fp": "microchip|engineering product validation",
 "status": "Low"
 },
 "microchip:/job/CA---Roseville/Intern---Engineering--Applications-_R3880-26": {
