@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 51,
+  "count": 50,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -192,7 +192,7 @@
  },
  "cisco": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -210,7 +210,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 54,
+  "count": 55,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 184,
+  "fails": 185,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-21T04:31Z",
+  "last_try": "2026-12-21T05:00Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -428,7 +428,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -493,7 +493,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -637,7 +637,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 5,
+  "count": 1,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 923,
+  "count": 922,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
