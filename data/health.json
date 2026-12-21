@@ -66,7 +66,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 26,
+  "count": 27,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 220,
+  "fails": 221,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-21T21:31Z",
+  "last_try": "2026-12-21T22:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -419,7 +419,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 39,
+  "count": 38,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 930,
+  "count": 926,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -873,7 +873,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 183,
+  "count": 182,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
