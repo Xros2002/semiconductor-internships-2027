@@ -2891,6 +2891,13 @@
 "fp": "entegris|facility technician",
 "status": "Low"
 },
+"entegris:/job/Rockrimmon-Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15881": {
+"dk": "entegris|new product introduction engineering|rockrimmoncoloradospring",
+"first": "2026-12-21T17:01Z",
+"fp": "entegris|new product introduction engineering",
+"st": "CO",
+"status": "skip:repost"
+},
 "entegris:/job/Rockrimmon-Colorado-Springs-CO/Process-Engineering-Co-Op_REQ-14485": {
 "dk": "entegris|process engineering|rockrimmoncoloradospring",
 "first": "2026-11-16T18:31Z",
@@ -5739,6 +5746,13 @@
 "fp": "micron|physical failure analysis technician 6 month",
 "status": "Possible"
 },
+"micron:/job/Boise-ID---Main-Site/Advanced-TEM-Analysis-for-Semiconductor-Characterization-Intern---Summer-2027_JR120911": {
+"dk": "micron|advanced tem analysis for semiconductor characterization|boiseidmainsite",
+"first": "2026-12-21T17:01Z",
+"fp": "micron|advanced tem analysis for semiconductor characterization",
+"st": "ID",
+"status": "Low"
+},
 "micron:/job/Boise-ID---Main-Site/Intern---ATE-Process-Engineer-ID1_JR113953": {
 "first": "2026-12-07T01:00Z",
 "fp": "micron|ate process engineer id1",
@@ -6012,6 +6026,13 @@
 "fp": "micron|dram pe",
 "st": "VA",
 "status": "Possible"
+},
+"micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---SHPE_JR114740": {
+"dk": "micron|equipment engineer shpe|manassasvafab",
+"first": "2026-12-21T17:01Z",
+"fp": "micron|equipment engineer shpe",
+"st": "VA",
+"status": "Strong"
 },
 "micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116573": {
 "dk": "micron|equipment engineer vmec|manassasvafab",
