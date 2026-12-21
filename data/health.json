@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 12,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 180,
+  "fails": 181,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-21T02:31Z",
+  "last_try": "2026-12-21T03:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -574,7 +574,7 @@
  },
  "micron": {
   "alerted": false,
-  "count": 212,
+  "count": 213,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-21",
