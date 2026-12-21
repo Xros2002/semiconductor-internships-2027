@@ -882,6 +882,13 @@
 "fp": "asml|hbo euv sustaining",
 "status": "Low"
 },
+"asml:/job/Hillsboro-OR-USA/Internship--YieldStar-Applications_J-00360975": {
+"dk": "asml|yieldstar applications|hillsboroorusa",
+"first": "2026-12-21T18:01Z",
+"fp": "asml|yieldstar applications",
+"st": "OR",
+"status": "Possible"
+},
 "asml:/job/Hillsboro-OR-USA/Internship-Field-Service-Engineer_J-00355817": {
 "dk": "asml|field service engineer|hillsboroorusa",
 "first": "2026-11-20T20:31Z",
@@ -1074,6 +1081,13 @@
 "dk": "asml|optical engineer|sanjosecausa",
 "first": "2026-12-16T23:00Z",
 "fp": "asml|optical engineer",
+"st": "CA",
+"status": "Low"
+},
+"asml:/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586": {
+"dk": "asml|algorithm apps engineer|sanjosecausa",
+"first": "2026-12-21T18:01Z",
+"fp": "asml|algorithm apps engineer",
 "st": "CA",
 "status": "Low"
 },
@@ -10060,6 +10074,11 @@
 "synopsys:20126": {
 "first": "2026-12-18T14:01Z",
 "fp": "synopsys incl ansys|simulation amp analysis r amp d engineering",
+"status": "skip:posted-earlier"
+},
+"synopsys:20155": {
+"first": "2026-12-21T18:01Z",
+"fp": "synopsys incl ansys|technical engineering",
 "status": "skip:posted-earlier"
 },
 "te:154190": {
