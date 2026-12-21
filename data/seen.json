@@ -6020,6 +6020,13 @@
 "st": "VA",
 "status": "Strong"
 },
+"micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116715": {
+"dk": "micron|equipment engineer vmec|manassasvafab",
+"first": "2026-12-21T16:31Z",
+"fp": "micron|equipment engineer vmec",
+"st": "VA",
+"status": "Strong"
+},
 "micron:/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116717": {
 "dk": "micron|equipment engineer vmec|manassasvafab",
 "first": "2026-11-23T16:01Z",
@@ -6344,6 +6351,13 @@
 "first": "2026-12-14T22:01Z",
 "fp": "microsoft|research data accelerator pathfinding",
 "st": "OR",
+"status": "Low"
+},
+"microsoft:1970393557141678": {
+"dk": "microsoft|research algorithms for inference acceleration|unitedstatescaliforniamo",
+"first": "2026-12-21T16:31Z",
+"fp": "microsoft|research algorithms for inference acceleration",
+"st": "CA",
 "status": "Low"
 },
 "nintendo:4417163009": {
@@ -8784,6 +8798,13 @@
 "first": "2026-12-19T10:31Z",
 "fp": "nokia|opto electronic integration research",
 "status": "skip:posted-earlier"
+},
+"simplify:4bf106f2-2cbd-4750-802f-c5cac3d408e8": {
+"dk": "sharkninja|product development|needhamma",
+"first": "2026-12-21T16:31Z",
+"fp": "sharkninja|product development",
+"st": "MA",
+"status": "Low"
 },
 "simplify:4c947273-9fa5-49c6-b1be-7624b5c32182": {
 "first": "2026-12-06T11:33Z",
