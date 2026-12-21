@@ -206,6 +206,13 @@
 "fp": "analog devices|research science engineering",
 "status": "Low"
 },
+"adi:/job/US-MA-Wilmington/Systems-Integration-Engineering-Intern_R267445": {
+"dk": "analog devices|systems integration engineering|usmawilmington",
+"first": "2026-12-21T20:31Z",
+"fp": "analog devices|systems integration engineering",
+"st": "MA",
+"status": "Low"
+},
 "adi:/job/US-NC-Durham/System-Integration-Engineer-Intern_R265305": {
 "first": "2026-11-13T17:24Z",
 "fp": "analog devices|system integration engineer",
@@ -5421,6 +5428,13 @@
 "first": "2026-12-18T16:01Z",
 "fp": "lenovo|isg system",
 "st": "NC",
+"status": "Low"
+},
+"lenovo:85062": {
+"dk": "lenovo|creative design|unitedstatesofamericaill",
+"first": "2026-12-21T20:31Z",
+"fp": "lenovo|creative design",
+"st": "IL",
 "status": "Low"
 },
 "lightmatter:5425407008": {
