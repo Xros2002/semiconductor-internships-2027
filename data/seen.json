@@ -7707,6 +7707,13 @@
 "st": "CT",
 "status": "Strong"
 },
+"rtx:/job/US-FL-LARGO-382SS--7887-Bryan-Dairy-Rd--BLDG-100/Mechanical-Engineering-Intern--Summer-2027-_01892821": {
+"dk": "rtx collins aerospace|mechanical engineering|usfllargossbryandairyrdb",
+"first": "2026-12-21T15:31Z",
+"fp": "rtx|mechanical engineering",
+"st": "FL",
+"status": "Strong"
+},
 "rtx:/job/US-FL-MELBOURNE-310--1100-W-Hibiscus-Blvd--BLDG-310/Manufacturing-Engineering-Ops-Co-Op--Spring-Summer-2027-_01886467": {
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|manufacturing engineering ops",
@@ -7821,6 +7828,13 @@
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|systems engineering open systems solutions onsite",
 "status": "skip:posted-earlier"
+},
+"rtx:/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Systems-Engineering-Co-op--Summer-Fall-2027-_01890127": {
+"dk": "rtx collins aerospace|systems engineering|usiacedarrapidscollinsrd",
+"first": "2026-12-21T15:31Z",
+"fp": "rtx|systems engineering",
+"st": "IA",
+"status": "Low"
 },
 "rtx:/job/US-IA-CEDAR-RAPIDS-130--5350-C-Ave-NE--BLDG-130/Systems-Engineering-Co-op--Summer-Fall-2027----Onsite_01872651": {
 "first": "2026-12-07T07:30Z",
