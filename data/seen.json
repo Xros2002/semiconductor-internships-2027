@@ -867,6 +867,13 @@
 "st": "AZ",
 "status": "Possible"
 },
+"asml:/job/Chandler-AZ-USA/Internship---DUV-UIR_J-00361151": {
+"dk": "asml|duv uir|chandlerazusa",
+"first": "2026-12-22T22:01Z",
+"fp": "asml|duv uir",
+"st": "AZ",
+"status": "Low"
+},
 "asml:/job/Chandler-AZ-USA/Internship---Learning-Operations---Continuous-Improvement-Intern_J-00357560": {
 "dk": "asml|learning operations continuous improvement|chandlerazusa",
 "first": "2026-11-20T17:32Z",
