@@ -5092,6 +5092,12 @@
 "st": "AZ",
 "status": "Low"
 },
+"kla-ur:/job/USA-CA-Milpitas-KLA/Mechanical-Engineering-Intern_2643790": {
+"dk": "kla|mechanical engineering|usacamilpitaskla",
+"first": "2026-12-22T17:31Z",
+"fp": "kla university|mechanical engineering",
+"status": "skip:repost"
+},
 "kla-ur:/job/USA-MI-Ann-Arbor-KLA/Human-Resource-Intern_2639645": {
 "first": "2026-11-13T18:02Z",
 "fp": "kla university|human resource",
