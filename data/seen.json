@@ -6934,6 +6934,13 @@
 "st": "IL",
 "status": "Strong"
 },
+"northrop:/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Quality-Engineering-Intern---Rolling-Meadows-IL_R10264939": {
+"dk": "northrop grumman|quality engineering rolling meadows il|unitedstatesillinoisroll",
+"first": "2026-12-22T17:01Z",
+"fp": "northrop grumman|quality engineering rolling meadows il",
+"st": "IL",
+"status": "Low"
+},
 "northrop:/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872": {
 "dk": "northrop grumman|test engineer rolling meadows il|unitedstatesillinoisroll",
 "first": "2026-12-04T15:31Z",
