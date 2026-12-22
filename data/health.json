@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 12,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 249,
+  "fails": 250,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-22T11:00Z",
+  "last_try": "2026-12-22T11:20Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -419,7 +419,7 @@
  },
  "intel": {
   "alerted": false,
-  "count": 38,
+  "count": 37,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -493,7 +493,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 934,
+  "count": 935,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
