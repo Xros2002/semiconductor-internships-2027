@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 10,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -156,7 +156,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 17,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -210,7 +210,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 55,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 257,
+  "fails": 258,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-22T14:31Z",
+  "last_try": "2026-12-22T15:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -457,7 +457,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 66,
+  "count": 65,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -466,7 +466,7 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 95,
+  "count": 94,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -738,7 +738,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 66,
+  "count": 67,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -801,7 +801,7 @@
  },
  "sharkninja": {
   "alerted": false,
-  "count": 51,
+  "count": 50,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 925,
+  "count": 921,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -972,7 +972,7 @@
  },
  "toshiba-gcs": {
   "alerted": false,
-  "count": 1,
+  "count": 2,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
