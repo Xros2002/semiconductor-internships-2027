@@ -66,7 +66,7 @@
  },
  "ametek": {
   "alerted": false,
-  "count": 30,
+  "count": 31,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 227,
+  "fails": 228,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-22T00:31Z",
+  "last_try": "2026-12-22T01:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -320,7 +320,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 59,
+  "count": 58,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -365,7 +365,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 65,
+  "count": 64,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -493,7 +493,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -601,7 +601,7 @@
  },
  "murata": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 906,
+  "count": 915,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
@@ -873,7 +873,7 @@
  },
  "skyworks": {
   "alerted": false,
-  "count": 181,
+  "count": 180,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-22",
