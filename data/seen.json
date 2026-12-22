@@ -8816,11 +8816,24 @@
 "st": "TX",
 "status": "Low"
 },
+"simplify:0987d916-c02c-4a2c-8675-9e0fbb5bf2cc": {
+"dk": "seagate|physical intelligence engineer|shakopeemn",
+"first": "2026-12-22T03:01Z",
+"fp": "seagate|physical intelligence engineer",
+"st": "MN",
+"status": "Low"
+},
 "simplify:0a131b9d-dbf2-483f-a235-c9a140b80920": {
 "dk": "nokia|rfic design|newprovidencenj",
 "first": "2026-12-18T19:39Z",
 "fp": "nokia|rfic design",
 "st": "NJ",
+"status": "Low"
+},
+"simplify:0afdeff7-ffb3-4017-8339-79444f6baaf0": {
+"dk": "seagate|gpu accelerated atomistic magnetic modeling|unitedstates",
+"first": "2026-12-22T03:01Z",
+"fp": "seagate|gpu accelerated atomistic magnetic modeling",
 "status": "Low"
 },
 "simplify:1c3549b4-fd19-45a3-8a51-a7f7e9fdee03": {
@@ -8998,6 +9011,13 @@
 "fp": "nvidia|math libraries",
 "status": "Low"
 },
+"simplify:aaa3540a-485a-42b4-ae0c-d4281008fa35": {
+"dk": "seagate|device physics|bloomingtonmn",
+"first": "2026-12-22T03:01Z",
+"fp": "seagate|device physics",
+"st": "MN",
+"status": "Low"
+},
 "simplify:aed46626-2965-4146-92df-87f285778d61": {
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|engineering",
@@ -9027,6 +9047,13 @@
 "first": "2026-12-17T00:30Z",
 "fp": "synopsys|s d design computational geometry",
 "st": "CO",
+"status": "Low"
+},
+"simplify:bfb08b8e-df44-4a10-8e32-2648a2587fb6": {
+"dk": "seagate|ferroelectric data storage modeling|minnesota",
+"first": "2026-12-22T03:01Z",
+"fp": "seagate|ferroelectric data storage modeling",
+"st": "MN",
 "status": "Low"
 },
 "simplify:cefe88a3-ffe6-49bd-90c6-8f3c1e5a3b1b": {
