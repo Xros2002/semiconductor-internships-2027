@@ -744,6 +744,13 @@
 "fp": "arista networks|hardware",
 "status": "Low"
 },
+"arista:744000168610169": {
+"dk": "arista networks|associate account manager|seattlewaus",
+"first": "2026-12-22T20:31Z",
+"fp": "arista networks|associate account manager",
+"st": "WA",
+"status": "Low"
+},
 "asm:5001135101": {
 "first": "2026-11-13T18:02Z",
 "fp": "asm|phoenix",
