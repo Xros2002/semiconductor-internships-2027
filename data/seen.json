@@ -1495,6 +1495,13 @@
 "st": "CT",
 "status": "Low"
 },
+"asml:/job/Wilton-CT-USA/Internship---Process-Engineer---Optical-Cleaning-and-Contamination-Control-_J-00361356": {
+"dk": "asml|process engineer optical cleaning and contamination control|wiltonctusa",
+"first": "2026-12-23T00:01Z",
+"fp": "asml|process engineer optical cleaning and contamination control",
+"st": "CT",
+"status": "Strong"
+},
 "asml:/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00359632": {
 "dk": "asml|process engineer metrology inspection and qc|wiltonctusa",
 "first": "2026-12-18T18:31Z",
