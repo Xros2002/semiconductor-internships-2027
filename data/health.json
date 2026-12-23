@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 9,
+  "count": 13,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -120,7 +120,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 108,
+  "count": 107,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -156,7 +156,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 16,
+  "count": 35,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -219,11 +219,13 @@
  },
  "dell": {
   "alerted": false,
-  "count": 16,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-23T02:01Z",
+  "error": "FetchError: ReadTimeout: HTTPSConnectionPool(host='iawmqy.fa.ocs.oraclecloud.com', port=443): Read timed out. (read timeout=25)",
+  "fails": 1,
   "last_ok": "2026-12-23",
-  "ok": true,
+  "last_try": "2026-12-23T02:01Z",
+  "ok": false,
   "sig": "681a22dd27"
  },
  "diodes": {
@@ -303,9 +305,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 281,
+  "fails": 282,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-23T01:31Z",
+  "last_try": "2026-12-23T02:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -457,7 +459,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 66,
+  "count": 65,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -493,7 +495,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -702,7 +704,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 4,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
