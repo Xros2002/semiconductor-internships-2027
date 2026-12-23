@@ -10,7 +10,7 @@
  },
  "adi": {
   "alerted": false,
-  "count": 50,
+  "count": 49,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 13,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -210,7 +210,7 @@
  },
  "corning": {
   "alerted": false,
-  "count": 55,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 320,
+  "fails": 321,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-23T19:31Z",
+  "last_try": "2026-12-23T20:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -320,7 +320,7 @@
  },
  "globalfoundries": {
   "alerted": false,
-  "count": 55,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -374,7 +374,7 @@
  },
  "hp": {
   "alerted": false,
-  "count": 29,
+  "count": 28,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -428,7 +428,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 12,
+  "count": 11,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -440,9 +440,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 167,
+  "fails": 168,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-23T19:31Z",
+  "last_try": "2026-12-23T20:01Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -493,7 +493,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -685,9 +685,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 404 from https://careers.na.panasonic.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=f",
-  "fails": 159,
+  "fails": 160,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-23T19:31Z",
+  "last_try": "2026-12-23T20:01Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 877,
+  "count": 885,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-23",
