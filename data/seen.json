@@ -10324,6 +10324,13 @@
 "fp": "te connectivity|construction management",
 "status": "Low"
 },
+"te:157167": {
+"dk": "te connectivity|product management|middletownpausa",
+"first": "2026-12-23T17:50Z",
+"fp": "te connectivity|product management",
+"st": "PA",
+"status": "Low"
+},
 "te:157541": {
 "first": "2026-11-28T21:20Z",
 "fp": "te connectivity|mechanical engineering",
