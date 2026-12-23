@@ -1558,6 +1558,13 @@
 "st": "CT",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Project-Coordinator--Product-Lifecycle-Management-_J-00360403": {
+"dk": "asml|project coordinator product lifecycle management|wiltonctusa",
+"first": "2026-12-23T21:31Z",
+"fp": "asml|project coordinator product lifecycle management",
+"st": "CT",
+"status": "Low"
+},
 "asml:/job/Wilton-CT-USA/Internship---Proto-Operations-Engineer_J-00359449": {
 "dk": "asml|proto operations engineer|wiltonctusa",
 "first": "2026-12-08T17:01Z",
@@ -5966,6 +5973,13 @@
 "dk": "micron|dram test structure design and layout engineering|boiseidmainsite",
 "first": "2026-12-11T19:31Z",
 "fp": "micron|dram test structure design and layout engineering",
+"st": "ID",
+"status": "Low"
+},
+"micron:/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333": {
+"dk": "micron|dram and emerging memory test development engineer|boiseidmainsite",
+"first": "2026-12-23T21:31Z",
+"fp": "micron|dram and emerging memory test development engineer",
 "st": "ID",
 "status": "Low"
 },
