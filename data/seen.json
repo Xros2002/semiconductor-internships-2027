@@ -5530,6 +5530,13 @@
 "st": "NC",
 "status": "Low"
 },
+"lenovo:84992": {
+"dk": "lenovo|server hardware development|unitedstatesofamericanor",
+"first": "2026-12-24T11:00Z",
+"fp": "lenovo|server hardware development",
+"st": "NC",
+"status": "Possible"
+},
 "lenovo:85062": {
 "dk": "lenovo|creative design|unitedstatesofamericaill",
 "first": "2026-12-21T20:31Z",
