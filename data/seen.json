@@ -5537,6 +5537,13 @@
 "st": "NC",
 "status": "Possible"
 },
+"lenovo:84998": {
+"dk": "lenovo|hardware development|unitedstatesofamericanor",
+"first": "2026-12-24T11:31Z",
+"fp": "lenovo|hardware development",
+"st": "NC",
+"status": "Strong"
+},
 "lenovo:85062": {
 "dk": "lenovo|creative design|unitedstatesofamericaill",
 "first": "2026-12-21T20:31Z",
