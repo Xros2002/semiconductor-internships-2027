@@ -1558,6 +1558,13 @@
 "st": "CT",
 "status": "Strong"
 },
+"asml:/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360922": {
+"dk": "asml|production engineer|wiltonctusa",
+"first": "2026-12-25T02:01Z",
+"fp": "asml|production engineer",
+"st": "CT",
+"status": "Possible"
+},
 "asml:/job/Wilton-CT-USA/Internship---Project-Coordinator--Product-Lifecycle-Management-_J-00360403": {
 "dk": "asml|project coordinator product lifecycle management|wiltonctusa",
 "first": "2026-12-23T21:31Z",
