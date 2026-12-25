@@ -8958,6 +8958,13 @@
 "st": "MN",
 "status": "Low"
 },
+"simplify:09b5bee1-e167-4a3e-a60a-e452fa9686d3": {
+"dk": "ibm|application developer oracle|batonrougela",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|application developer oracle",
+"st": "LA",
+"status": "Low"
+},
 "simplify:0a131b9d-dbf2-483f-a235-c9a140b80920": {
 "dk": "nokia|rfic design|newprovidencenj",
 "first": "2026-12-18T19:39Z",
@@ -9016,6 +9023,13 @@
 "first": "2026-12-16T20:00Z",
 "fp": "synopsys|r d engineering",
 "st": "CA",
+"status": "Low"
+},
+"simplify:2f2931fd-7994-4761-9130-2bd2b5c8d110": {
+"dk": "ibm|quantum hardware test engineer|poughkeepsieny",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|quantum hardware test engineer",
+"st": "NY",
 "status": "Low"
 },
 "simplify:2ff4c042-63fa-4942-9c02-aea4aff84285": {
@@ -9082,6 +9096,13 @@
 "fp": "littelfuse|r d engineering",
 "status": "Low"
 },
+"simplify:5c2594d9-d523-48e4-908b-598df09eaeac": {
+"dk": "ibm|quantum control distributed runtime|cambridgemayorktownheigh",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|quantum control distributed runtime",
+"st": "MA",
+"status": "Low"
+},
 "simplify:5dc1cb01-b65f-4d85-b792-b235ef4fa95b": {
 "first": "2026-11-13T18:02Z",
 "fp": "northrop grumman|optics photonic engineering",
@@ -9097,6 +9118,13 @@
 "first": "2026-12-08T00:30Z",
 "fp": "samsung research america|memory and personalization",
 "st": "CA",
+"status": "Low"
+},
+"simplify:6971d524-7d9e-4185-b786-f7f697366c90": {
+"dk": "ibm|application developer|buffalony",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|application developer",
+"st": "NY",
 "status": "Low"
 },
 "simplify:6c08af0a-4be6-4fc2-ab32-1f96a4e8ac88": {
@@ -9138,6 +9166,13 @@
 "st": "CA",
 "status": "Low"
 },
+"simplify:988f4376-0587-48cf-8f4a-c6b530522449": {
+"dk": "ibm|quantum performance and demonstrations|cambridgemasanjosecayork",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|quantum performance and demonstrations",
+"st": "MA",
+"status": "Low"
+},
 "simplify:9bf07bc4-4118-4283-b715-d53f7129e10f": {
 "first": "2026-11-13T17:24Z",
 "fp": "tokyo electron|research scientist",
@@ -9146,6 +9181,13 @@
 "simplify:a3d75dc4-a4d8-4d65-ac52-0329bd049e19": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|device engineer silicon photonics",
+"status": "Low"
+},
+"simplify:a4e372e3-e272-424f-9245-ec26e435bde7": {
+"dk": "ibm|hardware and systems developer|austintx",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|hardware and systems developer",
+"st": "TX",
 "status": "Low"
 },
 "simplify:a76e7223-bb98-4ed6-af28-3ae42d23856a": {
@@ -9189,6 +9231,13 @@
 "first": "2026-12-17T00:30Z",
 "fp": "synopsys|s d design computational geometry",
 "st": "CO",
+"status": "Low"
+},
+"simplify:bb89704f-7de6-47d1-8016-5142ea62a803": {
+"dk": "ibm|hardware developer|austintx",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|hardware developer",
+"st": "TX",
 "status": "Low"
 },
 "simplify:bfb08b8e-df44-4a10-8e32-2648a2587fb6": {
@@ -9238,6 +9287,13 @@
 "fp": "applied materials|metrology engineer",
 "status": "Possible"
 },
+"simplify:e25a7788-0092-4eb6-b9d2-0a979e232a8c": {
+"dk": "ibm|quantum error correction theory|yorktownheightsny",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|quantum error correction theory",
+"st": "NY",
+"status": "Low"
+},
 "simplify:e501a2aa-2c41-4e32-96d8-08df2a35aeb0": {
 "dk": "synopsys|technical engineering|sunnyvaleca",
 "first": "2026-12-02T00:02Z",
@@ -9266,6 +9322,13 @@
 "first": "2026-12-10T12:00Z",
 "fp": "nokia|quantum information research",
 "st": "NJ",
+"status": "Low"
+},
+"simplify:f47728e6-9778-409d-94f1-abf75132e40b": {
+"dk": "ibm|back end developer|poughkeepsieny",
+"first": "2026-12-25T16:31Z",
+"fp": "ibm|back end developer",
+"st": "NY",
 "status": "Low"
 },
 "simplify:f7ce737f-9b53-45ae-9e59-b01f08423af0": {
