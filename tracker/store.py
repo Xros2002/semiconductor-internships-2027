@@ -111,6 +111,7 @@ class Store:
             event = "broken" if alert_now else None
             new = {
                 "ok": False,
+                "last_try": now.strftime("%Y-%m-%dT%H:%MZ"),
                 "fails": int(prev.get("fails", 0)) + 1,
                 "count": 0,
                 "last_ok": prev.get("last_ok", ""),

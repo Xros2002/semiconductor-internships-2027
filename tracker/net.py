@@ -39,7 +39,7 @@ def request(session, method: str, url: str, *, retries: int = 2, timeout: int = 
             r = session.request(method, url, timeout=(6, timeout) if isinstance(timeout, (int, float)) else timeout, **kw)
         except requests.RequestException as e:  # network trouble
             last = f"{type(e).__name__}: {e}"
-            if isinstance(e, requests.ConnectTimeout) and attempt >= 1:
+            if isinstance(e, (requests.ConnectTimeout, requests.ReadTimeout)) and attempt >= 1:
                 break
         else:
             if r.status_code < 400:

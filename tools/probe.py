@@ -1,33 +1,15 @@
-import socket
+import re
 
 import requests
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-H = {"Content-Type": "application/json", "Accept": "application/json", "Accept-Language": "en-US"}
-for host in ["careers.amd.com", "jobs.keysight.com", "careers.garmin.com", "careers.na.panasonic.com", "www.amd.com", "careers.keysight.com"]:
+SIG = r"(myworkdayjobs\.com|myworkdaysite\.com|eightfold\.ai|phenompeople|phenom|smartrecruiters|successfactors|oraclecloud\.com|icims\.com|avature|greenhouse\.io|lever\.co|jibe|ashbyhq|taleo|brassring|careers\.[a-z0-9.-]+|jobs\.[a-z0-9.-]+)"
+for url in ["https://careers.amd.com/", "https://www.amd.com/en/corporate/careers.html", "https://jobs.keysight.com/", "https://careers.keysight.com/",
+            "https://www.keysight.com/us/en/about/careers.html", "https://careers.garmin.com/", "https://www.garmin.com/en-US/company/careers/",
+            "https://careers.na.panasonic.com/", "https://na.panasonic.com/us/careers"]:
     try:
-        ip = socket.gethostbyname(host)
+        r = requests.get(url, headers={"User-Agent": UA, "Accept": "text/html"}, timeout=(6, 20), allow_redirects=True)
+        sigs = sorted(set(m.group(1).lower() for m in re.finditer(SIG, r.text, re.I)))[:12]
+        print(f"PROBE {url}: {r.status_code} final={r.url[:80]} len={len(r.text)} sigs={sigs}")
     except Exception as e:
-        ip = f"DNS {e}"
-    try:
-        r = requests.get(f"https://{host}/", headers={"User-Agent": UA}, timeout=(6, 15), allow_redirects=True)
-        print(f"PROBE {host} ip={ip}: {r.status_code} final={r.url[:90]} server={r.headers.get('server')}")
-    except Exception as e:
-        print(f"PROBE {host} ip={ip}: {type(e).__name__}")
-guesses = {
-    "amd": [("wd1", "External"), ("wd5", "External"), ("wd1", "AMD"), ("wd5", "AMD"), ("wd1", "AMD_Careers"), ("wd5", "AMDCareers")],
-    "keysight": [("wd5", "Keysight"), ("wd1", "Keysight"), ("wd5", "External"), ("wd1", "External"), ("wd5", "KeysightCareers")],
-    "garmin": [("wd1", "Garmin"), ("wd5", "Garmin"), ("wd1", "External"), ("wd5", "External"), ("wd1", "GarminCareers")],
-    "panasonic": [("wd5", "PNA"), ("wd1", "PNA"), ("wd5", "External"), ("wd5", "Panasonic"), ("wd1", "Panasonic"), ("wd5", "panasonic")],
-}
-for tenant, opts in guesses.items():
-    for dc, site in opts:
-        url = f"https://{dc}.myworkdaysite.com/wday/cxs/{tenant}/{site}/jobs"
-        try:
-            r = requests.post(url, json={"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": "intern"}, headers=H, timeout=(6, 15))
-            ok = "json" in r.headers.get("content-type", "")
-            print(f"PROBE wd {tenant}/{dc}/{site}: {r.status_code} total={(r.json().get('total') if ok and r.status_code == 200 else '-')}")
-            if ok and r.status_code == 200:
-                break
-        except Exception as e:
-            print(f"PROBE wd {tenant}/{dc}/{site}: {type(e).__name__}")
+        print(f"PROBE {url}: {type(e).__name__}")
