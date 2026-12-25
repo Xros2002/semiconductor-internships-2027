@@ -10393,6 +10393,11 @@
 "fp": "synopsys incl ansys|zebu emulation application engineering",
 "status": "skip:posted-earlier"
 },
+"synopsys:20208": {
+"first": "2026-12-25T18:31Z",
+"fp": "synopsys incl ansys|application engineering",
+"status": "skip:posted-earlier"
+},
 "te:154190": {
 "first": "2026-11-28T21:20Z",
 "fp": "te connectivity|quality analyst",
