@@ -9057,6 +9057,13 @@
 "st": "PA",
 "status": "Possible"
 },
+"simplify:3aeecb63-672a-4f64-98eb-0dfab5c7fc18": {
+"dk": "mitsubishi electric research laboratories|neural spatial audio processing|cambridgema",
+"first": "2026-12-26T15:38Z",
+"fp": "mitsubishi electric research laboratories|neural spatial audio processing",
+"st": "MA",
+"status": "Low"
+},
 "simplify:42828f60-4e94-49ac-9c56-a0d2ef5bbfe7": {
 "dk": "applied materials|systems engineering optics|santaclaraca",
 "first": "2026-12-05T00:33Z",
@@ -9185,6 +9192,13 @@
 "fp": "tokyo electron|research scientist",
 "status": "Low"
 },
+"simplify:a19bb92f-fae9-40c2-b3f9-fab09eb7b538": {
+"dk": "mitsubishi electric research laboratories|human robot interaction based on multimodal scene understanding|cambridgema",
+"first": "2026-12-26T15:38Z",
+"fp": "mitsubishi electric research laboratories|human robot interaction based on multimodal scene understanding",
+"st": "MA",
+"status": "Low"
+},
 "simplify:a3d75dc4-a4d8-4d65-ac52-0329bd049e19": {
 "first": "2026-11-13T17:24Z",
 "fp": "globalfoundries|device engineer silicon photonics",
@@ -9252,6 +9266,13 @@
 "first": "2026-12-22T03:01Z",
 "fp": "seagate|ferroelectric data storage modeling",
 "st": "MN",
+"status": "Low"
+},
+"simplify:ce06524e-1c02-43e8-8165-5e6c543dff71": {
+"dk": "mitsubishi electric research laboratories|radar sensor reasoning models|cambridgema",
+"first": "2026-12-26T15:38Z",
+"fp": "mitsubishi electric research laboratories|radar sensor reasoning models",
+"st": "MA",
 "status": "Low"
 },
 "simplify:cefe88a3-ffe6-49bd-90c6-8f3c1e5a3b1b": {
