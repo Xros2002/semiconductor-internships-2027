@@ -8978,6 +8978,13 @@
 "fp": "seagate|gpu accelerated atomistic magnetic modeling",
 "status": "Low"
 },
+"simplify:1587a983-59cb-4947-9552-29cfd8946be4": {
+"dk": "ayar labs|optical packaging optical validation statistical analysis|sanjoseca",
+"first": "2026-12-26T12:00Z",
+"fp": "ayar labs|optical packaging optical validation statistical analysis",
+"st": "CA",
+"status": "Strong"
+},
 "simplify:1c3549b4-fd19-45a3-8a51-a7f7e9fdee03": {
 "dk": "skyworks|risc 5 processing|unitedstates",
 "first": "2026-12-10T00:30Z",
@@ -9254,6 +9261,20 @@
 "st": "TX",
 "status": "Low"
 },
+"simplify:d5bc881f-eb0b-4725-8980-c8700a0d55c4": {
+"dk": "ayar labs|experimentalist lasers and opto electronic system|sanjoseca",
+"first": "2026-12-26T12:00Z",
+"fp": "ayar labs|experimentalist lasers and opto electronic system",
+"st": "CA",
+"status": "Low"
+},
+"simplify:d75390ba-af06-4de7-89d7-0c7992fe4e30": {
+"dk": "ayar labs|photonics design advanced filter design|sanjoseca",
+"first": "2026-12-26T12:00Z",
+"fp": "ayar labs|photonics design advanced filter design",
+"st": "CA",
+"status": "Low"
+},
 "simplify:d91a80b0-60b3-441c-b22c-6d4f74a62a9c": {
 "dk": "hewlett packard enterprise|quantum computing research associate|milpitasca",
 "first": "2026-12-17T00:00Z",
@@ -9294,6 +9315,13 @@
 "st": "NY",
 "status": "Low"
 },
+"simplify:e3f1e342-db13-44e9-8a4c-370356e3ed87": {
+"dk": "ayar labs|semiconductor laser modeling and characterization|sanjoseca",
+"first": "2026-12-26T12:00Z",
+"fp": "ayar labs|semiconductor laser modeling and characterization",
+"st": "CA",
+"status": "Low"
+},
 "simplify:e501a2aa-2c41-4e32-96d8-08df2a35aeb0": {
 "dk": "synopsys|technical engineering|sunnyvaleca",
 "first": "2026-12-02T00:02Z",
@@ -9317,6 +9345,13 @@
 "fp": "globalfoundries|systems engineer",
 "status": "Low"
 },
+"simplify:ef75a5fb-1249-47bb-8b22-0ee55bd91715": {
+"dk": "ayar labs|photonics design multiphysics design|sanjoseca",
+"first": "2026-12-26T12:00Z",
+"fp": "ayar labs|photonics design multiphysics design",
+"st": "CA",
+"status": "Low"
+},
 "simplify:f2bde32f-842d-4782-9dd7-eca0e954172b": {
 "dk": "nokia|quantum information research|newprovidencenj",
 "first": "2026-12-10T12:00Z",
@@ -9336,6 +9371,13 @@
 "first": "2026-12-17T00:30Z",
 "fp": "amazon|nlp engineer artificial general intelligence",
 "st": "MA",
+"status": "Low"
+},
+"simplify:fa1490bd-e403-4b1d-990b-a0e9a756ed47": {
+"dk": "ayar labs|photonic device design|sanjoseca",
+"first": "2026-12-26T12:00Z",
+"fp": "ayar labs|photonic device design",
+"st": "CA",
 "status": "Low"
 },
 "simplify:fd9e1693-e838-40ed-8911-18dcdc7fff91": {
