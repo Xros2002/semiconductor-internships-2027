@@ -57,10 +57,10 @@
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f4b50",
-  "fails": 254,
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f3da8",
+  "fails": 255,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T22:31Z",
+  "last_try": "2026-12-27T23:31Z",
   "ok": false,
   "sig": "eda323498d"
  },
@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -156,11 +156,13 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 33,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-27T23:31Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x7f3da806ae90>, 'Connection to careers.celestica.com timed ",
+  "fails": 1,
   "last_ok": "2026-12-27",
-  "ok": true,
+  "last_try": "2026-12-27T23:31Z",
+  "ok": false,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -303,9 +305,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 537,
+  "fails": 538,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T23:00Z",
+  "last_try": "2026-12-27T23:31Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -440,9 +442,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 384,
+  "fails": 385,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T23:00Z",
+  "last_try": "2026-12-27T23:31Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -493,7 +495,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -685,9 +687,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 404 from https://careers.na.panasonic.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=f",
-  "fails": 376,
+  "fails": 377,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T23:00Z",
+  "last_try": "2026-12-27T23:31Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -1008,11 +1010,13 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-27T23:31Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x7f3da806b9d0>, 'Connection to jobs.wacker.com timed out. (connect time",
+  "fails": 1,
   "last_ok": "2026-12-27",
-  "ok": true,
+  "last_try": "2026-12-27T23:31Z",
+  "ok": false,
   "sig": "118250cf81"
  },
  "wdc": {
