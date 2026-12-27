@@ -303,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 488,
+  "fails": 489,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T00:31Z",
+  "last_try": "2026-12-27T01:00Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -440,9 +440,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 335,
+  "fails": 336,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T00:31Z",
+  "last_try": "2026-12-27T01:00Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -493,7 +493,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -685,9 +685,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 404 from https://careers.na.panasonic.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=f",
-  "fails": 327,
+  "fails": 328,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T00:31Z",
+  "last_try": "2026-12-27T01:00Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -702,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -837,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 1258,
+  "count": 1266,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
