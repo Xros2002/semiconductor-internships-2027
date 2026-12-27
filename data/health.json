@@ -111,7 +111,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 3,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -156,11 +156,13 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 33,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-27T05:00Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x7f5aed373d90>, 'Connection to careers.celestica.com timed ",
+  "fails": 1,
   "last_ok": "2026-12-27",
-  "ok": true,
+  "last_try": "2026-12-27T05:00Z",
+  "ok": false,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -303,9 +305,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 497,
+  "fails": 498,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T04:31Z",
+  "last_try": "2026-12-27T05:00Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -428,7 +430,7 @@
  },
  "jabil": {
   "alerted": false,
-  "count": 11,
+  "count": 12,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -440,9 +442,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 344,
+  "fails": 345,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T04:31Z",
+  "last_try": "2026-12-27T05:00Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -493,7 +495,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 11,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -685,9 +687,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 404 from https://careers.na.panasonic.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=f",
-  "fails": 336,
+  "fails": 337,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-27T04:31Z",
+  "last_try": "2026-12-27T05:00Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -702,7 +704,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -738,7 +740,7 @@
  },
  "rtx": {
   "alerted": false,
-  "count": 58,
+  "count": 57,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-27",
@@ -1008,11 +1010,13 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 6,
-  "error": "",
-  "fails": 0,
+  "count": 0,
+  "down_since": "2026-12-27T05:00Z",
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x7f5ae4711a90>, 'Connection to jobs.wacker.com timed out. (connect time",
+  "fails": 1,
   "last_ok": "2026-12-27",
-  "ok": true,
+  "last_try": "2026-12-27T05:00Z",
+  "ok": false,
   "sig": "118250cf81"
  },
  "wdc": {
