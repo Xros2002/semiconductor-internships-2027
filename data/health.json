@@ -120,7 +120,7 @@
  },
  "bosch": {
   "alerted": false,
-  "count": 104,
+  "count": 105,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-28",
@@ -156,13 +156,11 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-28T07:31Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.celestica.com', port=443) at 0x7f7574878cd0>, 'Connection to careers.celestica.com timed ",
-  "fails": 1,
+  "count": 33,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-28",
-  "last_try": "2026-12-28T07:31Z",
-  "ok": false,
+  "ok": true,
   "sig": "6e563d4903"
  },
  "cerebras": {
@@ -305,9 +303,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 555,
+  "fails": 556,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-28T07:31Z",
+  "last_try": "2026-12-28T08:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -367,7 +365,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 58,
+  "count": 60,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-28",
@@ -442,9 +440,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 402,
+  "fails": 403,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-28T07:31Z",
+  "last_try": "2026-12-28T08:01Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -495,7 +493,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 8,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-28",
@@ -648,7 +646,7 @@
  },
  "nvidia": {
   "alerted": false,
-  "count": 116,
+  "count": 110,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-28",
@@ -687,9 +685,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 404 from https://careers.na.panasonic.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=f",
-  "fails": 394,
+  "fails": 395,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-28T07:31Z",
+  "last_try": "2026-12-28T08:01Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -704,7 +702,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-28",
@@ -839,7 +837,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 1222,
+  "count": 1221,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-28",
@@ -1010,13 +1008,11 @@
  },
  "wacker": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2026-12-28T07:31Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='jobs.wacker.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.wacker.com', port=443) at 0x7f756ce6a350>, 'Connection to jobs.wacker.com timed out. (connect time",
-  "fails": 1,
+  "count": 6,
+  "error": "",
+  "fails": 0,
   "last_ok": "2026-12-28",
-  "last_try": "2026-12-28T07:31Z",
-  "ok": false,
+  "ok": true,
   "sig": "118250cf81"
  },
  "wdc": {
