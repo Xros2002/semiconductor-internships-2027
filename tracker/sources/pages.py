@@ -333,3 +333,64 @@ def simplify_list(src, http, search_terms):
             job.extra["sponsorship"] = l["sponsorship"]
         out.append(job)
     return out
+
+
+# ---------------------------------------------------------------- Jobright engineering list
+# github.com/jobright-ai/2026-Engineer-Internship: a README table of the newest
+# ~100 non-software engineering internships (mechanical, manufacturing, ...),
+# refreshed about hourly. Rows: | **[Company](site)** | **[Title](jobright link)** |
+# Location | Work model | Date posted |, with "↳" for the company above.
+_JR_ROW = re.compile(r"^\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$")
+_JR_LINK = re.compile(r"\[([^\]]*)\]\(([^)]*)\)")
+_MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+
+def _jr_date(text, today):
+    m = re.match(r"([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})$", text.strip())
+    if not m or m.group(1).lower() not in _MONTHS:
+        return ""
+    import datetime as _dt
+    month, day = _MONTHS[m.group(1).lower()], int(m.group(2))
+    year = today.year
+    try:
+        d = _dt.date(year, month, day)
+        if d > today + _dt.timedelta(days=2):  # "Dec 30" read in early January
+            d = _dt.date(year - 1, month, day)
+    except ValueError:
+        return ""
+    return d.isoformat()
+
+
+def jobright_list(src, http, search_terms, today=None):
+    import datetime as _dt
+    today = today or _dt.date.today()
+    text = request(http, "GET", src["url"], timeout=60).text
+    out, seen, company = [], set(), ("", "")
+    for line in text.splitlines():
+        m = _JR_ROW.match(line)
+        if not m:
+            continue
+        co, title, loc, _model, posted = m.groups()
+        if co.startswith("-") or co.strip("* ") == "Company":
+            continue
+        co = co.replace("*", "").strip()
+        if co in ("↳", ""):
+            name, site = company
+        else:
+            lm = _JR_LINK.search(co)
+            name, site = (lm.group(1), lm.group(2)) if lm else (co, "")
+            company = (name, site)
+        tm = _JR_LINK.search(title.replace("*", ""))
+        if not tm or not name:
+            continue
+        url = re.sub(r"\?.*$", "", tm.group(2))
+        jid = url.rstrip("/").rsplit("/", 1)[-1]
+        if jid in seen:
+            continue
+        seen.add(jid)
+        job = Job(source=src["id"], company=name.strip(), job_id=jid, title=tm.group(1).strip(), url=url,
+                  location=loc.strip(), locations=[loc.strip()], posted=_jr_date(posted, today), detail_loaded=True)
+        job.extra["title_only"] = True
+        job.extra["company_site"] = site
+        out.append(job)
+    return out

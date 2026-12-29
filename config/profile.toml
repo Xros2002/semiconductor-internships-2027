@@ -38,6 +38,8 @@ strong = [
   # aerospace thermal (RTX: Pratt & Whitney, Collins Aerospace)
   "gas turbine", "turbine cooling", "film cooling", "aerothermal", "heat exchanger",
   "combustor", "combustion",
+  # battery makers (added Dec 2026)
+  "battery thermal", "thermal runaway",
 ]
 # Mechanical / manufacturing / semiconductor process: also wanted
 medium = [
@@ -55,6 +57,10 @@ medium = [
   "additive manufacturing", "MEMS", "opto-mechanical", "optomechanical", "chiplet",
   "substrate", "interposer", "wire bond", "mold compound",
   "turbine", "propulsion", "aerodynamics", "airfoil", "aerospace", "jet engine", "aero engine",
+  # battery makers (added Dec 2026): mechanical / manufacturing side of cells and packs
+  "battery pack", "battery module", "battery cell", "battery manufacturing", "battery engineering",
+  "battery test", "cell engineering", "cell design", "cell manufacturing", "cell assembly",
+  "pack design", "module design", "electrode", "lithium-ion", "li-ion", "solid-state battery",
 ]
 
 [title]

@@ -98,6 +98,13 @@ company = "Simplify list"
 type = "simplify"
 url = "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
 companies = ["Apple", "Tesla"]
+
+[[source]]
+id = "jobright"
+company = "Jobright list"
+type = "jobright"
+url = "https://raw.githubusercontent.com/jobright-ai/2026-Engineer-Internship/master/README.md"
+companies_from = "simplify"
 """
 
 THERMAL_JD = (
@@ -245,6 +252,14 @@ class World:
                               "descriptionPlain": "Battery thermal management and CFD.", "lists": []}])
         if "listings.json" in url:
             return FakeResp(self.simplify)
+        if "jobright-ai" in url:
+            d = date.today().strftime("%b ") + str(date.today().day)
+            return FakeResp(text="\n".join([
+                "| Company | Job Title | Location | Work Model | Date Posted |",
+                "| ----- | --------- |  --------- | ---- | ------- |",
+                f"| **[Tesla](https://tesla.com)** | **[Battery Thermal Engineering Intern - Summer 2027](https://jobright.ai/jobs/info/t1?x=1)** | Palo Alto, CA | On Site | {d} |",
+                f"| **[Apple](https://apple.com)** | **[Thermal Engineering Intern](https://jobright.ai/jobs/info/a1)** | Cupertino, CA | On Site | {d} |",
+                f"| **[Random Startup](https://r.com)** | **[Thermal Engineering Intern](https://jobright.ai/jobs/info/r1)** | Austin, TX | On Site | {d} |"]))
         return FakeResp({"error": "not found"}, status=404)
 
 
@@ -297,6 +312,7 @@ class EndToEnd(unittest.TestCase):
             ("Skydio", "Hardware Test and Reliability Intern - Summer 2027"),
             ("Zoox", "Thermal Systems Intern"),
             ("Apple", "Thermal Engineering Intern"),
+            ("Tesla", "Battery Thermal Engineering Intern - Summer 2027"),   # Jobright; its Apple row is a duplicate
         }
         self.assertEqual(set(titles), expected)
         # filtered: bachelor's-only, software, Singapore, 2026, supply chain, apps engineer,
@@ -553,6 +569,27 @@ class Units(unittest.TestCase):
         self.assertTrue(is_us(["Indianapolis, Indiana"]))
         self.assertIsNone(is_us(["2 Locations"]))
         self.assertTrue(is_us([], "United States of America"))
+
+    def test_jobright_feed(self):
+        import datetime as dt
+        from tracker.sources.pages import jobright_list
+        readme = "\n".join([
+            "| Company | Job Title | Location | Work Model | Date Posted |",
+            "| ----- | --------- |  --------- | ---- | ------- |",
+            "| **[Peak Energy](https://peakenergy.com)** | **[Mechanical Design Intern (Summer 2027)](https://jobright.ai/jobs/info/abc123?utm_campaign=1048&utm_source=git)** | Burlingame, CA, United States | On Site | Dec 29 |",
+            "| ↳ | **[Cell Test Engineer Intern](https://jobright.ai/jobs/info/def456?utm_campaign=1048)** | Broomfield, CO | On Site | Dec 31 |",
+            "| **[Other Co](https://x.com)** | **[Intern](https://jobright.ai/jobs/info/ghi789)** | Austin, TX | Remote | Jan 2 |",
+        ])
+        class H:
+            def request(self, method, url, timeout=None, **kw):
+                return FakeResp(text=readme)
+        jobs = jobright_list({"id": "jobright", "url": "u"}, H(), [], today=dt.date(2027, 1, 2))
+        self.assertEqual([(j.company, j.title, j.posted) for j in jobs], [
+            ("Peak Energy", "Mechanical Design Intern (Summer 2027)", "2026-12-29"),
+            ("Peak Energy", "Cell Test Engineer Intern", "2026-12-31"),
+            ("Other Co", "Intern", "2027-01-02")])
+        self.assertEqual(jobs[0].url, "https://jobright.ai/jobs/info/abc123")
+        self.assertEqual(jobs[1].job_id, "def456")
 
     def test_terms_and_html(self):
         self.assertEqual(season_pairs("Summer '27 or Fall 2027"), {"summer 2027", "fall 2027"})

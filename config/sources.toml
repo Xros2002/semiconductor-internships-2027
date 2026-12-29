@@ -924,6 +924,618 @@ type = "amazon"
 queries = ["mechanical engineer intern", "thermal engineer intern", "hardware engineer intern", "manufacturing engineer intern", "reliability engineer intern", "packaging engineer intern"]
 covers = ["Amazon (Devices, Project Kuiper)"]
 
+# ---------------------------------------------------------------- battery companies (Volta directory, added Dec 2026)
+
+[[source]]
+id = "aes"
+company = "AES"
+type = "workday"
+host = "aes.wd1.myworkdayjobs.com"
+tenant = "aes"
+site = "AES_US"
+covers = ["AES"]
+
+[[source]]
+id = "airproducts"
+company = "Air Products"
+type = "workday"
+host = "airproducts.wd5.myworkdayjobs.com"
+tenant = "airproducts"
+site = "AP0001"
+covers = ["Air Products"]
+
+[[source]]
+id = "airgas"
+company = "Airgas"
+type = "workday"
+host = "airliquidehr.wd3.myworkdayjobs.com"
+tenant = "airliquidehr"
+site = "airgasexternalcareer"
+covers = ["Airgas"]
+
+[[source]]
+id = "albemarle"
+company = "Albemarle"
+type = "workday"
+host = "albemarle.wd5.myworkdayjobs.com"
+tenant = "albemarle"
+site = "External"
+covers = ["Albemarle"]
+
+[[source]]
+id = "brunswick"
+company = "Brunswick"
+type = "workday"
+host = "brunswick.wd1.myworkdayjobs.com"
+tenant = "brunswick"
+site = "search"
+covers = ["Brunswick"]
+
+[[source]]
+id = "bakerhughes"
+company = "Baker Hughes"
+type = "workday"
+host = "bakerhughes.wd5.myworkdayjobs.com"
+tenant = "bakerhughes"
+site = "BakerHughes"
+covers = ["Baker Hughes"]
+
+[[source]]
+id = "blueorigin"
+company = "Blue Origin"
+type = "workday"
+host = "blueorigin.wd5.myworkdayjobs.com"
+tenant = "blueorigin"
+site = "blueorigin"
+covers = ["Blue Origin"]
+
+[[source]]
+id = "boeing"
+company = "Boeing"
+type = "workday"
+host = "boeing.wd1.myworkdayjobs.com"
+tenant = "boeing"
+site = "EXTERNAL_CAREERS"
+covers = ["Boeing"]
+
+[[source]]
+id = "borgwarner"
+company = "BorgWarner"
+type = "workday"
+host = "borgwarner.wd5.myworkdayjobs.com"
+tenant = "borgwarner"
+site = "BorgWarner_Careers"
+covers = ["BorgWarner"]
+
+[[source]]
+id = "bostondynamics"
+company = "Boston Dynamics"
+type = "workday"
+host = "bostondynamics.wd1.myworkdayjobs.com"
+tenant = "bostondynamics"
+site = "Boston_Dynamics"
+covers = ["Boston Dynamics"]
+
+[[source]]
+id = "caterpillar"
+company = "Caterpillar"
+type = "workday"
+host = "cat.wd5.myworkdayjobs.com"
+tenant = "cat"
+site = "CaterpillarCareers"
+covers = ["Caterpillar"]
+
+[[source]]
+id = "clarios"
+company = "Clarios"
+type = "workday"
+host = "clarios.wd5.myworkdayjobs.com"
+tenant = "clarios"
+site = "clarioscareers"
+covers = ["Clarios"]
+
+[[source]]
+id = "coorstek"
+company = "CoorsTek"
+type = "workday"
+host = "coorstek.wd1.myworkdayjobs.com"
+tenant = "coorstek"
+site = "CoorsTekCareers"
+covers = ["CoorsTek"]
+
+[[source]]
+id = "donaldson"
+company = "Donaldson"
+type = "workday"
+host = "donaldson.wd5.myworkdayjobs.com"
+tenant = "donaldson"
+site = "donaldsoncareers"
+covers = ["Donaldson"]
+
+[[source]]
+id = "gevernova"
+company = "GE Vernova"
+type = "workday"
+host = "gevernova.wd5.myworkdayjobs.com"
+tenant = "gevernova"
+site = "vernova_externalsite"
+covers = ["GE Vernova"]
+
+[[source]]
+id = "generac"
+company = "Generac"
+type = "workday"
+host = "generac.wd5.myworkdayjobs.com"
+tenant = "generac"
+site = "external"
+covers = ["Generac"]
+
+[[source]]
+id = "gm"
+company = "General Motors"
+type = "workday"
+host = "generalmotors.wd5.myworkdayjobs.com"
+tenant = "generalmotors"
+site = "Careers_GM"
+covers = ["General Motors"]
+
+[[source]]
+id = "graco"
+company = "Graco"
+type = "workday"
+host = "graco.wd501.myworkdayjobs.com"
+tenant = "graco"
+site = "Graco_Careers"
+covers = ["Graco"]
+
+[[source]]
+id = "hbfuller"
+company = "H.B. Fuller"
+type = "workday"
+host = "hbfuller.wd1.myworkdayjobs.com"
+tenant = "hbfuller"
+site = "Careers"
+covers = ["H.B. Fuller"]
+
+[[source]]
+id = "mks"
+company = "MKS Instruments"
+type = "workday"
+host = "mksinst.wd1.myworkdayjobs.com"
+tenant = "mksinst"
+site = "MKSCareersUniversity"
+covers = ["MKS Instruments"]
+
+[[source]]
+id = "medtronic"
+company = "Medtronic"
+type = "workday"
+host = "medtronic.wd1.myworkdayjobs.com"
+tenant = "medtronic"
+site = "MedtronicCareers"
+covers = ["Medtronic"]
+
+[[source]]
+id = "nordson"
+company = "Nordson"
+type = "workday"
+host = "nordsonhcm.wd5.myworkdayjobs.com"
+tenant = "nordsonhcm"
+site = "nordsoncareers"
+covers = ["Nordson"]
+
+[[source]]
+id = "plugpower"
+company = "Plug Power"
+type = "workday"
+host = "plugpower.wd5.myworkdayjobs.com"
+tenant = "plugpower"
+site = "Plug_Power_Inc"
+covers = ["Plug Power"]
+
+[[source]]
+id = "polaris"
+company = "Polaris"
+type = "workday"
+host = "polaris.wd5.myworkdayjobs.com"
+tenant = "polaris"
+site = "PolarisJobs"
+covers = ["Polaris"]
+
+[[source]]
+id = "rockwell"
+company = "Rockwell Automation"
+type = "workday"
+host = "rockwellautomation.wd1.myworkdayjobs.com"
+tenant = "rockwellautomation"
+site = "External_Rockwell_Automation"
+covers = ["Rockwell Automation"]
+
+[[source]]
+id = "rockwell-early"
+company = "Rockwell Automation"
+type = "workday"
+host = "rockwellautomation.wd1.myworkdayjobs.com"
+tenant = "rockwellautomation"
+site = "External-Rockwell-Automation-Early-Careers"
+covers = ["Rockwell Automation"]
+
+[[source]]
+id = "sbd"
+company = "Stanley Black & Decker"
+type = "workday"
+host = "sbdinc.wd1.myworkdayjobs.com"
+tenant = "sbdinc"
+site = "Stanley_Black_Decker_Career_Site"
+covers = ["Stanley Black & Decker"]
+
+[[source]]
+id = "chemours"
+company = "Chemours"
+type = "workday"
+host = "chemours.wd103.myworkdayjobs.com"
+tenant = "chemours"
+site = "Chemours"
+covers = ["Chemours"]
+
+[[source]]
+id = "dow"
+company = "Dow"
+type = "workday"
+host = "dow.wd1.myworkdayjobs.com"
+tenant = "dow"
+site = "ExternalCareers"
+covers = ["Dow"]
+
+[[source]]
+id = "mosaic"
+company = "Mosaic"
+type = "workday"
+host = "mosaic.wd5.myworkdayjobs.com"
+tenant = "mosaic"
+site = "mosaic"
+covers = ["Mosaic"]
+
+[[source]]
+id = "thermofisher"
+company = "Thermo Fisher Scientific"
+type = "workday"
+host = "thermofisher.wd5.myworkdayjobs.com"
+tenant = "thermofisher"
+site = "ThermoFisherCareers"
+covers = ["Thermo Fisher Scientific"]
+
+[[source]]
+id = "viavi"
+company = "Viavi Solutions"
+type = "workday"
+host = "viavisolutions.wd1.myworkdayjobs.com"
+tenant = "viavisolutions"
+site = "careers"
+covers = ["Viavi Solutions"]
+
+[[source]]
+id = "vibrantz"
+company = "Vibrantz"
+type = "workday"
+host = "vibrantz.wd503.myworkdayjobs.com"
+tenant = "vibrantz"
+site = "vibrantzcareers"
+covers = ["Vibrantz"]
+
+[[source]]
+id = "vistra"
+company = "Vistra"
+type = "workday"
+host = "vst.wd5.myworkdayjobs.com"
+tenant = "vst"
+site = "vistra_careers"
+covers = ["Vistra"]
+
+[[source]]
+id = "wabtec-wd"
+company = "Wabtec"
+type = "workday"
+host = "wabtec.wd1.myworkdayjobs.com"
+tenant = "wabtec"
+site = "wabtec_careers"
+covers = ["Wabtec"]
+
+[[source]]
+id = "antora"
+company = "Antora Energy"
+type = "greenhouse"
+token = "antora"
+covers = ["Antora Energy"]
+
+[[source]]
+id = "factorial"
+company = "Factorial Energy"
+type = "greenhouse"
+token = "factorialenergy"
+covers = ["Factorial Energy"]
+
+[[source]]
+id = "figureai"
+company = "Figure AI"
+type = "greenhouse"
+token = "figureai"
+covers = ["Figure AI"]
+
+[[source]]
+id = "group14"
+company = "Group14 Technologies"
+type = "greenhouse"
+token = "group14"
+covers = ["Group14 Technologies"]
+
+[[source]]
+id = "harbinger"
+company = "Harbinger Motors"
+type = "greenhouse"
+token = "harbingermotors"
+covers = ["Harbinger Motors"]
+
+[[source]]
+id = "lucid"
+company = "Lucid Motors"
+type = "greenhouse"
+token = "lucidmotors"
+covers = ["Lucid Motors"]
+
+[[source]]
+id = "lunarenergy"
+company = "Lunar Energy"
+type = "greenhouse"
+token = "lunarenergy"
+covers = ["Lunar Energy"]
+
+[[source]]
+id = "redwood"
+company = "Redwood Materials"
+type = "greenhouse"
+token = "redwoodmaterials"
+covers = ["Redwood Materials"]
+
+[[source]]
+id = "sila"
+company = "Sila Nanotechnologies"
+type = "greenhouse"
+token = "silananotechnologies"
+covers = ["Sila Nanotechnologies"]
+
+[[source]]
+id = "solidpower"
+company = "Solid Power"
+type = "greenhouse"
+token = "solidpower"
+covers = ["Solid Power"]
+
+[[source]]
+id = "spacex"
+company = "SpaceX"
+type = "greenhouse"
+token = "spacex"
+covers = ["SpaceX"]
+
+[[source]]
+id = "beta"
+company = "Beta Technologies"
+type = "lever"
+org = "beta"
+covers = ["Beta Technologies"]
+
+[[source]]
+id = "energyvault"
+company = "Energy Vault"
+type = "lever"
+org = "EnergyVault"
+covers = ["Energy Vault"]
+
+[[source]]
+id = "lumafield"
+company = "Lumafield"
+type = "lever"
+org = "lumafield"
+covers = ["Lumafield"]
+
+[[source]]
+id = "tri"
+company = "Toyota Research Institute"
+type = "lever"
+org = "tri"
+covers = ["Toyota Research Institute"]
+
+[[source]]
+id = "zoox"
+company = "Zoox"
+type = "lever"
+org = "zoox"
+covers = ["Zoox"]
+
+[[source]]
+id = "lucid-lever"
+company = "Lucid Motors"
+type = "lever"
+org = "lucidmotors"
+covers = ["Lucid Motors"]
+
+[[source]]
+id = "regent"
+company = "REGENT"
+type = "ashby"
+org = "regent"
+covers = ["REGENT"]
+
+[[source]]
+id = "cummins"
+company = "Cummins"
+type = "oracle"
+host = "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com"
+site = "CX_1"
+covers = ["Cummins"]
+
+[[source]]
+id = "duracell"
+company = "Duracell"
+type = "oracle"
+host = "fa-ewub-saasfaprod1.fa.ocs.oraclecloud.com"
+site = "CX_26"
+covers = ["Duracell"]
+
+[[source]]
+id = "ford"
+company = "Ford Motor Company"
+type = "oracle"
+host = "efds.fa.em5.oraclecloud.com"
+site = "CX_1"
+covers = ["Ford Motor Company"]
+
+[[source]]
+id = "sherwin"
+company = "Sherwin-Williams"
+type = "oracle"
+host = "ejhp.fa.us6.oraclecloud.com"
+site = "CX_2"
+covers = ["Sherwin-Williams"]
+
+[[source]]
+id = "ulsolutions"
+company = "UL Solutions"
+type = "oracle"
+host = "fa-eups-saasfaprod1.fa.ocs.oraclecloud.com"
+site = "ULSolutionsCareers"
+covers = ["UL Solutions"]
+
+[[source]]
+id = "aecom"
+company = "AECOM"
+type = "smartrecruiters"
+company_id = "AECOM2"
+covers = ["AECOM"]
+
+[[source]]
+id = "veolia"
+company = "Veolia"
+type = "smartrecruiters"
+company_id = "VeoliaEnvironnementSA"
+covers = ["Veolia"]
+
+[[source]]
+id = "wabtec"
+company = "Wabtec"
+type = "smartrecruiters"
+company_id = "Wabtec"
+covers = ["Wabtec"]
+
+[[source]]
+id = "deere"
+company = "John Deere"
+type = "eightfold"
+host = "johndeere.eightfold.ai"
+domain = "johndeere.com"
+covers = ["John Deere"]
+
+[[source]]
+id = "lockheed"
+company = "Lockheed Martin"
+type = "eightfold"
+host = "lockheedmartin.eightfold.ai"
+domain = "lockheedmartin.com"
+covers = ["Lockheed Martin"]
+
+[[source]]
+id = "siemens"
+company = "Siemens"
+type = "avature"
+host = "siemens.avature.net"
+base = "externaljobs"
+covers = ["Siemens"]
+
+[[source]]
+id = "advancedenergy"
+company = "Advanced Energy"
+type = "successfactors"
+host = "jobs.advanced-energy.com"
+covers = ["Advanced Energy"]
+
+[[source]]
+id = "dana"
+company = "Dana"
+type = "successfactors"
+host = "jobs.dana.com"
+covers = ["Dana"]
+
+[[source]]
+id = "kodak"
+company = "Kodak"
+type = "successfactors"
+host = "careers.kodak.com"
+covers = ["Kodak"]
+
+[[source]]
+id = "paccar"
+company = "PACCAR"
+type = "successfactors"
+host = "jobs.paccar.com"
+covers = ["PACCAR"]
+
+[[source]]
+id = "phillips66"
+company = "Phillips 66"
+type = "successfactors"
+host = "careers.phillips66.com"
+covers = ["Phillips 66"]
+
+[[source]]
+id = "quantumscape"
+company = "QuantumScape"
+type = "successfactors"
+host = "careers.quantumscape.com"
+covers = ["QuantumScape"]
+
+[[source]]
+id = "lubrizol"
+company = "Lubrizol"
+type = "successfactors"
+host = "jobs.lubrizol.com"
+covers = ["Lubrizol"]
+
+[[source]]
+id = "eaglepicher"
+company = "EaglePicher Technologies"
+type = "icims"
+subdomain = "careers-eaglepicher"
+covers = ["EaglePicher Technologies"]
+
+[[source]]
+id = "magnera"
+company = "Magnera"
+type = "icims"
+subdomain = "careers-magnera"
+covers = ["Magnera"]
+
+[[source]]
+id = "novelis"
+company = "Novelis"
+type = "icims"
+subdomain = "careers-novelis"
+covers = ["Novelis"]
+
+[[source]]
+id = "ssoe"
+company = "SSOE Group"
+type = "icims"
+subdomain = "careers-ssoe"
+covers = ["SSOE Group"]
+
+[[source]]
+id = "saft"
+company = "Saft"
+type = "icims"
+subdomain = "careers-saft"
+covers = ["Saft"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
@@ -1143,6 +1755,121 @@ companies = [
   "Xerox",
   "Yield Engineering Systems",
   "Zebra Technologies",
+  # battery companies read only through the feeds (Volta directory, Dec 2026)
+  "ADM",
+  "Archer Daniels Midland",
+  "HII",
+  "Ingalls Shipbuilding",
+  "Newport News Shipbuilding",
+  "Alkegen",
+  "American Battery Solutions",
+  "American Battery Technology Company",
+  "American Honda Motor",
+  "Anthro Energy",
+  "Archer",
+  "Archer Aviation",
+  "Ashland",
+  "Aspen Aerogels",
+  "Avantor",
+  "BW Converting",
+  "BakerRisk",
+  "Baltimore Aircoil",
+  "BAC (Baltimore Aircoil Company, Inc.)",
+  "Bechtel",
+  "Beckhoff Automation",
+  "Black & Veatch",
+  "Blue Current",
+  "Brady Corporation",
+  "Braskem",
+  "Burns & McDonnell",
+  "1898 & Co.",
+  "Cabot Corporation",
+  "Celanese",
+  "Commonwealth Associates",
+  "CONVERGIX Automation Solutions",
+  "Coreshell",
+  "Cornerstone Research Group",
+  "CRG Defense",
+  "Cox Automotive",
+  "Eastman",
+  "Electric Power Systems",
+  "Element Materials Technology",
+  "Enovation Controls",
+  "Enovix",
+  "Eos Energy",
+  "Eos Energy Enterprises",
+  "Eos Energy Storage",
+  "Excelitas Technologies",
+  "FEV North America",
+  "Feon",
+  "Flex-N-Gate",
+  "Fluor",
+  "Form Energy",
+  "General Dynamics Mission Systems",
+  "Gamma Technologies",
+  "General Atomics",
+  "Hyundai America Technical Center",
+  "HATCI",
+  "Hyperion Materials & Technologies",
+  "Hanwha Advanced Materials",
+  "Heart Aerospace",
+  "Huntsman",
+  "Hyster-Yale",
+  "Ingevity",
+  "Innophos",
+  "International Motors",
+  "Jacobs",
+  "Joby Aviation",
+  "Kohler",
+  "Karma Automotive",
+  "Klein Tools",
+  "Lilac",
+  "Lilac Solutions",
+  "LyondellBasell",
+  "Lyten",
+  "Mettler-Toledo",
+  "MilliporeSigma",
+  "Momentive",
+  "Nuro",
+  "Koura",
+  "Parker Hannifin",
+  "Peak Energy",
+  "Pivotal",
+  "Proterra",
+  "Re:Build Manufacturing",
+  "Rivian",
+  "Roush",
+  "SES AI",
+  "SPIROL",
+  "SambaNova",
+  "SambaNova Systems",
+  "Arkema",
+  "Schweitzer Engineering Laboratories",
+  "Southern California Edison",
+  "Stress Engineering Services",
+  "Stryten",
+  "Stryten Energy",
+  "Subaru",
+  "Synthomer",
+  "TA Instruments",
+  "Tektronix",
+  "Tempo",
+  "Tempo Innovations",
+  "Tesla",
+  "Trane",
+  "Trane Technologies",
+  "Trinseo",
+  "Trojan Battery",
+  "Type One Energy",
+  "Ultralife",
+  "Volvo Group",
+  "Volvo",
+  "W. L. Gore & Associates",
+  "W.L. Gore & Associates",
+  "Whisper Aero",
+  "Wisk",
+  "Lyft",
+  "Visteon"
 ]
 
 # Added at the user's request (referral pending): RTX and its businesses
@@ -1167,3 +1894,11 @@ tenant = "ttmtech"
 site = "jobs"
 covers = ["TTM Technologies"]
 
+# Jobright's engineering internship list (mechanical, manufacturing, civil, ...),
+# refreshed about hourly; it lists the newest ~100 postings. Same company list as Simplify.
+[[source]]
+id = "jobright"
+company = "Jobright list"
+type = "jobright"
+url = "https://raw.githubusercontent.com/jobright-ai/2026-Engineer-Internship/master/README.md"
+companies_from = "simplify"

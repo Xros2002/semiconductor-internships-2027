@@ -13,6 +13,7 @@ ADAPTERS = {
     "amazon": (enterprise.amazon_list, None),
     "successfactors": (pages.successfactors_list, pages.successfactors_detail),
     "simplify": (pages.simplify_list, None),
+    "jobright": (pages.jobright_list, None),
     "phenom": (more.phenom_list, more.phenom_detail),
     "avature": (more.avature_list, more.avature_detail),
     "icims": (more.icims_list, more.icims_detail),

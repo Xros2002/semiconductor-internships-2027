@@ -49,6 +49,20 @@ class _Sessions:
         return self.local.s
 
 
+# community lists that carry many companies; only companies on the list are kept
+FEEDS = ("simplify", "jobright")
+
+
+def _feed_list(src, srcs):
+    """A feed may borrow its company list from another feed (companies_from = "simplify")."""
+    other = src.get("companies_from")
+    if other and not src.get("companies"):
+        for s in srcs:
+            if s["id"] == other:
+                return {**src, "companies": s.get("companies", [])}
+    return src
+
+
 def _allowlist(src, direct_sources):
     names = [norm_company(n) for n in src.get("companies", [])]
     names += [norm_company(s["company"]) for s in direct_sources]
@@ -80,7 +94,7 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     sources_cfg, profile = load_config(root)
     terms = sources_cfg.get("defaults", {}).get("search", ["intern", "co-op"])
     srcs = [s for s in sources_cfg["source"] if s.get("enabled", True)]
-    direct = [s for s in srcs if s["type"] != "simplify"]
+    direct = [s for s in srcs if s["type"] not in FEEDS]
     store = Store(root / "data")
     if mode != "check":
         for gone in set(store.health) - {s["id"] for s in srcs}:   # sources since removed
@@ -149,11 +163,12 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     if mode in ("recent", "rescore"):
         # these runs re-list roles already seen, so a Simplify role is dropped
         # only when a company's own site has it, not because Simplify showed it before
-        known_fps = {v["fp"] for k, v in store.seen.items() if v.get("fp") and not k.startswith("simplify:")}
+        feed_ids = tuple(f"{s['id']}:" for s in srcs if s["type"] in FEEDS) or ("simplify:",)
+        known_fps = {v["fp"] for k, v in store.seen.items() if v.get("fp") and not k.startswith(feed_ids)}
     direct_fps, cands = set(), []
     simplify_fps = set()
     for src, jobs, err, _ in results:
-        allow = _allowlist(src, direct) if src["type"] == "simplify" else None
+        allow = _allowlist(_feed_list(src, srcs), direct) if src["type"] in FEEDS else None
         for j in jobs:
             r = matcher.title_gate(j)
             if r:
@@ -168,7 +183,7 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             pd = posted_date(j.posted, today)
             j.extra["posted_date"] = pd.isoformat() if pd else ""
             fp = fingerprint(j.company, j.title)
-            if src["type"] == "simplify":
+            if src["type"] in FEEDS:
                 if fp in simplify_fps:
                     continue
                 simplify_fps.add(fp)
@@ -176,10 +191,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
                 direct_fps.add(fp)
             cands.append((src, j, fp))
 
-    # drop Simplify duplicates of postings the direct sources already cover
+    # drop feed (Simplify, Jobright) duplicates of postings the direct sources already cover
     cands = [
         (s, j, fp) for s, j, fp in cands
-        if s["type"] != "simplify" or (fp not in direct_fps and fp not in known_fps)
+        if s["type"] not in FEEDS or (fp not in direct_fps and fp not in known_fps)
     ]
 
     if mode == "absorb":
