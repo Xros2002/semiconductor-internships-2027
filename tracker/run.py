@@ -146,6 +146,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     # ---------------------------------------------------------------- 2. cheap filters
     reasons = Counter()
     known_fps = store.fingerprints()
+    if mode in ("recent", "rescore"):
+        # these runs re-list roles already seen, so a Simplify role is dropped
+        # only when a company's own site has it, not because Simplify showed it before
+        known_fps = {v["fp"] for k, v in store.seen.items() if v.get("fp") and not k.startswith("simplify:")}
     direct_fps, cands = set(), []
     simplify_fps = set()
     for src, jobs, err, _ in results:

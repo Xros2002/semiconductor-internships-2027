@@ -370,6 +370,8 @@ class EndToEnd(unittest.TestCase):
         self.assertIn("Thermal Engineering Intern", recent)
         self.assertNotIn("Thermal Modeling Intern", recent)
         self.assertNotIn("CFD Intern", recent)  # undated
+        # roles found only through Simplify are listed again too
+        self.assertIn(("Apple", "Thermal Engineering Intern"), {(j.company, j.title) for j in r3["already_open"]})
         self.assertIn("posted in the last 5 days", self.sent[-1][0][0])
         # ...or the span asked for
         self.env["RECENT_DAYS"] = "1"
