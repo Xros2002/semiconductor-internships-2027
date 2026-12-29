@@ -244,6 +244,113 @@
 "fp": "analog devices|fy27 engineering united kingdom",
 "status": "skip:not-us"
 },
+"aecom:744000157714459": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|traction power",
+"status": "skip:posted-earlier"
+},
+"aecom:744000158802849": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|civil engineering student",
+"status": "skip:posted-earlier"
+},
+"aecom:744000166707619": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|engineering ii",
+"status": "skip:posted-earlier"
+},
+"aecom:744000166735427": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|rail engineering",
+"status": "skip:posted-earlier"
+},
+"aecom:744000166978565": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|design calpoly la metro",
+"status": "skip:posted-earlier"
+},
+"aecom:744000167290089": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|risk management",
+"status": "skip:posted-earlier"
+},
+"aecom:744000167449799": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|traffic engineer",
+"status": "skip:posted-earlier"
+},
+"aecom:744000167898229": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|project support",
+"status": "skip:posted-earlier"
+},
+"aecom:744000168313989": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|aviation planning",
+"status": "skip:posted-earlier"
+},
+"aecom:744000168771364": {
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|fire protection engineering",
+"status": "skip:posted-earlier"
+},
+"aecom:744000169274592": {
+"dk": "aecom|interior design|bostonmaus",
+"first": "2026-12-29T23:02Z",
+"fp": "aecom|interior design",
+"st": "MA",
+"status": "Low"
+},
+"aes:/job/US-Arlington-VA/Intern_R1064639": {
+"first": "2026-12-29T23:02Z",
+"fp": "aes|",
+"status": "skip:posted-earlier"
+},
+"aes:/job/US-Dayton-OH/Co-op---T-D-standards-Power-Systems----Fall-2027-_R1064745": {
+"first": "2026-12-29T23:02Z",
+"fp": "aes|t d standards power systems",
+"status": "skip:posted-earlier"
+},
+"aes:/job/US-Dayton-OH/Co-op---T-D-standards-Power-Systems----Fall-2027-_R1064780": {
+"first": "2026-12-29T23:02Z",
+"fp": "aes|t d standards power systems",
+"status": "skip:posted-earlier"
+},
+"aes:/job/US-Dayton-OH/Investment-Planning-Co-Op-Engineer---Fall-2027_R1064786": {
+"first": "2026-12-29T23:02Z",
+"fp": "aes|investment planning engineer",
+"status": "skip:posted-earlier"
+},
+"aes:/job/US-Dayton-OH/Investment-Planning-Co-Op-Engineer---Fall-2027_R1064787": {
+"first": "2026-12-29T23:02Z",
+"fp": "aes|investment planning engineer",
+"status": "skip:posted-earlier"
+},
+"aes:/job/US-Dayton-OH/Transmission-Planning-Engineer---Intern--Summer-2027-_R1064789": {
+"first": "2026-12-29T23:02Z",
+"fp": "aes|transmission planning engineer",
+"status": "skip:posted-earlier"
+},
+"aes:/job/US-Indianapolis-IN/Transmission-Planning-Engineer-Intern--Summer-2027-_R1064788": {
+"first": "2026-12-29T23:02Z",
+"fp": "aes|transmission planning engineer",
+"status": "skip:posted-earlier"
+},
+"aes:/job/US-Louisville-CO/Summer-Intern---Wind-Development_R1063534": {
+"first": "2026-12-29T23:02Z",
+"fp": "aes|wind development",
+"status": "skip:posted-earlier"
+},
+"airgas:/job/Tulsa-OK---Peoria---Management---Mid-South-Regional-Office/Weld-Process-Intern_R10100514": {
+"first": "2026-12-29T23:02Z",
+"fp": "airgas|weld process",
+"status": "skip:posted-earlier"
+},
+"airgas:/job/Tulsa-OK---Peoria---Management---Mid-South-Regional-Office/Weld-Process-Intern_R10100526": {
+"first": "2026-12-29T23:02Z",
+"fp": "airgas|weld process",
+"status": "skip:posted-earlier"
+},
 "airliquide:/job/Agrate-R2---TGCM---DNP/Internship---Engineer-Documentation-Trainee_R10100864": {
 "first": "2026-11-13T18:02Z",
 "fp": "air liquide|engineer documentation trainee",
@@ -271,6 +378,16 @@
 "first": "2026-11-20T11:31Z",
 "fp": "air liquide|",
 "status": "skip:not-us"
+},
+"airproducts:/job/Allentown-Pennsylvania/SUMMER-CO-OP-INTERN---Chemical-Engineering--FY-2027-_JR-2026-21955": {
+"first": "2026-12-29T23:02Z",
+"fp": "air products|chemical engineering fy",
+"status": "skip:posted-earlier"
+},
+"airproducts:/job/Allentown-Pennsylvania/Summer-Intern-Co-op-Mechanical-Engineering--2027-_JR-2026-21956": {
+"first": "2026-12-29T23:02Z",
+"fp": "air products|mechanical engineering",
+"status": "skip:posted-earlier"
 },
 "amat:/job/AustinTX/XMLNAME-2027-Summer-Mechanical-Engineer-Intern---BS-or-MS--Austin--TX-_R2630826": {
 "first": "2026-11-13T17:24Z",
@@ -1736,6 +1853,176 @@
 "fp": "bae systems|programmer analyst",
 "status": "skip:posted-earlier"
 },
+"bakerhughes:/job/DE-CELLE-BAKER-HUGHES-STRASSE-1/Intern---System-Engineering---2027--M-F-D-_R174771": {
+"first": "2026-12-29T23:02Z",
+"fp": "baker hughes|system engineering m f d",
+"status": "skip:posted-earlier"
+},
+"bakerhughes:/job/GY-Demerara-Georgetown-Tract-X-Land-of-Canaan-on-the-Eastern-Bank-of-the-Demerara-Riv/Quality-Intern---Summer-2027-Opportunities_R168916": {
+"first": "2026-12-29T23:02Z",
+"fp": "baker hughes|quality opportunities",
+"status": "skip:posted-earlier"
+},
+"bakerhughes:/job/US-CA-SHAFTER-3901-FANUCCHI-WAY/Field-Engineer-Intern---Summer-2027-Opportunities_R168901": {
+"first": "2026-12-29T23:02Z",
+"fp": "baker hughes|field engineer opportunities",
+"status": "skip:posted-earlier"
+},
+"bakerhughes:/job/US-OK-CLAREMORE-2210-E-L-ANDERSON-BLVD/Intern---Manufacturing---Summer-2027-Opportunities_R168909": {
+"first": "2026-12-29T23:02Z",
+"fp": "baker hughes|manufacturing opportunities",
+"status": "skip:posted-earlier"
+},
+"bakerhughes:/job/US-PA-CANONSBURG-400-TECHNOLOGY-DRIVE/Field-Engineering-Intern--Summer-2027-Opportunities_R169855": {
+"first": "2026-12-29T23:02Z",
+"fp": "baker hughes|field engineering opportunities",
+"status": "skip:posted-earlier"
+},
+"bakerhughes:/job/US-TX-MIDLAND-2101-MARKET-STREET/Engineering---Technology-Intern--Summer-2027-Opportunities_R168911": {
+"first": "2026-12-29T23:02Z",
+"fp": "baker hughes|engineering technology opportunities",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Greater-Seattle-Area/Summer-2027-Aerospace-Systems-Engineering-Intern---Graduate_R71435": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|aerospace systems engineering",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Greater-Seattle-Area/Summer-2027-Corporate-Development-Intern---Graduate_R71514": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|corporate development",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Greater-Seattle-Area/Summer-2027-Fluid-Systems---Propulsion-Engineering-Internship---Graduate_R71439": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|fluid systems propulsion engineering",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Greater-Seattle-Area/Summer-2027-Guidance--Navigation---Controls-Internship---Graduate_R71442": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|guidance navigation controls",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Greater-Seattle-Area/Summer-2027-Materials---Processes-Internship---Graduate_R71429": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|materials processes",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Greater-Seattle-Area/Summer-2027-Return-Internship---Graduate_R71399": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|return",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Greater-Seattle-Area/Summer-2027-Structural---Mechanical-Systems-Engineering-Internship---Graduate_R71445": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|structural mechanical systems engineering",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Huntsville-AL/Summer-2027-Manufacturing-Engineering-Internship---Graduate_R71427": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|manufacturing engineering",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Kent-WA/Summer-2027-Terawave-Product-Management-Internship---MBA_R74200": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|terawave product management mba",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Space-Coast-FL/Summer-2027-Non-Destructive-Test-Inspector---Internship_R75183": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|non destructive test inspector",
+"status": "skip:posted-earlier"
+},
+"blueorigin:/job/Van-Horn-TX/Summer-2027-Test-Engineering-Internship---Graduate_R71432": {
+"first": "2026-12-29T23:02Z",
+"fp": "blue origin|test engineering",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Arden---North-Carolina---USA/Program-Management-Intern_R2026-4004": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|management",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Arden---North-Carolina---USA/Quality-Engineering-Intern_R2026-3555": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|quality engineering",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Auburn-Hills---Michigan---USA/EPM-Support-Intern--Year-Round-_R2026-4129": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|epm support year round",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Auburn-Hills---Michigan---USA/Enterprise-Learning---Development-Intern_R2026-4469": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|enterprise learning development",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Auburn-Hills---Michigan---USA/Facilities-Intern---Corporate-Facilities--Year-Round-_R2026-4694": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|facilities corporate facilities year round",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Auburn-Hills---Michigan---USA/Global-Commodity-Intern_R2026-0340-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|global commodity",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Auburn-Hills---Michigan---USA/Government-Affairs-Intern---Year-Round_R2026-4275": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|government affairs year round",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Auburn-Hills---Michigan---USA/HRIS-Intern_R2026-4024-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|hris may start",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Auburn-Hills---Michigan---USA/Quality-Intern_R2026-4719": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|quality",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Hendersonville---North-Carolina---USA/Manufacturing-Execution-System-Intern_R2026-4400": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|manufacturing execution system",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Hendersonville---North-Carolina---USA/Operational-Excellence-Intern--Industrial-Solutions-_R2026-4234": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|operational excellence industrial solutions",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Kokomo-Technical-Center---Indiana---USA/EMC-Design-Engineer-Intern--Year-Round-_R2026-4152": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|emc design engineer year round",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Kokomo-Technical-Center---Indiana---USA/Electric-Machine-Design-Engineering-Intern_R2026-4040": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|electric machine design engineering",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Kokomo-Technical-Center---Indiana---USA/Finite-Element-Analysis-Intern_R2026-3932": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|finite element analysis",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|manufacturing process engineering year round",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Kokomo-Technical-Center---Indiana---USA/Process-Methods---Tools-Intern_R2026-3945": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|process methods tools",
+"status": "skip:posted-earlier"
+},
+"borgwarner:/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874": {
+"first": "2026-12-29T23:02Z",
+"fp": "borgwarner|engineering powdered metal manfacturing",
+"status": "skip:posted-earlier"
+},
 "bosch:744000156647809": {
 "first": "2026-11-13T17:24Z",
 "fp": "bosch|steering virtual testing vm",
@@ -1856,6 +2143,86 @@
 "st": "NY",
 "status": "Low"
 },
+"bostondynamics:/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Co-Op_R3452": {
+"first": "2026-12-29T23:02Z",
+"fp": "boston dynamics|actuation mechanical engineer",
+"status": "skip:undated"
+},
+"bostondynamics:/job/Waltham-Office-POST/Atlas-VLA-Research-Intern_R3317": {
+"first": "2026-12-29T23:02Z",
+"fp": "boston dynamics|atlas vla research",
+"status": "skip:undated"
+},
+"bostondynamics:/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562": {
+"first": "2026-12-29T23:02Z",
+"fp": "boston dynamics|manufacturing test engineer",
+"status": "skip:undated"
+},
+"bostondynamics:/job/Waltham-Office-POST/Mechanical-Engineer-Co-op--Atlas-Hardware--Head_R3489": {
+"first": "2026-12-29T23:02Z",
+"fp": "boston dynamics|mechanical engineer atlas hardware head",
+"status": "skip:undated"
+},
+"bostondynamics:/job/Waltham-Office-POST/Quality-Management-System-Intern_R3555": {
+"first": "2026-12-29T23:02Z",
+"fp": "boston dynamics|quality management system",
+"status": "skip:undated"
+},
+"bostondynamics:/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496": {
+"first": "2026-12-29T23:02Z",
+"fp": "boston dynamics|supplier development",
+"status": "skip:undated"
+},
+"bostondynamics:/job/Waltham-Office-POST/Supplier-Development-Intern_R3495": {
+"first": "2026-12-29T23:02Z",
+"fp": "boston dynamics|supplier development",
+"status": "skip:undated"
+},
+"brunswick:/job/Brownsburg-IN/Mercury-Marine--Operations-Management-Intern_JR-051585": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|mercury marine operations management",
+"status": "skip:posted-earlier"
+},
+"brunswick:/job/Fond-du-Lac-WI/Mercury-Marine--Category-Content-Management-Intern_JR-051501": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|mercury marine category content management",
+"status": "skip:posted-earlier"
+},
+"brunswick:/job/Fond-du-Lac-WI/Mercury-Marine--Industrial-Design-Intern_JR-051217": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|mercury marine industrial design",
+"status": "skip:posted-earlier"
+},
+"brunswick:/job/Fond-du-Lac-WI/Mercury-Marine--Manufacturing-Engineering-Co-op_JR-051444": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|mercury marine manufacturing engineering",
+"status": "skip:posted-earlier"
+},
+"brunswick:/job/Fond-du-Lac-WI/Mercury-Marine--Materials-Engineering-Co-op_JR-051138": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|mercury marine materials engineering",
+"status": "skip:posted-earlier"
+},
+"brunswick:/job/Fond-du-Lac-WI/Mercury-Marine--NVH-Engineering-Intern_JR-051456": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|mercury marine nvh engineering",
+"status": "skip:posted-earlier"
+},
+"brunswick:/job/Fond-du-Lac-WI/Mercury-Marine--Product-Management-Intern---Oils---Lubricants_JR-051213": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|mercury marine product management oils lubricants",
+"status": "skip:posted-earlier"
+},
+"brunswick:/job/Fond-du-Lac-WI/Mercury-Marine--Quality-Engineering-Co-op_JR-051391": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|mercury marine quality engineering",
+"status": "skip:posted-earlier"
+},
+"brunswick:/job/Fond-du-Lac-WI/Merucry-Marine--Product-Management-Intern---Parts---Accessories_JR-051142": {
+"first": "2026-12-29T23:02Z",
+"fp": "brunswick|merucry marine product management parts accessories",
+"status": "skip:posted-earlier"
+},
 "cadence:/job/MILAN/Intern-on-AMS-tool-in-Milan_R55238-2": {
 "first": "2026-11-13T18:02Z",
 "fp": "cadence university|on ams tool in milan",
@@ -1887,6 +2254,21 @@
 "first": "2026-11-18T17:31Z",
 "fp": "cadence university|r d virtuoso",
 "status": "skip:not-us"
+},
+"caterpillar:/job/Decatur-Illinois/XMLNAME-2027-Summer-Corporate-Intern--Manufacturing_R0000380454": {
+"first": "2026-12-29T23:02Z",
+"fp": "caterpillar|corporate manufacturing",
+"status": "skip:posted-earlier"
+},
+"caterpillar:/job/Peoria-Illinois/XMLNAME-2027-Summer-Corporate-Intern---Environmental--Health-and-Safety_R0000380458": {
+"first": "2026-12-29T23:02Z",
+"fp": "caterpillar|corporate environmental health and safety",
+"status": "skip:posted-earlier"
+},
+"caterpillar:/job/Rio-de-Janeiro-Rio-de-Janeiro/Intern-Engineering_R0000408149-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "caterpillar|engineering",
+"status": "skip:posted-earlier"
 },
 "celestica:1439146033": {
 "first": "2026-11-13T18:02Z",
@@ -1968,6 +2350,41 @@
 "fp": "cerebras|si pi",
 "st": "CA",
 "status": "Low"
+},
+"chemours:/job/US---DE---Newark/Chemical-Engineer-Spring-Intern_JR15102": {
+"first": "2026-12-29T23:02Z",
+"fp": "chemours|chemical engineer",
+"status": "skip:posted-earlier"
+},
+"chemours:/job/US---GA---Nahunta/Mine-Planning-Geologist-Summer-Intern_JR15190": {
+"first": "2026-12-29T23:02Z",
+"fp": "chemours|mine planning geologist",
+"status": "skip:posted-earlier"
+},
+"chemours:/job/US---NJ---Deepwater/Chemical-Engineering-Spring--Summer-Co-op_JR15223": {
+"first": "2026-12-29T23:02Z",
+"fp": "chemours|chemical engineering",
+"status": "skip:posted-earlier"
+},
+"chemours:/job/US---NJ---Deepwater/Mechanical-Engineering-Spring--Summer-Co-op_JR15224": {
+"first": "2026-12-29T23:02Z",
+"fp": "chemours|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"chemours:/job/US---Remote/Data-Visualization-Analyst-Spring-Intern_JR15000": {
+"first": "2026-12-29T23:02Z",
+"fp": "chemours|data visualization analyst",
+"status": "skip:posted-earlier"
+},
+"chemours:/job/US---TN---New-Johnsonville/Chemical-Engineering-Spring-Co-op_JR14977": {
+"first": "2026-12-29T23:02Z",
+"fp": "chemours|chemical engineering",
+"status": "skip:posted-earlier"
+},
+"chemours:/job/US---WV---Parkersburg/ChemE-Co-Op_JR15437": {
+"first": "2026-12-29T23:02Z",
+"fp": "chemours|cheme",
+"status": "skip:posted-earlier"
 },
 "ciena:/job/Atlanta/Hardware-Design-Engineer-Intern--Winter-2027-_R032096": {
 "dk": "ciena|hardware design engineer|atlanta",
@@ -2122,6 +2539,76 @@
 "first": "2026-11-13T18:02Z",
 "fp": "cisco|sustainability analyst i united states gsc gsm etr",
 "status": "Low"
+},
+"clarios:/job/United-States-Florida-Tampa/Manufacturing-Engineering-Intern---Tampa--FL--Summer-2027-_WD51689": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|manufacturing engineering tampa fl",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Illinois-Geneva/EHS-Intern---Geneva--IL--Summer-2027-_WD51484": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|ehs geneva il",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Illinois-Geneva/Engineering-Intern---Geneva--IL--Summer-2027-_WD51483": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|engineering geneva il",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Iowa-Red-Oak/Engineering-Intern---Red-Oak--IA--Summer-2027-_WD51516": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|engineering red oak ia",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Kentucky-Florence/Quality-Intern---Florence--KY--Summer-2027-_WD51292": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|quality florence ky",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Missouri-Saint-Joseph/Capital-Projects-Intern---St-Joseph--MO-DAP--Summer-2027-_WD51243-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|capital projects st joseph mo dap",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Missouri-Saint-Joseph/Engineering-Intern---St-Joseph--MO-DC--Summer-2027-_WD51695": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|engineering st joseph mo dc",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Missouri-Saint-Joseph/Operations-Intern---St-Joseph--MO-DAP--Summer-2027-_WD51527": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|operations st joseph mo dap",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Ohio-Holland/EHS-Intern---Toledo--OH--Summer-2027-_WD51207": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|ehs toledo oh",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Ohio-Holland/Engineering-Intern---Toledo--OH--Summer-2027-_WD51203": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|engineering toledo oh",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-South-Carolina-Florence/OE-Quality-Intern---Florence--SC--Summer-2027-_WD51559": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|oe quality florence sc",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Wisconsin-Milwaukee/Operations-Excellence-Intern--Summer-2027-_WD50757": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|operations excellence",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Wisconsin-Milwaukee/Product-Engineering--Modeling-Intern--Summer-2027-_WD49904": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|product engineering modeling",
+"status": "skip:posted-earlier"
+},
+"clarios:/job/United-States-Wisconsin-Milwaukee/Tech-Services-Intern--Summer-2027-_WD51267": {
+"first": "2026-12-29T23:02Z",
+"fp": "clarios|tech services",
+"status": "skip:posted-earlier"
 },
 "coherent:2015215": {
 "first": "2026-11-13T18:02Z",
@@ -2503,6 +2990,285 @@
 "st": "NY",
 "status": "Possible"
 },
+"cummins:2437604": {
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|chemical systems positions",
+"status": "skip:posted-earlier"
+},
+"cummins:2439868": {
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|ecjv mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"cummins:2439931": {
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|purchasing positions",
+"status": "skip:posted-earlier"
+},
+"cummins:2440079": {
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|ecjv electronic systems",
+"status": "skip:posted-earlier"
+},
+"cummins:2440555": {
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|corporate development position",
+"status": "skip:posted-earlier"
+},
+"cummins:2444383": {
+"dk": "cummins|electronic systems positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|electronic systems positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444384": {
+"dk": "cummins|electronic systems positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|electronic systems positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444385": {
+"dk": "cummins|environmental positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|environmental positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444386": {
+"dk": "cummins|ethics and compliance positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|ethics and compliance positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444388": {
+"dk": "cummins|general management positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|general management positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444391": {
+"dk": "cummins|health safety environment positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|health safety environment positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444398": {
+"dk": "cummins|thermal and fluid sciences engineering positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|thermal and fluid sciences engineering positions",
+"st": "IN",
+"status": "Strong"
+},
+"cummins:2444417": {
+"dk": "cummins|materials science positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|materials science positions",
+"st": "IN",
+"status": "Strong"
+},
+"cummins:2444418": {
+"dk": "cummins|materials science and engineering positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|materials science and engineering positions",
+"st": "IN",
+"status": "Strong"
+},
+"cummins:2444420": {
+"dk": "cummins|product engineering positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|product engineering positions",
+"st": "IN",
+"status": "Possible"
+},
+"cummins:2444421": {
+"dk": "cummins|product engineering positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|product engineering positions",
+"st": "IN",
+"status": "Possible"
+},
+"cummins:2444422": {
+"dk": "cummins|product functional test positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|product functional test positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444423": {
+"dk": "cummins|product functional test positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|product functional test positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444424": {
+"dk": "cummins|product systems design positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|product systems design positions",
+"st": "IN",
+"status": "Possible"
+},
+"cummins:2444425": {
+"dk": "cummins|product systems design positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|product systems design positions",
+"st": "IN",
+"status": "Possible"
+},
+"cummins:2444429": {
+"dk": "cummins|service engineering positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|service engineering positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444431": {
+"dk": "cummins|service engineering positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|service engineering positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444433": {
+"dk": "cummins|structural dynamic and acoustic systems positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|structural dynamic and acoustic systems positions",
+"st": "IN",
+"status": "Strong"
+},
+"cummins:2444434": {
+"dk": "cummins|structural dynamic and acoustic systems positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|structural dynamic and acoustic systems positions",
+"st": "IN",
+"status": "Strong"
+},
+"cummins:2444436": {
+"dk": "cummins|technical information systems positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|technical information systems positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444437": {
+"dk": "cummins|thermal and fluid sciences engineering positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|thermal and fluid sciences engineering positions",
+"st": "IN",
+"status": "Strong"
+},
+"cummins:2444439": {
+"dk": "cummins|product systems validation positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|product systems validation positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444484": {
+"dk": "cummins|product systems validation positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|product systems validation positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444486": {
+"dk": "cummins|chemical systems positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|chemical systems positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444488": {
+"dk": "cummins|technical information systems positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|technical information systems positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444497": {
+"dk": "cummins|manufacturing positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|manufacturing positions",
+"st": "IN",
+"status": "Possible"
+},
+"cummins:2444502": {
+"dk": "cummins|purchasing positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|purchasing positions",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444507": {
+"dk": "cummins|manufacturing positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|manufacturing positions",
+"st": "IN",
+"status": "Possible"
+},
+"cummins:2444511": {
+"dk": "cummins|corporate development position|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|corporate development position",
+"st": "IN",
+"status": "Low"
+},
+"cummins:2444512": {
+"dk": "cummins|quality positions|columbusinunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "cummins|quality positions",
+"st": "IN",
+"status": "Possible"
+},
+"dana:1442243700": {
+"first": "2026-12-29T23:02Z",
+"fp": "dana|engineering",
+"status": "skip:posted-earlier"
+},
+"dana:1444742600": {
+"dk": "dana|engineering|maumeeohus",
+"first": "2026-12-29T23:02Z",
+"fp": "dana|engineering",
+"st": "OH",
+"status": "skip:term:stale-description"
+},
+"dana:1446280700": {
+"dk": "dana|manufacturing engineer|ftwayneinus",
+"first": "2026-12-29T23:02Z",
+"fp": "dana|manufacturing engineer",
+"st": "IN",
+"status": "Strong"
+},
+"dana:1459570400": {
+"first": "2026-12-29T23:02Z",
+"fp": "dana|quality engineering",
+"status": "skip:posted-earlier"
+},
+"dana:1459620000": {
+"first": "2026-12-29T23:02Z",
+"fp": "dana|automation engineering",
+"status": "skip:posted-earlier"
+},
+"dana:1459626300": {
+"first": "2026-12-29T23:02Z",
+"fp": "dana|process engineering",
+"status": "skip:posted-earlier"
+},
+"dana:1459643800": {
+"first": "2026-12-29T23:02Z",
+"fp": "dana|process engineering",
+"status": "skip:posted-earlier"
+},
+"deere:137482769306": {
+"first": "2026-12-29T23:02Z",
+"fp": "john deere|electrification engineering",
+"status": "skip:posted-earlier"
+},
 "dell:297775": {
 "dk": "dell|isg product management|roundrocktxunitedstates",
 "first": "2026-12-11T23:30Z",
@@ -2525,6 +3291,46 @@
 "first": "2026-11-16T15:19Z",
 "fp": "dell|user research",
 "status": "Low"
+},
+"dow:/job/Auburn-MI-USA/Local-College-Co-op---Consumer-Solutions--Administration-_R2068017-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "dow|local college consumer solutions administration",
+"status": "skip:posted-earlier"
+},
+"dow:/job/Auburn-MI-USA/Local-College-Co-op--Analytical-Operations_R2066791": {
+"first": "2026-12-29T23:02Z",
+"fp": "dow|local college analytical operations",
+"status": "skip:posted-earlier"
+},
+"dow:/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070347": {
+"first": "2026-12-29T23:02Z",
+"fp": "dow|local college research development",
+"status": "skip:posted-earlier"
+},
+"dow:/job/Freeport-TX-USA/Local-College-Co-op--Research---Development_R2070433": {
+"first": "2026-12-29T23:02Z",
+"fp": "dow|local college research development",
+"status": "skip:posted-earlier"
+},
+"dow:/job/Midland-MI-USA/Local-College-Co-op--Infrastructure-Mapping---Data-Quality--Michigan-Operations-_R2069169": {
+"first": "2026-12-29T23:02Z",
+"fp": "dow|local college infrastructure mapping data quality michigan operations",
+"status": "skip:posted-earlier"
+},
+"dow:/job/Midland-MI-USA/Local-College-Co-op--Remediation---Restoration-Admin-Support_R2069671": {
+"first": "2026-12-29T23:02Z",
+"fp": "dow|local college remediation restoration admin support",
+"status": "skip:posted-earlier"
+},
+"dow:/job/Midland-MI-USA/XMLNAME-2026-2027-Campus-Internship---Leadership-Development-Program--MBA-_R2068990": {
+"first": "2026-12-29T23:02Z",
+"fp": "dow|campus leadership development mba",
+"status": "skip:posted-earlier"
+},
+"dow:/job/Terneuzen-NLD/Talent-Pool-for-Campus-Internship-2027---Manufacturing---Engineering_R2069018": {
+"first": "2026-12-29T23:02Z",
+"fp": "dow|talent pool for campus manufacturing engineering",
+"status": "skip:posted-earlier"
 },
 "dupont:250296W": {
 "first": "2026-11-13T18:02Z",
@@ -3150,6 +3956,46 @@
 "fp": "etched|mechanical thermal",
 "status": "Strong"
 },
+"figureai:4303098006": {
+"first": "2026-12-29T23:02Z",
+"fp": "figure ai|mechanical engineer",
+"status": "skip:posted-earlier"
+},
+"figureai:4605724006": {
+"first": "2026-12-29T23:02Z",
+"fp": "figure ai|middleware",
+"status": "skip:posted-earlier"
+},
+"figureai:4694889006": {
+"first": "2026-12-29T23:02Z",
+"fp": "figure ai|special projects",
+"status": "skip:posted-earlier"
+},
+"figureai:4726631006": {
+"first": "2026-12-29T23:02Z",
+"fp": "figure ai|integration test mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"figureai:4736285006": {
+"first": "2026-12-29T23:02Z",
+"fp": "figure ai|systems integration engineer",
+"status": "skip:posted-earlier"
+},
+"figureai:4736955006": {
+"first": "2026-12-29T23:02Z",
+"fp": "figure ai|developer productivity",
+"status": "skip:posted-earlier"
+},
+"figureai:4736958006": {
+"first": "2026-12-29T23:02Z",
+"fp": "figure ai|test automation",
+"status": "skip:posted-earlier"
+},
+"figureai:4736967006": {
+"first": "2026-12-29T23:02Z",
+"fp": "figure ai|middleware",
+"status": "skip:posted-earlier"
+},
 "flex:/job/USA-NH-Hollis/Mechanical-Engineering-Co-op_WD226382": {
 "first": "2026-11-13T18:02Z",
 "fp": "flex|mechanical engineering",
@@ -3316,6 +4162,216 @@
 "fp": "ge appliances|interaction design year long",
 "st": "KY",
 "status": "Possible"
+},
+"generac:/job/North-Billerica-MA---USA/Mechanical-Design-Engineering-Intern_JR14679": {
+"first": "2026-12-29T23:02Z",
+"fp": "generac|mechanical design engineering",
+"status": "skip:posted-earlier"
+},
+"generac:/job/Pewaukee-WI---USA/Consumer-Experience-Program-Coordinator-Intern_JR17204": {
+"first": "2026-12-29T23:02Z",
+"fp": "generac|consumer experience coordinator",
+"status": "skip:posted-earlier"
+},
+"generac:/job/Santa-Monica-CA----USA/Lab-Technician-Intern_JR14695": {
+"first": "2026-12-29T23:02Z",
+"fp": "generac|lab technician",
+"status": "skip:posted-earlier"
+},
+"generac:/job/Trenton-SC---USA/Operations-Engineering-Intern_JR19046": {
+"first": "2026-12-29T23:02Z",
+"fp": "generac|operations engineering",
+"status": "skip:posted-earlier"
+},
+"generac:/job/Trenton-SC---USA/Operations-Intern_JR19048-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "generac|operations training development",
+"status": "skip:posted-earlier"
+},
+"generac:/job/Waukesha-WI---USA/Industrial-Design-Intern_JR15337": {
+"first": "2026-12-29T23:02Z",
+"fp": "generac|industrial design",
+"status": "skip:posted-earlier"
+},
+"generac:/job/Waukesha-WI---USA/Intern-Engineering_JR16473": {
+"first": "2026-12-29T23:02Z",
+"fp": "generac|engineering",
+"status": "skip:posted-earlier"
+},
+"generac:/job/Waukesha-WI---USA/XMLNAME-2027-Summer-Intern-Digital-Manufacturing-Engineering_JR16255": {
+"first": "2026-12-29T23:02Z",
+"fp": "generac|digital manufacturing engineering",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Bangor/GE-Vernova-Gas-Power-Supply-Chain---Manufacturing--Internship-Co-op---SPRING-SUMMER-2027--Bangor--Maine--6_R5056308-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova gas power supply chain manufacturing bangor maine",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Beirut/Services-Internship---Engineering-1_R5058534-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|services engineering 1",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-3": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova agi grid foundational models",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Bellevue/GE-Vernova---Power-Systems-Intern---Summer-2027_R5050148-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova power systems",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova project engineer",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050026-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova project engineer",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Berlin/Working-Student---Internship--f-m-d----Service-Engineering_R5057880-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|working student f m d service engineering",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Bucharest/Manufacturing-Internship_R5036796-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|manufacturing",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Budapest-HU-26/Digital-Technology-Development-Program-Intern_R5061039": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|digital technology development",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Budapest-HU-26/Reporting-Intern_R5060943-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|reporting",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Carrara/Material-Specialist---Internship_R5050982-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|material specialist",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova lean manufacturing engineering",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Clearwater/GE-Vernova-Manufacturing-Engineer-Intern---Summer-2027_R5059246-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova manufacturing engineer",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Erbil/Services-Internship_R5058537-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|services",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Findlay-Township/PCS-Application-Engineering-Co-Op-Intern---Summer-2027_R5050417-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|pcs application engineering",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Findlay-Township/Spring-Co-Op-Intern_R5052922-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|power conversion and storage solutions jan may",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Greenville/GE-Vernova-Gas-Power-Greenville-Manufacturing-Summer-2027-Internship_R5061397-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova gas power greenville manufacturing",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Greenville/GE-Vernova-Materials-Management-Internship---Summer-2027_R5058568-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova materials management",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Houston/GE-Vernova-Licensing-Team-Intern---Summer-2027_R5057806": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova licensing team",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Madrid/Cost-Modeling-Intern_R5062173": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|cost modeling",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Markham/GE-Vernova-Nuclear-EHS-Intern---12-month-co-op_R5055380-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova nuclear ehs 12 month",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Niskayuna/GE-Vernova-Advanced-Research---Summer-2027-Research-Program-Internship--Master-s-Level-_R5053037-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova advanced research research level",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova advanced research fellow materials coating modeling",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Power-Systems--Electric-Machines---High-Voltage---Summer-2027_R5051974-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova advanced research fellow power systems electric machines high voltage",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Queretaro/Grid-Eletrical-Control-Intern_R5048442-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|grid eletrical control",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-3": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova technical field advisor",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Engineering-Summer-Fall-Co-Op--6-12-months-_R5062511-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova schenectady manufacturing engineering 6 12 months",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Internship---Summer-2027_R5052674-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova schenectady manufacturing",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Schenectady/GE-Vernova--Gas-Power-Field-Engineering-Intern-Summer-2027_R5062024-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova gas power field engineering",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Schenectady/GE-Vernova-Materials-Lean-Internship---Summer-2027_R5059628-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|ge vernova materials lean",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Schenectady/GEV-Cores-and-Castings-Materials-Internship---2027_R5059557-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|gev cores and castings materials",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|product management leadership",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Schenectady/SUMMER-INTERN-CORES-AND-CASTINGS---2_R5061806-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|cores and castings 2",
+"status": "skip:posted-earlier"
+},
+"gevernova:/job/Washington-DC/Decarbonization-Analyst-Intern---Scope-3-Category-11---SBTi_R5061206-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "ge vernova|decarbonization analyst scope 3 category 11 sbti",
+"status": "skip:posted-earlier"
 },
 "globalfoundries:/job/IND---Karnataka---Bengaluru---North/Intern---Fab-Engineering_JR-2404025": {
 "first": "2026-11-13T17:24Z",
@@ -3813,6 +4869,201 @@
 "fp": "globalfoundries|us advanced manufacturing equipment engineering sophomore",
 "status": "Strong"
 },
+"gm:/job/Arlington-Texas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Controls-Engineer_JR-202618844": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing controls engineer",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-Op---Manufacturing-Controls-Engineer_JR-202618863": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing controls engineer",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Buffalo-New-York-United-States-of-America/XMLNAME-2027-Co-op---Mechanical-Engineer_JR-202619290": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|mechanical engineer",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Flint-Michigan-United-States-of-America/XMLNAME-2027-Co-op---Manufacturing-Industrial-Engineering_JR-202619464": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing industrial engineering",
+"status": "skip:posted-earlier"
+},
+"gm:/job/GM-Global-Technical-Center---Cole-Engineering-Center-Podium/XMLNAME-2027-Summer-Intern---Warehouse-Operations-Intern_JR-202619684": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|warehouse operations",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Kansas-City-Kansas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Tool-and-Die_JR-202619470": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing tool and die",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Lake-Orion-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Weld-Engineer_JR-202619474": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing weld engineer",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Lockport-New-York-United-States-of-America/XMLNAME-2027-Manufacturing-Intern---University-of-Buffalo_JR-202623880-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing university of buffalo",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Rochester-New-York-United-States-of-America/XMLNAME-2027-Co-Op-Student---Manufacturing-Quality-Engineer_JR-202619309": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|student manufacturing quality engineer",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Saginaw-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Supply-Chain_JR-202619467": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing supply chain",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Spring-Hill-Tennessee-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Industrial-Engineer-_JR-202619456": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing industrial engineer",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|product management vehicle autonomy or mba",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Toledo-Ohio-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Metallurgist_JR-202619481": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|manufacturing metallurgist",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Cybersecurity-Education---Awareness-Program-Intern_JR-202624606": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|cybersecurity education awareness",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and developement display optical simulation",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Computational-Materials-Science--Continuum-Scales-and-Materials-Discovery_JR-202621642": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and development computational materials science continuum scales and materials discovery",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and development connected experience and agentic systems research",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Defense-Lab-Modeling-and-Simulation_JR-202621729": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and development defense lab modeling and simulation",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---EPSR-Lab_JR-202623300": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and development epsr lab",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Magnetic-Materials_JR-202621629": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and development magnetic materials",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Physical-Metallurgist--Steels-_JR-202621636": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and development physical metallurgist steels",
+"status": "skip:posted-earlier"
+},
+"gm:/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---System-Safety_JR-202621736": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and development system safety",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Anoka-Minnesota-USA/CNC-Machine-Mechanic-Intern_R0023183": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|cnc machine mechanic",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Anoka-Minnesota-USA/Machinist-Intern_R0023758": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|machinist",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Anoka-Minnesota-USA/Machinist-intern_R0023360": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|machinist",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Anoka-Minnesota-USA/Manufacturing-Engineering-Co-op--May---December-2027-_R0023613": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|manufacturing engineering may december",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Dayton-Minnesota-USA-French-Lake/CRM-Intern_R0023515-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|crm",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Dayton-Minnesota-USA-French-Lake/Manufacturing-Engineering-Intern_R0023564": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|manufacturing engineering",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Dayton-Minnesota-USA/CNC-Machine-Mechanic-Intern_R0023683": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|cnc machine mechanic",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Dayton-Minnesota-USA/Engineering-Technician-Intern_R0024145": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|engineering technician",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Dayton-Minnesota-USA/Manufacturing-Engineering-Co-Op_R0023506": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|manufacturing engineering may december",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Dexter-Michigan-USA/Application-Engineering-Intern_R0023513": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|application engineering",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Erie-Pennsylvania-USA/Manufacturing-Engineering-Intern_R0023592": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|manufacturing engineering",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Erie-Pennsylvania-USA/Mechanical-Engineering-Intern_R0023550": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Flagstaff-Arizona-USA/Mechanical-Engineering-Intern_R0023604": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering--Operational-Technology--Co-op--January---August-2027-_R0023574": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|manufacturing operation technology may december",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Rogers-Minnesota-USA-David-Koch-Center/Manufacturing-Engineering-Co-Op_R0023504": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|manufacturing engineering may december",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Rogers-Minnesota-USA-David-Koch-Center/Quality-Engineering-Co-op--January---August-2027-_R0023573": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|quality engineering",
+"status": "skip:posted-earlier"
+},
+"graco:/job/Sioux-Falls-South-Dakota-USA/Maintenance-Mechanic-Intern---Summer-2027_R0023587": {
+"first": "2026-12-29T23:02Z",
+"fp": "graco|maintenance mechanic",
+"status": "skip:posted-earlier"
+},
 "graphcore-ec:8857398002": {
 "first": "2026-11-13T18:02Z",
 "fp": "graphcore early careers|knowledge management and training project",
@@ -3822,6 +5073,11 @@
 "first": "2026-11-13T18:02Z",
 "fp": "graphcore|knowledge management and training project",
 "status": "Low"
+},
+"hbfuller:/job/St-Paul-Minnesota-USA/Demand-Planning-Intern_R26_0000002156-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "h b fuller|demand planning",
+"status": "skip:posted-earlier"
 },
 "hemlock:1450621600": {
 "dk": "hemlock|manufacturing systems software developer|",
@@ -4626,6 +5882,27 @@
 "first": "2026-11-13T17:24Z",
 "fp": "jabil|safety coordinator",
 "status": "skip:not-us"
+},
+"jobright:6adfdc6a9a8c91d5c358a128": {
+"dk": "jacobs|water engineering|cincinnatiohunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "jacobs|water engineering",
+"st": "OH",
+"status": "Low"
+},
+"jobright:6afc64ab07bef169f5000cb9": {
+"dk": "bae systems|quality engineering iii san diego ca|sandiegocaunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "bae systems|quality engineering iii san diego ca",
+"st": "CA",
+"status": "Low"
+},
+"jobright:6b34089dcf95b79b8de64d25": {
+"dk": "general atomics aeronautical systems|mechanical engineer|huntsvillealunitedstates",
+"first": "2026-12-29T23:02Z",
+"fp": "general atomics aeronautical systems|mechanical engineer",
+"st": "AL",
+"status": "Possible"
 },
 "keysight:53211": {
 "first": "2026-11-13T18:02Z",
@@ -5482,6 +6759,11 @@
 "fp": "kla|human resource",
 "status": "Possible"
 },
+"kodak:1460327900": {
+"first": "2026-12-29T23:02Z",
+"fp": "kodak|r d formulation and materials",
+"status": "skip:posted-earlier"
+},
 "lam:1099554542790": {
 "first": "2026-11-13T18:02Z",
 "fp": "lam research|process engineering",
@@ -5698,10 +6980,207 @@
 "fp": "littelfuse|ehs",
 "status": "skip:not-us"
 },
+"lockheed:996476828877": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|aviation management",
+"status": "skip:posted-earlier"
+},
+"lockheed:996477028575": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|reliability engineer n5",
+"status": "skip:posted-earlier"
+},
+"lockheed:996477103414": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|technical engineering",
+"status": "skip:posted-earlier"
+},
+"lockheed:996477358272": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|flight test engineering",
+"status": "skip:posted-earlier"
+},
+"lockheed:996477501057": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|multifunctional is analyst",
+"status": "skip:posted-earlier"
+},
+"lockheed:996477700774": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|subcontract administrator",
+"status": "skip:posted-earlier"
+},
+"lockheed:996477727966": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|college student technical",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478131488": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|engineering",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478247774": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|systems engineer design",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478257452": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|systems engineer integration test",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478264480": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|mechanical engineer",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478265895": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|college student technical",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478360403": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|engineering",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478363429": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|project engineering",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478382525": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|systems engineer modeling simulation",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478382779": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|contracts mgmt asc",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478384815": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|contracts",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478412396": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|computer vision",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478460152": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|materials and process engineering",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478573697": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|systems safety engineer",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478604924": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|systems engineer",
+"status": "skip:posted-earlier"
+},
+"lockheed:996478691749": {
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|ndt engineering",
+"status": "skip:posted-earlier"
+},
 "logitech:/job/Offsite---USA---NY---Metro/Social-Commerce-Intern_146689": {
 "first": "2026-11-13T17:24Z",
 "fp": "logitech|social commerce",
 "status": "Low"
+},
+"lubrizol:1431424500": {
+"dk": "lubrizol|mechanical test engineering|wickliffeohus",
+"first": "2026-12-29T23:02Z",
+"fp": "lubrizol|mechanical test engineering",
+"st": "OH",
+"status": "Possible"
+},
+"lucid:5290790007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|adas systems",
+"status": "skip:posted-earlier"
+},
+"lucid:5290796007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|adas platform tools",
+"status": "skip:posted-earlier"
+},
+"lucid:5290815007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|ame tech developmnent",
+"status": "skip:posted-earlier"
+},
+"lucid:5290820007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|ame vehicle ext",
+"status": "skip:posted-earlier"
+},
+"lucid:5290822007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|ame powertrain",
+"status": "skip:posted-earlier"
+},
+"lucid:5290844007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|automotive interior design",
+"status": "skip:posted-earlier"
+},
+"lucid:5290848007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|exterior design",
+"status": "skip:posted-earlier"
+},
+"lucid:5290899007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|vehicle motion controls engineer",
+"status": "skip:posted-earlier"
+},
+"lucid:5290915007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|simulation virtualization engineer",
+"status": "skip:posted-earlier"
+},
+"lucid:5290917007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|ota test and validation automation",
+"status": "skip:posted-earlier"
+},
+"lucid:5290937007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|infotainment sw validation automation",
+"status": "skip:posted-earlier"
+},
+"lucid:5306660007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|fleet operations",
+"status": "skip:posted-earlier"
+},
+"lucid:5306687007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|project management reporting",
+"status": "skip:posted-earlier"
+},
+"lucid:5306691007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|pmo strategic projects",
+"status": "skip:posted-earlier"
+},
+"lucid:5306844007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|salesforce engineer",
+"status": "skip:posted-earlier"
+},
+"lucid:5321001007": {
+"first": "2026-12-29T23:02Z",
+"fp": "lucid motors|supplier industrialization engineer",
+"status": "skip:posted-earlier"
 },
 "lumentum:/job/USA---CA---San-Jose-Ridder/Internship---Mechanical-Engineer_20261465": {
 "first": "2026-11-13T18:02Z",
@@ -5799,6 +7278,21 @@
 "first": "2026-11-13T17:24Z",
 "fp": "marvell|ic validation engineer",
 "status": "Low"
+},
+"medtronic:/job/Cape-Town-Western-Cape-South-Africa/Clinical-Technologist-Intern---Cardiovascular_R77958": {
+"first": "2026-12-29T23:02Z",
+"fp": "medtronic|clinical technologist cardiovascular",
+"status": "skip:posted-earlier"
+},
+"medtronic:/job/Minneapolis-Minnesota-United-States-of-America/Summer-2027-Corporate-Development-Intern--MBA-_R79679-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "medtronic|corporate development mba",
+"status": "skip:posted-earlier"
+},
+"medtronic:/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "medtronic|associate clinical experience ace",
+"status": "skip:posted-earlier"
 },
 "microchip:/job/AZ---Chandler/Intern-Engineering--HPS-_R4958-26": {
 "dk": "microchip|engineering hps|azchandler",
@@ -6600,6 +8094,11 @@
 "st": "CA",
 "status": "Low"
 },
+"mosaic:/job/Virtual---US/Co-op-Student-Admin_65109": {
+"first": "2026-12-29T23:02Z",
+"fp": "mosaic|mosaic biosciences agronomy",
+"status": "skip:posted-earlier"
+},
 "nintendo:4417163009": {
 "first": "2026-11-13T18:02Z",
 "fp": "nintendo|retail category management",
@@ -6793,6 +8292,36 @@
 "first": "2026-12-18T17:30Z",
 "fp": "nokia infinera|bell labs rfic design",
 "status": "Low"
+},
+"nordson:/job/USA---Colorado---Loveland/Tooling-Engineering-Intern_REQ52725": {
+"first": "2026-12-29T23:02Z",
+"fp": "nordson|tooling engineering",
+"status": "skip:posted-earlier"
+},
+"nordson:/job/USA---Florida---St-Petersburg/Manufacturing-Engineer-Intern_REQ53120": {
+"first": "2026-12-29T23:02Z",
+"fp": "nordson|manufacturing engineer",
+"status": "skip:posted-earlier"
+},
+"nordson:/job/USA---New-Hampshire---Salem/Manufacturing-Engineering-Intern_REQ53029": {
+"first": "2026-12-29T23:02Z",
+"fp": "nordson|manufacturing engineering",
+"status": "skip:posted-earlier"
+},
+"nordson:/job/USA---Ohio---Westlake/ETS---Platform-Engineering-Intern_REQ52821": {
+"first": "2026-12-29T23:02Z",
+"fp": "nordson|ets platform engineering",
+"status": "skip:posted-earlier"
+},
+"nordson:/job/USA---Rhode-Island---East-Providence/Intern--Mechanical-Engineering-_REQ52997": {
+"first": "2026-12-29T23:02Z",
+"fp": "nordson|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"nordson:/job/USA---South-Carolina---Clinton/Manufacturing-Engineer-Intern_REQ53354": {
+"first": "2026-12-29T23:02Z",
+"fp": "nordson|manufacturing engineer",
+"status": "skip:posted-earlier"
 },
 "northrop:/job/United-States-Alabama-Huntsville/SkillBridge-Internship-Program-is-seeking-our-exceptional-enlisted-military-talent-to-join-us-as-a-Systems-Engineer---2_R10260427": {
 "dk": "northrop grumman|skillbridge systems engineer 2|unitedstatesalabamahunts",
@@ -7633,6 +9162,168 @@
 "fp": "onto innovation|mechanical systems engineer",
 "status": "Strong"
 },
+"paccar:1449527033": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|advanced manufacturing engineer",
+"status": "skip:posted-earlier"
+},
+"paccar:1453574133": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|field service liaison",
+"status": "skip:posted-earlier"
+},
+"paccar:1453578933": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|national accounts fleet service",
+"status": "skip:posted-earlier"
+},
+"paccar:1454789133": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|manufacturing engineer",
+"status": "skip:posted-earlier"
+},
+"paccar:1454790933": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|medical admin",
+"status": "skip:posted-earlier"
+},
+"paccar:1454819033": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|environmental engineering",
+"status": "skip:posted-earlier"
+},
+"paccar:1454819833": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|facilities",
+"status": "skip:posted-earlier"
+},
+"paccar:1454838133": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|safety",
+"status": "skip:posted-earlier"
+},
+"paccar:1454889533": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|materials planner",
+"status": "skip:posted-earlier"
+},
+"paccar:1455314733": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|liaison engineer",
+"status": "skip:posted-earlier"
+},
+"paccar:1455315033": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|design engineer",
+"status": "skip:posted-earlier"
+},
+"paccar:1455609733": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|controls engineer",
+"status": "skip:posted-earlier"
+},
+"paccar:1455714933": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|quality",
+"status": "skip:posted-earlier"
+},
+"paccar:1456135133": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|material planning material handling mss",
+"status": "skip:posted-earlier"
+},
+"paccar:1456137633": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|technical support analyst",
+"status": "skip:posted-earlier"
+},
+"paccar:1456138333": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|data engineering",
+"status": "skip:posted-earlier"
+},
+"paccar:1456162633": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|resident engineer",
+"status": "skip:posted-earlier"
+},
+"paccar:1456196433": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|operations management 1",
+"status": "skip:posted-earlier"
+},
+"paccar:1456499133": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|maintenance",
+"status": "skip:posted-earlier"
+},
+"paccar:1457286233": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|manufacturing engineering data analytics",
+"status": "skip:posted-earlier"
+},
+"paccar:1457573433": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|facilities mro information systems",
+"status": "skip:posted-earlier"
+},
+"paccar:1458997133": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|reman material",
+"status": "skip:posted-earlier"
+},
+"paccar:1459041733": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|reman quality system",
+"status": "skip:posted-earlier"
+},
+"paccar:1461904333": {
+"dk": "paccar|thermal management technician|mountvernonwaus",
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|thermal management technician",
+"st": "WA",
+"status": "Strong"
+},
+"paccar:1463131333": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|control systems test engineering",
+"status": "skip:posted-earlier"
+},
+"paccar:1463635333": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|corporate purchasing",
+"status": "skip:posted-earlier"
+},
+"paccar:1464001533": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|vehicle validation engineer",
+"status": "skip:posted-earlier"
+},
+"paccar:1464372233": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|materials analysis",
+"status": "skip:posted-earlier"
+},
+"paccar:1464397233": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|product market intelligence",
+"status": "skip:posted-earlier"
+},
+"paccar:1464398533": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|structural and dynamics cae engineer",
+"status": "skip:posted-earlier"
+},
+"paccar:1466947733": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|advanced mobility tech engineering",
+"status": "skip:posted-earlier"
+},
+"paccar:1467043833": {
+"first": "2026-12-29T23:02Z",
+"fp": "paccar|vehicle integration validation",
+"status": "skip:posted-earlier"
+},
 "panasonic:50741": {
 "first": "2026-11-20T19:31Z",
 "fp": "panasonic north america|test engineering",
@@ -7728,12 +9419,37 @@
 "st": "NJ",
 "status": "Low"
 },
+"phillips66:1421689900": {
+"first": "2026-12-29T23:02Z",
+"fp": "phillips 66|technical mechanical technician",
+"status": "skip:undated"
+},
+"phillips66:1434391200": {
+"first": "2026-12-29T23:02Z",
+"fp": "phillips 66|university mba",
+"status": "skip:undated"
+},
 "polar:/job/Bloomington-MN-USA/Project-Management-Intern_R3834": {
 "dk": "polar|project management|bloomingtonmnusa",
 "first": "2026-11-24T16:01Z",
 "fp": "polar|project management",
 "st": "MN",
 "status": "Low"
+},
+"polaris:/job/Medina-MN-USA/Sculpting-Intern_R31550": {
+"first": "2026-12-29T23:02Z",
+"fp": "polaris|sculpting",
+"status": "skip:posted-earlier"
+},
+"polaris:/job/Medina-MN-USA/Transportation-Industrial-Design-Intern_R31551": {
+"first": "2026-12-29T23:02Z",
+"fp": "polaris|transportation industrial design",
+"status": "skip:posted-earlier"
+},
+"polaris:/job/Novi-MI-USA/Digital-Product-Design-Intern_R31548": {
+"first": "2026-12-29T23:02Z",
+"fp": "polaris|digital product design",
+"status": "skip:posted-earlier"
 },
 "qnity:250032W": {
 "first": "2026-11-13T18:02Z",
@@ -7800,6 +9516,91 @@
 "fp": "qualcomm|modular engineering",
 "status": "Low"
 },
+"redwood:6285969004": {
+"first": "2026-12-29T23:02Z",
+"fp": "redwood materials|power systems",
+"status": "skip:posted-earlier"
+},
+"regent:068d624a-7ff2-4023-b98c-0de32a84a03a": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|quality",
+"status": "skip:posted-earlier"
+},
+"regent:08ac6d73-7187-425d-b204-f2f62f60c0c6": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|design",
+"status": "skip:posted-earlier"
+},
+"regent:0c5d1546-fe85-400b-9b6e-834f96f89130": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|hydrodynamics engineering",
+"status": "skip:posted-earlier"
+},
+"regent:1197920e-95f8-42e9-b4a6-1c40ec7137bd": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|composite structures engineering",
+"status": "skip:posted-earlier"
+},
+"regent:2b98602b-2060-45c7-a916-ae7ca9656fd3": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|radar signal processing",
+"status": "skip:posted-earlier"
+},
+"regent:6b044f00-b7e8-4141-8cd8-2d77fa40eea0": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|guidance navigation and control gnc",
+"status": "skip:posted-earlier"
+},
+"regent:6e880bc1-e111-47ce-962e-8253767a58e7": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|manufacturing engineering",
+"status": "skip:posted-earlier"
+},
+"regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|mass properties engineering",
+"status": "skip:posted-earlier"
+},
+"regent:8c76e568-34ce-49d0-ade8-fcc6bdf656cf": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|state estimation",
+"status": "skip:posted-earlier"
+},
+"regent:9cdc5628-fa73-4c8a-9aac-7a7399153a5b": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|performance",
+"status": "skip:posted-earlier"
+},
+"regent:9e314bda-fce1-444b-9874-bacd332880f9": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|test engineering",
+"status": "skip:posted-earlier"
+},
+"regent:bca4be90-229d-49c4-8424-44a15dd72b1c": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|modeling simulation",
+"status": "skip:posted-earlier"
+},
+"regent:ddde6e0f-38ba-4e95-abff-eceb8a79a4d3": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|energy storage system ess",
+"status": "skip:posted-earlier"
+},
+"regent:eb8397a4-ec2a-4287-bda1-6db4bbf821cf": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|management",
+"status": "skip:posted-earlier"
+},
+"regent:eec58f59-934a-4426-95b1-312fa5d9f7c2": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|electric propulsion unit epu",
+"status": "skip:posted-earlier"
+},
+"regent:f2a3c474-c7e6-47b5-bf78-1ebbf3298526": {
+"first": "2026-12-29T23:02Z",
+"fp": "regent|human factors",
+"status": "skip:posted-earlier"
+},
 "renesas:744000160632739": {
 "dk": "renesas electronics|validation|sanjosecaliforniaus",
 "first": "2026-11-13T17:24Z",
@@ -7864,6 +9665,86 @@
 "fp": "renesas electronics|application engineering",
 "st": "FL",
 "status": "Low"
+},
+"rockwell-early:/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|consulting analyst lcs",
+"status": "skip:posted-earlier"
+},
+"rockwell-early:/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|mechanical design engineer",
+"status": "skip:posted-earlier"
+},
+"rockwell-early:/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--Jan---July-2027-_R26-6638": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|hardware development engineer jan july",
+"status": "skip:posted-earlier"
+},
+"rockwell-early:/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--June---Dec-2027-_R26-6891": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|hardware development engineer june dec",
+"status": "skip:posted-earlier"
+},
+"rockwell-early:/job/Mayfield-Heights-Ohio-United-States/Intern--Hardware-Development-Engineer--May---Aug-2027-_R26-6892-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|hardware development engineer may aug",
+"status": "skip:posted-earlier"
+},
+"rockwell-early:/job/Mequon-Wisconsin-United-States/Intern--Digital-Client_R26-7261": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|product management digital",
+"status": "skip:posted-earlier"
+},
+"rockwell-early:/job/Mequon-Wisconsin-United-States/Intern--Mechatronics---Electromagnetics_R26-8372-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|mechatronics electromagnetics",
+"status": "skip:posted-earlier"
+},
+"rockwell-early:/job/Milwaukee-Wisconsin-United-States/Intern--Test-Engineering--Milwaukee--WI-_R26-7553": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|test engineering milwaukee wi",
+"status": "skip:posted-earlier"
+},
+"rockwell:/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|consulting analyst lcs",
+"status": "skip:posted-earlier"
+},
+"rockwell:/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|mechanical design engineer",
+"status": "skip:posted-earlier"
+},
+"rockwell:/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--Jan---July-2027-_R26-6638-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|hardware development engineer jan july",
+"status": "skip:posted-earlier"
+},
+"rockwell:/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--June---Dec-2027-_R26-6891-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|hardware development engineer june dec",
+"status": "skip:posted-earlier"
+},
+"rockwell:/job/Mayfield-Heights-Ohio-United-States/Intern--Hardware-Development-Engineer--May---Aug-2027-_R26-6892-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|hardware development engineer may aug",
+"status": "skip:posted-earlier"
+},
+"rockwell:/job/Mequon-Wisconsin-United-States/Intern--Mechatronics---Electromagnetics_R26-8372-2": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|mechatronics electromagnetics",
+"status": "skip:posted-earlier"
+},
+"rockwell:/job/Milwaukee-Wisconsin-United-States/Development-Technician-Student-Intern_R26-8420": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|development technician student",
+"status": "skip:posted-earlier"
+},
+"rockwell:/job/Milwaukee-Wisconsin-United-States/Intern--Test-Engineering--Milwaukee--WI-_R26-7553-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "rockwell automation|test engineering milwaukee wi",
+"status": "skip:posted-earlier"
 },
 "rtx:/job/CA-ON-MIDLAND-450--450-Leitz-Rd--BLDG-450/A-T-Co-op-Student_01878711": {
 "dk": "rtx raytheon|a t student|caonmidlandleitzrdbldg",
@@ -8488,6 +10369,56 @@
 "fp": "samsung|ecom fulfillment final mile",
 "status": "Low"
 },
+"sbd:/job/Towson-MD-United-States/Design-To-Value-Engineering-Intern---Summer-2027_REQ-1000052535": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|design to value engineering",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Towson-MD-United-States/Engineering-Intern--CAE-and-Materials---Summer-2027_REQ-1000052586": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|engineering materials",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Towson-MD-United-States/Engineering-Intern--Prototyping---Summer-2027_REQ-1000052890": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|engineering prototyping",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Towson-MD-United-States/Industrial-Design-Engineering-Intern---Summer-2027_REQ-1000052666": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|industrial design engineering",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Towson-MD-United-States/PMO-Engineering-Intern---Summer-2027_REQ-1000052705": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|pmo engineering",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Towson-MD-United-States/Packaging-Engineering-Intern---Summer-2027_REQ-1000052823": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|packaging engineering",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Towson-MD-United-States/Packaging-Science-Engineering-Intern--Graphics-Graphic-Design---Summer-2027_REQ-1000052821": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|packaging science engineering graphics graphic design",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Valley-City-OH-United-States/Engineering-Co-Op--Summer-and-Fall-2027_REQ-1000052850": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|engineering and",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Valley-City-OH-United-States/Engineering-Intern--Industrial-Design-3D-Surfacing---Summer-2027_REQ-1000052712": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|engineering industrial design 3d surfacing",
+"status": "skip:posted-earlier"
+},
+"sbd:/job/Valley-City-OH-United-States/Engineering-Intern--Manuals-Tech-Writer-Team---Summer-2027_REQ-1000052836": {
+"first": "2026-12-29T23:02Z",
+"fp": "stanley black and decker|manuals tech writer",
+"status": "skip:posted-earlier"
+},
 "seagate:1442397800": {
 "first": "2026-11-21T15:31Z",
 "fp": "seagate|head disk mechanical",
@@ -8895,6 +10826,41 @@
 "st": "MA",
 "status": "Low"
 },
+"sherwin:2625171": {
+"first": "2026-12-29T23:02Z",
+"fp": "sherwin williams|engineering morrow ga",
+"status": "skip:posted-earlier"
+},
+"sherwin:2625175": {
+"first": "2026-12-29T23:02Z",
+"fp": "sherwin williams|engineering portland or",
+"status": "skip:posted-earlier"
+},
+"sherwin:2625178": {
+"first": "2026-12-29T23:02Z",
+"fp": "sherwin williams|engineering richmond ky",
+"status": "skip:posted-earlier"
+},
+"siemens:519075": {
+"first": "2026-12-29T23:02Z",
+"fp": "siemens|rail signalling 3 months",
+"status": "skip:undated"
+},
+"siemens:528877": {
+"first": "2026-12-29T23:02Z",
+"fp": "siemens|strategic student learning amp development gscs",
+"status": "skip:undated"
+},
+"siemens:532911": {
+"first": "2026-12-29T23:02Z",
+"fp": "siemens|proposal specialist",
+"status": "skip:undated"
+},
+"siemens:533653": {
+"first": "2026-12-29T23:02Z",
+"fp": "siemens|commercial project management tamayouz",
+"status": "skip:undated"
+},
 "silabs:/job/Austin/Summer-2027-Internships----Design-Engineering_21049-1": {
 "first": "2026-11-13T18:02Z",
 "fp": "silicon labs|internships design engineering",
@@ -8994,6 +10960,18 @@
 "fp": "seagate|gpu accelerated atomistic magnetic modeling",
 "status": "Low"
 },
+"simplify:0e10f751-04c0-4a44-a927-ae68435243ed": {
+"first": "2026-12-29T23:02Z",
+"fp": "veolia|manufacturing software engineer",
+"status": "skip:posted-earlier"
+},
+"simplify:127c3479-03b7-43a6-93cf-e6a2e79ae1a0": {
+"dk": "siemens|cross domain manufacturing systems engineering t i|detroitmiwilsonvilleor",
+"first": "2026-12-29T23:02Z",
+"fp": "siemens|cross domain manufacturing systems engineering t i",
+"st": "MI",
+"status": "Possible"
+},
 "simplify:1587a983-59cb-4947-9552-29cfd8946be4": {
 "dk": "ayar labs|optical packaging optical validation statistical analysis|sanjoseca",
 "first": "2026-12-26T12:00Z",
@@ -9080,6 +11058,11 @@
 "st": "MA",
 "status": "Low"
 },
+"simplify:3fb5fd25-e80b-4554-8870-aba2744c5b83": {
+"first": "2026-12-29T23:02Z",
+"fp": "nuro|scenario reconstruction",
+"status": "skip:posted-earlier"
+},
 "simplify:42828f60-4e94-49ac-9c56-a0d2ef5bbfe7": {
 "dk": "applied materials|systems engineering optics|santaclaraca",
 "first": "2026-12-05T00:33Z",
@@ -9132,6 +11115,13 @@
 "first": "2026-11-21T16:31Z",
 "fp": "littelfuse|r d engineering",
 "status": "Low"
+},
+"simplify:57039d7d-2bc1-4c7c-a52a-f64968e71c3b": {
+"dk": "lockheed martin|electrical engineer electronics rms manufacturing|orlandofl",
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|electrical engineer electronics rms manufacturing",
+"st": "FL",
+"status": "Possible"
 },
 "simplify:5c2594d9-d523-48e4-908b-598df09eaeac": {
 "dk": "ibm|quantum control distributed runtime|cambridgemayorktownheigh",
@@ -9194,6 +11184,13 @@
 "simplify:8173457e-4934-4a7a-9c04-0300dc3709e3": {
 "first": "2026-11-13T18:02Z",
 "fp": "rambus|product engineer",
+"status": "Low"
+},
+"simplify:85d37ccf-2b1f-42e2-931a-400070b38922": {
+"dk": "archer daniels midland|power bi database management|decaturil",
+"first": "2026-12-29T23:02Z",
+"fp": "archer daniels midland|power bi database management",
+"st": "IL",
 "status": "Low"
 },
 "simplify:87dabf22-b43f-4dd2-8e18-6134d7bea23b": {
@@ -9297,6 +11294,30 @@
 "st": "MN",
 "status": "Low"
 },
+"simplify:c2fb55ff-d001-4192-84fd-a1c80a26bfa5": {
+"first": "2026-12-29T23:02Z",
+"fp": "tesla|cell engineer cell qualification fleet analysis",
+"status": "skip:posted-earlier"
+},
+"simplify:c542bfbc-502a-4de4-8fe3-87fd3cdba5d4": {
+"first": "2026-12-29T23:02Z",
+"fp": "tesla|computer vision engineer cell qualification",
+"status": "skip:posted-earlier"
+},
+"simplify:c55372e1-7afb-4bda-be30-85236f0a05ce": {
+"dk": "lockheed martin|computer vision space|littletonco",
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|computer vision space",
+"st": "CO",
+"status": "Low"
+},
+"simplify:cc146fb7-88fc-4dfd-b137-1ac27c314d0c": {
+"dk": "siemens|3d tech|huntsvilleal",
+"first": "2026-12-29T23:02Z",
+"fp": "siemens|3d tech",
+"st": "AL",
+"status": "Low"
+},
 "simplify:ce06524e-1c02-43e8-8165-5e6c543dff71": {
 "dk": "mitsubishi electric research laboratories|radar sensor reasoning models|cambridgema",
 "first": "2026-12-26T15:38Z",
@@ -9346,6 +11367,11 @@
 "st": "WA",
 "status": "Low"
 },
+"simplify:daec13ed-183d-4186-807f-61ed3da195a1": {
+"first": "2026-12-29T23:02Z",
+"fp": "general motors|research and development display optical simulation",
+"status": "skip:posted-earlier"
+},
 "simplify:dc560d03-9e80-4e4b-b8db-bf5d16e31b1e": {
 "dk": "nvidia|product management mba|canadasantaclaracaunited",
 "first": "2026-12-08T03:00Z",
@@ -9370,6 +11396,13 @@
 "first": "2026-12-25T16:31Z",
 "fp": "ibm|quantum error correction theory",
 "st": "NY",
+"status": "Low"
+},
+"simplify:e2ca2135-6d8b-40f8-bf39-defba60718e1": {
+"dk": "lockheed martin|engineering rms core|mtlaureltownshipnj",
+"first": "2026-12-29T23:02Z",
+"fp": "lockheed martin|engineering rms core",
+"st": "NJ",
 "status": "Low"
 },
 "simplify:e3f1e342-db13-44e9-8a4c-370356e3ed87": {
@@ -9554,6 +11587,11 @@
 "fp": "skydio|manufacturing software engineer",
 "status": "Possible"
 },
+"skyworks:78154": {
+"first": "2026-12-29T23:02Z",
+"fp": "skyworks|rf module design engineer",
+"status": "skip:posted-earlier"
+},
 "skyworks:78160": {
 "first": "2026-11-19T18:01Z",
 "fp": "skyworks|baw saw filter design",
@@ -9636,6 +11674,11 @@
 "fp": "skyworks|data engineering may aug 27",
 "status": "skip:absorbed"
 },
+"skyworks:78271": {
+"first": "2026-12-29T23:02Z",
+"fp": "skyworks|rf module design",
+"status": "skip:posted-earlier"
+},
 "skyworks:78274": {
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|test engineering may april",
@@ -9671,6 +11714,11 @@
 "fp": "skyworks|microelectronics semiconductor packaging",
 "status": "Strong"
 },
+"skyworks:78304": {
+"first": "2026-12-29T23:02Z",
+"fp": "skyworks|rf module design june dec 27",
+"status": "skip:posted-earlier"
+},
 "skyworks:78309": {
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|filter design engineer",
@@ -9695,6 +11743,11 @@
 "first": "2026-11-13T18:02Z",
 "fp": "skyworks|characterization engineering jan jun 27",
 "status": "Low"
+},
+"skyworks:78370": {
+"first": "2026-12-29T23:02Z",
+"fp": "skyworks|rf module design",
+"status": "skip:posted-earlier"
 },
 "skyworks:78394": {
 "first": "2026-11-13T18:02Z",
@@ -10365,6 +12418,31 @@
 "st": "VA",
 "status": "Low"
 },
+"spacex:8621740002": {
+"first": "2026-12-29T23:02Z",
+"fp": "spacex|engineering",
+"status": "skip:posted-earlier"
+},
+"spacex:8621753002": {
+"first": "2026-12-29T23:02Z",
+"fp": "spacex|engineer",
+"status": "skip:posted-earlier"
+},
+"spacex:8621763002": {
+"first": "2026-12-29T23:02Z",
+"fp": "spacex|silicon engineering",
+"status": "skip:posted-earlier"
+},
+"spacex:8636144002": {
+"first": "2026-12-29T23:02Z",
+"fp": "spacex|civil engineering",
+"status": "skip:posted-earlier"
+},
+"spacex:8694573002": {
+"first": "2026-12-29T23:02Z",
+"fp": "spacex|",
+"status": "skip:posted-earlier"
+},
 "synopsys:19350": {
 "first": "2026-12-04T15:02Z",
 "fp": "synopsys incl ansys|technical writer",
@@ -10672,6 +12750,51 @@
 "fp": "tenstorrent university|systems validation software design architecture packaging usa",
 "status": "Strong"
 },
+"thermofisher:/job/Fremont-California-USA/Research---Development-Co-op_R-01376866": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|research development",
+"status": "skip:posted-earlier"
+},
+"thermofisher:/job/Greenville-North-Carolina-USA/Engineering-Co-Op_R-01366580-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|engineering",
+"status": "skip:posted-earlier"
+},
+"thermofisher:/job/Marietta-Ohio-USA/Manufacturing-Engineer-Co-Op_R-01380393-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|manufacturing engineer",
+"status": "skip:posted-earlier"
+},
+"thermofisher:/job/Munich-Germany/Calling-Pharmacy-Students--Your-First-Step-into-Clinical-Research---Internship-Opportunity--m-f-d-_R-01342398": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|calling pharmacy students your first step into clinical research opportunity m f d",
+"status": "skip:posted-earlier"
+},
+"thermofisher:/job/Munich-Germany/Internship-Opportunity---Clinical-Operations---Karlsruhe-or-Munich_R-01334328": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|calling pharmacy students your first step into clinical research opportunity",
+"status": "skip:posted-earlier"
+},
+"thermofisher:/job/Rochester-New-York-USA/Development-Engineering-Co-Op_R-01368185": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|development engineering",
+"status": "skip:posted-earlier"
+},
+"thermofisher:/job/Rochester-New-York-USA/Industrial-Engineering-Co-op_R-01366625": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|industrial engineering",
+"status": "skip:posted-earlier"
+},
+"thermofisher:/job/Rochester-New-York-USA/Mechanical-Engineering-Co-op_R-01366623": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"thermofisher:/job/Rochester-New-York-USA/Packaging-Engineering-Co-op_R-01366624": {
+"first": "2026-12-29T23:02Z",
+"fp": "thermo fisher scientific|packaging engineering",
+"status": "skip:posted-earlier"
+},
 "ti:25013575": {
 "dk": "texas instruments|product test eng|santaclaracaunitedstates",
 "first": "2026-12-08T17:01Z",
@@ -10819,6 +12942,166 @@
 "fp": "toshiba global commerce solutions|industrial design",
 "status": "Possible"
 },
+"tri:016bbb58-857a-4367-b1aa-0cdc9f818478": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics world foundation models",
+"status": "skip:posted-earlier"
+},
+"tri:0d74ff26-05cc-4616-bda0-97d821c9452b": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|future product innovation research computational cognitive science",
+"status": "skip:posted-earlier"
+},
+"tri:0e7063a7-7761-4843-bc28-bf7870fa44b3": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|human interactive driving platform research systems integration",
+"status": "skip:posted-earlier"
+},
+"tri:11f5b186-4016-43b8-b180-12ec70f95149": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics tactile sensing",
+"status": "skip:posted-earlier"
+},
+"tri:16336213-1880-482f-87d0-b15fa4141047": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics human machine interaction research",
+"status": "skip:posted-earlier"
+},
+"tri:16ca9377-715c-44e2-a0de-494e3d2bb5a3": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics research transfer and operations",
+"status": "skip:posted-earlier"
+},
+"tri:17acdd1f-f234-4a30-a313-34be94a1adcd": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics manipulation",
+"status": "skip:posted-earlier"
+},
+"tri:2d65fd58-00bb-49bc-b4db-e381df1ebd1e": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics spatial intelligence for robotics",
+"status": "skip:posted-earlier"
+},
+"tri:33c33641-756d-4cd1-8238-0100af2224b8": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|human interactive driving research perception for driving at the limits",
+"status": "skip:posted-earlier"
+},
+"tri:435ea809-bafe-4fa8-99ae-f8b9668f3374": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|automated driving advanced development pre training and interpretability",
+"status": "skip:posted-earlier"
+},
+"tri:44812007-50a8-49e6-87ed-3fac9fa6b418": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|accelerated science bridging atomistic modeling to real electrochemical systems",
+"status": "skip:posted-earlier"
+},
+"tri:4a6abfed-56c9-49ea-9e06-27b0bdddd0ab": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics interactive robot policy learning",
+"status": "skip:posted-earlier"
+},
+"tri:4cac9569-cc90-4dcd-96b8-d9777c35c943": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics generalist robot learning grl",
+"status": "skip:posted-earlier"
+},
+"tri:4ea8d663-1060-4c55-aede-91fd8f945871": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics teleoperation and spatial computing",
+"status": "skip:posted-earlier"
+},
+"tri:4f1efb39-385b-4ff9-8e82-1459a6b22628": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics prototyping and research operations",
+"status": "skip:posted-earlier"
+},
+"tri:63d61db3-ac43-4c0d-8b9b-5006e3b92149": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|human interactive driving research world models",
+"status": "skip:posted-earlier"
+},
+"tri:6c9002a1-6ed1-42b7-829c-5ba6661446ac": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics continual adaptation for robotics",
+"status": "skip:posted-earlier"
+},
+"tri:6f60ff79-c902-466a-912c-7ab849ce6424": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics trustworthy learning under uncertainty",
+"status": "skip:posted-earlier"
+},
+"tri:71e99c38-aa29-4414-956d-cc526644b9b7": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics human aware interactions and learning",
+"status": "skip:posted-earlier"
+},
+"tri:7f676d3c-6a86-4b00-a9fd-c1009035fe49": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics agentic robotics",
+"status": "skip:posted-earlier"
+},
+"tri:828d98d0-f914-404f-b537-5d05236128bb": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|human interactive driving research world models",
+"status": "skip:posted-earlier"
+},
+"tri:86e6a285-bb0a-4e84-8bf9-bd498d45c33d": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|accelerated science multi agent learning and coordination",
+"status": "skip:posted-earlier"
+},
+"tri:8955d154-acfc-4e6b-a68c-14f1438034c9": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"tri:9c851b9d-169d-4bb3-b164-828098e077e7": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|accelerated science representation learning for molecules and materials",
+"status": "skip:posted-earlier"
+},
+"tri:b2bed6be-16bd-48ee-ba71-215307fa2ab8": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics management and operations",
+"status": "skip:posted-earlier"
+},
+"tri:c6569529-4b6b-4229-b2c9-f97467c26cd3": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics world models multimodal sensing",
+"status": "skip:posted-earlier"
+},
+"tri:dcc68e06-e6a6-4cb5-b0a9-282ab9c16dc8": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics human machine interaction research",
+"status": "skip:posted-earlier"
+},
+"tri:e01def2d-0ee0-4f24-bf38-0b52a8047ea7": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|future product innovation research human computer interaction",
+"status": "skip:posted-earlier"
+},
+"tri:e1ed2b1f-d345-4e7c-b963-76195369538d": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics world action models for robot policy",
+"status": "skip:posted-earlier"
+},
+"tri:e67d9f3e-f731-4f66-ab87-bdc45fe45d88": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|human interactive driving research learning based control for safe autonomous driving",
+"status": "skip:posted-earlier"
+},
+"tri:f6541d1f-b72f-456f-829f-bf118ac10c43": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|robotics post training and continual learning",
+"status": "skip:posted-earlier"
+},
+"tri:ffaf099f-9456-44bb-aa0a-bbacc003e704": {
+"first": "2026-12-29T23:02Z",
+"fp": "toyota research institute|seedling foundry human scale mobility",
+"status": "skip:posted-earlier"
+},
 "tsmc:1371150166": {
 "dk": "tsmc|tsmc dow skillbridge multiple tracks|phoenixazus",
 "first": "2026-12-01T22:31Z",
@@ -10958,6 +13241,31 @@
 "fp": "ttm|process engineering may aug",
 "status": "skip:posted-earlier"
 },
+"ulsolutions:10623": {
+"first": "2026-12-29T23:02Z",
+"fp": "ul solutions|engineering",
+"status": "skip:posted-earlier"
+},
+"ulsolutions:10624": {
+"first": "2026-12-29T23:02Z",
+"fp": "ul solutions|functional safety autonomy safety engineering",
+"status": "skip:posted-earlier"
+},
+"ulsolutions:10625": {
+"first": "2026-12-29T23:02Z",
+"fp": "ul solutions|product management",
+"status": "skip:posted-earlier"
+},
+"ulsolutions:11074": {
+"first": "2026-12-29T23:02Z",
+"fp": "ul solutions|engineered materials",
+"status": "skip:posted-earlier"
+},
+"ulsolutions:11503": {
+"first": "2026-12-29T23:02Z",
+"fp": "ul solutions|r d engineering",
+"status": "skip:posted-earlier"
+},
 "vertiv:20278503": {
 "first": "2026-11-13T18:02Z",
 "fp": "vertiv|mechanical engineering",
@@ -11019,6 +13327,21 @@
 "st": "OH",
 "status": "Possible"
 },
+"viavi:/job/Beijing---Haidian-CHN/CTO-China-Intern_260005178": {
+"first": "2026-12-29T23:02Z",
+"fp": "viavi solutions|cto china",
+"status": "skip:posted-earlier"
+},
+"viavi:/job/Bothell-WA-USA/Intern---MS-Level_260005459": {
+"first": "2026-12-29T23:02Z",
+"fp": "viavi solutions|engineering level",
+"status": "skip:posted-earlier"
+},
+"viavi:/job/Lenexa-KS-USA/Digital-Hardware-Engineering-Intern_260005289-1": {
+"first": "2026-12-29T23:02Z",
+"fp": "viavi solutions|digital hardware engineering",
+"status": "skip:posted-earlier"
+},
 "vishay:/job/Columbus-NE/Process-Engineer-Intern_JR-20358-1": {
 "first": "2026-11-13T18:02Z",
 "fp": "vishay intertechnology|process engineer",
@@ -11057,6 +13380,53 @@
 "first": "2026-11-13T18:02Z",
 "fp": "vishay intertechnology|r d engineering",
 "status": "Low"
+},
+"vistra:/job/Glen-Rose-Texas/XMLNAME-2027-Summer-Intern---Nuclear-Major-Projects_40017212": {
+"dk": "vistra|nuclear major projects|glenrosetexas",
+"first": "2026-12-29T23:02Z",
+"fp": "vistra|nuclear major projects",
+"st": "TX",
+"status": "Low"
+},
+"wabtec:3743990014652807": {
+"first": "2026-12-29T23:02Z",
+"fp": "wabtec|engineering",
+"status": "skip:posted-earlier"
+},
+"wabtec:3743990014653896": {
+"first": "2026-12-29T23:02Z",
+"fp": "wabtec|manufacturing operations supply chain",
+"status": "skip:posted-earlier"
+},
+"wabtec:3743990014655843": {
+"first": "2026-12-29T23:02Z",
+"fp": "wabtec|digital",
+"status": "skip:posted-earlier"
+},
+"wabtec:3743990015266142": {
+"first": "2026-12-29T23:02Z",
+"fp": "wabtec|field services",
+"status": "skip:posted-earlier"
+},
+"wabtec:3743990016001786": {
+"first": "2026-12-29T23:02Z",
+"fp": "wabtec|mechanical engineer production operations",
+"status": "skip:posted-earlier"
+},
+"wabtec:3743990016001814": {
+"first": "2026-12-29T23:02Z",
+"fp": "wabtec|controls engineering",
+"status": "skip:posted-earlier"
+},
+"wabtec:3743990016001927": {
+"first": "2026-12-29T23:02Z",
+"fp": "wabtec|mechanical engineer new product development",
+"status": "skip:posted-earlier"
+},
+"wabtec:3743990016939818": {
+"first": "2026-12-29T23:02Z",
+"fp": "wabtec|environmental health safety",
+"status": "skip:posted-earlier"
 },
 "wacker:1456969833": {
 "first": "2026-11-17T14:32Z",
@@ -11110,6 +13480,13 @@
 "dk": "wacker|research and development|annarbormiusa",
 "first": "2026-11-13T18:32Z",
 "fp": "wacker|research and development",
+"status": "Low"
+},
+"wacker:32077": {
+"dk": "wacker|plant engineering|eddyvilleiausa",
+"first": "2026-12-29T23:02Z",
+"fp": "wacker|plant engineering",
+"st": "IA",
 "status": "Low"
 },
 "wacker:32079": {
@@ -11256,5 +13633,45 @@
 "first": "2026-11-13T18:02Z",
 "fp": "zebra|us social media",
 "status": "Low"
+},
+"zoox:0accbf9e-9b09-4733-b495-fb6dce13ba62": {
+"first": "2026-12-29T23:02Z",
+"fp": "zoox|hardware engineer vehicle development",
+"status": "skip:posted-earlier"
+},
+"zoox:0c32245b-f51d-40d2-8e57-a0be1b744c5b": {
+"first": "2026-12-29T23:02Z",
+"fp": "zoox|hardware engineer vehicle systems",
+"status": "skip:posted-earlier"
+},
+"zoox:23867c45-d2df-4f87-86ff-244c864614cd": {
+"first": "2026-12-29T23:02Z",
+"fp": "zoox|industrial design",
+"status": "skip:posted-earlier"
+},
+"zoox:442845d1-33b0-4801-a553-7fd9b806e46f": {
+"first": "2026-12-29T23:02Z",
+"fp": "zoox|systems safety engineering",
+"status": "skip:posted-earlier"
+},
+"zoox:53f5297a-fe30-4e1e-ab1c-96db5b23eded": {
+"first": "2026-12-29T23:02Z",
+"fp": "zoox|hardware engineer manufacturing operations",
+"status": "skip:posted-earlier"
+},
+"zoox:614f35d6-a415-4f44-be38-cb38877df1db": {
+"first": "2026-12-29T23:02Z",
+"fp": "zoox|safety reporting",
+"status": "skip:posted-earlier"
+},
+"zoox:9fdd6600-099c-45e3-beab-f0ec7dbc296a": {
+"first": "2026-12-29T23:02Z",
+"fp": "zoox|service designer",
+"status": "skip:posted-earlier"
+},
+"zoox:fbc2a7a6-b916-4f3f-b825-a4b3d5d60852": {
+"first": "2026-12-29T23:02Z",
+"fp": "zoox|process improvement",
+"status": "skip:posted-earlier"
 }
 }

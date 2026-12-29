@@ -17,6 +17,42 @@
   "ok": true,
   "sig": "657b671027"
  },
+ "advancedenergy": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "1d0527193b"
+ },
+ "aecom": {
+  "alerted": false,
+  "count": 19,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "449fd806b7"
+ },
+ "aes": {
+  "alerted": false,
+  "count": 9,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "4654de65d9"
+ },
+ "airgas": {
+  "alerted": false,
+  "count": 4,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "a5f9506fac"
+ },
  "airliquide": {
   "alerted": false,
   "count": 14,
@@ -25,6 +61,24 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "0db3f7c4c2"
+ },
+ "airproducts": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "dc02e4e671"
+ },
+ "albemarle": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "1c9b842c4a"
  },
  "allegro": {
   "alerted": false,
@@ -73,6 +127,15 @@
   "ok": true,
   "sig": "1f839aee18"
  },
+ "antora": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "04f2b472c2"
+ },
  "apple": {
   "alerted": false,
   "count": 25,
@@ -111,12 +174,48 @@
  },
  "bae": {
   "alerted": false,
-  "count": 3,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "6f46845c7e"
+ },
+ "bakerhughes": {
+  "alerted": false,
+  "count": 28,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "163d642d41"
+ },
+ "blueorigin": {
+  "alerted": false,
+  "count": 32,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "a6b361465e"
+ },
+ "boeing": {
+  "alerted": false,
+  "count": 2,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "caae54b458"
+ },
+ "borgwarner": {
+  "alerted": false,
+  "count": 27,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "ef05798a71"
  },
  "bosch": {
   "alerted": false,
@@ -136,6 +235,15 @@
   "ok": true,
   "sig": "e8b8cb09a2"
  },
+ "bostondynamics": {
+  "alerted": false,
+  "count": 14,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "8ffeca6927"
+ },
  "broadcom": {
   "alerted": false,
   "count": 0,
@@ -145,6 +253,15 @@
   "ok": true,
   "sig": "14c54ce1a0"
  },
+ "brunswick": {
+  "alerted": false,
+  "count": 12,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "c9ee0a192d"
+ },
  "cadence": {
   "alerted": false,
   "count": 8,
@@ -153,6 +270,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "8bc4347698"
+ },
+ "caterpillar": {
+  "alerted": false,
+  "count": 12,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "396bb64e24"
  },
  "celestica": {
   "alerted": false,
@@ -171,6 +297,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "2633c12b09"
+ },
+ "chemours": {
+  "alerted": false,
+  "count": 8,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "81c10e3186"
  },
  "ciena": {
   "alerted": false,
@@ -199,6 +334,15 @@
   "ok": true,
   "sig": "b58957bec2"
  },
+ "clarios": {
+  "alerted": false,
+  "count": 22,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "573f204646"
+ },
  "coherent": {
   "alerted": false,
   "count": 3,
@@ -208,6 +352,15 @@
   "ok": true,
   "sig": "19a04ae523"
  },
+ "coorstek": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "27bd49afe4"
+ },
  "corning": {
   "alerted": false,
   "count": 60,
@@ -216,6 +369,33 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "f05cf05e5c"
+ },
+ "cummins": {
+  "alerted": false,
+  "count": 53,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "5c18b682df"
+ },
+ "dana": {
+  "alerted": false,
+  "count": 9,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "3976b833a7"
+ },
+ "deere": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "d384d029d7"
  },
  "dell": {
   "alerted": false,
@@ -235,6 +415,15 @@
   "ok": true,
   "sig": "38b5e08af7"
  },
+ "dow": {
+  "alerted": false,
+  "count": 17,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "c5239e0084"
+ },
  "dupont": {
   "alerted": false,
   "count": 3,
@@ -243,6 +432,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "a0db35ee95"
+ },
+ "duracell": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "c16f855a6c"
  },
  "emd": {
   "alerted": false,
@@ -261,6 +459,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "e9eb688ead"
+ },
+ "energyvault": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "990cb54119"
  },
  "entegris": {
   "alerted": false,
@@ -289,6 +496,24 @@
   "ok": true,
   "sig": "f5a6373e2f"
  },
+ "factorial": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "69beb50db6"
+ },
+ "figureai": {
+  "alerted": false,
+  "count": 10,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "e497281afd"
+ },
  "flex": {
   "alerted": false,
   "count": 4,
@@ -298,14 +523,23 @@
   "ok": true,
   "sig": "2331fa2b9b"
  },
+ "ford": {
+  "alerted": false,
+  "count": 2,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "305dfd2a97"
+ },
  "garmin": {
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 588,
+  "fails": 589,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-29T22:31Z",
+  "last_try": "2026-12-29T23:02Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -318,6 +552,24 @@
   "ok": true,
   "sig": "4815763085"
  },
+ "generac": {
+  "alerted": false,
+  "count": 13,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "2365660d08"
+ },
+ "gevernova": {
+  "alerted": false,
+  "count": 58,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "63a04a356b"
+ },
  "globalfoundries": {
   "alerted": false,
   "count": 54,
@@ -327,6 +579,15 @@
   "ok": true,
   "sig": "6621f8837b"
  },
+ "gm": {
+  "alerted": false,
+  "count": 47,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "3aaa3e0f4d"
+ },
  "gopro": {
   "alerted": false,
   "count": 0,
@@ -335,6 +596,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "3daff6bcad"
+ },
+ "graco": {
+  "alerted": false,
+  "count": 25,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "e37eeccb49"
  },
  "graphcore": {
   "alerted": false,
@@ -353,6 +623,33 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "66020b69ab"
+ },
+ "group14": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "da4a0184e9"
+ },
+ "harbinger": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "e41f17d640"
+ },
+ "hbfuller": {
+  "alerted": false,
+  "count": 3,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "be2a22c581"
  },
  "hemlock": {
   "alerted": false,
@@ -435,14 +732,23 @@
   "ok": true,
   "sig": "dbd2e3330f"
  },
+ "jobright": {
+  "alerted": false,
+  "count": 97,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "f474bf4529"
+ },
  "keysight": {
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 435,
+  "fails": 436,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-29T22:31Z",
+  "last_try": "2026-12-29T23:02Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -457,7 +763,7 @@
  },
  "kla": {
   "alerted": false,
-  "count": 64,
+  "count": 63,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-29",
@@ -466,12 +772,21 @@
  },
  "kla-ur": {
   "alerted": false,
-  "count": 89,
+  "count": 88,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "419ec111bd"
+ },
+ "kodak": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "029bec503f"
  },
  "lam": {
   "alerted": false,
@@ -493,7 +808,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 9,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-29",
@@ -527,6 +842,15 @@
   "ok": true,
   "sig": "5e05704eef"
  },
+ "lockheed": {
+  "alerted": false,
+  "count": 47,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "0f2fc9d807"
+ },
  "logitech": {
   "alerted": false,
   "count": 20,
@@ -535,6 +859,33 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "2b36fc49e2"
+ },
+ "lubrizol": {
+  "alerted": false,
+  "count": 8,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "e5d88f4f45"
+ },
+ "lucid": {
+  "alerted": false,
+  "count": 47,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "d8cabfbae7"
+ },
+ "lumafield": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "aaccefd120"
  },
  "lumentum": {
   "alerted": false,
@@ -545,6 +896,15 @@
   "ok": true,
   "sig": "d164348824"
  },
+ "lunarenergy": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "2452fb4f8d"
+ },
  "marvell": {
   "alerted": false,
   "count": 31,
@@ -553,6 +913,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "759abc913e"
+ },
+ "medtronic": {
+  "alerted": false,
+  "count": 18,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "62fa8cb482"
  },
  "mersen": {
   "alerted": false,
@@ -599,6 +968,24 @@
   "ok": true,
   "sig": "c4ab9b3afe"
  },
+ "mks": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "73873dab5f"
+ },
+ "mosaic": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "788de899d7"
+ },
  "murata": {
   "alerted": false,
   "count": 4,
@@ -634,6 +1021,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "0968392aa2"
+ },
+ "nordson": {
+  "alerted": false,
+  "count": 9,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "831cd6326b"
  },
  "northrop": {
   "alerted": false,
@@ -680,16 +1076,43 @@
   "ok": true,
   "sig": "3e36067fec"
  },
+ "paccar": {
+  "alerted": false,
+  "count": 53,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "0c7e6fee9c"
+ },
  "panasonic": {
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 427,
+  "fails": 428,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-29T22:31Z",
+  "last_try": "2026-12-29T23:02Z",
   "ok": false,
   "sig": "5610b247b2"
+ },
+ "phillips66": {
+  "alerted": false,
+  "count": 3,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "d203619eb3"
+ },
+ "plugpower": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "af73c2c491"
  },
  "polar": {
   "alerted": false,
@@ -700,9 +1123,18 @@
   "ok": true,
   "sig": "2a822d297c"
  },
+ "polaris": {
+  "alerted": false,
+  "count": 4,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "41a345337c"
+ },
  "qnity": {
   "alerted": false,
-  "count": 8,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-29",
@@ -727,6 +1159,33 @@
   "ok": true,
   "sig": "68ff9bbbb2"
  },
+ "quantumscape": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "ebb9070ab2"
+ },
+ "redwood": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "c924e1fd35"
+ },
+ "regent": {
+  "alerted": false,
+  "count": 22,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "bd4ac8e97d"
+ },
  "renesas": {
   "alerted": false,
   "count": 11,
@@ -735,6 +1194,24 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "3356e3665d"
+ },
+ "rockwell": {
+  "alerted": false,
+  "count": 22,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "04bc042b8c"
+ },
+ "rockwell-early": {
+  "alerted": false,
+  "count": 19,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "07f51d60e7"
  },
  "rtx": {
   "alerted": false,
@@ -781,6 +1258,15 @@
   "ok": true,
   "sig": "0598b8d7d4"
  },
+ "sbd": {
+  "alerted": false,
+  "count": 21,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "2d851defda"
+ },
  "seagate": {
   "alerted": false,
   "count": 155,
@@ -808,6 +1294,15 @@
   "ok": true,
   "sig": "ebb1306b8f"
  },
+ "sherwin": {
+  "alerted": false,
+  "count": 29,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "43cfd06c2f"
+ },
  "sie": {
   "alerted": false,
   "count": 0,
@@ -817,6 +1312,15 @@
   "ok": true,
   "sig": "2c219495ee"
  },
+ "siemens": {
+  "alerted": false,
+  "count": 7,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "654bd29a38"
+ },
  "sifive": {
   "alerted": false,
   "count": 2,
@@ -825,6 +1329,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "69c20c2477"
+ },
+ "sila": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "1b846fd040"
  },
  "silabs": {
   "alerted": false,
@@ -837,12 +1350,12 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 1223,
+  "count": 1220,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-29",
   "ok": true,
-  "sig": "778380eff9"
+  "sig": "6bf80e2176"
  },
  "skhynix-america": {
   "alerted": false,
@@ -889,6 +1402,15 @@
   "ok": true,
   "sig": "2221c5ec72"
  },
+ "solidpower": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "2a212c8481"
+ },
  "sonos": {
   "alerted": false,
   "count": 0,
@@ -906,6 +1428,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "7db48e4fa8"
+ },
+ "spacex": {
+  "alerted": false,
+  "count": 13,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "a2849a92e0"
  },
  "supermicro": {
   "alerted": false,
@@ -961,6 +1492,15 @@
   "ok": true,
   "sig": "00ba490bf6"
  },
+ "thermofisher": {
+  "alerted": false,
+  "count": 78,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "96f1416594"
+ },
  "ti": {
   "alerted": false,
   "count": 78,
@@ -978,6 +1518,15 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "ba05c34bdf"
+ },
+ "tri": {
+  "alerted": false,
+  "count": 43,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "b5d846d7f5"
  },
  "tsmc": {
   "alerted": false,
@@ -997,6 +1546,15 @@
   "ok": true,
   "sig": "723a8d0ef9"
  },
+ "ulsolutions": {
+  "alerted": false,
+  "count": 20,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "22eb8330d2"
+ },
  "vertiv": {
   "alerted": false,
   "count": 7,
@@ -1005,6 +1563,24 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "dc7873d2a4"
+ },
+ "viavi": {
+  "alerted": false,
+  "count": 9,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "5f8a18b80b"
+ },
+ "vibrantz": {
+  "alerted": false,
+  "count": 3,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "a6ad1f5ecc"
  },
  "vishay": {
   "alerted": false,
@@ -1015,9 +1591,27 @@
   "ok": true,
   "sig": "3c0c62452d"
  },
+ "vistra": {
+  "alerted": false,
+  "count": 7,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "bc1756c86f"
+ },
+ "wabtec": {
+  "alerted": false,
+  "count": 14,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "e98a74c029"
+ },
  "wacker": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-29",
@@ -1077,5 +1671,14 @@
   "last_ok": "2026-12-29",
   "ok": true,
   "sig": "46bfcec850"
+ },
+ "zoox": {
+  "alerted": false,
+  "count": 19,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-29",
+  "ok": true,
+  "sig": "c3959e8160"
  }
 }
