@@ -1044,15 +1044,6 @@ site = "CoorsTekCareers"
 covers = ["CoorsTek"]
 
 [[source]]
-id = "donaldson"
-company = "Donaldson"
-type = "workday"
-host = "donaldson.wd5.myworkdayjobs.com"
-tenant = "donaldson"
-site = "donaldsoncareers"
-covers = ["Donaldson"]
-
-[[source]]
 id = "gevernova"
 company = "GE Vernova"
 type = "workday"
@@ -1119,7 +1110,7 @@ covers = ["Medtronic"]
 id = "nordson"
 company = "Nordson"
 type = "workday"
-host = "nordsonhcm.wd5.myworkdayjobs.com"
+host = "nordsonhcm.wd501.myworkdayjobs.com"
 tenant = "nordsonhcm"
 site = "nordsoncareers"
 covers = ["Nordson"]
@@ -1233,15 +1224,6 @@ site = "vistra_careers"
 covers = ["Vistra"]
 
 [[source]]
-id = "wabtec-wd"
-company = "Wabtec"
-type = "workday"
-host = "wabtec.wd1.myworkdayjobs.com"
-tenant = "wabtec"
-site = "wabtec_careers"
-covers = ["Wabtec"]
-
-[[source]]
 id = "antora"
 company = "Antora Energy"
 type = "greenhouse"
@@ -1319,13 +1301,6 @@ token = "spacex"
 covers = ["SpaceX"]
 
 [[source]]
-id = "beta"
-company = "Beta Technologies"
-type = "lever"
-org = "beta"
-covers = ["Beta Technologies"]
-
-[[source]]
 id = "energyvault"
 company = "Energy Vault"
 type = "lever"
@@ -1352,13 +1327,6 @@ company = "Zoox"
 type = "lever"
 org = "zoox"
 covers = ["Zoox"]
-
-[[source]]
-id = "lucid-lever"
-company = "Lucid Motors"
-type = "lever"
-org = "lucidmotors"
-covers = ["Lucid Motors"]
 
 [[source]]
 id = "regent"
@@ -1413,13 +1381,6 @@ company = "AECOM"
 type = "smartrecruiters"
 company_id = "AECOM2"
 covers = ["AECOM"]
-
-[[source]]
-id = "veolia"
-company = "Veolia"
-type = "smartrecruiters"
-company_id = "VeoliaEnvironnementSA"
-covers = ["Veolia"]
 
 [[source]]
 id = "wabtec"
@@ -1503,6 +1464,7 @@ covers = ["Lubrizol"]
 
 [[source]]
 id = "eaglepicher"
+enabled = false   # iCIMS unreachable since Dec 17, 2026; covered by the feeds until it is back
 company = "EaglePicher Technologies"
 type = "icims"
 subdomain = "careers-eaglepicher"
@@ -1510,6 +1472,7 @@ covers = ["EaglePicher Technologies"]
 
 [[source]]
 id = "magnera"
+enabled = false   # iCIMS unreachable since Dec 17, 2026; covered by the feeds until it is back
 company = "Magnera"
 type = "icims"
 subdomain = "careers-magnera"
@@ -1517,6 +1480,7 @@ covers = ["Magnera"]
 
 [[source]]
 id = "novelis"
+enabled = false   # iCIMS unreachable since Dec 17, 2026; covered by the feeds until it is back
 company = "Novelis"
 type = "icims"
 subdomain = "careers-novelis"
@@ -1524,6 +1488,7 @@ covers = ["Novelis"]
 
 [[source]]
 id = "ssoe"
+enabled = false   # iCIMS unreachable since Dec 17, 2026; covered by the feeds until it is back
 company = "SSOE Group"
 type = "icims"
 subdomain = "careers-ssoe"
@@ -1531,6 +1496,7 @@ covers = ["SSOE Group"]
 
 [[source]]
 id = "saft"
+enabled = false   # iCIMS unreachable since Dec 17, 2026; covered by the feeds until it is back
 company = "Saft"
 type = "icims"
 subdomain = "careers-saft"
@@ -1869,7 +1835,15 @@ companies = [
   "Whisper Aero",
   "Wisk",
   "Lyft",
-  "Visteon"
+  "Visteon",
+  "Beta Technologies",
+  "Veolia",
+  "Donaldson",
+  "EaglePicher",
+  "Magnera",
+  "Novelis",
+  "SSOE Group",
+  "Saft"
 ]
 
 # Added at the user's request (referral pending): RTX and its businesses
