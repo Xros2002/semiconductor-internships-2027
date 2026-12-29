@@ -1158,3 +1158,12 @@ covers = ["RTX"]
 business_names = ["Collins Aerospace", "Pratt & Whitney", "Raytheon"]
 catch_up_days = 1   # first look: only roles posted today or yesterday
 
+[[source]]
+id = "ttm"
+company = "TTM Technologies"
+type = "workday"
+host = "ttmtech.wd5.myworkdayjobs.com"
+tenant = "ttmtech"
+site = "jobs"
+covers = ["TTM Technologies"]
+
