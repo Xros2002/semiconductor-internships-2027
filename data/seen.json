@@ -5897,11 +5897,53 @@
 "st": "CA",
 "status": "Low"
 },
+"jobright:6afcbadfe8a9612f4e0daeec": {
+"dk": "progress rail a caterpillar|engineering|lagrangeilunitedstates",
+"first": "2026-12-29T23:31Z",
+"fp": "progress rail a caterpillar|engineering",
+"st": "IL",
+"status": "Low"
+},
+"jobright:6afcbaeee8a9612f4e0daefc": {
+"dk": "progress rail a caterpillar|engineering experimental test|lagrangeilunitedstates",
+"first": "2026-12-29T23:31Z",
+"fp": "progress rail a caterpillar|engineering experimental test",
+"st": "IL",
+"status": "Low"
+},
+"jobright:6afcbaefd86c15318a38d933": {
+"dk": "progress rail a caterpillar|engine controls engineering|lagrangeilunitedstates",
+"first": "2026-12-29T23:31Z",
+"fp": "progress rail a caterpillar|engine controls engineering",
+"st": "IL",
+"status": "Low"
+},
+"jobright:6afcbaf5d163750294926023": {
+"dk": "progress rail a caterpillar|engineering engine systems|lagrangeilunitedstates",
+"first": "2026-12-29T23:31Z",
+"fp": "progress rail a caterpillar|engineering engine systems",
+"st": "IL",
+"status": "Low"
+},
 "jobright:6b34089dcf95b79b8de64d25": {
 "dk": "general atomics aeronautical systems|mechanical engineer|huntsvillealunitedstates",
 "first": "2026-12-29T23:02Z",
 "fp": "general atomics aeronautical systems|mechanical engineer",
 "st": "AL",
+"status": "Possible"
+},
+"jobright:6b3423e18a2fac6e2201d287": {
+"dk": "progress rail a caterpillar|locomotive product engineering|lagrangeilunitedstates",
+"first": "2026-12-29T23:31Z",
+"fp": "progress rail a caterpillar|locomotive product engineering",
+"st": "IL",
+"status": "Low"
+},
+"jobright:6b3427138c97ce6de2978715": {
+"dk": "jacobs|mechanical engineering semiconductor|albanynyunitedstates",
+"first": "2026-12-29T23:31Z",
+"fp": "jacobs|mechanical engineering semiconductor",
+"st": "NY",
 "status": "Possible"
 },
 "keysight:53211": {
