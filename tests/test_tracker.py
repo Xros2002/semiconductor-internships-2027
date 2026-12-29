@@ -321,6 +321,9 @@ class EndToEnd(unittest.TestCase):
         self.assertIn("export-control screening", titles[("Tenstorrent", "Thermal Mechanical Engineering Intern")].flags)
         self.assertIn("US citizenship / clearance", titles[("AMD", "Thermal Mechanical Engineer Co-op/Intern")].flags)
         self.assertIn("matched on title only", titles[("Apple", "Thermal Engineering Intern")].flags)
+        tesla = titles[("Tesla", "Battery Thermal Engineering Intern - Summer 2027")]
+        self.assertNotIn("jobright.ai", tesla.url)
+        self.assertTrue(any("Jobright" in f for f in tesla.flags))
         lam = [row for row in r1["table"] if row[0] == "Lam Research"][0]
         self.assertEqual(lam[2], "FAIL")
         self.assertEqual(len(self.sent), 1)
@@ -588,7 +591,9 @@ class Units(unittest.TestCase):
             ("Peak Energy", "Mechanical Design Intern (Summer 2027)", "2026-12-29"),
             ("Peak Energy", "Cell Test Engineer Intern", "2026-12-31"),
             ("Other Co", "Intern", "2027-01-02")])
-        self.assertEqual(jobs[0].url, "https://jobright.ai/jobs/info/abc123")
+        self.assertTrue(jobs[0].url.startswith("https://www.google.com/search?q="))
+        self.assertIn("Peak%20Energy", jobs[0].url)
+        self.assertEqual(jobs[0].extra["list_url"], "https://jobright.ai/jobs/info/abc123")
         self.assertEqual(jobs[1].job_id, "def456")
 
     def test_terms_and_html(self):

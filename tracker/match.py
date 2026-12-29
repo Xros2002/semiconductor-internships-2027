@@ -277,6 +277,8 @@ class Matcher:
             flags.append("no visa sponsorship")
         if title_only:
             flags.append("matched on title only")
+        if job.extra.get("feed_note"):
+            flags.append(job.extra["feed_note"])
         if where is None:
             flags.append("location not shown – check it's in the US")
         if self.degree == "ms" and _BS_STUDENT.search(desc or "") and not _MASTERS.search(desc or ""):

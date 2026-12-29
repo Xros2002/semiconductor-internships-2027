@@ -388,9 +388,15 @@ def jobright_list(src, http, search_terms, today=None):
         if jid in seen:
             continue
         seen.add(jid)
-        job = Job(source=src["id"], company=name.strip(), job_id=jid, title=tm.group(1).strip(), url=url,
+        # Jobright's own job pages need an account and sit behind a bot check, so the
+        # email links to a web search for the posting, which finds the company's own page
+        t = tm.group(1).strip()
+        search = "https://www.google.com/search?q=" + quote(f'"{t}" {name.strip()} careers')
+        job = Job(source=src["id"], company=name.strip(), job_id=jid, title=t, url=search,
                   location=loc.strip(), locations=[loc.strip()], posted=_jr_date(posted, today), detail_loaded=True)
         job.extra["title_only"] = True
         job.extra["company_site"] = site
+        job.extra["list_url"] = url
+        job.extra["feed_note"] = "found on Jobright's list – the link searches for it; apply on the company's own site"
         out.append(job)
     return out
