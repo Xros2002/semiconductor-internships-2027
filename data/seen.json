@@ -10826,6 +10826,138 @@
 "st": "AZ",
 "status": "Low"
 },
+"ttm:/job/Chippewa-Falls-WI/Chemical-Engineering-Intern--Summer-2027-_R18161": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|chemical engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Chippewa-Falls-WI/Maintenance-Intern_R15345": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|maintenance",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Chippewa-Falls-WI/Mechanical-Engineering-Intern--Summer-2027-_R18160": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Chippewa-Falls-WI/Operations-Intern--Summer-2027-_R18357": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|operations",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Chippewa-Falls-WI/Quality-Engineer-Intern--Summer-2027-_R18358": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|quality engineer",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Denver-CO/Process-Engineering-Intern--Assembly----Summer-2027_R19396": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|process engineering assembly",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Denver-CO/Process-Engineering-Intern--PWB----Summer-2027_R19397": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|process engineering pwb",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Farmingdale-NY/Mechanical-Engineering-Internship_R17981": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Farmingdale-NY/Systems-Engineering-Internship_R17949": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|systems engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Forest-Grove-OR/XMLNAME-2027-Summer-Intern--Chemical-Engineer-_R19593": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|chemical engineer",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Logan-UT/Summer-Chemical-Engineering-Internship_R18652": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|chemical engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Salem-NH/Salem-Engineering-Internship-Summer-2027_R17571": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|salem engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/San-Diego-CA/Summer-2027-Engineering-Intern_R18261": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Santa-Ana-CA/Mechanical-Engineering-Intern---Summer-2027_R19320-1": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Stafford-Springs-CT/Engineering-Co-op--Advanced-Manufacturing-Group_R18243": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|engineering advanced manufacturing group",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Stafford-Springs-CT/Stafford-Stafford-Springs-Engineering-Internship-Summer-2027_R17907": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|stafford stafford springs engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-NY/Account-Management-Intern_R19854": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|account management",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-NY/Mechanical-Engineering-Intern---Summer-2027_R19703": {
+"dk": "ttm|mechanical engineering|syracuseny",
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|mechanical engineering",
+"st": "NY",
+"status": "Possible"
+},
+"ttm:/job/Syracuse-NY/Mechanical-Engineering-Internship_R17952": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|mechanical engineering",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-NY/Process-Engineer-Intern--Jan-Aug-2027-_R18104": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|process engineer jan aug",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-NY/Process-Engineer-Intern--Summer-2027-_R18102": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|process engineer",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-NY/Quality-Engineer-Intern--Summer-2027-_R18106": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|quality engineer",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-W-NY/Mechanical-Engineering-Intern--Jan-May-2027-_R18109": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|mechanical engineering jan may",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-W-NY/Mechanical-Engineering-Intern--May-August-2027-_R18108": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|mechanical engineering may august",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-W-NY/Process-Engineering-Intern--Jan---May-2027-_R18112": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|process engineering jan may",
+"status": "skip:posted-earlier"
+},
+"ttm:/job/Syracuse-W-NY/Process-Engineering-Intern--May-Aug-2027-_R18113": {
+"first": "2026-12-29T21:29Z",
+"fp": "ttm|process engineering may aug",
+"status": "skip:posted-earlier"
+},
 "vertiv:20278503": {
 "first": "2026-11-13T18:02Z",
 "fp": "vertiv|mechanical engineering",
