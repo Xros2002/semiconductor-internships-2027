@@ -371,6 +371,14 @@ class EndToEnd(unittest.TestCase):
         self.assertNotIn("Thermal Modeling Intern", recent)
         self.assertNotIn("CFD Intern", recent)  # undated
         self.assertIn("posted in the last 5 days", self.sent[-1][0][0])
+        # ...or the span asked for
+        self.env["RECENT_DAYS"] = "1"
+        r4 = self._run("recent")
+        recent = {j.title for j in r4["already_open"]}
+        self.assertIn("Thermal Engineering Intern", recent)
+        self.assertNotIn("Packaging Engineer Intern", recent)   # 3 days ago
+        self.assertIn("posted in the last 1 days", self.sent[-1][0][0])
+        del self.env["RECENT_DAYS"]
 
     def test_outage_is_reported_once_after_a_day(self):
         self._run()

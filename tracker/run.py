@@ -92,6 +92,8 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     fresh = profile.get("freshness", {})
     catch_up_days = int(fresh.get("catch_up_days", 5))   # first look at a source, "recent" and "rescore" runs
     new_days = int(fresh.get("new_days", 1))             # later alerts: posted today or yesterday
+    if mode == "recent" and str(env.get("RECENT_DAYS") or "").strip().isdigit():
+        catch_up_days = int(env["RECENT_DAYS"])         # a "recent" run asked for a different span
     baseline = store.is_empty and mode == "scan"
     sessions = _Sessions(session_factory)
 
