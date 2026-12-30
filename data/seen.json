@@ -2291,6 +2291,16 @@
 "fp": "boston dynamics|supplier development",
 "status": "skip:undated"
 },
+"braskem:6096185003": {
+"first": "2026-12-30T07:01Z",
+"fp": "braskem|production process engineering",
+"status": "skip:posted-earlier"
+},
+"braskem:8177874003": {
+"first": "2026-12-30T07:01Z",
+"fp": "braskem|mechanical engineer",
+"status": "skip:posted-earlier"
+},
 "brunswick:/job/Brownsburg-IN/Mercury-Marine--Operations-Management-Intern_JR-051585": {
 "first": "2026-12-29T23:02Z",
 "fp": "brunswick|mercury marine operations management",
@@ -2334,6 +2344,11 @@
 "brunswick:/job/Fond-du-Lac-WI/Merucry-Marine--Product-Management-Intern---Parts---Accessories_JR-051142": {
 "first": "2026-12-29T23:02Z",
 "fp": "brunswick|merucry marine product management parts accessories",
+"status": "skip:posted-earlier"
+},
+"cabot:/job/Billerica-MA/Undergraduate-Intern---Battery-Materials_R26_001213-1": {
+"first": "2026-12-30T07:01Z",
+"fp": "cabot|battery materials",
 "status": "skip:posted-earlier"
 },
 "cadence:/job/MILAN/Intern-on-AMS-tool-in-Milan_R55238-2": {
@@ -4006,6 +4021,11 @@
 "first": "2026-11-13T17:24Z",
 "fp": "entegris|research and development",
 "status": "Low"
+},
+"eos:/job/Nova-Place/XMLNAME-2027-Summer-Internship-Program_R6711": {
+"first": "2026-12-30T07:01Z",
+"fp": "eos energy|",
+"status": "skip:posted-earlier"
 },
 "etched:05d67dff-a7a4-4ece-a809-3200d95e7440": {
 "first": "2026-11-13T18:02Z",
@@ -5822,6 +5842,11 @@
 "first": "2026-11-13T17:24Z",
 "fp": "hp iq|experience design",
 "status": "Low"
+},
+"hysteryale:/job/HY-US-Greenville-NC-Clark-St/Summer-2027-Engineering-Intern_R8538": {
+"first": "2026-12-30T07:01Z",
+"fp": "hyster yale|engineering",
+"status": "skip:posted-earlier"
 },
 "hyundai-americas:1453889400": {
 "dk": "hyundai america|material analyst|superiortownshipmius",
@@ -13353,6 +13378,11 @@
 "synopsys:20208": {
 "first": "2026-12-25T18:31Z",
 "fp": "synopsys incl ansys|application engineering",
+"status": "skip:posted-earlier"
+},
+"synthomer:/job/US-PA-Jefferson-Hills/ChE-Engr-Co-Op-Student_R7299": {
+"first": "2026-12-30T07:01Z",
+"fp": "synthomer|operations safety maintenance",
 "status": "skip:posted-earlier"
 },
 "te:154190": {

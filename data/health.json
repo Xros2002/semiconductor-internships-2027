@@ -8,6 +8,15 @@
   "ok": true,
   "sig": "476b35a48d"
  },
+ "abs": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "69c80da6b4"
+ },
  "adi": {
   "alerted": false,
   "count": 51,
@@ -154,6 +163,15 @@
   "ok": true,
   "sig": "be325fea7d"
  },
+ "ashland": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "05457014e8"
+ },
  "asm": {
   "alerted": false,
   "count": 17,
@@ -174,7 +192,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
@@ -207,6 +225,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "5156996018"
+ },
+ "bluecurrent": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "6034381386"
  },
  "blueorigin": {
   "alerted": false,
@@ -262,6 +289,15 @@
   "ok": true,
   "sig": "8ffeca6927"
  },
+ "braskem": {
+  "alerted": false,
+  "count": 2,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "fade63fb78"
+ },
  "broadcom": {
   "alerted": false,
   "count": 0,
@@ -279,6 +315,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "c9ee0a192d"
+ },
+ "cabot": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "be1df29bd7"
  },
  "cadence": {
   "alerted": false,
@@ -417,7 +462,7 @@
  },
  "dell": {
   "alerted": false,
-  "count": 13,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
@@ -487,6 +532,15 @@
   "ok": true,
   "sig": "990cb54119"
  },
+ "enovix": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "57ea11e280"
+ },
  "entegris": {
   "alerted": false,
   "count": 37,
@@ -495,6 +549,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "bb2e2020e3"
+ },
+ "eos": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "239ecb3983"
  },
  "etched": {
   "alerted": false,
@@ -573,9 +636,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 607,
+  "fails": 608,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T06:31Z",
+  "last_try": "2026-12-30T07:01Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -698,7 +761,7 @@
  },
  "honda": {
   "alerted": false,
-  "count": 7,
+  "count": 5,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
@@ -740,6 +803,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "032af90d1a"
+ },
+ "hysteryale": {
+  "alerted": false,
+  "count": 6,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "1ca07efd69"
  },
  "hyundai-americas": {
   "alerted": false,
@@ -809,9 +881,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 454,
+  "fails": 455,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T06:31Z",
+  "last_try": "2026-12-30T07:01Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -1171,9 +1243,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 446,
+  "fails": 447,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T06:31Z",
+  "last_try": "2026-12-30T07:01Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -1411,6 +1483,15 @@
   "ok": true,
   "sig": "299bc879da"
  },
+ "sesai": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "b407db00f8"
+ },
  "sharkninja": {
   "alerted": false,
   "count": 47,
@@ -1467,12 +1548,12 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 1177,
+  "count": 1176,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
   "ok": true,
-  "sig": "c38600dcd5"
+  "sig": "6d65337311"
  },
  "skhynix-america": {
   "alerted": false,
@@ -1581,6 +1662,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "be72144c10"
+ },
+ "synthomer": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "b2915ef927"
  },
  "te": {
   "alerted": false,
@@ -1753,6 +1843,15 @@
   "ok": true,
   "sig": "80a848a801"
  },
+ "whisperaero": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "d240b18bab"
+ },
  "whoop": {
   "alerted": false,
   "count": 0,
@@ -1761,6 +1860,17 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "de9d5c4da2"
+ },
+ "wisk": {
+  "alerted": false,
+  "count": 0,
+  "down_since": "2026-12-30T07:01Z",
+  "error": "FetchError: HTTP 404 from https://api.lever.co/v0/postings/wisk?mode=json",
+  "fails": 1,
+  "last_ok": "",
+  "last_try": "2026-12-30T07:01Z",
+  "ok": false,
+  "sig": ""
  },
  "wolfspeed": {
   "alerted": false,
