@@ -111,10 +111,10 @@
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f75fc",
-  "fails": 281,
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f0fdc",
+  "fails": 282,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T02:31Z",
+  "last_try": "2026-12-30T03:31Z",
   "ok": false,
   "sig": "eda323498d"
  },
@@ -174,7 +174,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
@@ -189,6 +189,24 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "163d642d41"
+ },
+ "bechtel": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "a6c9f277dd"
+ },
+ "blackveatch": {
+  "alerted": false,
+  "count": 30,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "5156996018"
  },
  "blueorigin": {
   "alerted": false,
@@ -282,7 +300,7 @@
  },
  "celestica": {
   "alerted": false,
-  "count": 33,
+  "count": 24,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
@@ -523,6 +541,15 @@
   "ok": true,
   "sig": "2331fa2b9b"
  },
+ "fluor": {
+  "alerted": false,
+  "count": 42,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "f2e81088a0"
+ },
  "ford": {
   "alerted": false,
   "count": 2,
@@ -532,14 +559,23 @@
   "ok": true,
   "sig": "305dfd2a97"
  },
+ "formenergy": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "c1cfacae0a"
+ },
  "garmin": {
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 600,
+  "fails": 601,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T03:01Z",
+  "last_try": "2026-12-30T03:31Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -660,6 +696,15 @@
   "ok": true,
   "sig": "4b464f9979"
  },
+ "honda": {
+  "alerted": false,
+  "count": 4,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "42f3d303f9"
+ },
  "honeywell": {
   "alerted": false,
   "count": 59,
@@ -696,6 +741,15 @@
   "ok": true,
   "sig": "032af90d1a"
  },
+ "hyundai-americas": {
+  "alerted": false,
+  "count": 37,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "e71c7fdce3"
+ },
  "infineon": {
   "alerted": false,
   "count": 9,
@@ -704,6 +758,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "030cc7a944"
+ },
+ "ingevity": {
+  "alerted": false,
+  "count": 2,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "edf9b11602"
  },
  "integra": {
   "alerted": false,
@@ -746,9 +809,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 447,
+  "fails": 448,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T03:01Z",
+  "last_try": "2026-12-30T03:31Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -904,6 +967,24 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "2452fb4f8d"
+ },
+ "lyondellbasell": {
+  "alerted": false,
+  "count": 2,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "81b5d75bb3"
+ },
+ "lyten": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "b7f53de4fc"
  },
  "marvell": {
   "alerted": false,
@@ -1090,9 +1171,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 439,
+  "fails": 440,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T03:01Z",
+  "last_try": "2026-12-30T03:31Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -1104,6 +1185,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "d203619eb3"
+ },
+ "pivotal": {
+  "alerted": false,
+  "count": 9,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "0164837425"
  },
  "plugpower": {
   "alerted": false,
@@ -1134,7 +1224,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
@@ -1167,6 +1257,24 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "ebb9070ab2"
+ },
+ "ralliant": {
+  "alerted": false,
+  "count": 21,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "88d0749de9"
+ },
+ "rebuild": {
+  "alerted": false,
+  "count": 2,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "1d8a61ec5d"
  },
  "redwood": {
   "alerted": false,
@@ -1212,6 +1320,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "07f51d60e7"
+ },
+ "roush": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "03724dba26"
  },
  "rtx": {
   "alerted": false,
@@ -1285,6 +1402,15 @@
   "ok": true,
   "sig": "5392c24865"
  },
+ "sel": {
+  "alerted": false,
+  "count": 33,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "299bc879da"
+ },
  "sharkninja": {
   "alerted": false,
   "count": 47,
@@ -1346,7 +1472,7 @@
   "fails": 0,
   "last_ok": "2026-12-30",
   "ok": true,
-  "sig": "c4a8b4fd3e"
+  "sig": "c38600dcd5"
  },
  "skhynix-america": {
   "alerted": false,
@@ -1428,6 +1554,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "a2849a92e0"
+ },
+ "subaru": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "98cae673ae"
  },
  "supermicro": {
   "alerted": false,
