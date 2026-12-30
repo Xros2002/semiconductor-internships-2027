@@ -5883,6 +5883,20 @@
 "fp": "jabil|safety coordinator",
 "status": "skip:not-us"
 },
+"jobright:6ab3ad0c762be1c53fc36553": {
+"dk": "jacobs|structural engineering civil works|stlouismounitedstates",
+"first": "2026-12-30T02:53Z",
+"fp": "jacobs|structural engineering civil works",
+"st": "MO",
+"status": "Possible"
+},
+"jobright:6ad7928ee4b94611ab846427": {
+"dk": "amazon|industrial design engineer|bellevuewaunitedstates",
+"first": "2026-12-30T02:53Z",
+"fp": "amazon|industrial design engineer",
+"st": "WA",
+"status": "Low"
+},
 "jobright:6adfdc6a9a8c91d5c358a128": {
 "dk": "jacobs|water engineering|cincinnatiohunitedstates",
 "first": "2026-12-29T23:02Z",
@@ -5952,6 +5966,13 @@
 "fp": "jacobs|mechanical engineering semiconductor",
 "st": "NY",
 "status": "Possible"
+},
+"jobright:6b34506e8a2fac6e2201def1": {
+"dk": "wacker chemical usa|plant engineering|eddyvilleiaunitedstates",
+"first": "2026-12-30T02:53Z",
+"fp": "wacker chemical usa|plant engineering",
+"st": "IA",
+"status": "Low"
 },
 "keysight:53211": {
 "first": "2026-11-13T18:02Z",
