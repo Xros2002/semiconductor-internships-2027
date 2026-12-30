@@ -5897,6 +5897,13 @@
 "st": "CA",
 "status": "Low"
 },
+"jobright:6afc8ab13786d28f2145a0a7": {
+"dk": "general atomics|mechanical engineer|huntsvillealunitedstates",
+"first": "2026-12-30T01:01Z",
+"fp": "general atomics|mechanical engineer",
+"st": "AL",
+"status": "Possible"
+},
 "jobright:6afcbadfe8a9612f4e0daeec": {
 "dk": "progress rail a caterpillar|engineering|lagrangeilunitedstates",
 "first": "2026-12-29T23:31Z",
@@ -9008,6 +9015,13 @@
 "fp": "nvidia|cost accountant global operations and manufacturing",
 "status": "Low"
 },
+"nvidia:/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048": {
+"dk": "nvidia|developer relations manager csp team|uscasantaclara",
+"first": "2026-12-30T01:01Z",
+"fp": "nvidia|developer relations manager csp team",
+"st": "CA",
+"status": "Low"
+},
 "nvidia:/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332": {
 "dk": "nvidia|developer relationship management nvidia drive automotive|uscasantaclara",
 "first": "2026-12-01T05:31Z",
@@ -10898,6 +10912,12 @@
 "first": "2026-12-29T23:02Z",
 "fp": "siemens|strategic student learning amp development gscs",
 "status": "skip:undated"
+},
+"siemens:531764": {
+"dk": "siemens|scientific ml for fluid dynamics simulations|multiplelocations",
+"first": "2026-12-30T01:01Z",
+"fp": "siemens|scientific ml for fluid dynamics simulations",
+"status": "Strong"
 },
 "siemens:532911": {
 "first": "2026-12-29T23:02Z",
