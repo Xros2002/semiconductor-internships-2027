@@ -1703,10 +1703,8 @@ covers = ["SES AI"]
 [[source]]
 id = "wisk"
 company = "Wisk"
-type = "workday"
-host = "wisk.wd108.myworkdayjobs.com"
-tenant = "wisk"
-site = "Wisk_Careers"
+type = "lever"
+org = "wisk"
 covers = ["Wisk"]
 
 [[source]]
