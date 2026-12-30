@@ -83,6 +83,12 @@ exclude = [
   "field application", "technical sales", "customer", "chemist", "chemistry", "biology",
   "architect", "architecture", "tapeout", "copilot",
 ]
+# Skipped even when the title also has a keyword (e.g. "Structural Engineering
+# Intern (Civil Works)"): civil-engineering roles at engineering/construction firms.
+always_exclude = [
+  "civil", "geotechnical", "transportation engineering", "water resources", "wastewater",
+  "stormwater", "surveying", "land development", "highway", "traffic engineering",
+]
 
 [flags]
 # Shown as a warning on the alert; postings are NOT dropped for these.

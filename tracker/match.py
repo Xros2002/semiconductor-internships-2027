@@ -172,6 +172,7 @@ class Matcher:
         self.strong = _compile(kw["strong"])
         self.medium = _compile(kw["medium"])
         self.exclude = _compile(profile["title"]["exclude"])
+        self.always_exclude = _compile(profile["title"].get("always_exclude", []))
         fl = profile["flags"]
         self.flag_rules = [(label, _compile(words)) for label, words in fl.items()]
         sc = profile["scoring"]
@@ -186,6 +187,9 @@ class Matcher:
         title = _clean(job.title)
         if not INTERN_RE.search(title):
             return "not-intern"
+        for w, r in self.always_exclude:
+            if r.search(title):
+                return f"title-excluded:{w}"
         positive = [w for w, r in self.strong + self.medium if r.search(title)]
         if not positive:
             for w, r in self.exclude:
