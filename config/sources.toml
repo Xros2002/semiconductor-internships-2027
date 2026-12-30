@@ -1620,6 +1620,29 @@ type = "lever"
 org = "pivotal"
 covers = ["Pivotal"]
 
+[[source]]
+id = "whisperaero"
+company = "Whisper Aero"
+type = "greenhouse"
+token = "whisperaero"
+covers = ["Whisper Aero"]
+
+[[source]]
+id = "abs"
+company = "American Battery Solutions"
+type = "adp"
+cid = "b850b09a-85f3-45a3-9072-51b8e5da9e81"
+covers = ["American Battery Solutions"]
+
+[[source]]
+id = "synthomer"
+company = "Synthomer"
+type = "workday"
+host = "synthomer.wd3.myworkdayjobs.com"
+tenant = "synthomer"
+site = "synthomercareers"
+covers = ["Synthomer"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
@@ -1848,7 +1871,6 @@ companies = [
   "American Honda Motor",
   "Anthro Energy",
   "Ashland",
-  "Aspen Aerogels",
   "Avantor",
   "BakerRisk",
   "Baltimore Aircoil",
@@ -1861,7 +1883,6 @@ companies = [
   "Burns & McDonnell",
   "1898 & Co.",
   "Cabot Corporation",
-  "CONVERGIX Automation Solutions",
   "Coreshell",
   "Cornerstone Research Group",
   "CRG Defense",
@@ -1926,11 +1947,8 @@ companies = [
   "Trinseo",
   "Trojan Battery",
   "Type One Energy",
-  "Ultralife",
   "Volvo Group",
   "Volvo",
-  "W. L. Gore & Associates",
-  "W.L. Gore & Associates",
   "Whisper Aero",
   "Wisk",
   "Lyft",
