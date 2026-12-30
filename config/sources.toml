@@ -2062,6 +2062,7 @@ covers = ["TTM Technologies"]
 # refreshed about hourly; it lists the newest ~100 postings. Same company list as Simplify.
 [[source]]
 id = "jobright"
+enabled = false   # its job pages need a Jobright account, so alerts couldn't link to the exact posting (user wants exact links only)
 company = "Jobright list"
 type = "jobright"
 url = "https://raw.githubusercontent.com/jobright-ai/2026-Engineer-Internship/master/README.md"
