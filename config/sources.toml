@@ -1700,20 +1700,6 @@ type = "greenhouse"
 token = "sesai"
 covers = ["SES AI"]
 
-[[source]]
-id = "tempo-gh"
-company = "Tempo"
-type = "greenhouse"
-token = "tempoenergy"
-covers = ["Tempo"]
-
-[[source]]
-id = "tempo-gh2"
-company = "Tempo"
-type = "greenhouse"
-token = "redoxblox"
-covers = ["Tempo"]
-
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
