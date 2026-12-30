@@ -301,6 +301,13 @@
 "st": "MA",
 "status": "Low"
 },
+"aecom:744000169355199": {
+"dk": "aecom|engineering iii|honoluluhius",
+"first": "2026-12-30T05:01Z",
+"fp": "aecom|engineering iii",
+"st": "HI",
+"status": "Low"
+},
 "aes:/job/US-Arlington-VA/Intern_R1064639": {
 "first": "2026-12-29T23:02Z",
 "fp": "aes|",
@@ -6419,6 +6426,13 @@
 "st": "AL",
 "status": "Low"
 },
+"jobright:6b21e69f1622c669628ff572": {
+"dk": "general atomics aeronautical systems|guidance navigation amp controls|huntsvillealunitedstates",
+"first": "2026-12-30T05:01Z",
+"fp": "general atomics aeronautical systems|guidance navigation amp controls",
+"st": "AL",
+"status": "Low"
+},
 "jobright:6b34089dcf95b79b8de64d25": {
 "dk": "general atomics aeronautical systems|mechanical engineer|huntsvillealunitedstates",
 "first": "2026-12-29T23:02Z",
@@ -6446,6 +6460,13 @@
 "fp": "wacker chemical usa|plant engineering",
 "st": "IA",
 "status": "Low"
+},
+"jobright:6b347b05cf95b79b8de669db": {
+"dk": "lilac|process engineer separation technologies|berkeleycaunitedstates",
+"first": "2026-12-30T05:01Z",
+"fp": "lilac|process engineer separation technologies",
+"st": "CA",
+"status": "Possible"
 },
 "keysight:53211": {
 "first": "2026-11-13T18:02Z",
