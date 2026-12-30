@@ -2122,6 +2122,7 @@ covers = ["FEV North America"]
 
 [[source]]
 id = "enovation"
+enabled = false   # its Paylocity board id isn't on the job pages; needs the 'all jobs' link; stays on the Simplify list
 company = "Enovation Controls"
 type = "paylocity"
 seed_jobs = [4376994, 4113326, 4112852, 4105040, 4104638, 4091542]
@@ -2129,6 +2130,7 @@ covers = ["Enovation Controls"]
 
 [[source]]
 id = "klein"
+enabled = false   # Dayforce refuses GitHub's servers (HTTP 403/502); Klein Tools stays on the Simplify list
 company = "Klein Tools"
 type = "dayforce"
 namespace = "zahgroup"
@@ -2153,6 +2155,7 @@ covers = ["Mettler-Toledo"]
 
 [[source]]
 id = "parker"
+enabled = false   # ttcportals.com refuses GitHub's servers (HTTP 403); Parker stays on the Simplify list
 company = "Parker Hannifin"
 type = "ttc"
 host = "parkercareers.ttcportals.com"
@@ -2169,6 +2172,7 @@ covers = ["Orbia Fluor & Energy Materials"]
 
 [[source]]
 id = "adm"
+enabled = false   # BrassRing's search answers HTTP 500 to the tracker; ADM stays on the Simplify list
 company = "ADM"
 type = "brassring"
 partnerid = 25416
@@ -2177,6 +2181,7 @@ covers = ["ADM"]
 
 [[source]]
 id = "kohler"
+enabled = false   # its Cornerstone search returns no postings to the tracker; Kohler stays on the Simplify list
 company = "Kohler"
 type = "csod"
 tenant = "kohler"
@@ -2184,6 +2189,7 @@ covers = ["Kohler"]
 
 [[source]]
 id = "burns"
+enabled = false   # its .jobs site draws the list in the browser, so the page holds no job links; stays on the Simplify list
 company = "Burns & McDonnell"
 type = "dejobs"
 host = "burnsmcd.jobs"
@@ -2206,6 +2212,7 @@ covers = ["Gamma Technologies"]
 
 [[source]]
 id = "innophos"
+enabled = false   # its job list isn't on the careers home page; stays on the Simplify list
 company = "Innophos"
 type = "links"
 url = "https://careers.innophos.com/"
@@ -2258,6 +2265,7 @@ covers = ["Peak Energy"]
 
 [[source]]
 id = "jacobs"
+enabled = false   # its Avature site sends the tracker an empty page; Jacobs stays on the Simplify list
 company = "Jacobs"
 type = "avature"
 host = "careers.jacobs.com"
