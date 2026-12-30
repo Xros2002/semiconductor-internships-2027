@@ -13958,6 +13958,11 @@
 "fp": "trane|construction project management",
 "status": "skip:posted-earlier"
 },
+"trane:JR-21168": {
+"first": "2026-12-30T23:01Z",
+"fp": "trane|controls technician",
+"status": "skip:posted-earlier"
+},
 "trane:JR-21397": {
 "first": "2026-12-30T14:31Z",
 "fp": "trane|engineering",
