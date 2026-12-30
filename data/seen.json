@@ -10913,6 +10913,12 @@
 "fp": "siemens|strategic student learning amp development gscs",
 "status": "skip:undated"
 },
+"siemens:530483": {
+"dk": "siemens|strategic student simulation solutions gscs|troy",
+"first": "2026-12-30T01:31Z",
+"fp": "siemens|strategic student simulation solutions gscs",
+"status": "Possible"
+},
 "siemens:531764": {
 "dk": "siemens|scientific ml for fluid dynamics simulations|multiplelocations",
 "first": "2026-12-30T01:01Z",
