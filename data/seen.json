@@ -6388,6 +6388,13 @@
 "st": "MO",
 "status": "Possible"
 },
+"jobright:6ad2893ef04335fc70ed60de": {
+"dk": "parker hannifin|manufacturing engineering hps otsego|otsegomiunitedstates",
+"first": "2026-12-30T07:06Z",
+"fp": "parker hannifin|manufacturing engineering hps otsego",
+"st": "MI",
+"status": "Possible"
+},
 "jobright:6ad7928ee4b94611ab846427": {
 "dk": "amazon|industrial design engineer|bellevuewaunitedstates",
 "first": "2026-12-30T02:53Z",
@@ -6458,6 +6465,19 @@
 "st": "AL",
 "status": "Low"
 },
+"jobright:6b2bf76d8933287d373367cf": {
+"dk": "parker hannifin|manufacturing engineering|unitedstates",
+"first": "2026-12-30T07:06Z",
+"fp": "parker hannifin|manufacturing engineering",
+"status": "Possible"
+},
+"jobright:6b32c9f72b2cc6cccfe7e28f": {
+"dk": "parker hannifin|manufacturing eng|sandiegocaunitedstates",
+"first": "2026-12-30T07:06Z",
+"fp": "parker hannifin|manufacturing eng",
+"st": "CA",
+"status": "Possible"
+},
 "jobright:6b34089dcf95b79b8de64d25": {
 "dk": "general atomics aeronautical systems|mechanical engineer|huntsvillealunitedstates",
 "first": "2026-12-29T23:02Z",
@@ -6478,6 +6498,20 @@
 "fp": "jacobs|mechanical engineering semiconductor",
 "st": "NY",
 "status": "Possible"
+},
+"jobright:6b34367829124bfbce9bd5df": {
+"dk": "parker hannifin|manufacturing engineer|slatermounitedstates",
+"first": "2026-12-30T07:06Z",
+"fp": "parker hannifin|manufacturing engineer",
+"st": "MO",
+"status": "Possible"
+},
+"jobright:6b3436a8cf95b79b8de65c53": {
+"dk": "parker hannifin|engineer|slatermounitedstates",
+"first": "2026-12-30T07:06Z",
+"fp": "parker hannifin|engineer",
+"st": "MO",
+"status": "Low"
 },
 "jobright:6b34506e8a2fac6e2201def1": {
 "dk": "wacker chemical usa|plant engineering|eddyvilleiaunitedstates",
