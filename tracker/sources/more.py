@@ -198,6 +198,9 @@ def avature_list(src, http, search_terms):
                                  posted=_av_posted(chunk))
                 new += 1
             if new == 0:
+                if off == 0 and not found:
+                    from . import extra
+                    extra._empty("no JobDetail links on the search page", page)
                 break
             off += 50
             time.sleep(0.3)

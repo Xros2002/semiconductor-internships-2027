@@ -17,6 +17,11 @@ on:
         type: string
         required: false
         default: ""
+      only:
+        description: "check only: source ids to test, comma-separated (blank = all)"
+        type: string
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -47,6 +52,7 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           ALERT_TO: ${{ secrets.ALERT_TO }}
           RECENT_DAYS: ${{ github.event.inputs.days }}
+          CHECK_ONLY: ${{ github.event.inputs.only }}
         run: python3 -m tracker ${{ github.event.inputs.mode || 'scan' }}
 
       - name: Save tracker state

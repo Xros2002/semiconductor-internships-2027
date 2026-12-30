@@ -2067,3 +2067,231 @@ company = "Jobright list"
 type = "jobright"
 url = "https://raw.githubusercontent.com/jobright-ai/2026-Engineer-Internship/master/README.md"
 companies_from = "simplify"
+
+# ---------------------------------------------------------------- battery companies on other job systems (Dec 30)
+[[source]]
+id = "anthro"
+company = "Anthro Energy"
+type = "workable"
+account = "anthro"
+covers = ["Anthro Energy"]
+
+[[source]]
+id = "crg"
+company = "Cornerstone Research Group"
+type = "workable"
+account = "cornerstone-research-group-inc"
+covers = ["Cornerstone Research Group"]
+
+[[source]]
+id = "lilac"
+company = "Lilac Solutions"
+type = "rippling"
+board = "lilac-solutions"
+covers = ["Lilac", "Lilac Solutions"]
+
+[[source]]
+id = "typeone"
+company = "Type One Energy"
+type = "rippling"
+board = "type-one-energy-group"
+covers = ["Type One Energy"]
+
+[[source]]
+id = "proterra"
+company = "Proterra"
+type = "ukg"
+tenant = "PRO1047PROTI"
+board = "e33a1c2e-8d7a-4008-851e-f7bd1d7bf788"
+covers = ["Proterra"]
+
+[[source]]
+id = "bac"
+company = "Baltimore Aircoil"
+enabled = false   # its UKG job-board address isn't known yet (needs one job link)
+type = "ukg"
+tenant = "AMS1003AMSII"
+covers = ["Baltimore Aircoil", "BAC (Baltimore Aircoil Company, Inc.)"]
+
+[[source]]
+id = "fev"
+company = "FEV North America"
+type = "paylocity"
+seed_jobs = [4619091]
+covers = ["FEV North America"]
+
+[[source]]
+id = "enovation"
+enabled = false   # its Paylocity board id isn't on the job pages; needs the 'all jobs' link; stays on the Simplify list
+company = "Enovation Controls"
+type = "paylocity"
+seed_jobs = [4376994, 4113326, 4112852, 4105040, 4104638, 4091542]
+covers = ["Enovation Controls"]
+
+[[source]]
+id = "klein"
+enabled = false   # Dayforce refuses GitHub's servers (HTTP 403/502); Klein Tools stays on the Simplify list
+company = "Klein Tools"
+type = "dayforce"
+namespace = "zahgroup"
+portal_host = "us242.dayforcehcm.com"
+covers = ["Klein Tools"]
+
+[[source]]
+id = "veolia-tb"
+company = "Veolia"
+type = "talentbrew"
+host = "jobs.veolia.com"
+prefix = "/en"
+covers = ["Veolia"]
+
+[[source]]
+id = "mettler"
+company = "Mettler-Toledo"
+type = "talentbrew"
+host = "jobs.mt.com"
+prefix = "/en"
+covers = ["Mettler-Toledo"]
+
+[[source]]
+id = "parker"
+enabled = false   # ttcportals.com refuses GitHub's servers (HTTP 403); Parker stays on the Simplify list
+company = "Parker Hannifin"
+type = "ttc"
+host = "parkercareers.ttcportals.com"
+covers = ["Parker Hannifin"]
+
+
+
+[[source]]
+id = "orbia"
+company = "Orbia Fluor & Energy Materials"
+type = "ttc"
+host = "careers.orbia-fem.com"
+covers = ["Orbia Fluor & Energy Materials"]
+
+[[source]]
+id = "adm"
+enabled = false   # BrassRing's search answers HTTP 500 to the tracker; ADM stays on the Simplify list
+company = "ADM"
+type = "brassring"
+partnerid = 25416
+siteid = 5998
+covers = ["ADM"]
+
+[[source]]
+id = "kohler"
+enabled = false   # its Cornerstone search returns no postings to the tracker; Kohler stays on the Simplify list
+company = "Kohler"
+type = "csod"
+tenant = "kohler"
+covers = ["Kohler"]
+
+[[source]]
+id = "burns"
+enabled = false   # its .jobs site draws the list in the browser, so the page holds no job links; stays on the Simplify list
+company = "Burns & McDonnell"
+type = "dejobs"
+host = "burnsmcd.jobs"
+covers = ["Burns & McDonnell"]
+
+[[source]]
+id = "tesla"
+company = "Tesla"
+type = "tesla"
+enabled = false   # tesla.com refuses GitHub's servers (HTTP 403); Tesla stays on the Simplify list
+covers = ["Tesla"]
+
+[[source]]
+id = "gamma"
+company = "Gamma Technologies"
+type = "links"
+urls = ["https://gtisoft.com/career/"]
+pattern = "(?:icims\\.com/jobs/(\\d+)|/jobslisting/([a-z0-9-]+))"
+covers = ["Gamma Technologies"]
+
+[[source]]
+id = "innophos"
+enabled = false   # its job list isn't on the careers home page; stays on the Simplify list
+company = "Innophos"
+type = "links"
+url = "https://careers.innophos.com/"
+pattern = "/career-description/([0-9a-fA-F-]{36})"
+covers = ["Innophos"]
+
+[[source]]
+id = "beta"
+company = "Beta Technologies"
+type = "greenhouse"
+token = "betatechnologiesinc"
+covers = ["Beta Technologies"]
+
+[[source]]
+id = "tempo"
+company = "Tempo"
+type = "greenhouse"
+token = "tempo"
+covers = ["Tempo", "Tempo Innovations"]
+
+[[source]]
+id = "nuro"
+company = "Nuro"
+type = "greenhouse"
+token = "nuro"
+covers = ["Nuro"]
+
+[[source]]
+id = "lyft"
+company = "Lyft"
+type = "greenhouse"
+token = "lyft"
+covers = ["Lyft"]
+
+[[source]]
+id = "sambanova"
+company = "SambaNova Systems"
+type = "greenhouse"
+token = "sambanovasystems"
+covers = ["SambaNova", "SambaNova Systems"]
+
+
+[[source]]
+id = "peak"
+company = "Peak Energy"
+type = "greenhouse"
+token = "peakenergy"
+covers = ["Peak Energy"]
+
+
+[[source]]
+id = "jacobs"
+enabled = false   # its Avature site sends the tracker an empty page; Jacobs stays on the Simplify list
+company = "Jacobs"
+type = "avature"
+host = "careers.jacobs.com"
+base = "en_US/careers"
+covers = ["Jacobs"]
+
+[[source]]
+id = "trane"
+company = "Trane Technologies"
+type = "phenom"
+host = "careers.tranetechnologies.com"
+prefix = "/global/en"
+covers = ["Trane", "Trane Technologies"]
+
+
+[[source]]
+id = "volvo"
+company = "Volvo Group"
+type = "successfactors"
+host = "jobs.volvogroup.com"
+covers = ["Volvo Group", "Volvo"]
+
+[[source]]
+id = "stress"
+company = "Stress Engineering Services"
+enabled = false   # moved to ClearCompany, which has no public job feed; stays on the Simplify list
+type = "icims"
+subdomain = "careers-stress"
+covers = ["Stress Engineering Services"]
