@@ -5,6 +5,7 @@ Each list function returns Job objects; the matching detail function (if any)
 fills in the description for postings that pass the title filter."""
 from __future__ import annotations
 
+import html
 import json
 import re
 import time
@@ -176,7 +177,7 @@ def avature_list(src, http, search_terms):
             new = 0
             matches = list(_AV_LINK.finditer(page))
             for k, m in enumerate(matches):
-                href, text = m.group(1), re.sub(r"<[^>]+>|\s+", " ", m.group(2)).strip()
+                href, text = m.group(1), html.unescape(re.sub(r"<[^>]+>|\s+", " ", m.group(2))).strip()
                 idm = _AV_ID.search(href)
                 if not idm or text.lower() in _SKIP_TEXT:
                     continue
