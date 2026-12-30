@@ -1566,6 +1566,59 @@ type = "greenhouse"
 token = "rebuildmanufacturing"
 covers = ["Re:Build Manufacturing"]
 
+[[source]]
+id = "formenergy"
+company = "Form Energy"
+type = "ashby"
+org = "formenergy"
+covers = ["Form Energy"]
+
+[[source]]
+id = "subaru"
+company = "Subaru"
+type = "oracle"
+host = "hcal.fa.us2.oraclecloud.com"
+site = "CX_1001"
+covers = ["Subaru"]
+
+[[source]]
+id = "hyundai-americas"
+company = "Hyundai America (incl. HATCI)"
+type = "successfactors"
+host = "careers-americas.hyundai.com"
+covers = ["Hyundai America Technical Center", "HATCI"]
+
+[[source]]
+id = "ralliant"
+company = "Ralliant (incl. Tektronix)"
+type = "eightfold"
+host = "ralliant.eightfold.ai"
+domain = "ralliant.com"
+covers = ["Tektronix", "Ralliant"]
+
+[[source]]
+id = "beta-gh"
+company = "Beta Technologies"
+type = "greenhouse"
+token = "betatechnologies"
+covers = ["Beta Technologies"]
+
+[[source]]
+id = "beta-gh2"
+company = "Beta Technologies"
+type = "greenhouse"
+token = "beta"
+covers = ["Beta Technologies"]
+
+[[source]]
+id = "sel"
+company = "Schweitzer Engineering Laboratories"
+type = "workday"
+host = "selinc.wd1.myworkdayjobs.com"
+tenant = "selinc"
+site = "SEL"
+covers = ["Schweitzer Engineering Laboratories"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
@@ -1813,9 +1866,7 @@ companies = [
   "Cornerstone Research Group",
   "CRG Defense",
   "Cox Automotive",
-  "Eastman",
   "Electric Power Systems",
-  "Element Materials Technology",
   "Enovation Controls",
   "Enovix",
   "Eos Energy",
