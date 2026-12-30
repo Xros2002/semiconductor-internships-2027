@@ -2108,6 +2108,7 @@ covers = ["Proterra"]
 [[source]]
 id = "bac"
 company = "Baltimore Aircoil"
+enabled = false   # its UKG job-board address isn't known yet (needs one job link)
 type = "ukg"
 tenant = "AMS1003AMSII"
 covers = ["Baltimore Aircoil", "BAC (Baltimore Aircoil Company, Inc.)"]
@@ -2204,14 +2205,15 @@ covers = ["Burns & McDonnell"]
 id = "tesla"
 company = "Tesla"
 type = "tesla"
+enabled = false   # tesla.com refuses GitHub's servers (HTTP 403); Tesla stays on the Simplify list
 covers = ["Tesla"]
 
 [[source]]
 id = "gamma"
 company = "Gamma Technologies"
 type = "links"
-urls = ["https://www.gtisoft.com/careers/", "https://www.gtisoft.com/jobslisting/"]
-pattern = "/jobslisting/([a-z0-9-]+)/?$"
+urls = ["https://gtisoft.com/career/"]
+pattern = "(?:icims\\.com/jobs/(\\d+)|/jobslisting/([a-z0-9-]+))"
 covers = ["Gamma Technologies"]
 
 [[source]]
@@ -2257,12 +2259,6 @@ type = "greenhouse"
 token = "sambanovasystems"
 covers = ["SambaNova", "SambaNova Systems"]
 
-[[source]]
-id = "sambanova2"
-company = "SambaNova Systems"
-type = "greenhouse"
-token = "sambanova"
-covers = ["SambaNova", "SambaNova Systems"]
 
 [[source]]
 id = "peak"
@@ -2271,12 +2267,6 @@ type = "greenhouse"
 token = "peakenergy"
 covers = ["Peak Energy"]
 
-[[source]]
-id = "peak2"
-company = "Peak Energy"
-type = "greenhouse"
-token = "peakenergytechnologies"
-covers = ["Peak Energy"]
 
 [[source]]
 id = "jacobs"
@@ -2312,6 +2302,23 @@ covers = ["Volvo Group", "Volvo"]
 [[source]]
 id = "stress"
 company = "Stress Engineering Services"
+enabled = false   # moved to ClearCompany, which has no public job feed; stays on the Simplify list
 type = "icims"
 subdomain = "careers-stress"
 covers = ["Stress Engineering Services"]
+
+[[source]]
+id = "avantor2"
+company = "Avantor"
+type = "phenom"
+host = "careers.avantorsciences.com"
+prefix = ""
+covers = ["Avantor"]
+
+[[source]]
+id = "avantor3"
+company = "Avantor"
+type = "phenom"
+host = "careers.avantorsciences.com"
+prefix = "/us/en"
+covers = ["Avantor"]

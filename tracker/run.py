@@ -95,6 +95,8 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
     terms = sources_cfg.get("defaults", {}).get("search", ["intern", "co-op"])
     srcs = [s for s in sources_cfg["source"] if s.get("enabled", True)]
     only = {x.strip() for x in str(env.get("CHECK_ONLY") or "").split(",") if x.strip()}
+    from .sources import extra as _extra
+    _extra.STRICT = mode == "check"
     if mode == "check" and only:
         # a check of just these sources (switched-off ones too)
         srcs = [s for s in sources_cfg["source"] if s["id"] in only]

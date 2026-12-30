@@ -21,11 +21,52 @@ from ..textutil import html_to_text
 JSON_H = {"Accept": "application/json, text/plain, */*"}
 POST_H = {**JSON_H, "Content-Type": "application/json; charset=utf-8"}
 HTML_H = {"Accept": "text/html,application/xhtml+xml"}
+# check runs set this: a reader that finds no postings then says what it saw
+STRICT = False
 _GUID = r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}"
 
 
 def _clean(s) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", str(s or "")))).strip()
+
+
+def _diag(page: str) -> str:
+    t = re.search(r"<title[^>]*>(.*?)</title>", page or "", re.S | re.I)
+    links = len(re.findall(r"<a\b", page or "", re.I))
+    title = _clean(t.group(1))[:60] if t else ""
+    return f"page '{title}', {len(page or '') // 1024} KB, {links} links"
+
+
+def _empty(what: str, page: str = ""):
+    if STRICT:
+        raise FetchError(f"{what} ({_diag(page)})" if page else what)
+
+
+def _jsonld(page: str) -> dict:
+    """The schema.org JobPosting block many job pages carry."""
+    for m in re.finditer(r'<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page or "", re.S | re.I):
+        try:
+            data = json.loads(m.group(1).strip())
+        except ValueError:
+            continue
+        for d in _walk(data):
+            if str(d.get("@type")).lower() == "jobposting":
+                return d
+    return {}
+
+
+def _ld_place(ld: dict) -> list:
+    out = []
+    locs = ld.get("jobLocation") or []
+    for l in locs if isinstance(locs, list) else [locs]:
+        a = (l or {}).get("address") or {} if isinstance(l, dict) else {}
+        if isinstance(a, dict):
+            c = a.get("addressCountry")
+            c = c.get("name") if isinstance(c, dict) else c
+            t = _join(a.get("addressLocality"), a.get("addressRegion"), c)
+            if t and t not in out:
+                out.append(t)
+    return out
 
 
 def _join(*parts) -> str:
@@ -279,16 +320,19 @@ _PL = "https://recruiting.paylocity.com"
 def _pl_guid(src, http) -> str:
     if src.get("guid"):
         return src["guid"]
+    seen = ""
     for jid in src.get("seed_jobs") or []:
         try:
             page = request(http, "GET", f"{_PL}/Recruiting/Jobs/Details/{jid}", headers=HTML_H).text
         except FetchError:
             continue
+        seen = seen or f"job {jid}: {_diag(page)}; {len(re.findall(_GUID, page))} ids on it"
         m = re.search(rf"/Recruiting/Jobs/(?:All|List)/({_GUID})", page, re.I) or \
             re.search(rf'"(?:CompanyGuid|companyGuid|ModuleId)"\s*:\s*"({_GUID})"', page)
         if m:
             return m.group(1)
-    raise FetchError("Paylocity: the company's job-board id wasn't found (add guid or a current job to seed_jobs)")
+    raise FetchError("Paylocity: the company's job-board id wasn't found (add guid or a current job to seed_jobs)"
+                     + (f" [{seen}]" if seen else ""))
 
 
 def paylocity_list(src, http, search_terms):
@@ -310,6 +354,8 @@ def paylocity_list(src, http, search_terms):
             except ValueError:
                 data = {}
         items, loaded = data.get("Jobs") or [], False
+        if not items:
+            _empty(f"Paylocity {guid[:8]}…: no jobs in its list page", page)
     found = {}
     for it in items:
         g = lambda *ks: next((it.get(k) for k in ks if it.get(k) not in (None, "")), "")  # noqa: E731
@@ -376,11 +422,17 @@ def dayforce_list(src, http, search_terms):
         if not found and err:
             raise FetchError(str(err))
         return list(found.values())
+    first = f"new site: {str(err)[:90]}" if err else "new site: no postings"
     # the older CandidatePortal pages
     host = src["portal_host"]
     link = re.compile(rf'href="(/CandidatePortal/[^"]*/{re.escape(ns)}/Posting/View/(\d+))"[^>]*>(.*?)</a>', re.S | re.I)
     for pg in range(1, src.get("max_pages", 10) + 1):
-        page = request(http, "GET", f"https://{host}/CandidatePortal/en-US/{ns}/Search?page={pg}", headers=HTML_H).text
+        try:
+            page = request(http, "GET", f"https://{host}/CandidatePortal/en-US/{ns}/Search?page={pg}", headers=HTML_H).text
+        except FetchError as e:
+            if found:
+                break
+            raise FetchError(f"{first}; old portal: {str(e)[:90]}")
         new = 0
         ms = list(link.finditer(page))
         for k, m in enumerate(ms):
@@ -427,7 +479,8 @@ def _tb_parse(frag, src, base, found) -> int:
         title = _clean(hm.group(1) if hm else inner)
         if not title or title.lower() in ("apply", "apply now", "learn more", "view job", "read more"):
             continue
-        chunk = frag[m.start(): ms[k + 1].start() if k + 1 < len(ms) else m.end() + 2000][:3000]
+        nxt = next((x.start() for x in ms[k + 1:] if x.group(3) != jid), m.end() + 2000)
+        chunk = frag[m.start(): nxt][:4000]
         lm = re.search(r"""class=["'][^"']*location[^"']*["'][^>]*>(.*?)</""", chunk, re.S | re.I)
         dm = re.search(r"""class=["'][^"']*date[^"']*["'][^>]*>(.*?)</""", chunk, re.S | re.I)
         found[jid] = Job(source=src["id"], company=src["company"], job_id=jid, title=title,
@@ -456,6 +509,8 @@ def talentbrew_list(src, http, search_terms):
                     break
                 frag = request(http, "GET", f"{base}{prefix}/search-jobs/{quote(term)}", headers=HTML_H).text
             if _tb_parse(frag, src, base, found) == 0:
+                if pg == 1 and not found:
+                    _empty("no job links in the search results", frag)
                 break
             time.sleep(0.3)
     return list(found.values())
@@ -465,6 +520,12 @@ def talentbrew_detail(src, http, job: Job):
     page = request(http, "GET", job.url, headers=HTML_H).text
     m = re.search(r"""class=["'][^"']*(?:ats-description|job-description)[^"']*["'].*""", page, re.S | re.I)
     job.description = html_to_text(m.group(0))[:20000] if m else _page_text(page)
+    ld = _jsonld(page)
+    if _ld_place(ld):
+        job.locations = _ld_place(ld)
+        job.location = job.location or job.locations[0]
+    if not job.posted and ld.get("datePosted"):
+        job.posted = str(ld["datePosted"])[:10]
     if not job.posted:
         dm = re.search(r"""class=["'][^"']*date[^"']*["'][^>]*>(.*?)</""", page, re.S | re.I)
         job.posted = re.sub(r"(?i)^date\s+posted\s*:?\s*", "", _clean(dm.group(1))) if dm else _posted_in(job.description)
@@ -477,8 +538,9 @@ def ttc_list(src, http, search_terms):
     base = f"https://{host}"
     link = re.compile(rf"""<a\b[^>]*href=["']((?:https?://{re.escape(host)})?/jobs/(\d+)-[^"'?#]*)["'][^>]*>(.*?)</a>""",
                       re.S | re.I)
-    paths = src.get("paths") or ["/search/jobs?q={q}&page={p}", "/jobs/search?q={q}&page={p}"]
-    found, err, worked = {}, None, None
+    paths = src.get("paths") or ["/search/jobs?q={q}&page={p}", "/jobs/search?q={q}&page={p}",
+                                 "/jobs?q={q}&page={p}", "/jobs?page={p}"]
+    found, notes, worked = {}, [], None
     for term in src.get("search", search_terms):
         for path in ([worked] if worked else paths):
             got = 0
@@ -499,15 +561,17 @@ def ttc_list(src, http, search_terms):
                         new += 1
                     got += new
                     if not new:
+                        if pg == 1:
+                            notes.append(f"{path.split('?')[0]}: no job links ({_diag(page)})")
                         break
             except FetchError as e:
-                err = e
+                notes.append(f"{path.split('?')[0]}: {str(e)[:40]}")
                 continue
             if got:
                 worked = path
                 break
-    if not found and err:
-        raise FetchError(str(err))
+    if not found and (STRICT or not any("no job links" in n for n in notes)):
+        raise FetchError("; ".join(notes[:4]) or "no postings")
     return list(found.values())
 
 
@@ -533,6 +597,9 @@ def brassring_list(src, http, search_terms):
     tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', home)
     enc = re.search(r'"?(?:EncryptedSessionValue|encryptedSessionValue|encryptedsessionvalue)"?\s*[:=]\s*["\']([^"\']+)', home) \
         or re.search(r'id="CookieValue"[^>]*value="([^"]+)"', home)
+    kf = re.search(r'"?keywordCustomSolrFields"?\s*[:=]\s*["\']([^"\']*)', home)
+    lf = re.search(r'"?locationCustomSolrFields"?\s*[:=]\s*["\']([^"\']*)', home)
+    found_bits = f"token {'yes' if tok else 'no'}, session {'yes' if enc else 'no'}, fields {'yes' if kf else 'no'}"
     headers = {**POST_H, "X-Requested-With": "XMLHttpRequest", "Origin": "https://sjobs.brassring.com",
                "Referer": f"{_BR}/Home/Home?partnerid={p}&siteid={s}"}
     if tok:
@@ -541,12 +608,18 @@ def brassring_list(src, http, search_terms):
     for term in src.get("search", search_terms):
         for pg in range(1, src.get("max_pages", 8) + 1):
             body = {"partnerId": p, "siteId": s, "keyword": term, "location": "",
-                    "keywordCustomSolrFields": "AutoReq,JobTitle,FORMTEXT2", "locationCustomSolrFields": "FORMTEXT1",
+                    "keywordCustomSolrFields": kf.group(1) if kf else "JobTitle,AutoReq",
+                    "locationCustomSolrFields": lf.group(1) if lf else "FORMTEXT1",
                     "linkId": "", "Latitude": 0, "Longitude": 0, "facetfilterfields": {"Facet": []},
                     "powersearchoptions": {"PowerSearchOption": []}, "SortType": "LastUpdated", "pageNumber": pg,
                     "encryptedSessionValue": enc.group(1) if enc else ""}
             path = "MatchedJobs" if pg == 1 else "ProcessSortAndShowMoreJobs"
-            data = request(http, "POST", f"{_BR}/Ajax/{path}", json=body, headers=headers).json()
+            try:
+                data = request(http, "POST", f"{_BR}/Ajax/{path}", json=body, headers=headers).json()
+            except FetchError as e:
+                if found:
+                    break
+                raise FetchError(f"{str(e)[:70]} ({found_bits}; {_diag(home)})")
             jobs = (data.get("Jobs") or {}).get("Job") or []
             if pg == 1 and not jobs and "Jobs" not in data:
                 raise FetchError(f"BrassRing: unexpected reply (keys: {', '.join(sorted(data)[:8])})")
@@ -607,6 +680,9 @@ def csod_list(src, http, search_terms):
                 if c and len(c) <= 3:
                     job.extra["country"] = c
                 found[rid] = job
+            if pg == 1 and not reqs and not found:
+                _empty(f"Cornerstone: no postings for '{term}' (reply keys: {', '.join(sorted(data))[:60]}, "
+                       f"total {d.get('totalCount')})")
             if len(reqs) < 50 or len(found) >= int(d.get("totalCount") or 0):
                 break
     return list(found.values())
@@ -648,6 +724,8 @@ def dejobs_list(src, http, search_terms):
                                   url=urljoin(base, m.group(1)), location=_de_place(m.group(2)))
                 new += 1
             if not new:
+                if off == 0 and not found:
+                    _empty("no job links on the search page", page)
                 break
             off += max(new, 20)
     return list(found.values())
@@ -692,9 +770,14 @@ def links_list(src, http, search_terms):
     """A company-built job page that lists postings as links: `pattern` is a
     regular expression matching each posting's address (group 1 = its id)."""
     pat = re.compile(src["pattern"])
-    found = {}
+    found, notes = {}, []
     for url in src.get("urls") or [src["url"]]:
-        page = request(http, "GET", url, headers=HTML_H).text
+        try:
+            page = request(http, "GET", url, headers=HTML_H).text
+        except FetchError as e:
+            notes.append(str(e)[:80])
+            continue
+        before = len(found)
         for m in re.finditer(r"""<a\b[^>]*href=["']([^"']+)["'][^>]*>(.*?)</a>""", page, re.S | re.I):
             href = urljoin(url, html.unescape(m.group(1)))
             pm = pat.search(href)
@@ -702,10 +785,15 @@ def links_list(src, http, search_terms):
             if not pm or not title or len(title) < 4 or title.lower() in ("apply", "apply now", "learn more", "view job",
                                                                           "read more", "view details", "details"):
                 continue
-            jid = pm.group(1) if pat.groups else href
+            jid = next((g for g in pm.groups() if g), href)
             if jid not in found:
                 found[jid] = Job(source=src["id"], company=src["company"], job_id=jid, title=title, url=href,
                                  location=src.get("location", ""))
+        if len(found) == before:
+            notes.append(f"{url}: no matching links ({_diag(page)})")
+    if not found and notes and (STRICT or len(notes) == len(src.get("urls") or [1])):
+        if STRICT or all("no matching" not in n for n in notes):
+            raise FetchError("; ".join(notes)[:280])
     return list(found.values())
 
 
