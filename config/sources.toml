@@ -1706,8 +1706,7 @@ company = "Wisk"
 type = "workday"
 host = "wisk.wd108.myworkdayjobs.com"
 tenant = "wisk"
-site = "Wisk_Careers"
-_api_on_own_host = true
+site = "Wisk_Careers"   # site reads but shows no jobs (Dec 30, 2026); the job lists cover Wisk too
 covers = ["Wisk"]
 
 [[source]]
