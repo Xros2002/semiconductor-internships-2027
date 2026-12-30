@@ -13879,6 +13879,11 @@
 "fp": "trane|construction project management 1",
 "status": "skip:posted-earlier"
 },
+"trane:JR-20968": {
+"first": "2026-12-30T10:01Z",
+"fp": "trane|construction project management",
+"status": "skip:posted-earlier"
+},
 "trane:JR-8554": {
 "first": "2026-12-30T08:08Z",
 "fp": "trane|product support",
