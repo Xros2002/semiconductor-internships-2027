@@ -1525,6 +1525,22 @@ host = "careers.honda.com"
 prefix = "/us/en"
 covers = ["Honda"]
 
+[[source]]
+id = "bechtel"
+company = "Bechtel"
+type = "phenom"
+host = "jobs.bechtel.com"
+prefix = "/us/en"
+covers = ["Bechtel"]
+
+[[source]]
+id = "fluor"
+company = "Fluor"
+type = "eightfold"
+host = "careers.fluor.com"
+domain = "fluor.com"
+covers = ["Fluor"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
@@ -1814,7 +1830,6 @@ companies = [
   "Lyten",
   "Mettler-Toledo",
   "MilliporeSigma",
-  "Momentive",
   "Nuro",
   "Koura",
   "Parker Hannifin",
