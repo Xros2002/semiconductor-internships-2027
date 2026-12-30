@@ -1597,20 +1597,6 @@ domain = "ralliant.com"
 covers = ["Tektronix", "Ralliant"]
 
 [[source]]
-id = "beta-gh"
-company = "Beta Technologies"
-type = "greenhouse"
-token = "betatechnologies"
-covers = ["Beta Technologies"]
-
-[[source]]
-id = "beta-gh2"
-company = "Beta Technologies"
-type = "greenhouse"
-token = "beta"
-covers = ["Beta Technologies"]
-
-[[source]]
 id = "sel"
 company = "Schweitzer Engineering Laboratories"
 type = "workday"
