@@ -1503,6 +1503,28 @@ type = "icims"
 subdomain = "careers-saft"
 covers = ["Saft"]
 
+[[source]]
+id = "blackveatch"
+company = "Black & Veatch"
+type = "successfactors"
+host = "careers.bv.com"
+covers = ["Black & Veatch"]
+
+[[source]]
+id = "lyondellbasell"
+company = "LyondellBasell"
+type = "successfactors"
+host = "careers.lyondellbasell.com"
+covers = ["LyondellBasell"]
+
+[[source]]
+id = "honda"
+company = "Honda"
+type = "phenom"
+host = "careers.honda.com"
+prefix = "/us/en"
+covers = ["Honda"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
@@ -1725,9 +1747,6 @@ companies = [
   # battery companies read only through the feeds (Volta directory, Dec 2026)
   "ADM",
   "Archer Daniels Midland",
-  "HII",
-  "Ingalls Shipbuilding",
-  "Newport News Shipbuilding",
   "Alkegen",
   "American Battery Solutions",
   "American Battery Technology Company",
@@ -1772,7 +1791,6 @@ companies = [
   "Flex-N-Gate",
   "Fluor",
   "Form Energy",
-  "General Dynamics Mission Systems",
   "Gamma Technologies",
   "General Atomics",
   "Hyundai America Technical Center",
