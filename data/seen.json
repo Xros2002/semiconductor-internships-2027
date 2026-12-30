@@ -8439,6 +8439,13 @@
 "fp": "micron|fab equipment maintenance technician",
 "status": "skip:posted-earlier"
 },
+"micron:/job/Manassas-VA----Fab-6/Intern---Industrial-Engineer--SIC-_JR121173": {
+"dk": "micron|industrial engineer sic|manassasvafab",
+"first": "2026-12-30T17:31Z",
+"fp": "micron|industrial engineer sic",
+"st": "VA",
+"status": "Possible"
+},
 "micron:/job/Manassas-VA----Fab-6/Intern---Supply-Management-Analyst_JR116339": {
 "first": "2026-11-13T18:02Z",
 "fp": "micron|supply management analyst",
@@ -13634,6 +13641,13 @@
 "dk": "te connectivity|s2p with german f m d|krakowmapol",
 "first": "2026-11-13T18:02Z",
 "fp": "te connectivity|s2p with german f m d",
+"status": "Low"
+},
+"te:163007": {
+"dk": "te connectivity|r d product dvl engineering|middletownpausa",
+"first": "2026-12-30T17:31Z",
+"fp": "te connectivity|r d product dvl engineering",
+"st": "PA",
 "status": "Low"
 },
 "te:163168": {
