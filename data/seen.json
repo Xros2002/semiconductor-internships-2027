@@ -13464,6 +13464,11 @@
 "fp": "synopsys incl ansys|zebu emulation application engineering",
 "status": "skip:posted-earlier"
 },
+"synopsys:20191": {
+"first": "2026-12-30T09:01Z",
+"fp": "synopsys incl ansys|zebu emulation product engineering",
+"status": "skip:posted-earlier"
+},
 "synopsys:20202": {
 "first": "2026-12-30T02:01Z",
 "fp": "synopsys incl ansys|technical engineering 20202",
@@ -13862,6 +13867,11 @@
 "trane:JR-15219": {
 "first": "2026-12-30T08:31Z",
 "fp": "trane|construction project management",
+"status": "skip:posted-earlier"
+},
+"trane:JR-16956": {
+"first": "2026-12-30T09:01Z",
+"fp": "trane|controls technician king of prussia pa",
 "status": "skip:posted-earlier"
 },
 "trane:JR-17836": {
