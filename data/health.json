@@ -136,6 +136,15 @@
   "ok": true,
   "sig": "1f839aee18"
  },
+ "anthro": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "ac86387461"
+ },
  "antora": {
   "alerted": false,
   "count": 0,
@@ -216,6 +225,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "a6c9f277dd"
+ },
+ "beta": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "453c7a1ab1"
  },
  "blackveatch": {
   "alerted": false,
@@ -433,6 +451,15 @@
   "ok": true,
   "sig": "f05cf05e5c"
  },
+ "crg": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "d4e2fd20f0"
+ },
  "cummins": {
   "alerted": false,
   "count": 53,
@@ -586,6 +613,15 @@
   "ok": true,
   "sig": "69beb50db6"
  },
+ "fev": {
+  "alerted": false,
+  "count": 3,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "5f651f9b3b"
+ },
  "figureai": {
   "alerted": false,
   "count": 10,
@@ -631,14 +667,23 @@
   "ok": true,
   "sig": "c1cfacae0a"
  },
+ "gamma": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "d139deaa59"
+ },
  "garmin": {
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 611,
+  "fails": 612,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T08:01Z",
+  "last_try": "2026-12-30T08:08Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -761,7 +806,7 @@
  },
  "honda": {
   "alerted": false,
-  "count": 5,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
@@ -872,9 +917,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 458,
+  "fails": 459,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T08:01Z",
+  "last_try": "2026-12-30T08:08Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -934,7 +979,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-30",
@@ -958,6 +1003,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "cb3d8c7bb7"
+ },
+ "lilac": {
+  "alerted": false,
+  "count": 2,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "f6dd64896c"
  },
  "littelfuse": {
   "alerted": false,
@@ -1031,6 +1085,15 @@
   "ok": true,
   "sig": "2452fb4f8d"
  },
+ "lyft": {
+  "alerted": false,
+  "count": 11,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "4dacdf8736"
+ },
  "lyondellbasell": {
   "alerted": false,
   "count": 2,
@@ -1075,6 +1138,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "07158c19ea"
+ },
+ "mettler": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "c8893cbb2d"
  },
  "microchip": {
   "alerted": false,
@@ -1184,6 +1256,15 @@
   "ok": true,
   "sig": "d8052cf1e2"
  },
+ "nuro": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "74e9c5d926"
+ },
  "nvidia": {
   "alerted": false,
   "count": 109,
@@ -1211,6 +1292,15 @@
   "ok": true,
   "sig": "b05245df34"
  },
+ "orbia": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "9ff32faaa8"
+ },
  "oura": {
   "alerted": false,
   "count": 0,
@@ -1234,11 +1324,20 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 450,
+  "fails": 451,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-30T08:01Z",
+  "last_try": "2026-12-30T08:08Z",
   "ok": false,
   "sig": "5610b247b2"
+ },
+ "peak": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "4d967e9c17"
  },
  "phillips66": {
   "alerted": false,
@@ -1284,6 +1383,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "41a345337c"
+ },
+ "proterra": {
+  "alerted": false,
+  "count": 4,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "fb95ef946d"
  },
  "qnity": {
   "alerted": false,
@@ -1401,6 +1509,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "7f95e1096a"
+ },
+ "sambanova": {
+  "alerted": false,
+  "count": 12,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "2db4f5b393"
  },
  "samsung": {
   "alerted": false,
@@ -1681,6 +1798,15 @@
   "ok": true,
   "sig": "e9d448c5fa"
  },
+ "tempo": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "21d68b78d2"
+ },
  "tenstorrent": {
   "alerted": false,
   "count": 0,
@@ -1726,6 +1852,15 @@
   "ok": true,
   "sig": "ba05c34bdf"
  },
+ "trane": {
+  "alerted": false,
+  "count": 12,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "8298dca4de"
+ },
  "tri": {
   "alerted": false,
   "count": 43,
@@ -1753,6 +1888,15 @@
   "ok": true,
   "sig": "723a8d0ef9"
  },
+ "typeone": {
+  "alerted": false,
+  "count": 4,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "ee87f5d3f7"
+ },
  "ulsolutions": {
   "alerted": false,
   "count": 20,
@@ -1761,6 +1905,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "22eb8330d2"
+ },
+ "veolia-tb": {
+  "alerted": false,
+  "count": 25,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "ce52fe188f"
  },
  "vertiv": {
   "alerted": false,
@@ -1806,6 +1959,15 @@
   "last_ok": "2026-12-30",
   "ok": true,
   "sig": "bc1756c86f"
+ },
+ "volvo": {
+  "alerted": false,
+  "count": 5,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-30",
+  "ok": true,
+  "sig": "ad5fc10d16"
  },
  "wabtec": {
   "alerted": false,

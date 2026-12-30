@@ -834,6 +834,11 @@
 "st": "CA",
 "status": "Low"
 },
+"anthro:23C41F91C3": {
+"first": "2026-12-30T08:08Z",
+"fp": "anthro energy|electrolyte research",
+"status": "skip:posted-earlier"
+},
 "apple:200663996": {
 "first": "2026-11-13T18:02Z",
 "fp": "apple|product design engineering internships",
@@ -4088,6 +4093,16 @@
 "first": "2026-11-13T18:02Z",
 "fp": "etched|mechanical thermal",
 "status": "Strong"
+},
+"fev:4245767": {
+"first": "2026-12-30T08:08Z",
+"fp": "fev north america|engineering assistant engine hybrid powertrain development",
+"status": "skip:posted-earlier"
+},
+"fev:4619091": {
+"first": "2026-12-30T08:08Z",
+"fp": "fev north america|engineering assistant benchmarking",
+"status": "skip:posted-earlier"
 },
 "figureai:4303098006": {
 "first": "2026-12-29T23:02Z",
@@ -7568,6 +7583,11 @@
 "st": "CA",
 "status": "Low"
 },
+"lilac:8d7d7543-274b-4530-b437-3c1412642cf7": {
+"first": "2026-12-30T08:08Z",
+"fp": "lilac solutions|process engineer separation technologies",
+"status": "skip:undated"
+},
 "littelfuse:/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129-1": {
 "dk": "littelfuse|new product development engineering|champaignoakstreet",
 "first": "2026-12-04T18:01Z",
@@ -7922,6 +7942,11 @@
 "medtronic:/job/State-of-Minnesota-United-States-of-America/Associate-Clinical-Experience--ACE--Intern---Summer-2027_R78501-1": {
 "first": "2026-12-29T23:02Z",
 "fp": "medtronic|associate clinical experience ace",
+"status": "skip:posted-earlier"
+},
+"mettler:104098440032": {
+"first": "2026-12-30T08:08Z",
+"fp": "mettler toledo|rainin continuous improvement oakland ca",
 "status": "skip:posted-earlier"
 },
 "microchip:/job/AZ---Chandler/Intern-Engineering--HPS-_R4958-26": {
@@ -9509,6 +9534,11 @@
 "st": "VA",
 "status": "Low"
 },
+"nuro:8470431": {
+"first": "2026-12-30T08:08Z",
+"fp": "nuro|scenario reconstruction",
+"status": "skip:posted-earlier"
+},
 "nvidia:/job/Armenia-Yerevan/Applied-Research-Intern---2027_JR2030233": {
 "dk": "nvidia|applied research|armeniayerevan",
 "first": "2026-11-23T08:31Z",
@@ -10056,6 +10086,16 @@
 "st": "NJ",
 "status": "Low"
 },
+"peak:5272567007": {
+"first": "2026-12-30T08:08Z",
+"fp": "peak energy|systems integration and test engineer",
+"status": "skip:posted-earlier"
+},
+"peak:5317339007": {
+"first": "2026-12-30T08:08Z",
+"fp": "peak energy|mechanical design",
+"status": "skip:posted-earlier"
+},
 "phillips66:1421689900": {
 "first": "2026-12-29T23:02Z",
 "fp": "phillips 66|technical mechanical technician",
@@ -10111,6 +10151,21 @@
 "polaris:/job/Novi-MI-USA/Digital-Product-Design-Intern_R31548": {
 "first": "2026-12-29T23:02Z",
 "fp": "polaris|digital product design",
+"status": "skip:posted-earlier"
+},
+"proterra:0a47336f-c891-4e7a-9972-da587c182127": {
+"first": "2026-12-30T08:08Z",
+"fp": "proterra|service engineering",
+"status": "skip:posted-earlier"
+},
+"proterra:87d8c5ab-6d20-4d6f-aa3e-2954302a68ba": {
+"first": "2026-12-30T08:08Z",
+"fp": "proterra|cybersecurity",
+"status": "skip:posted-earlier"
+},
+"proterra:c2aa47c2-929b-4851-9b8c-b03698470aad": {
+"first": "2026-12-30T08:08Z",
+"fp": "proterra|design engineering",
 "status": "skip:posted-earlier"
 },
 "qnity:250032W": {
@@ -10949,6 +11004,16 @@
 "rtx:/job/US-VA-ARLINGTON-111--1300-17Th-St-N--BBN-ARLINGTON/Spectrum-Dominance-Intern--Summer-2027-_01890683": {
 "first": "2026-12-07T07:30Z",
 "fp": "rtx|spectrum dominance",
+"status": "skip:posted-earlier"
+},
+"sambanova:6270727004": {
+"first": "2026-12-30T08:08Z",
+"fp": "sambanova systems|runtime engineer",
+"status": "skip:posted-earlier"
+},
+"sambanova:6271345004": {
+"first": "2026-12-30T08:08Z",
+"fp": "sambanova systems|dft engineer",
 "status": "skip:posted-earlier"
 },
 "samsung-research:7005136002": {
@@ -13779,6 +13844,26 @@
 "fp": "toshiba global commerce solutions|industrial design",
 "status": "Possible"
 },
+"trane:JR-15159": {
+"first": "2026-12-30T08:08Z",
+"fp": "trane|energy engineering",
+"status": "skip:posted-earlier"
+},
+"trane:JR-15161": {
+"first": "2026-12-30T08:08Z",
+"fp": "trane|energy engineering",
+"status": "skip:posted-earlier"
+},
+"trane:JR-17836": {
+"first": "2026-12-30T08:08Z",
+"fp": "trane|construction project management 1",
+"status": "skip:posted-earlier"
+},
+"trane:JR-8554": {
+"first": "2026-12-30T08:08Z",
+"fp": "trane|product support",
+"status": "skip:posted-earlier"
+},
 "tri:016bbb58-857a-4367-b1aa-0cdc9f818478": {
 "first": "2026-12-29T23:02Z",
 "fp": "toyota research institute|robotics world foundation models",
@@ -14078,6 +14163,11 @@
 "fp": "ttm|process engineering may aug",
 "status": "skip:posted-earlier"
 },
+"typeone:7bc8e29f-a367-4f5a-9c8f-f9c5a737267b": {
+"first": "2026-12-30T08:08Z",
+"fp": "type one energy|systems engineer",
+"status": "skip:undated"
+},
 "ulsolutions:10623": {
 "first": "2026-12-29T23:02Z",
 "fp": "ul solutions|engineering",
@@ -14102,6 +14192,121 @@
 "first": "2026-12-29T23:02Z",
 "fp": "ul solutions|r d engineering",
 "status": "skip:posted-earlier"
+},
+"veolia-tb:45687290752": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field engineering",
+"status": "skip:undated"
+},
+"veolia-tb:46795527616": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|manufacturing software engineer",
+"status": "skip:undated"
+},
+"veolia-tb:46975918592": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field service representative apprentice",
+"status": "skip:undated"
+},
+"veolia-tb:47027668096": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|instrumentation equipment engineering",
+"status": "skip:undated"
+},
+"veolia-tb:47188565312": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|project engineering",
+"status": "skip:undated"
+},
+"veolia-tb:47188565440": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|engineering",
+"status": "skip:undated"
+},
+"veolia-tb:47204601728": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|project management office",
+"status": "skip:undated"
+},
+"veolia-tb:47240437376": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|quality",
+"status": "skip:undated"
+},
+"veolia-tb:47240438336": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|energy management",
+"status": "skip:undated"
+},
+"veolia-tb:47442781376": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field engineering",
+"status": "skip:undated"
+},
+"veolia-tb:47442781824": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field engineering",
+"status": "skip:undated"
+},
+"veolia-tb:47442785280": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field engineering",
+"status": "skip:undated"
+},
+"veolia-tb:47582345728": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|",
+"status": "skip:undated"
+},
+"veolia-tb:47582346112": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|",
+"status": "skip:undated"
+},
+"veolia-tb:47610786496": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|process engineering",
+"status": "skip:undated"
+},
+"veolia-tb:47610788736": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|territory support water technologies",
+"status": "skip:undated"
+},
+"veolia-tb:47779645952": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|plant operations water technologies",
+"status": "skip:undated"
+},
+"veolia-tb:47843499776": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field service representative apprentice",
+"status": "skip:undated"
+},
+"veolia-tb:47889872384": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|water quality",
+"status": "skip:undated"
+},
+"veolia-tb:47889874048": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|process innovation",
+"status": "skip:undated"
+},
+"veolia-tb:48171748416": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field service water technologies",
+"status": "skip:undated"
+},
+"veolia-tb:48171748544": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field service water technologies",
+"status": "skip:undated"
+},
+"veolia-tb:48171748736": {
+"first": "2026-12-30T08:08Z",
+"fp": "veolia|field service water technologies",
+"status": "skip:undated"
 },
 "vertiv:20278503": {
 "first": "2026-11-13T18:02Z",
