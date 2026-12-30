@@ -1541,6 +1541,31 @@ host = "careers.fluor.com"
 domain = "fluor.com"
 covers = ["Fluor"]
 
+[[source]]
+id = "ingevity"
+company = "Ingevity"
+type = "workday"
+host = "ingevity.wd1.myworkdayjobs.com"
+tenant = "ingevity"
+site = "Ingevity"
+covers = ["Ingevity"]
+
+[[source]]
+id = "lyten"
+company = "Lyten"
+type = "workday"
+host = "lyten.wd503.myworkdayjobs.com"
+tenant = "lyten"
+site = "Lyten_External_Career_Site"
+covers = ["Lyten"]
+
+[[source]]
+id = "rebuild"
+company = "Re:Build Manufacturing"
+type = "greenhouse"
+token = "rebuildmanufacturing"
+covers = ["Re:Build Manufacturing"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
@@ -1768,17 +1793,13 @@ companies = [
   "American Battery Technology Company",
   "American Honda Motor",
   "Anthro Energy",
-  "Archer",
-  "Archer Aviation",
   "Ashland",
   "Aspen Aerogels",
   "Avantor",
-  "BW Converting",
   "BakerRisk",
   "Baltimore Aircoil",
   "BAC (Baltimore Aircoil Company, Inc.)",
   "Bechtel",
-  "Beckhoff Automation",
   "Black & Veatch",
   "Blue Current",
   "Brady Corporation",
@@ -1786,7 +1807,6 @@ companies = [
   "Burns & McDonnell",
   "1898 & Co.",
   "Cabot Corporation",
-  "Celanese",
   "Commonwealth Associates",
   "CONVERGIX Automation Solutions",
   "Coreshell",
@@ -1811,10 +1831,8 @@ companies = [
   "General Atomics",
   "Hyundai America Technical Center",
   "HATCI",
-  "Hyperion Materials & Technologies",
   "Hanwha Advanced Materials",
   "Heart Aerospace",
-  "Huntsman",
   "Hyster-Yale",
   "Ingevity",
   "Innophos",
@@ -1822,7 +1840,6 @@ companies = [
   "Jacobs",
   "Joby Aviation",
   "Kohler",
-  "Karma Automotive",
   "Klein Tools",
   "Lilac",
   "Lilac Solutions",
@@ -1843,7 +1860,6 @@ companies = [
   "SPIROL",
   "SambaNova",
   "SambaNova Systems",
-  "Arkema",
   "Schweitzer Engineering Laboratories",
   "Stress Engineering Services",
   "Stryten",
