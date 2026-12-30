@@ -10913,6 +10913,12 @@
 "fp": "siemens|strategic student learning amp development gscs",
 "status": "skip:undated"
 },
+"siemens:529768": {
+"dk": "siemens|manufacture engineer|jakarta",
+"first": "2026-12-30T02:01Z",
+"fp": "siemens|manufacture engineer",
+"status": "skip:not-us"
+},
 "siemens:530483": {
 "dk": "siemens|strategic student simulation solutions gscs|troy",
 "first": "2026-12-30T01:31Z",
@@ -12655,6 +12661,16 @@
 "synopsys:20187": {
 "first": "2026-12-23T06:31Z",
 "fp": "synopsys incl ansys|zebu emulation application engineering",
+"status": "skip:posted-earlier"
+},
+"synopsys:20202": {
+"first": "2026-12-30T02:01Z",
+"fp": "synopsys incl ansys|technical engineering 20202",
+"status": "skip:posted-earlier"
+},
+"synopsys:20203": {
+"first": "2026-12-30T02:01Z",
+"fp": "synopsys incl ansys|technical engineering 20203",
 "status": "skip:posted-earlier"
 },
 "synopsys:20208": {
