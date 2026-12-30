@@ -10888,6 +10888,12 @@
 "fp": "siemens|rail signalling 3 months",
 "status": "skip:undated"
 },
+"siemens:519896": {
+"dk": "siemens|strategic student cross domain manufacturing systems engineering t amp i|multiplelocations",
+"first": "2026-12-30T00:01Z",
+"fp": "siemens|strategic student cross domain manufacturing systems engineering t amp i",
+"status": "Strong"
+},
 "siemens:528877": {
 "first": "2026-12-29T23:02Z",
 "fp": "siemens|strategic student learning amp development gscs",
@@ -10897,6 +10903,12 @@
 "first": "2026-12-29T23:02Z",
 "fp": "siemens|proposal specialist",
 "status": "skip:undated"
+},
+"siemens:533065": {
+"dk": "siemens|strategic student turbulence modeling research sim sts fl amp t|multiplelocations",
+"first": "2026-12-30T00:01Z",
+"fp": "siemens|strategic student turbulence modeling research sim sts fl amp t",
+"status": "Strong"
 },
 "siemens:533653": {
 "first": "2026-12-29T23:02Z",
