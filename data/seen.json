@@ -13889,6 +13889,11 @@
 "fp": "trane|controls technician king of prussia pa",
 "status": "skip:posted-earlier"
 },
+"trane:JR-17505": {
+"first": "2026-12-30T14:31Z",
+"fp": "trane|construction project management",
+"status": "skip:posted-earlier"
+},
 "trane:JR-17836": {
 "first": "2026-12-30T08:08Z",
 "fp": "trane|construction project management 1",
@@ -13899,9 +13904,24 @@
 "fp": "trane|acoustic engineer",
 "status": "skip:posted-earlier"
 },
+"trane:JR-20263": {
+"first": "2026-12-30T14:31Z",
+"fp": "trane|controls technician",
+"status": "skip:posted-earlier"
+},
+"trane:JR-20529": {
+"first": "2026-12-30T14:31Z",
+"fp": "trane|manufacturing engineering",
+"status": "skip:posted-earlier"
+},
 "trane:JR-20968": {
 "first": "2026-12-30T10:01Z",
 "fp": "trane|construction project management",
+"status": "skip:posted-earlier"
+},
+"trane:JR-21397": {
+"first": "2026-12-30T14:31Z",
+"fp": "trane|engineering",
 "status": "skip:posted-earlier"
 },
 "trane:JR-644": {
