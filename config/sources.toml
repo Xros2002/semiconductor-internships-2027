@@ -1700,6 +1700,24 @@ type = "greenhouse"
 token = "sesai"
 covers = ["SES AI"]
 
+[[source]]
+id = "wisk"
+company = "Wisk"
+type = "workday"
+host = "wisk.wd108.myworkdayjobs.com"
+tenant = "wisk"
+site = "Wisk_Careers"
+covers = ["Wisk"]
+
+[[source]]
+id = "ashland"
+company = "Ashland"
+type = "workday"
+host = "ashland.wd12.myworkdayjobs.com"
+tenant = "ashland"
+site = "AshlandCareers1"
+covers = ["Ashland"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
