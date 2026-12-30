@@ -1897,6 +1897,11 @@
 "st": "KS",
 "status": "Low"
 },
+"blackveatch:1434063933": {
+"first": "2026-12-30T04:01Z",
+"fp": "black and veatch|engineering technician",
+"status": "skip:posted-earlier"
+},
 "blackveatch:1434100833": {
 "dk": "black and veatch|structural engineer transmission line east region|annarbormiusmore",
 "first": "2026-12-30T03:31Z",
@@ -1932,6 +1937,11 @@
 "st": "NC",
 "status": "Low"
 },
+"blackveatch:1434966733": {
+"first": "2026-12-30T04:01Z",
+"fp": "black and veatch|construction field",
+"status": "skip:posted-earlier"
+},
 "blackveatch:1439142533": {
 "first": "2026-12-30T03:31Z",
 "fp": "black and veatch|structural engineer substation central region",
@@ -1965,6 +1975,11 @@
 "blackveatch:1458559533": {
 "first": "2026-12-30T03:31Z",
 "fp": "black and veatch|safety field",
+"status": "skip:posted-earlier"
+},
+"blackveatch:1463054033": {
+"first": "2026-12-30T04:01Z",
+"fp": "black and veatch|power system protection studies",
 "status": "skip:posted-earlier"
 },
 "blackveatch:1469498533": {
@@ -5346,6 +5361,11 @@
 "fp": "hemlock|manufacturing systems software developer",
 "status": "Low"
 },
+"honda:10376": {
+"first": "2026-12-30T04:01Z",
+"fp": "honda|hrc",
+"status": "skip:posted-earlier"
+},
 "honda:12666": {
 "first": "2026-12-30T03:31Z",
 "fp": "honda|equipment service",
@@ -5354,6 +5374,11 @@
 "honda:13667": {
 "first": "2026-12-30T03:31Z",
 "fp": "honda|engineering",
+"status": "skip:posted-earlier"
+},
+"honda:13760": {
+"first": "2026-12-30T04:01Z",
+"fp": "honda|creative design and research",
 "status": "skip:posted-earlier"
 },
 "honeywell:158483": {
@@ -6380,6 +6405,13 @@
 "first": "2026-12-29T23:31Z",
 "fp": "progress rail a caterpillar|engineering engine systems",
 "st": "IL",
+"status": "Low"
+},
+"jobright:6afcd8dfe8a9612f4e0dc5e7": {
+"dk": "general atomics|guidance navigation amp controls|huntsvillealunitedstates",
+"first": "2026-12-30T04:01Z",
+"fp": "general atomics|guidance navigation amp controls",
+"st": "AL",
 "status": "Low"
 },
 "jobright:6b34089dcf95b79b8de64d25": {
