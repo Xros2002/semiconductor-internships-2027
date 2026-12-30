@@ -1643,6 +1643,77 @@ tenant = "synthomer"
 site = "synthomercareers"
 covers = ["Synthomer"]
 
+[[source]]
+id = "enovix"
+company = "Enovix"
+type = "workday"
+host = "enovix.wd12.myworkdayjobs.com"
+tenant = "enovix"
+site = "External"
+covers = ["Enovix"]
+
+[[source]]
+id = "cabot"
+company = "Cabot"
+type = "workday"
+host = "cabotcorp.wd12.myworkdayjobs.com"
+tenant = "cabotcorp"
+site = "Careers"
+covers = ["Cabot"]
+
+[[source]]
+id = "hysteryale"
+company = "Hyster-Yale"
+type = "workday"
+host = "hysteryale.wd1.myworkdayjobs.com"
+tenant = "hysteryale"
+site = "Hyster-YaleCareers"
+covers = ["Hyster-Yale"]
+
+[[source]]
+id = "eos"
+company = "Eos Energy"
+type = "workday"
+host = "eosenergystorage.wd1.myworkdayjobs.com"
+tenant = "eosenergystorage"
+site = "EoS"
+covers = ["Eos Energy"]
+
+[[source]]
+id = "bluecurrent"
+company = "Blue Current"
+type = "greenhouse"
+token = "bluecurrent"
+covers = ["Blue Current"]
+
+[[source]]
+id = "braskem"
+company = "Braskem"
+type = "greenhouse"
+token = "braskem"
+covers = ["Braskem"]
+
+[[source]]
+id = "sesai"
+company = "SES AI"
+type = "greenhouse"
+token = "sesai"
+covers = ["SES AI"]
+
+[[source]]
+id = "tempo-gh"
+company = "Tempo"
+type = "greenhouse"
+token = "tempoenergy"
+covers = ["Tempo"]
+
+[[source]]
+id = "tempo-gh2"
+company = "Tempo"
+type = "greenhouse"
+token = "redoxblox"
+covers = ["Tempo"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
@@ -1883,7 +1954,6 @@ companies = [
   "Burns & McDonnell",
   "1898 & Co.",
   "Cabot Corporation",
-  "Coreshell",
   "Cornerstone Research Group",
   "CRG Defense",
   "Cox Automotive",
@@ -1893,9 +1963,7 @@ companies = [
   "Eos Energy",
   "Eos Energy Enterprises",
   "Eos Energy Storage",
-  "Excelitas Technologies",
   "FEV North America",
-  "Feon",
   "Fluor",
   "Form Energy",
   "Gamma Technologies",
