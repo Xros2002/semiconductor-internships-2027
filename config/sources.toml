@@ -2067,3 +2067,251 @@ company = "Jobright list"
 type = "jobright"
 url = "https://raw.githubusercontent.com/jobright-ai/2026-Engineer-Internship/master/README.md"
 companies_from = "simplify"
+
+# ---------------------------------------------------------------- battery companies on other job systems (Dec 30)
+[[source]]
+id = "anthro"
+company = "Anthro Energy"
+type = "workable"
+account = "anthro"
+covers = ["Anthro Energy"]
+
+[[source]]
+id = "crg"
+company = "Cornerstone Research Group"
+type = "workable"
+account = "cornerstone-research-group-inc"
+covers = ["Cornerstone Research Group"]
+
+[[source]]
+id = "lilac"
+company = "Lilac Solutions"
+type = "rippling"
+board = "lilac-solutions"
+covers = ["Lilac", "Lilac Solutions"]
+
+[[source]]
+id = "typeone"
+company = "Type One Energy"
+type = "rippling"
+board = "type-one-energy-group"
+covers = ["Type One Energy"]
+
+[[source]]
+id = "proterra"
+company = "Proterra"
+type = "ukg"
+tenant = "PRO1047PROTI"
+board = "e33a1c2e-8d7a-4008-851e-f7bd1d7bf788"
+covers = ["Proterra"]
+
+[[source]]
+id = "bac"
+company = "Baltimore Aircoil"
+type = "ukg"
+tenant = "AMS1003AMSII"
+covers = ["Baltimore Aircoil", "BAC (Baltimore Aircoil Company, Inc.)"]
+
+[[source]]
+id = "fev"
+company = "FEV North America"
+type = "paylocity"
+seed_jobs = [4619091]
+covers = ["FEV North America"]
+
+[[source]]
+id = "enovation"
+company = "Enovation Controls"
+type = "paylocity"
+seed_jobs = [4376994, 4113326, 4112852, 4105040, 4104638, 4091542]
+covers = ["Enovation Controls"]
+
+[[source]]
+id = "klein"
+company = "Klein Tools"
+type = "dayforce"
+namespace = "zahgroup"
+portal_host = "us242.dayforcehcm.com"
+covers = ["Klein Tools"]
+
+[[source]]
+id = "veolia-tb"
+company = "Veolia"
+type = "talentbrew"
+host = "jobs.veolia.com"
+prefix = "/en"
+covers = ["Veolia"]
+
+[[source]]
+id = "mettler"
+company = "Mettler-Toledo"
+type = "talentbrew"
+host = "jobs.mt.com"
+prefix = "/en"
+covers = ["Mettler-Toledo"]
+
+[[source]]
+id = "parker"
+company = "Parker Hannifin"
+type = "ttc"
+host = "parkercareers.ttcportals.com"
+covers = ["Parker Hannifin"]
+
+[[source]]
+id = "ga"
+company = "General Atomics"
+type = "ttc"
+host = "www.ga-careers.com"
+covers = ["General Atomics"]
+
+[[source]]
+id = "ga2"
+company = "General Atomics"
+type = "ttc"
+host = "general-atomics.ttcportals.com"
+covers = ["General Atomics"]
+
+[[source]]
+id = "orbia"
+company = "Orbia Fluor & Energy Materials"
+type = "ttc"
+host = "careers.orbia-fem.com"
+covers = ["Orbia Fluor & Energy Materials"]
+
+[[source]]
+id = "adm"
+company = "ADM"
+type = "brassring"
+partnerid = 25416
+siteid = 5998
+covers = ["ADM"]
+
+[[source]]
+id = "kohler"
+company = "Kohler"
+type = "csod"
+tenant = "kohler"
+covers = ["Kohler"]
+
+[[source]]
+id = "burns"
+company = "Burns & McDonnell"
+type = "dejobs"
+host = "burnsmcd.jobs"
+covers = ["Burns & McDonnell"]
+
+[[source]]
+id = "tesla"
+company = "Tesla"
+type = "tesla"
+covers = ["Tesla"]
+
+[[source]]
+id = "gamma"
+company = "Gamma Technologies"
+type = "links"
+urls = ["https://www.gtisoft.com/careers/", "https://www.gtisoft.com/jobslisting/"]
+pattern = "/jobslisting/([a-z0-9-]+)/?$"
+covers = ["Gamma Technologies"]
+
+[[source]]
+id = "innophos"
+company = "Innophos"
+type = "links"
+url = "https://careers.innophos.com/"
+pattern = "/career-description/([0-9a-fA-F-]{36})"
+covers = ["Innophos"]
+
+[[source]]
+id = "beta"
+company = "Beta Technologies"
+type = "greenhouse"
+token = "betatechnologiesinc"
+covers = ["Beta Technologies"]
+
+[[source]]
+id = "tempo"
+company = "Tempo"
+type = "greenhouse"
+token = "tempo"
+covers = ["Tempo", "Tempo Innovations"]
+
+[[source]]
+id = "nuro"
+company = "Nuro"
+type = "greenhouse"
+token = "nuro"
+covers = ["Nuro"]
+
+[[source]]
+id = "lyft"
+company = "Lyft"
+type = "greenhouse"
+token = "lyft"
+covers = ["Lyft"]
+
+[[source]]
+id = "sambanova"
+company = "SambaNova Systems"
+type = "greenhouse"
+token = "sambanovasystems"
+covers = ["SambaNova", "SambaNova Systems"]
+
+[[source]]
+id = "sambanova2"
+company = "SambaNova Systems"
+type = "greenhouse"
+token = "sambanova"
+covers = ["SambaNova", "SambaNova Systems"]
+
+[[source]]
+id = "peak"
+company = "Peak Energy"
+type = "greenhouse"
+token = "peakenergy"
+covers = ["Peak Energy"]
+
+[[source]]
+id = "peak2"
+company = "Peak Energy"
+type = "greenhouse"
+token = "peakenergytechnologies"
+covers = ["Peak Energy"]
+
+[[source]]
+id = "jacobs"
+company = "Jacobs"
+type = "avature"
+host = "careers.jacobs.com"
+base = "en_US/careers"
+covers = ["Jacobs"]
+
+[[source]]
+id = "trane"
+company = "Trane Technologies"
+type = "phenom"
+host = "careers.tranetechnologies.com"
+prefix = "/global/en"
+covers = ["Trane", "Trane Technologies"]
+
+[[source]]
+id = "avantor"
+company = "Avantor"
+type = "phenom"
+host = "careers.avantorsciences.com"
+prefix = "/global/en"
+covers = ["Avantor"]
+
+[[source]]
+id = "volvo"
+company = "Volvo Group"
+type = "successfactors"
+host = "jobs.volvogroup.com"
+covers = ["Volvo Group", "Volvo"]
+
+[[source]]
+id = "stress"
+company = "Stress Engineering Services"
+type = "icims"
+subdomain = "careers-stress"
+covers = ["Stress Engineering Services"]

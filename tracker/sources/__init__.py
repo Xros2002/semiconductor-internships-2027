@@ -1,5 +1,5 @@
 """Registry: source type -> (list function, detail function or None)."""
-from . import boards, enterprise, more, pages, workday
+from . import boards, enterprise, extra, more, pages, workday
 
 ADAPTERS = {
     "workday": (workday.list_jobs, workday.load_detail),
@@ -19,4 +19,16 @@ ADAPTERS = {
     "icims": (more.icims_list, more.icims_detail),
     "adp": (more.adp_list, more.adp_detail),
     "apple": (more.apple_list, None),
+    "workable": (extra.workable_list, extra.workable_detail),
+    "rippling": (extra.rippling_list, extra.rippling_detail),
+    "ukg": (extra.ukg_list, extra.ukg_detail),
+    "paylocity": (extra.paylocity_list, extra.paylocity_detail),
+    "dayforce": (extra.dayforce_list, extra.dayforce_detail),
+    "talentbrew": (extra.talentbrew_list, extra.talentbrew_detail),
+    "ttc": (extra.ttc_list, extra.ttc_detail),
+    "brassring": (extra.brassring_list, extra.links_detail),
+    "csod": (extra.csod_list, extra.links_detail),
+    "dejobs": (extra.dejobs_list, extra.dejobs_detail),
+    "tesla": (extra.tesla_list, extra.tesla_detail),
+    "links": (extra.links_list, extra.links_detail),
 }
