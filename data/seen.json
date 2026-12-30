@@ -4646,6 +4646,12 @@
 "fp": "ge vernova|grid eletrical control",
 "status": "skip:posted-earlier"
 },
+"gevernova:/job/Remote/Field-Engineering-Intern-2027-2_R5061109-2": {
+"dk": "ge vernova|field engineering 2|remote",
+"first": "2026-12-30T17:01Z",
+"fp": "ge vernova|field engineering 2",
+"status": "Low"
+},
 "gevernova:/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-3": {
 "first": "2026-12-29T23:02Z",
 "fp": "ge vernova|ge vernova technical field advisor",
