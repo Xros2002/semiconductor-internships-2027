@@ -344,7 +344,7 @@ def paylocity_list(src, http, search_terms):
         loaded = True
     except (FetchError, ValueError):
         items = None
-    if not isinstance(items, list):
+    if not isinstance(items, list) or not items:
         page = request(http, "GET", f"{_PL}/recruiting/jobs/All/{guid}", headers=HTML_H).text
         m = re.search(r"window\.pageData\s*=\s*", page)
         data = {}
@@ -597,8 +597,8 @@ def brassring_list(src, http, search_terms):
     tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', home)
     enc = re.search(r'"?(?:EncryptedSessionValue|encryptedSessionValue|encryptedsessionvalue)"?\s*[:=]\s*["\']([^"\']+)', home) \
         or re.search(r'id="CookieValue"[^>]*value="([^"]+)"', home)
-    kf = re.search(r'"?keywordCustomSolrFields"?\s*[:=]\s*["\']([^"\']*)', home)
-    lf = re.search(r'"?locationCustomSolrFields"?\s*[:=]\s*["\']([^"\']*)', home)
+    kf = re.search(r'"?keywordCustomSolrFields"?\s*[:=]\s*["\']([^"\']*)', home, re.I)
+    lf = re.search(r'"?locationCustomSolrFields"?\s*[:=]\s*["\']([^"\']*)', home, re.I)
     found_bits = f"token {'yes' if tok else 'no'}, session {'yes' if enc else 'no'}, fields {'yes' if kf else 'no'}"
     headers = {**POST_H, "X-Requested-With": "XMLHttpRequest", "Origin": "https://sjobs.brassring.com",
                "Referer": f"{_BR}/Home/Home?partnerid={p}&siteid={s}"}
@@ -641,26 +641,39 @@ def brassring_list(src, http, search_terms):
 
 
 # ---------------------------------------------------------------- Cornerstone (csod.com)
+def _csod_reqs(http, api, headers, site, page_no):
+    body = {"careerSiteId": site, "careerSitePageId": site, "pageNumber": page_no, "pageSize": 100,
+            "cultureId": 1, "searchText": "", "cultureName": "en-US", "states": [], "countryCodes": [],
+            "cities": [], "placeID": "", "radius": None, "postingsWithinDays": None,
+            "customFieldCheckboxKeys": [], "customFieldDropdowns": [], "customFieldRadios": []}
+    d = request(http, "POST", api, json=body, headers=headers).json().get("data") or {}
+    return d.get("requisitions") or [], int(d.get("totalCount") or 0)
+
+
 def csod_list(src, http, search_terms):
-    tenant, site = src["tenant"], int(src.get("site_id", 1))
+    tenant = src["tenant"]
     host = src.get("host", f"{tenant}.csod.com")
-    home = request(http, "GET", f"https://{host}/ux/ats/careersite/{site}/home?c={tenant}", headers=HTML_H).text
-    tok = re.search(r'"token"\s*:\s*"([^"]+)"', home)
-    cloud = re.search(r'"cloud"\s*:\s*"(https://[^"]+)"', home)
-    if not tok:
-        raise FetchError("Cornerstone: no search token on the career site page")
-    api = (cloud.group(1).rstrip("/") if cloud else "https://us.api.csod.com") + "/rec-job-search/external/jobs"
-    headers = {**POST_H, "Authorization": f"Bearer {tok.group(1)}", "Origin": f"https://{host}"}
-    found = {}
-    for term in src.get("search", search_terms):
-        for pg in range(1, src.get("max_pages", 8) + 1):
-            body = {"careerSiteId": site, "careerSitePageId": site, "pageNumber": pg, "pageSize": 50,
-                    "cultureId": 1, "searchText": term, "cultureName": "en-US", "states": [], "countryCodes": [],
-                    "cities": [], "placeID": "", "radius": None, "postingsWithinDays": None,
-                    "customFieldCheckboxKeys": [], "customFieldDropdowns": [], "customFieldRadios": []}
-            data = request(http, "POST", api, json=body, headers=headers).json()
-            d = data.get("data") or {}
-            reqs = d.get("requisitions") or []
+    tried = []
+    for site in ([int(src["site_id"])] if src.get("site_id") else [1, 2, 3, 4, 5, 6]):
+        try:
+            home = request(http, "GET", f"https://{host}/ux/ats/careersite/{site}/home?c={tenant}", headers=HTML_H).text
+        except FetchError:
+            tried.append(f"{site}: no page")
+            continue
+        tok = re.search(r'"token"\s*:\s*"([^"]+)"', home)
+        cloud = re.search(r'"cloud"\s*:\s*"(https://[^"]+)"', home)
+        if not tok:
+            tried.append(f"{site}: no token")
+            continue
+        api = (cloud.group(1).rstrip("/") if cloud else "https://us.api.csod.com") + "/rec-job-search/external/jobs"
+        headers = {**POST_H, "Authorization": f"Bearer {tok.group(1)}", "Origin": f"https://{host}"}
+        reqs, total = _csod_reqs(http, api, headers, site, 1)
+        if not reqs:
+            tried.append(f"{site}: 0")
+            continue
+        found = {}
+        page_no = 1
+        while True:
             for r in reqs:
                 rid = str(r.get("requisitionId") or "")
                 if not rid or rid in found:
@@ -680,12 +693,15 @@ def csod_list(src, http, search_terms):
                 if c and len(c) <= 3:
                     job.extra["country"] = c
                 found[rid] = job
-            if pg == 1 and not reqs and not found:
-                _empty(f"Cornerstone: no postings for '{term}' (reply keys: {', '.join(sorted(data))[:60]}, "
-                       f"total {d.get('totalCount')})")
-            if len(reqs) < 50 or len(found) >= int(d.get("totalCount") or 0):
+            page_no += 1
+            if len(found) >= total or page_no > src.get("max_pages", 10):
                 break
-    return list(found.values())
+            reqs, _ = _csod_reqs(http, api, headers, site, page_no)
+            if not reqs:
+                break
+        return list(found.values())
+    _empty("Cornerstone: no postings on career sites " + ", ".join(tried))
+    return []
 
 
 # ---------------------------------------------------------------- DirectEmployers ".jobs" sites

@@ -2158,19 +2158,7 @@ type = "ttc"
 host = "parkercareers.ttcportals.com"
 covers = ["Parker Hannifin"]
 
-[[source]]
-id = "ga"
-company = "General Atomics"
-type = "ttc"
-host = "www.ga-careers.com"
-covers = ["General Atomics"]
 
-[[source]]
-id = "ga2"
-company = "General Atomics"
-type = "ttc"
-host = "general-atomics.ttcportals.com"
-covers = ["General Atomics"]
 
 [[source]]
 id = "orbia"
@@ -2284,13 +2272,6 @@ host = "careers.tranetechnologies.com"
 prefix = "/global/en"
 covers = ["Trane", "Trane Technologies"]
 
-[[source]]
-id = "avantor"
-company = "Avantor"
-type = "phenom"
-host = "careers.avantorsciences.com"
-prefix = "/global/en"
-covers = ["Avantor"]
 
 [[source]]
 id = "volvo"
@@ -2306,19 +2287,3 @@ enabled = false   # moved to ClearCompany, which has no public job feed; stays o
 type = "icims"
 subdomain = "careers-stress"
 covers = ["Stress Engineering Services"]
-
-[[source]]
-id = "avantor2"
-company = "Avantor"
-type = "phenom"
-host = "careers.avantorsciences.com"
-prefix = ""
-covers = ["Avantor"]
-
-[[source]]
-id = "avantor3"
-company = "Avantor"
-type = "phenom"
-host = "careers.avantorsciences.com"
-prefix = "/us/en"
-covers = ["Avantor"]

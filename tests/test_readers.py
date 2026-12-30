@@ -184,7 +184,7 @@ class Readers(unittest.TestCase):
              "postingEffectiveDate": "2026-12-15T00:00:00", "locations": [{"city": "Kohler", "state": "WI", "country": "US"}]}]}}
         web = Web({("GET", "/ux/ats/careersite/1/home"): R(text=home),
                    ("POST", "us.api.csod.com/rec-job-search/external/jobs"): R(reply)})
-        jobs = extra.csod_list(src(tenant="kohler"), web, ["intern"])
+        jobs = extra.csod_list(src(tenant="kohler", site_id=1), web, ["intern"])
         self.assertEqual(jobs[0].url, "https://kohler.csod.com/ux/ats/careersite/1/home/requisition/72500?c=kohler")
         self.assertEqual([c for c in web.calls if c[0] == "POST"][0][2]["headers"]["Authorization"], "Bearer T0K")
 
