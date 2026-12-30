@@ -13849,6 +13849,21 @@
 "fp": "toshiba global commerce solutions|industrial design",
 "status": "Possible"
 },
+"trane:JR-10172": {
+"first": "2026-12-30T11:31Z",
+"fp": "trane|industrial engineering manufacturing execution systems",
+"status": "skip:posted-earlier"
+},
+"trane:JR-10179": {
+"first": "2026-12-30T11:31Z",
+"fp": "trane|applied mechanics",
+"status": "skip:posted-earlier"
+},
+"trane:JR-14126": {
+"first": "2026-12-30T11:31Z",
+"fp": "trane|mechanical design",
+"status": "skip:posted-earlier"
+},
 "trane:JR-15159": {
 "first": "2026-12-30T08:08Z",
 "fp": "trane|energy engineering",
@@ -13879,14 +13894,29 @@
 "fp": "trane|construction project management 1",
 "status": "skip:posted-earlier"
 },
+"trane:JR-19717": {
+"first": "2026-12-30T11:31Z",
+"fp": "trane|acoustic engineer",
+"status": "skip:posted-earlier"
+},
 "trane:JR-20968": {
 "first": "2026-12-30T10:01Z",
 "fp": "trane|construction project management",
 "status": "skip:posted-earlier"
 },
+"trane:JR-644": {
+"first": "2026-12-30T11:31Z",
+"fp": "trane|technician",
+"status": "skip:posted-earlier"
+},
 "trane:JR-8554": {
 "first": "2026-12-30T08:08Z",
 "fp": "trane|product support",
+"status": "skip:posted-earlier"
+},
+"trane:JR-9382": {
+"first": "2026-12-30T11:31Z",
+"fp": "trane|quality engineering",
 "status": "skip:posted-earlier"
 },
 "tri:016bbb58-857a-4367-b1aa-0cdc9f818478": {
