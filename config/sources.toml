@@ -1605,6 +1605,21 @@ tenant = "selinc"
 site = "SEL"
 covers = ["Schweitzer Engineering Laboratories"]
 
+[[source]]
+id = "roush"
+company = "Roush"
+type = "phenom"
+host = "jobs.roush.com"
+prefix = "/us/en"
+covers = ["Roush"]
+
+[[source]]
+id = "pivotal"
+company = "Pivotal"
+type = "lever"
+org = "pivotal"
+covers = ["Pivotal"]
+
 # Community list (Simplify), refreshed hourly: catches companies with no
 # direct source above (Google, Meta, Amkor, ...). Only postings from companies
 # on the list are kept, matched by name.
@@ -1846,7 +1861,6 @@ companies = [
   "Burns & McDonnell",
   "1898 & Co.",
   "Cabot Corporation",
-  "Commonwealth Associates",
   "CONVERGIX Automation Solutions",
   "Coreshell",
   "Cornerstone Research Group",
@@ -1861,7 +1875,6 @@ companies = [
   "Excelitas Technologies",
   "FEV North America",
   "Feon",
-  "Flex-N-Gate",
   "Fluor",
   "Form Energy",
   "Gamma Technologies",
