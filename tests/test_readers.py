@@ -225,6 +225,13 @@ class Readers(unittest.TestCase):
         self.assertEqual((jobs[0].job_id, jobs[0].posted), ("309249", "14-Dec-2026"))
         self.assertIn("folderRecordsPerPage=20&folderOffset=0", web.calls[0][1])
         self.assertEqual(more._av_posted("<dt>Posted since</dt><dd>08-Sep-2026</dd>"), "08-Sep-2026")
+        from tracker.models import Job
+        j = Job(source="x", company="Siemens", job_id="520722", title="Manufacturing Engineering Intern",
+                url="https://jobs.siemens.com/en_US/externaljobs/JobDetail/520722", location="Raleigh")
+        page = ('<main><dt>Posted since</dt><dd>08-Sep-2026</dd><span>Location(s)</span>'
+                '<ul><li>Raleigh - North Carolina - United States of America</li></ul><p>About</p></main>')
+        more.avature_detail(src(), Web({("GET", "JobDetail/520722"): R(text=page)}), j)
+        self.assertEqual((j.posted, j.location), ("08-Sep-2026", "Raleigh - North Carolina - United States of America"))
 
 
 if __name__ == "__main__":

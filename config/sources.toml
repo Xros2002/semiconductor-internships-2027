@@ -1414,6 +1414,7 @@ type = "avature"
 host = "jobs.siemens.com"
 base = "en_US/externaljobs"
 search_in_path = true
+search = ["intern", "internship", "co-op", "summer 2027"]
 max_pages = 30
 covers = ["Siemens"]
 

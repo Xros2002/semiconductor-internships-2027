@@ -233,10 +233,20 @@ def avature_detail(src, http, job: Job):
         job.posted = _av_posted(m.group(0) if m else page)
     m = re.search(r"<main.*?</main>", page, re.S | re.I)
     job.description = html_to_text(m.group(0) if m else page)[:20000]
-    if not job.location:
-        lm = re.search(r"(?i)location[s]?\s*:?\s*</[^>]+>\s*(?:<[^>]+>\s*)*([^<]{3,120})<", page)
-        if lm:
-            job.location = lm.group(1).strip()
+    # the job page's "Location(s)" list ("Raleigh - North Carolina - United States of America")
+    # beats a search list that names only the city
+    lm = re.search(r"(?i)>\s*location(?:\(s\)|s)?\s*:?\s*<", page)
+    if lm:
+        block = page[lm.end(): lm.end() + 2500]
+        items = [re.sub(r"<[^>]+>|\s+", " ", html.unescape(x)).strip(" -•")
+                 for x in re.findall(r"<li[^>]*>(.*?)</li>", block.split("</ul>")[0], re.S)] if "<li" in block[:600] else []
+        items = [x for x in items if 3 <= len(x) <= 120]
+        if not items:
+            first = re.search(r"(?:<[^>]+>\s*)+([^<]{3,120})<", block)
+            items = [first.group(1).strip(" -•")] if first else []
+        if items and (not job.location or "," not in job.location or len(items) > 1):
+            job.locations = items
+            job.location = items[0]
     job.detail_loaded = True
 
 
