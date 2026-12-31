@@ -160,8 +160,8 @@ def phenom_detail(src, http, job: Job):
 
 
 # ---------------------------------------------------------------- Avature
-_AV_LINK = re.compile(r"""<a[^>]+href=["']([^"']*JobDetail[^"']*)["'][^>]*>(.*?)</a>""", re.I | re.S)
-_AV_ID = re.compile(r"jobId=(\d+)|/JobDetail/(?:[^/\"'?]+/)?(\d+)")
+_AV_LINK = re.compile(r"""<a[^>]+href=["']([^"']*(?:JobDetail|FolderDetail)[^"']*)["'][^>]*>(.*?)</a>""", re.I | re.S)
+_AV_ID = re.compile(r"jobId=(\d+)|/(?:JobDetail|FolderDetail)/(?:[^/\"'?]+/)?(\d+)")
 _AV_LOC = re.compile(r"""class=["'][^"']*location[^"']*["'][^>]*>(.*?)</""", re.I | re.S)
 _SKIP_TEXT = {"apply", "apply now", "learn more", "view job", "read more", "more", "details", ""}
 
@@ -169,10 +169,20 @@ _SKIP_TEXT = {"apply", "apply now", "learn more", "view job", "read more", "more
 def avature_list(src, http, search_terms):
     host, base = src["host"], src.get("base", "careers").strip("/")
     found = {}
-    for term in src.get("search", search_terms):
+    # a site with a students' list of its own (list_path, as Omterra's) is read whole, page by page
+    listed = src.get("list_path")
+    step = int(src.get("per_page", 20 if listed else 50))
+    for term in ([""] if listed else src.get("search", search_terms)):
         off = 0
         for _ in range(src.get("max_pages", 10)):
-            url = f"https://{host}/{base}/SearchJobs/?search={quote(term)}&jobRecordsPerPage=50&jobOffset={off}"
+            if listed:
+                url = f"https://{host}/{base}/{listed}/?folderRecordsPerPage={step}&folderOffset={off}"
+            elif src.get("search_in_path"):
+                # newer Avature sites (Siemens since Sep 2026) take the search word in the address
+                url = (f"https://{host}/{base}/SearchJobs/{quote(term)}?folderRecordsPerPage={step}&folderOffset={off}"
+                       f"&jobRecordsPerPage={step}&jobOffset={off}")
+            else:
+                url = f"https://{host}/{base}/SearchJobs/?search={quote(term)}&jobRecordsPerPage=50&jobOffset={off}"
             page = request(http, "GET", url, headers={"Accept": "text/html"}).text
             new = 0
             matches = list(_AV_LINK.finditer(page))
@@ -202,12 +212,12 @@ def avature_list(src, http, search_terms):
                     from . import extra
                     extra._empty("no JobDetail links on the search page", page)
                 break
-            off += 50
+            off += step
             time.sleep(0.3)
     return list(found.values())
 
 
-_AV_POSTED = re.compile(r"(?i)\b(?:date\s+posted|posted\s+date|posting\s+date|posted\s+on|posted)\s*:?\s*(?:\|\s*)*([^|]{4,30})")
+_AV_POSTED = re.compile(r"(?i)\b(?:date\s+posted|posted\s+date|posting\s+date|posted\s+on|posted\s+since|posted)\s*:?\s*(?:\|\s*)*([^|]{4,30})")
 
 
 def _av_posted(fragment: str) -> str:
@@ -223,10 +233,20 @@ def avature_detail(src, http, job: Job):
         job.posted = _av_posted(m.group(0) if m else page)
     m = re.search(r"<main.*?</main>", page, re.S | re.I)
     job.description = html_to_text(m.group(0) if m else page)[:20000]
-    if not job.location:
-        lm = re.search(r"(?i)location[s]?\s*:?\s*</[^>]+>\s*(?:<[^>]+>\s*)*([^<]{3,120})<", page)
-        if lm:
-            job.location = lm.group(1).strip()
+    # the job page's "Location(s)" list ("Raleigh - North Carolina - United States of America")
+    # beats a search list that names only the city
+    lm = re.search(r"(?i)>\s*location(?:\(s\)|s)?\s*:?\s*<", page)
+    if lm:
+        block = page[lm.end(): lm.end() + 2500]
+        items = [re.sub(r"<[^>]+>|\s+", " ", html.unescape(x)).strip(" -•")
+                 for x in re.findall(r"<li[^>]*>(.*?)</li>", block.split("</ul>")[0], re.S)] if "<li" in block[:600] else []
+        items = [x for x in items if 3 <= len(x) <= 120]
+        if not items:
+            first = re.search(r"(?:<[^>]+>\s*)+([^<]{3,120})<", block)
+            items = [first.group(1).strip(" -•")] if first else []
+        if items and (not job.location or "," not in job.location or len(items) > 1):
+            job.locations = items
+            job.location = items[0]
     job.detail_loaded = True
 
 

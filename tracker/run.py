@@ -17,7 +17,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import notify
-from .match import us_state, INTERN_RE, Matcher
+from .match import us_state, INTERN_RE, Matcher, is_us
 from .net import make_session
 from .sources import ADAPTERS
 from .store import Store
@@ -223,9 +223,25 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             interns = [j for j in jobs if INTERN_RE.search(j.title)]
             dated = sum(1 for j in interns if posted_date(j.posted, today))
             log(f"DATES {src['id']}: {dated}/{len(interns)} intern postings dated")
-            for j in interns[:3]:
+            # a check of named sources lists every posting it found, not just three internships
+            for j in (jobs[:250] if only else interns[:3]):
                 log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | "
-                    f"{j.posted or '-'} | {j.url[:110]}")
+                    f"{j.posted or '-'} | {j.url[:140]}")
+        # for named sources, open a few internship pages too, to show the date and
+        # location the tracker reads from them
+        if only:
+            from .sources import ADAPTERS as _AD
+            for src, jobs, err, _ in results:
+                det = _AD.get(src["type"], (None, None))[1]
+                if not det:
+                    continue
+                for j in [x for x in jobs if INTERN_RE.search(x.title)][:6]:
+                    try:
+                        det(src, sessions.get(), j)
+                        log(f"DETAIL {src['id']}: {j.title[:70]} | {'; '.join(j.all_locations())[:70]} | "
+                            f"posted {j.posted or '-'} → {posted_date(j.posted, today)} | US {is_us(j.all_locations())}")
+                    except Exception as e:  # noqa: BLE001
+                        log(f"DETAIL {src['id']}: {j.title[:70]} | failed: {str(e)[:100]}")
         from .sources import workday as _wd
         for sid, how in sorted(_wd.STATS.items()):
             log(f"WORKDAY {sid}: {how}")

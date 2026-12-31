@@ -213,6 +213,26 @@ class Readers(unittest.TestCase):
         self.assertEqual([(j.job_id, j.url) for j in jobs],
                          [("thermal-fluids-development-engineer", "https://www.gtisoft.com/jobslisting/thermal-fluids-development-engineer/")])
 
+    def test_avature_student_list_and_posted_since(self):
+        from tracker.sources import more
+        row = ('<h3><a href="https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/'
+               'Turbine-Blades-Vanes-US-Intern-Summer-2027/309249">Turbine Blades &amp; Vanes US Intern - Summer 2027</a></h3>'
+               '<span class="list-item-location">Orlando, Florida, United States</span>'
+               '<span>Date Posted: 14-Dec-2026</span>')
+        web = Web({("GET", "folderOffset=0"): R(text=row), ("GET", "folderOffset=20"): R(text="")})
+        s = src(host="jobs.omterra.com", base="en_US", list_path="CareersMarketplace/searchJobsStudents")
+        jobs = more.avature_list(s, web, ["intern"])
+        self.assertEqual((jobs[0].job_id, jobs[0].posted), ("309249", "14-Dec-2026"))
+        self.assertIn("folderRecordsPerPage=20&folderOffset=0", web.calls[0][1])
+        self.assertEqual(more._av_posted("<dt>Posted since</dt><dd>08-Sep-2026</dd>"), "08-Sep-2026")
+        from tracker.models import Job
+        j = Job(source="x", company="Siemens", job_id="520722", title="Manufacturing Engineering Intern",
+                url="https://jobs.siemens.com/en_US/externaljobs/JobDetail/520722", location="Raleigh")
+        page = ('<main><dt>Posted since</dt><dd>08-Sep-2026</dd><span>Location(s)</span>'
+                '<ul><li>Raleigh - North Carolina - United States of America</li></ul><p>About</p></main>')
+        more.avature_detail(src(), Web({("GET", "JobDetail/520722"): R(text=page)}), j)
+        self.assertEqual((j.posted, j.location), ("08-Sep-2026", "Raleigh - North Carolina - United States of America"))
+
 
 if __name__ == "__main__":
     unittest.main()

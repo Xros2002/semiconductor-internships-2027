@@ -23,7 +23,7 @@ STATES = {
 _STATE_NAME_RE = re.compile(r"\b(" + "|".join(sorted(STATES.values(), key=len, reverse=True)) + r")\b", re.I)
 # "Santa Clara, CA" or "US-CA-Santa Clara"; only trusted when no foreign country is named
 _STATE_ABBR_RE = re.compile(r"(?:,\s*|\bUS[-\s])(" + "|".join(STATES) + r")(?:\b|-)")
-_US_RE = re.compile(r"\b(united states|usa|puerto rico|guam)\b|\bu\.s\.", re.I)
+_US_RE = re.compile(r"\b(united states|usa|puerto rico|guam|vereinigte staaten)\b|\bu\.s\.", re.I)
 _US_EXACT_RE = re.compile(r"(?:^|[\s,(\-])US(?:$|[\s,)\-])")
 _NON_US_RE = re.compile(
     r"\b(canada|ontario|quebec|british columbia|alberta|mexico|brazil|united kingdom|uk|england|"
@@ -31,6 +31,11 @@ _NON_US_RE = re.compile(
     r"poland|czech|czechia|slovakia|slovenia|croatia|serbia|bulgaria|greece|sweden|finland|denmark|"
     r"norway|estonia|latvia|lithuania|luxembourg|malta|ukraine|israel|india|china|taiwan|japan|korea|"
     r"hong kong|macau|singapore|malaysia|philippines|vietnam|viet nam|thailand|indonesia|australia|"
+    r"vereinigtes k\u00f6nigreich|vereinigtes konigreich|vereinigte arabische emirate|deutschland|schweden|d\u00e4nemark|"
+    r"brasilien|mexiko|spanien|frankreich|italien|indien|kanada|\u00f6sterreich|schweiz|niederlande|belgien|"
+    r"polen|rum\u00e4nien|tschechien|norwegen|finnland|t\u00fcrkei|saudi-arabien|katar|\u00e4gypten|s\u00fcdafrika|"
+    r"australien|neuseeland|singapur|indonesien|philippinen|s\u00fcdkorea|kolumbien|argentinien|ungarn|"
+    r"griechenland|irland|kroatien|kasachstan|russland|marokko|algerien|"
     r"new zealand|costa rica|argentina|chile|colombia|peru|uruguay|romania|hungary|portugal|turkey|"
     r"türkiye|egypt|morocco|tunisia|south africa|nigeria|kenya|uae|united arab emirates|saudi arabia|"
     r"qatar|pakistan|bangladesh|sri lanka|"
