@@ -11839,6 +11839,12 @@
 "fp": "siemens|campus2careers curricular internships",
 "status": "skip:not-us"
 },
+"siemens:507974": {
+"dk": "siemens|strategic student ssp systems modeling|multiplelocations",
+"first": "2026-12-31T11:32Z",
+"fp": "siemens|strategic student ssp systems modeling",
+"status": "skip:not-us"
+},
 "siemens:514895": {
 "dk": "siemens|quantity surveyor 12 months|chippenhamwiltshireunite",
 "first": "2026-12-31T09:02Z",
@@ -11992,6 +11998,12 @@
 "fp": "siemens|skillbridge data center technician",
 "status": "skip:undated"
 },
+"siemens:530218": {
+"dk": "siemens|manufacture digitalization 2|jakartajakartarayaindone",
+"first": "2026-12-31T11:32Z",
+"fp": "siemens|manufacture digitalization 2",
+"status": "skip:not-us"
+},
 "siemens:530483": {
 "dk": "siemens|strategic student simulation solutions gscs|troy",
 "first": "2026-12-30T01:31Z",
@@ -12054,6 +12066,12 @@
 "first": "2026-12-31T08:09Z",
 "fp": "siemens|qc 2",
 "status": "skip:undated"
+},
+"siemens:533730": {
+"dk": "siemens|qc 4|jakartajakartarayaindone",
+"first": "2026-12-31T11:32Z",
+"fp": "siemens|qc 4",
+"status": "skip:not-us"
 },
 "siemens:533732": {
 "first": "2026-12-31T08:09Z",
