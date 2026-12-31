@@ -175,8 +175,14 @@ def avature_list(src, http, search_terms):
     for term in ([""] if listed else src.get("search", search_terms)):
         off = 0
         for _ in range(src.get("max_pages", 10)):
-            url = (f"https://{host}/{base}/{listed}/?folderRecordsPerPage={step}&folderOffset={off}" if listed else
-                   f"https://{host}/{base}/SearchJobs/?search={quote(term)}&jobRecordsPerPage=50&jobOffset={off}")
+            if listed:
+                url = f"https://{host}/{base}/{listed}/?folderRecordsPerPage={step}&folderOffset={off}"
+            elif src.get("search_in_path"):
+                # newer Avature sites (Siemens since Sep 2026) take the search word in the address
+                url = (f"https://{host}/{base}/SearchJobs/{quote(term)}?folderRecordsPerPage={step}&folderOffset={off}"
+                       f"&jobRecordsPerPage={step}&jobOffset={off}")
+            else:
+                url = f"https://{host}/{base}/SearchJobs/?search={quote(term)}&jobRecordsPerPage=50&jobOffset={off}"
             page = request(http, "GET", url, headers={"Accept": "text/html"}).text
             new = 0
             matches = list(_AV_LINK.finditer(page))
