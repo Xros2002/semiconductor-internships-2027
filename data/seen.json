@@ -10222,6 +10222,20 @@
 "fp": "qnity dupont electronics|chemical mechanical and electrical engineering opportunities qnity electronics",
 "status": "Possible"
 },
+"qnity:254547W": {
+"dk": "qnity|powerhouse and chemical operator|newarkdelawareunitedstat",
+"first": "2026-12-31T01:31Z",
+"fp": "qnity dupont electronics|powerhouse and chemical operator",
+"st": "DE",
+"status": "Low"
+},
+"qnity:254548W": {
+"dk": "qnity|qnity mechanic electrician and high performance machine operator|newarkdelawareunitedstat",
+"first": "2026-12-31T01:31Z",
+"fp": "qnity dupont electronics|qnity mechanic electrician and high performance machine operator",
+"st": "DE",
+"status": "Low"
+},
 "qorvo:1421670100": {
 "first": "2026-11-13T18:02Z",
 "fp": "qorvo|soi design",
