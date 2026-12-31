@@ -8781,6 +8781,13 @@
 "st": "CA",
 "status": "Low"
 },
+"microsoft:1970393557168603": {
+"dk": "microsoft|research large language model foundations|unitedstateswashingtonre",
+"first": "2026-12-31T01:01Z",
+"fp": "microsoft|research large language model foundations",
+"st": "WA",
+"status": "Low"
+},
 "mosaic:/job/Virtual---US/Co-op-Student-Admin_65109": {
 "first": "2026-12-29T23:02Z",
 "fp": "mosaic|mosaic biosciences agronomy",
