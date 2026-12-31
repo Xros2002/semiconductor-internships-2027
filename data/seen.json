@@ -244,6 +244,11 @@
 "fp": "analog devices|fy27 engineering united kingdom",
 "status": "skip:not-us"
 },
+"adm:3403842": {
+"first": "2026-12-31T21:55Z",
+"fp": "adm|mechanical high school adm mechanical decatur il",
+"status": "skip:posted-earlier"
+},
 "aecom:744000157714459": {
 "first": "2026-12-29T23:02Z",
 "fp": "aecom|traction power",
@@ -2369,6 +2374,86 @@
 "brunswick:/job/Fond-du-Lac-WI/Merucry-Marine--Product-Management-Intern---Parts---Accessories_JR-051142": {
 "first": "2026-12-29T23:02Z",
 "fp": "brunswick|merucry marine product management parts accessories",
+"status": "skip:posted-earlier"
+},
+"burns:1282AB2C89D745248E9F081699EF02E3": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|payroll azco appleton",
+"status": "skip:posted-earlier"
+},
+"burns:503C23B75D1B4500A4F5924FCF573B10": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|project management construction northeast",
+"status": "skip:posted-earlier"
+},
+"burns:505AF9B54B0743D9B0197F20D74CBF1D": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|cultural resources environmental services cultural resources denver",
+"status": "skip:posted-earlier"
+},
+"burns:54A06E25DCEF48D797EA28644DDCDD85": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|structural engineering global facilities food beverage wallingford",
+"status": "skip:posted-earlier"
+},
+"burns:64FECCFA00A64BA6B4D954E41056FD46": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|interior design kansas city",
+"status": "skip:posted-earlier"
+},
+"burns:7FC70A56E4314DDE85E11276A94C85D2": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|cultural resources environmental services cultural resources austin houston",
+"status": "skip:posted-earlier"
+},
+"burns:970F26D067254D94B262D7E3AD4F0E09": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|mechanical engineering raleigh",
+"status": "skip:posted-earlier"
+},
+"burns:B841B6CD1F6D4B8A9913AE5415F07CD7": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|cultural resources environmental services cultural resources austin houston",
+"status": "skip:posted-earlier"
+},
+"burns:CD90F690A0824BB28854224C70D02314": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|environmental scientist environmental services natural resources kansas city",
+"status": "skip:posted-earlier"
+},
+"burns:D056F31DB71D4EEFA291909997BD5C11": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|environmental scientist environmental services environmental studies austin",
+"status": "skip:posted-earlier"
+},
+"burns:D10FB72E835E425696D6651617D900D9": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|environmental scientist environmental services natural resources fort worth",
+"status": "skip:posted-earlier"
+},
+"burns:D7F0C2FB2D434D169AF6FB1E50C0F45F": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|computer aided drafting design cad houston",
+"status": "skip:posted-earlier"
+},
+"burns:D84AC88B9AF94FD1BE0DC6477EDE3A8E": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|fire protection engineering aviation federal washington dc",
+"status": "skip:posted-earlier"
+},
+"burns:EEA28A32FC1C4F37B5BC1FDF59C64BD7": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|project management construction northeast",
+"status": "skip:posted-earlier"
+},
+"burns:F382021328274F86A5784CF821C4CCC8": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|virtual design construction construction dallas or fort worth",
+"status": "skip:posted-earlier"
+},
+"burns:F3AEF317757946C999D4D52953860972": {
+"first": "2026-12-31T21:55Z",
+"fp": "burns and mcdonnell|virtual design construction construction dallas or fort worth",
 "status": "skip:posted-earlier"
 },
 "cabot:/job/Billerica-MA/Undergraduate-Intern---Battery-Materials_R26_001213-1": {
@@ -7434,6 +7519,26 @@
 "first": "2026-11-13T17:24Z",
 "fp": "kla|human resource",
 "status": "Possible"
+},
+"klein:13456": {
+"first": "2026-12-31T21:55Z",
+"fp": "klein tools|manufacturing engineer",
+"status": "skip:posted-earlier"
+},
+"klein:13500": {
+"first": "2026-12-31T21:55Z",
+"fp": "klein tools|industrial design",
+"status": "skip:posted-earlier"
+},
+"klein:13503": {
+"first": "2026-12-31T21:55Z",
+"fp": "klein tools|product management",
+"status": "skip:posted-earlier"
+},
+"klein:13549": {
+"first": "2026-12-31T21:55Z",
+"fp": "klein tools|product management",
+"status": "skip:posted-earlier"
 },
 "kodak:1460327900": {
 "first": "2026-12-29T23:02Z",

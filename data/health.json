@@ -26,6 +26,15 @@
   "ok": true,
   "sig": "657b671027"
  },
+ "adm": {
+  "alerted": false,
+  "count": 1,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-31",
+  "ok": true,
+  "sig": "9ca394fcf1"
+ },
  "advancedenergy": {
   "alerted": false,
   "count": 5,
@@ -201,7 +210,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 8,
+  "count": 3,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
@@ -333,6 +342,15 @@
   "last_ok": "2026-12-31",
   "ok": true,
   "sig": "c9ee0a192d"
+ },
+ "burns": {
+  "alerted": false,
+  "count": 56,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-31",
+  "ok": true,
+  "sig": "61b87d23ca"
  },
  "cabot": {
   "alerted": false,
@@ -681,9 +699,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 692,
+  "fails": 693,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-31T21:32Z",
+  "last_try": "2026-12-31T21:55Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -806,7 +824,7 @@
  },
  "honda": {
   "alerted": false,
-  "count": 6,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
@@ -815,7 +833,7 @@
  },
  "honeywell": {
   "alerted": false,
-  "count": 57,
+  "count": 56,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
@@ -917,9 +935,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 539,
+  "fails": 540,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-31T21:32Z",
+  "last_try": "2026-12-31T21:55Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -950,6 +968,15 @@
   "ok": true,
   "sig": "419ec111bd"
  },
+ "klein": {
+  "alerted": false,
+  "count": 7,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-31",
+  "ok": true,
+  "sig": "31a3f91f5d"
+ },
  "kodak": {
   "alerted": false,
   "count": 1,
@@ -958,6 +985,15 @@
   "last_ok": "2026-12-31",
   "ok": true,
   "sig": "029bec503f"
+ },
+ "kohler": {
+  "alerted": false,
+  "count": 0,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2026-12-31",
+  "ok": true,
+  "sig": "dc3b623e77"
  },
  "lam": {
   "alerted": false,
@@ -1333,9 +1369,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 531,
+  "fails": 532,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-31T21:32Z",
+  "last_try": "2026-12-31T21:55Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -1404,7 +1440,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 6,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
@@ -1872,7 +1908,7 @@
  },
  "trane": {
   "alerted": false,
-  "count": 7,
+  "count": 14,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
