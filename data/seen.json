@@ -11954,6 +11954,12 @@
 "fp": "siemens|engineering service operations performance",
 "status": "skip:not-us"
 },
+"siemens:526925": {
+"dk": "siemens|internships application manager m f d|amadoralisboaportugal",
+"first": "2026-12-31T21:02Z",
+"fp": "siemens|internships application manager m f d",
+"status": "skip:not-us"
+},
 "siemens:527306": {
 "dk": "siemens|strategic student user experience lcs|masonohiounitedstatesofa",
 "first": "2026-12-31T10:02Z",
