@@ -12006,6 +12006,13 @@
 "st": "VA",
 "status": "Possible"
 },
+"siemens:530015": {
+"dk": "siemens|skillbridge field service engineer|dallastexasunitedstateso",
+"first": "2026-12-31T14:02Z",
+"fp": "siemens|skillbridge field service engineer",
+"st": "TX",
+"status": "Possible"
+},
 "siemens:530018": {
 "first": "2026-12-31T08:09Z",
 "fp": "siemens|skillbridge data center technician",
