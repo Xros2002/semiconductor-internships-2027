@@ -11823,6 +11823,12 @@
 "fp": "siemens|strategic student ssp training development",
 "status": "skip:not-us"
 },
+"siemens:498819": {
+"dk": "siemens|campus2careers curricular internships|amadoralisboaportugal",
+"first": "2026-12-31T10:02Z",
+"fp": "siemens|campus2careers curricular internships",
+"status": "skip:not-us"
+},
 "siemens:514895": {
 "dk": "siemens|quantity surveyor 12 months|chippenhamwiltshireunite",
 "first": "2026-12-31T09:02Z",
@@ -11900,6 +11906,19 @@
 "st": "AK",
 "status": "Possible"
 },
+"siemens:524273": {
+"dk": "siemens|engineering service operations performance|multiplelocations",
+"first": "2026-12-31T10:02Z",
+"fp": "siemens|engineering service operations performance",
+"status": "skip:not-us"
+},
+"siemens:527306": {
+"dk": "siemens|strategic student user experience lcs|masonohiounitedstatesofa",
+"first": "2026-12-31T10:02Z",
+"fp": "siemens|strategic student user experience lcs",
+"st": "OH",
+"status": "Low"
+},
 "siemens:527683": {
 "dk": "siemens|skillbridge field technician|bellevuewashingtonunited",
 "first": "2026-12-31T08:32Z",
@@ -11911,6 +11930,19 @@
 "first": "2026-12-31T08:09Z",
 "fp": "siemens|building automation systems specialist",
 "status": "skip:undated"
+},
+"siemens:527695": {
+"dk": "siemens|fire alarm systems technician|dallastexasunitedstateso",
+"first": "2026-12-31T10:02Z",
+"fp": "siemens|fire alarm systems technician",
+"st": "TX",
+"status": "Low"
+},
+"siemens:528871": {
+"dk": "siemens|automotive transportation system simulation strategic student|turintorinoitaly",
+"first": "2026-12-31T10:02Z",
+"fp": "siemens|automotive transportation system simulation strategic student",
+"status": "skip:not-us"
 },
 "siemens:528877": {
 "first": "2026-12-29T23:02Z",
