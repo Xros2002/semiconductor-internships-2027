@@ -9832,6 +9832,41 @@
 "st": "NC",
 "status": "Low"
 },
+"omterra:307679": {
+"first": "2026-12-31T08:32Z",
+"fp": "omterra|continuous improvement",
+"status": "skip:posted-earlier"
+},
+"omterra:308040": {
+"first": "2026-12-31T08:32Z",
+"fp": "omterra|leadership development",
+"status": "skip:posted-earlier"
+},
+"omterra:308464": {
+"first": "2026-12-31T08:32Z",
+"fp": "omterra|gy rt s technol gus gyakornok engineering",
+"status": "skip:posted-earlier"
+},
+"omterra:308758": {
+"first": "2026-12-31T08:32Z",
+"fp": "omterra|shipping and customs",
+"status": "skip:posted-earlier"
+},
+"omterra:308915": {
+"first": "2026-12-31T08:32Z",
+"fp": "omterra|mechanical engineering technical documentation",
+"status": "skip:posted-earlier"
+},
+"omterra:309031": {
+"first": "2026-12-31T08:32Z",
+"fp": "omterra|operational innovation",
+"status": "skip:posted-earlier"
+},
+"omterra:309245": {
+"first": "2026-12-31T08:32Z",
+"fp": "omterra|automation engineering",
+"status": "skip:posted-earlier"
+},
 "omterra:309249": {
 "first": "2026-12-31T08:09Z",
 "fp": "omterra|turbine blades vanes us",
@@ -9850,6 +9885,11 @@
 "omterra:309609": {
 "first": "2026-12-31T08:09Z",
 "fp": "omterra|onepm support",
+"status": "skip:posted-earlier"
+},
+"omterra:310067": {
+"first": "2026-12-31T08:32Z",
+"fp": "omterra|digital engineering",
 "status": "skip:posted-earlier"
 },
 "onsemi:2506291": {
@@ -11782,15 +11822,39 @@
 "fp": "siemens|electrification 12 months",
 "status": "skip:undated"
 },
+"siemens:519065": {
+"dk": "siemens|rail signalling 12 months|croydonlondoncityofunite",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|rail signalling 12 months",
+"status": "skip:not-us"
+},
 "siemens:519075": {
 "first": "2026-12-29T23:02Z",
 "fp": "siemens|rail signalling 3 months",
 "status": "skip:undated"
 },
+"siemens:519076": {
+"dk": "siemens|rail signalling 12 months|yorkyorkunitedkingdom",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|rail signalling 12 months",
+"status": "skip:not-us"
+},
+"siemens:519077": {
+"dk": "siemens|rail signalling 12 months|manchestermanchesterunit",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|rail signalling 12 months",
+"status": "skip:not-us"
+},
 "siemens:519078": {
 "first": "2026-12-31T08:09Z",
 "fp": "siemens|rail signalling 12 months",
 "status": "skip:undated"
+},
+"siemens:519081": {
+"dk": "siemens|rail signalling 12 months|birminghambirminghamunit",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|rail signalling 12 months",
+"status": "skip:not-us"
 },
 "siemens:519896": {
 "dk": "siemens|strategic student cross domain manufacturing systems engineering t amp i|multiplelocations",
@@ -11802,6 +11866,27 @@
 "first": "2026-12-31T08:09Z",
 "fp": "siemens|amtrak airo project rolling stock",
 "status": "skip:undated"
+},
+"siemens:523834": {
+"dk": "siemens|skillbridge field technician|fairbanksalaskaunitedsta",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|skillbridge field technician",
+"st": "AK",
+"status": "Possible"
+},
+"siemens:523836": {
+"dk": "siemens|skillbridge field technician|anchoragealaskaunitedsta",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|skillbridge field technician",
+"st": "AK",
+"status": "Possible"
+},
+"siemens:527683": {
+"dk": "siemens|skillbridge field technician|bellevuewashingtonunited",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|skillbridge field technician",
+"st": "WA",
+"status": "Possible"
 },
 "siemens:527690": {
 "first": "2026-12-31T08:09Z",
@@ -11834,6 +11919,13 @@
 "fp": "siemens|material management",
 "status": "skip:undated"
 },
+"siemens:530012": {
+"dk": "siemens|skillbridge field service engineer|restonvirginiaunitedstat",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|skillbridge field service engineer",
+"st": "VA",
+"status": "Possible"
+},
 "siemens:530018": {
 "first": "2026-12-31T08:09Z",
 "fp": "siemens|skillbridge data center technician",
@@ -11844,6 +11936,12 @@
 "first": "2026-12-30T01:31Z",
 "fp": "siemens|strategic student simulation solutions gscs",
 "status": "Possible"
+},
+"siemens:531312": {
+"dk": "siemens|aboriginal and torres strait islander opportunities|sydneynewsouthwalesaustr",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|aboriginal and torres strait islander opportunities",
+"status": "skip:not-us"
 },
 "siemens:531764": {
 "dk": "siemens|scientific ml for fluid dynamics simulations|multiplelocations",
@@ -11861,10 +11959,24 @@
 "fp": "siemens|product engineering",
 "status": "skip:undated"
 },
+"siemens:532094": {
+"dk": "siemens|strategic student 3d tech ebs|huntsvillealabamauniteds",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|strategic student 3d tech ebs",
+"st": "AL",
+"status": "Low"
+},
 "siemens:532911": {
 "first": "2026-12-29T23:02Z",
 "fp": "siemens|proposal specialist",
 "status": "skip:undated"
+},
+"siemens:532918": {
+"dk": "siemens|strategic student 3d visualization rendering pes|costamesacaliforniaunite",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|strategic student 3d visualization rendering pes",
+"st": "CA",
+"status": "Low"
 },
 "siemens:533065": {
 "dk": "siemens|strategic student turbulence modeling research sim sts fl amp t|multiplelocations",
@@ -11891,6 +12003,12 @@
 "first": "2026-12-31T08:09Z",
 "fp": "siemens|qc 8",
 "status": "skip:undated"
+},
+"siemens:533736": {
+"dk": "siemens|qc 10|jakartajakartarayaindone",
+"first": "2026-12-31T08:32Z",
+"fp": "siemens|qc 10",
+"status": "skip:not-us"
 },
 "silabs:/job/Austin/Summer-2027-Internships----Design-Engineering_21049-1": {
 "first": "2026-11-13T18:02Z",
