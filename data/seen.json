@@ -2310,6 +2310,12 @@
 "fp": "boston dynamics|supplier development",
 "status": "skip:undated"
 },
+"bostondynamics:/job/Waltham-Office-POST/Systems-Test-Engineer-Co-Op_R3565": {
+"dk": "boston dynamics|systems test engineer|walthamofficepost",
+"first": "2026-12-31T20:32Z",
+"fp": "boston dynamics|systems test engineer",
+"status": "Possible"
+},
 "braskem:6096185003": {
 "first": "2026-12-30T07:01Z",
 "fp": "braskem|production process engineering",
