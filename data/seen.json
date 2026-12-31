@@ -9832,6 +9832,26 @@
 "st": "NC",
 "status": "Low"
 },
+"omterra:309249": {
+"first": "2026-12-31T08:09Z",
+"fp": "omterra|turbine blades vanes us",
+"status": "skip:posted-earlier"
+},
+"omterra:309265": {
+"first": "2026-12-31T08:09Z",
+"fp": "omterra|project management organization",
+"status": "skip:posted-earlier"
+},
+"omterra:309497": {
+"first": "2026-12-31T08:09Z",
+"fp": "omterra|product management",
+"status": "skip:posted-earlier"
+},
+"omterra:309609": {
+"first": "2026-12-31T08:09Z",
+"fp": "omterra|onepm support",
+"status": "skip:posted-earlier"
+},
 "onsemi:2506291": {
 "dk": "onsemi|device and layout engineering|scottsdaleazunitedstates",
 "first": "2026-12-15T21:01Z",
@@ -11757,9 +11777,19 @@
 "fp": "sherwin williams|engineering richmond ky",
 "status": "skip:posted-earlier"
 },
+"siemens:519062": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|electrification 12 months",
+"status": "skip:undated"
+},
 "siemens:519075": {
 "first": "2026-12-29T23:02Z",
 "fp": "siemens|rail signalling 3 months",
+"status": "skip:undated"
+},
+"siemens:519078": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|rail signalling 12 months",
 "status": "skip:undated"
 },
 "siemens:519896": {
@@ -11768,9 +11798,29 @@
 "fp": "siemens|strategic student cross domain manufacturing systems engineering t amp i",
 "status": "Strong"
 },
+"siemens:520291": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|amtrak airo project rolling stock",
+"status": "skip:undated"
+},
+"siemens:527690": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|building automation systems specialist",
+"status": "skip:undated"
+},
 "siemens:528877": {
 "first": "2026-12-29T23:02Z",
 "fp": "siemens|strategic student learning amp development gscs",
+"status": "skip:undated"
+},
+"siemens:529451": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|digital industries project and service execution",
+"status": "skip:undated"
+},
+"siemens:529582": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|energy market modeling optimization for smart grids",
 "status": "skip:undated"
 },
 "siemens:529768": {
@@ -11778,6 +11828,16 @@
 "first": "2026-12-30T02:01Z",
 "fp": "siemens|manufacture engineer",
 "status": "skip:not-us"
+},
+"siemens:529787": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|material management",
+"status": "skip:undated"
+},
+"siemens:530018": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|skillbridge data center technician",
+"status": "skip:undated"
 },
 "siemens:530483": {
 "dk": "siemens|strategic student simulation solutions gscs|troy",
@@ -11790,6 +11850,16 @@
 "first": "2026-12-30T01:01Z",
 "fp": "siemens|scientific ml for fluid dynamics simulations",
 "status": "Strong"
+},
+"siemens:531810": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|strategic student presales gscs",
+"status": "skip:undated"
+},
+"siemens:531996": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|product engineering",
+"status": "skip:undated"
 },
 "siemens:532911": {
 "first": "2026-12-29T23:02Z",
@@ -11805,6 +11875,21 @@
 "siemens:533653": {
 "first": "2026-12-29T23:02Z",
 "fp": "siemens|commercial project management tamayouz",
+"status": "skip:undated"
+},
+"siemens:533728": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|qc 2",
+"status": "skip:undated"
+},
+"siemens:533732": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|qc 6",
+"status": "skip:undated"
+},
+"siemens:533734": {
+"first": "2026-12-31T08:09Z",
+"fp": "siemens|qc 8",
 "status": "skip:undated"
 },
 "silabs:/job/Austin/Summer-2027-Internships----Design-Engineering_21049-1": {
