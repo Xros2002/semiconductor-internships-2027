@@ -681,9 +681,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 649,
+  "fails": 650,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-31T01:31Z",
+  "last_try": "2026-12-31T01:54Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -806,7 +806,7 @@
  },
  "honda": {
   "alerted": false,
-  "count": 4,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
@@ -917,9 +917,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 496,
+  "fails": 497,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-31T01:31Z",
+  "last_try": "2026-12-31T01:54Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -1324,9 +1324,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 488,
+  "fails": 489,
   "last_ok": "2026-12-17",
-  "last_try": "2026-12-31T01:31Z",
+  "last_try": "2026-12-31T01:54Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -1395,7 +1395,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
@@ -1836,7 +1836,7 @@
  },
  "ti": {
   "alerted": false,
-  "count": 77,
+  "count": 78,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
@@ -1854,7 +1854,7 @@
  },
  "trane": {
   "alerted": false,
-  "count": 14,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2026-12-31",
