@@ -11935,6 +11935,13 @@
 "st": "OH",
 "status": "Low"
 },
+"siemens:527345": {
+"dk": "siemens|technical writing|chicagoillinoisunitedsta",
+"first": "2026-12-31T13:32Z",
+"fp": "siemens|technical writing",
+"st": "IL",
+"status": "Low"
+},
 "siemens:527683": {
 "dk": "siemens|skillbridge field technician|bellevuewashingtonunited",
 "first": "2026-12-31T08:32Z",
@@ -11974,6 +11981,12 @@
 "first": "2026-12-31T08:09Z",
 "fp": "siemens|energy market modeling optimization for smart grids",
 "status": "skip:undated"
+},
+"siemens:529676": {
+"dk": "siemens|sustainability 12 months|manchestermanchesterunit",
+"first": "2026-12-31T13:32Z",
+"fp": "siemens|sustainability 12 months",
+"status": "skip:not-us"
 },
 "siemens:529768": {
 "dk": "siemens|manufacture engineer|jakarta",
