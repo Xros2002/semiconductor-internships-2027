@@ -388,11 +388,14 @@ def dayforce_list(src, http, search_terms):
     ns, board = src["namespace"], src.get("board", "CANDIDATEPORTAL")
     found, start, err = {}, 0, None
     try:
+        # the board fetches a CSRF token first and sends it with every search
+        tok = request(http, "GET", "https://jobs.dayforcehcm.com/api/auth/csrf", headers=JSON_H).json().get("csrfToken")
         for _ in range(src.get("max_pages", 20)):
             body = {"clientNamespace": ns, "jobBoardCode": board, "cultureCode": "en-US",
                     "distanceUnit": 0, "paginationStart": start}
             data = request(http, "POST", f"https://jobs.dayforcehcm.com/api/geo/{ns}/jobposting/search",
-                           json=body, headers={**POST_H, "Origin": "https://jobs.dayforcehcm.com"}).json()
+                           json=body, headers={**POST_H, "Origin": "https://jobs.dayforcehcm.com",
+                                               "X-CSRF-Token": tok or ""}).json()
             posts = data.get("jobPostings") or []
             for p in posts:
                 pid = str(p.get("jobPostingId") or "")
@@ -592,51 +595,62 @@ _BR = "https://sjobs.brassring.com/TGnewUI/Search"
 
 
 def brassring_list(src, http, search_terms):
+    """BrassRing's search, made the way its own page makes it: the page's form token goes in
+    an RFT header and its session value in the body; page 1 is MatchedJobs, later pages
+    ProcessSortAndShowMoreJobs. The session's cookies from loading the page are needed."""
     p, s = str(src["partnerid"]), str(src["siteid"])
-    home = request(http, "GET", f"{_BR}/Home/Home?partnerid={p}&siteid={s}", headers=HTML_H).text
-    tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', home)
-    enc = re.search(r'"?(?:EncryptedSessionValue|encryptedSessionValue|encryptedsessionvalue)"?\s*[:=]\s*["\']([^"\']+)', home) \
-        or re.search(r'id="CookieValue"[^>]*value="([^"]+)"', home)
-    kf = re.search(r'"?keywordCustomSolrFields"?\s*[:=]\s*["\']([^"\']*)', home, re.I)
-    lf = re.search(r'"?locationCustomSolrFields"?\s*[:=]\s*["\']([^"\']*)', home, re.I)
-    found_bits = f"token {'yes' if tok else 'no'}, session {'yes' if enc else 'no'}, fields {'yes' if kf else 'no'}"
-    headers = {**POST_H, "X-Requested-With": "XMLHttpRequest", "Origin": "https://sjobs.brassring.com",
-               "Referer": f"{_BR}/Home/Home?partnerid={p}&siteid={s}"}
-    if tok:
-        headers["RequestVerificationToken"] = tok.group(1)
+    home_url = f"{_BR}/Home/Home?partnerid={p}&siteid={s}"
+    home = request(http, "GET", home_url, headers=HTML_H).text
+    rft = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', home) or \
+        re.search(r'value="([^"]+)"[^>]*name="__RequestVerificationToken"', home)
+    enc = re.search(r'id="CookieValue"[^>]*value="([^"]*)"', home) or re.search(r'value="([^"]*)"[^>]*id="CookieValue"', home)
+    if not rft or not enc:
+        raise FetchError(f"BrassRing: the search page's token or session value is missing ({_diag(home)})")
+    headers = {"Content-Type": "application/json", "Accept": "*/*", "X-Requested-With": "XMLHttpRequest",
+               "RFT": html.unescape(rft.group(1)), "Origin": "https://sjobs.brassring.com", "Referer": home_url}
+    fields = src.get("solr_fields", "JobTitle,FORMTEXT8,FORMTEXT9,FORMTEXT19")
+    loc_q = [q.lower() for q in src.get("location_fields", ["formtext8", "formtext9"])]
+    session = html.unescape(enc.group(1))
     found = {}
     for term in src.get("search", search_terms):
         for pg in range(1, src.get("max_pages", 8) + 1):
-            body = {"partnerId": p, "siteId": s, "keyword": term, "location": "",
-                    "keywordCustomSolrFields": kf.group(1) if kf else "JobTitle,AutoReq",
-                    "locationCustomSolrFields": lf.group(1) if lf else "FORMTEXT1",
+            if pg == 1:
+                path, body = "MatchedJobs", {
+                    "PartnerId": p, "SiteId": s, "Keyword": term, "Location": "", "KeywordCustomSolrFields": fields,
+                    "FacetFilterFields": None, "TurnOffHttps": False, "Latitude": 0, "Longitude": 0,
+                    "PowerSearchOptions": {"PowerSearchOption": []}, "encryptedsessionvalue": session}
+            else:
+                path, body = "ProcessSortAndShowMoreJobs", {
+                    "partnerId": p, "siteId": s, "keyword": term, "location": "", "keywordCustomSolrFields": fields,
                     "linkId": "", "Latitude": 0, "Longitude": 0, "facetfilterfields": {"Facet": []},
                     "powersearchoptions": {"PowerSearchOption": []}, "SortType": "LastUpdated", "pageNumber": pg,
-                    "encryptedSessionValue": enc.group(1) if enc else ""}
-            path = "MatchedJobs" if pg == 1 else "ProcessSortAndShowMoreJobs"
+                    "encryptedSessionValue": session}
             try:
-                data = request(http, "POST", f"{_BR}/Ajax/{path}", json=body, headers=headers).json()
-            except FetchError as e:
+                data = request(http, "POST", f"https://sjobs.brassring.com/TgNewUI/Search/Ajax/{path}",
+                               json=body, headers=headers).json()
+            except (FetchError, ValueError) as e:
                 if found:
                     break
-                raise FetchError(f"{str(e)[:70]} ({found_bits}; {_diag(home)})")
+                raise FetchError(f"BrassRing {path}: {str(e)[:90]}")
             jobs = (data.get("Jobs") or {}).get("Job") or []
-            if pg == 1 and not jobs and "Jobs" not in data:
-                raise FetchError(f"BrassRing: unexpected reply (keys: {', '.join(sorted(data)[:8])})")
             for j in jobs:
                 q = {str(x.get("QuestionName") or "").lower(): x.get("Value") for x in j.get("Questions") or []}
-                link = j.get("Link") or ""
-                jm = re.search(r"jobid=(\d+)", link, re.I)
-                jid = jm.group(1) if jm else str(q.get("reqid") or q.get("autoreq") or "")
+                jm = re.search(r"jobid=(\d+)", j.get("Link") or "", re.I)
+                jid = jm.group(1) if jm else str(q.get("reqid") or "")
                 if not jid or jid in found:
                     continue
-                loc = _clean(q.get("formtext1") or q.get("location") or q.get("formtext2") or "")
-                found[jid] = Job(source=src["id"], company=src["company"], job_id=jid,
-                                 title=_clean(q.get("jobtitle") or q.get("autoreq") or ""),
-                                 url=f"{_BR}/home/HomeWithPreLoad?partnerid={p}&siteid={s}&PageType=JobDetails&jobid={jid}",
-                                 location=loc, posted=str(q.get("lastupdated") or q.get("postingdate") or ""))
-            if len(jobs) < 50:
+                loc = _join(*[_clean(q.get(k)) for k in loc_q])
+                job = Job(source=src["id"], company=src["company"], job_id=jid, title=_clean(q.get("jobtitle")),
+                          url=f"{_BR}/home/HomeWithPreLoad?partnerid={p}&siteid={s}&PageType=JobDetails&jobid={jid}",
+                          location=loc, locations=[loc] if loc else [], posted=str(q.get("lastupdated") or ""))
+                if q.get("jobdescription"):
+                    job.description = html_to_text(q["jobdescription"])
+                    job.detail_loaded = True
+                found[jid] = job
+            total = int(data.get("JobsCount") or 0)
+            if len(jobs) < 50 or pg * 50 >= total:
                 break
+            time.sleep(0.3)
     return list(found.values())
 
 
@@ -716,41 +730,44 @@ def _de_place(slug: str) -> str:
     return slug.replace("-", " ").title()
 
 
+def _de_slug(t: str) -> str:
+    return re.sub(r"\s+", "-", re.sub(r"[^a-z0-9\s-]", "", (t or "").lower()).strip())
+
+
 def dejobs_list(src, http, search_terms):
+    """DirectEmployers ".jobs" sites load their list from /api/v1/solr/search (15 a page);
+    sorted by date, each job has its title, place, date and full description."""
     host = src["host"]
     base = f"https://{host}"
     found = {}
     for term in src.get("search", search_terms):
-        off = 0
-        for _ in range(src.get("max_pages", 10)):
-            url = (f"{base}/jobs/?q={quote(term)}" if off == 0
-                   else f"{base}/jobs/ajax/joblisting/?num_items=20&offset={off}&q={quote(term)}")
-            try:
-                page = request(http, "GET", url, headers=HTML_H).text
-            except FetchError:
-                if off:
-                    break
-                raise
-            new = 0
-            for m in _DE_A.finditer(page):
-                guid, title = m.group(3).upper(), _clean(m.group(4))
-                if guid in found or not title:
+        for pg in range(1, src.get("max_pages", 8) + 1):
+            data = request(http, "GET", f"{base}/api/v1/solr/search?q={quote(term)}&page={pg}&num_items=15&sort=date",
+                           headers=JSON_H).json()
+            jobs = data.get("jobs") or []
+            for x in jobs:
+                guid = str(x.get("guid") or "").upper()
+                if not re.fullmatch(r"[0-9A-F]{32}", guid) or guid in found:
                     continue
-                found[guid] = Job(source=src["id"], company=src["company"], job_id=guid, title=title,
-                                  url=urljoin(base, m.group(1)), location=_de_place(m.group(2)))
-                new += 1
-            if not new:
-                if off == 0 and not found:
-                    _empty("no job links on the search page", page)
+                loc = x.get("location_exact") or _join(x.get("city_exact"), x.get("state_short_exact"))
+                job = Job(source=src["id"], company=src["company"], job_id=guid, title=(x.get("title_exact") or "").strip(),
+                          url=f"{base}/{_de_slug(loc)}/{x.get('title_slug') or _de_slug(x.get('title_exact'))}/{guid}/job/",
+                          location=loc, locations=[loc] if loc else [], posted=str(x.get("date_new") or "")[:10])
+                if x.get("country_short_exact"):
+                    job.extra["country"] = "US" if x["country_short_exact"] in ("USA", "US") else x["country_short_exact"]
+                if x.get("description"):
+                    job.description = html_to_text(x["description"])
+                    job.detail_loaded = True
+                found[guid] = job
+            if not (data.get("pagination") or {}).get("has_more_pages") or not jobs:
                 break
-            off += max(new, 20)
+            time.sleep(0.3)
     return list(found.values())
 
 
 def dejobs_detail(src, http, job: Job):
     page = request(http, "GET", job.url, headers=HTML_H).text
     job.description = _page_text(page)
-    job.posted = job.posted or _posted_in(job.description)
     job.detail_loaded = True
 
 

@@ -2134,7 +2134,6 @@ covers = ["Enovation Controls"]
 
 [[source]]
 id = "klein"
-enabled = false   # Dayforce refuses GitHub's servers (HTTP 403/502); Klein Tools stays on the Simplify list
 company = "Klein Tools"
 type = "dayforce"
 namespace = "zahgroup"
@@ -2159,7 +2158,7 @@ covers = ["Mettler-Toledo"]
 
 [[source]]
 id = "parker"
-enabled = false   # ttcportals.com refuses GitHub's servers (HTTP 403); Parker stays on the Simplify list
+enabled = false   # its Cloudflare protection turns away data-centre servers like GitHub's (HTTP 403); Parker stays on the Simplify list
 company = "Parker Hannifin"
 type = "ttc"
 host = "parkercareers.ttcportals.com"
@@ -2176,7 +2175,8 @@ covers = ["Orbia Fluor & Energy Materials"]
 
 [[source]]
 id = "adm"
-enabled = false   # BrassRing's search answers HTTP 500 to the tracker; ADM stays on the Simplify list
+solr_fields = "JobTitle,FORMTEXT8,FORMTEXT9,FORMTEXT19"
+location_fields = ["formtext8", "formtext9"]
 company = "ADM"
 type = "brassring"
 partnerid = 25416
@@ -2185,7 +2185,7 @@ covers = ["ADM"]
 
 [[source]]
 id = "kohler"
-enabled = false   # its Cornerstone search returns no postings to the tracker; Kohler stays on the Simplify list
+site_id = 1   # Kohler's own careers page lists from this Cornerstone site; it had no postings on Dec 31
 company = "Kohler"
 type = "csod"
 tenant = "kohler"
@@ -2193,7 +2193,6 @@ covers = ["Kohler"]
 
 [[source]]
 id = "burns"
-enabled = false   # its .jobs site draws the list in the browser, so the page holds no job links; stays on the Simplify list
 company = "Burns & McDonnell"
 type = "dejobs"
 host = "burnsmcd.jobs"
@@ -2269,7 +2268,7 @@ covers = ["Peak Energy"]
 
 [[source]]
 id = "jacobs"
-enabled = false   # its Avature site sends the tracker an empty page; Jacobs stays on the Simplify list
+enabled = false   # its bot check (an empty HTTP 202 until a browser runs its script) stops the tracker; Jacobs stays on the Simplify list
 company = "Jacobs"
 type = "avature"
 host = "careers.jacobs.com"

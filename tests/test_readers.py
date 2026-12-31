@@ -127,13 +127,16 @@ class Readers(unittest.TestCase):
             extra.paylocity_list(src(seed_jobs=[1]), Web({}), [])
 
     def test_dayforce(self):
-        web = Web({("POST", "/api/geo/zahgroup/jobposting/search"): R({"maxCount": 1, "jobPostings": [
-            {"jobPostingId": 8550, "jobTitle": "Product Engineering Intern", "postingStartTimestampUTC": "2026-12-18T00:00:00Z",
-             "postingLocations": [{"cityName": "Lincolnshire", "stateCode": "IL", "isoCountryCode": "US"}]}]})})
+        web = Web({("GET", "/api/auth/csrf"): R({"csrfToken": "c5rf"}),
+                   ("POST", "/api/geo/zahgroup/jobposting/search"): R({"maxCount": 1, "jobPostings": [
+            {"jobPostingId": 8550, "jobTitle": "Manufacturing Engineer Intern", "postingStartTimestampUTC": "2026-12-14T07:00:00+00:00",
+             "postingLocations": [{"cityName": "Mansfield", "stateCode": "TX", "isoCountryCode": "US"}]}]})})
         jobs = extra.dayforce_list(src(namespace="zahgroup"), web, [])
         self.assertEqual((jobs[0].url, jobs[0].location, jobs[0].posted),
-                         ("https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/8550", "Lincolnshire, IL, US",
-                          "2026-12-18"))
+                         ("https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/8550", "Mansfield, TX, US",
+                          "2026-12-14"))
+        post = [c for c in web.calls if c[0] == "POST"][0]
+        self.assertEqual(post[2]["headers"]["X-CSRF-Token"], "c5rf")
 
     def test_dayforce_old_portal(self):
         page = ('<a href="/CandidatePortal/en-US/zahgroup/Posting/View/7677">Engineering Intern</a>'
@@ -166,16 +169,23 @@ class Readers(unittest.TestCase):
         self.assertEqual(jobs[0].posted, "Dec 16, 2026")
 
     def test_brassring(self):
-        home = '<input name="__RequestVerificationToken" value="rv" /><script>var x = {"encryptedSessionValue":"ENC"};</script>'
-        reply = {"JobsCount": 1, "Jobs": {"Job": [{"Link": "https://sjobs.brassring.com/...&jobid=3403842",
+        home = ('<input name="__RequestVerificationToken" type="hidden" value="rv-tok" />'
+                '<input type="hidden" id="CookieValue" value="ENC" />')
+        reply = {"JobsCount": 1, "Jobs": {"Job": [{"Link": "https://sjobs.brassring.com/...&PageType=JobDetails&jobid=3403842",
                                                    "Questions": [{"QuestionName": "jobtitle", "Value": "Process Engineering Intern"},
-                                                                 {"QuestionName": "formtext1", "Value": "Decatur, IL"},
-                                                                 {"QuestionName": "lastupdated", "Value": "12/20/2026"}]}]}}
+                                                                 {"QuestionName": "formtext8", "Value": "Decatur      "},
+                                                                 {"QuestionName": "formtext9", "Value": "IL - Illinois "},
+                                                                 {"QuestionName": "lastupdated", "Value": "20-Dec-2026"},
+                                                                 {"QuestionName": "jobdescription", "Value": "<p>Plant process work</p>"}]}]}}
         web = Web({("GET", "/Home/Home?partnerid=25416"): R(text=home), ("POST", "/Ajax/MatchedJobs"): R(reply)})
         jobs = extra.brassring_list(src(partnerid=25416, siteid=5998), web, ["intern"])
-        self.assertEqual((jobs[0].job_id, jobs[0].title, jobs[0].location), ("3403842", "Process Engineering Intern", "Decatur, IL"))
+        self.assertEqual((jobs[0].job_id, jobs[0].title, jobs[0].location, jobs[0].posted),
+                         ("3403842", "Process Engineering Intern", "Decatur, IL - Illinois", "20-Dec-2026"))
         self.assertIn("jobid=3403842", jobs[0].url)
-        self.assertEqual([c for c in web.calls if c[0] == "POST"][0][2]["json"]["encryptedSessionValue"], "ENC")
+        post = [c for c in web.calls if c[0] == "POST"][0]
+        self.assertEqual((post[2]["headers"]["RFT"], post[2]["json"]["encryptedsessionvalue"], post[2]["json"]["Keyword"]),
+                         ("rv-tok", "ENC", "intern"))
+        self.assertIn("Plant process work", jobs[0].description)
 
     def test_csod(self):
         home = '<script>csod.context = {"token":"T0K","endpoints":{"cloud":"https://us.api.csod.com/"}};</script>'
@@ -189,13 +199,20 @@ class Readers(unittest.TestCase):
         self.assertEqual([c for c in web.calls if c[0] == "POST"][0][2]["headers"]["Authorization"], "Bearer T0K")
 
     def test_dejobs(self):
-        page = ('<a href="/kansas-city-mo/mechanical-engineering-intern-kansas-city/1157E4E08801415A9AAC8B8CB7CF5CF2/job/">'
-                'Mechanical Engineering Intern</a>')
-        web = Web({("GET", "/jobs/?q=intern"): R(text=page), ("GET", "ajax/joblisting"): R(text="")})
+        reply = {"pagination": {"has_more_pages": False}, "jobs": [
+            {"guid": "970F26D067254D94B262D7E3AD4F0E09", "title_exact": "Mechanical Engineering Intern (Raleigh)",
+             "title_slug": "mechanical-engineering-intern-raleigh", "location_exact": "Raleigh, NC",
+             "country_short_exact": "USA", "date_new": "2026-10-09T16:36:28Z", "description": "**Description** HVAC design"},
+            {"guid": "8D8B562C48324398A1A51362B71CC38C", "title_exact": "Mechanical Engineering Intern (Minneapolis)",
+             "title_slug": "mechanical-engineering-intern-minneapolis", "location_exact": "Minneapolis/St Paul, MN",
+             "country_short_exact": "USA", "date_new": "2026-10-09T16:36:28Z"}]}
+        web = Web({("GET", "/api/v1/solr/search?q=intern&page=1"): R(reply)})
         jobs = extra.dejobs_list(src(host="burnsmcd.jobs"), web, ["intern"])
-        self.assertEqual((jobs[0].location, jobs[0].url),
-                         ("Kansas City, MO", "https://burnsmcd.jobs/kansas-city-mo/mechanical-engineering-intern-kansas-city/"
-                                             "1157E4E08801415A9AAC8B8CB7CF5CF2/job/"))
+        self.assertEqual([j.url for j in jobs], [
+            "https://burnsmcd.jobs/raleigh-nc/mechanical-engineering-intern-raleigh/970F26D067254D94B262D7E3AD4F0E09/job/",
+            "https://burnsmcd.jobs/minneapolisst-paul-mn/mechanical-engineering-intern-minneapolis/8D8B562C48324398A1A51362B71CC38C/job/"])
+        self.assertEqual((jobs[0].posted, jobs[0].extra["country"]), ("2026-10-09", "US"))
+        self.assertTrue(jobs[0].detail_loaded)
 
     def test_tesla(self):
         web = Web({("GET", "cua-api/apps/careers/state"): R({"lookup": {"locations": {"5": "Fremont, California"}},
