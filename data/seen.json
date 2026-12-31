@@ -9832,9 +9832,19 @@
 "st": "NC",
 "status": "Low"
 },
+"omterra:306788": {
+"first": "2026-12-31T11:02Z",
+"fp": "omterra|ccri operations digitalization",
+"status": "skip:posted-earlier"
+},
 "omterra:307679": {
 "first": "2026-12-31T08:32Z",
 "fp": "omterra|continuous improvement",
+"status": "skip:posted-earlier"
+},
+"omterra:307998": {
+"first": "2026-12-31T11:02Z",
+"fp": "omterra|tendering",
 "status": "skip:posted-earlier"
 },
 "omterra:308040": {
