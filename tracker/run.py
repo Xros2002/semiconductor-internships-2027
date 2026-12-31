@@ -239,7 +239,7 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
                     try:
                         det(src, sessions.get(), j)
                         log(f"DETAIL {src['id']}: {j.title[:70]} | {'; '.join(j.all_locations())[:70]} | "
-                            f"posted {j.posted or '-'} → {posted_date(j.posted, today)} | US {is_us(j.all_locations())}")
+                            f"posted {j.posted or '-'} → {posted_date(j.posted, today)} | US {is_us(j.all_locations(), j.extra.get("country", ""))}")
                     except Exception as e:  # noqa: BLE001
                         log(f"DETAIL {src['id']}: {j.title[:70]} | failed: {str(e)[:100]}")
         from .sources import workday as _wd
