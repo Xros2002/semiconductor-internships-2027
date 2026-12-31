@@ -12016,6 +12016,13 @@
 "fp": "siemens|aboriginal and torres strait islander opportunities",
 "status": "skip:not-us"
 },
+"siemens:531408": {
+"dk": "siemens|strategic student global learning services gscs 27|stlouismissouriunitedsta",
+"first": "2026-12-31T12:02Z",
+"fp": "siemens|strategic student global learning services gscs 27",
+"st": "MO",
+"status": "Low"
+},
 "siemens:531764": {
 "dk": "siemens|scientific ml for fluid dynamics simulations|multiplelocations",
 "first": "2026-12-30T01:01Z",
