@@ -1407,11 +1407,12 @@ covers = ["Lockheed Martin"]
 
 [[source]]
 id = "siemens"
-enabled = false   # its search returns a different handful of Siemens' worldwide jobs each run, none dated, so old roles kept looking new; Siemens comes through Simplify (dated) instead
+# its new site (Sep 2026) dates every job page ("Posted since"), so a role that
+# reappears in the search is judged by that date rather than looking new
 company = "Siemens"
 type = "avature"
-host = "siemens.avature.net"
-base = "externaljobs"
+host = "jobs.siemens.com"
+base = "en_US/externaljobs"
 covers = ["Siemens"]
 
 [[source]]
@@ -2295,3 +2296,16 @@ enabled = false   # moved to ClearCompany, which has no public job feed; stays o
 type = "icims"
 subdomain = "careers-stress"
 covers = ["Stress Engineering Services"]
+
+# Omterra (Siemens Energy and Siemens Gamesa, renamed Dec 1, 2026): its student
+# and graduate list is read whole, newest first, each with its posting date
+[[source]]
+id = "omterra"
+company = "Omterra"
+type = "avature"
+host = "jobs.omterra.com"
+base = "en_US"
+list_path = "CareersMarketplace/searchJobsStudents"
+per_page = 20
+max_pages = 12
+covers = ["Omterra", "Siemens Energy", "Siemens Gamesa"]

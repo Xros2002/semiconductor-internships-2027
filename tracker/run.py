@@ -223,9 +223,10 @@ def run(mode: str = "scan", root: Path | None = None, dry_run: bool = False,
             interns = [j for j in jobs if INTERN_RE.search(j.title)]
             dated = sum(1 for j in interns if posted_date(j.posted, today))
             log(f"DATES {src['id']}: {dated}/{len(interns)} intern postings dated")
-            for j in interns[:3]:
+            # a check of named sources lists every posting it found, not just three internships
+            for j in (jobs[:250] if only else interns[:3]):
                 log(f"SAMPLE {src['id']}: {j.title[:80]} | {'; '.join(j.all_locations())[:60]} | "
-                    f"{j.posted or '-'} | {j.url[:110]}")
+                    f"{j.posted or '-'} | {j.url[:140]}")
         from .sources import workday as _wd
         for sid, how in sorted(_wd.STATS.items()):
             log(f"WORKDAY {sid}: {how}")
