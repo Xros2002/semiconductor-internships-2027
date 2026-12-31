@@ -8389,6 +8389,12 @@
 "fp": "micron|strategic category analyst",
 "status": "Low"
 },
+"micron:/job/Fab-10NX-Singapore/Intern---Facilities-Building-Services-Technician_JR117678": {
+"dk": "micron|facilities building services technician|fabnxsingapore",
+"first": "2026-12-31T04:01Z",
+"fp": "micron|facilities building services technician",
+"status": "skip:not-us"
+},
 "micron:/job/Folsom-CA/Intern---Next-Gen-HBM-Platform-Arch_JR112993": {
 "first": "2026-12-07T01:00Z",
 "fp": "micron|next gen hbm platform arch",
@@ -13932,6 +13938,11 @@
 "trane:JR-15161": {
 "first": "2026-12-30T08:08Z",
 "fp": "trane|energy engineering",
+"status": "skip:posted-earlier"
+},
+"trane:JR-15192": {
+"first": "2026-12-31T04:01Z",
+"fp": "trane|construction project management",
 "status": "skip:posted-earlier"
 },
 "trane:JR-15213": {
