@@ -8787,6 +8787,13 @@
 "st": "CA",
 "status": "Low"
 },
+"microsoft:1970393557168499": {
+"dk": "microsoft|research azure research systems|unitedstateswashingtonre",
+"first": "2026-12-31T15:32Z",
+"fp": "microsoft|research azure research systems",
+"st": "WA",
+"status": "Low"
+},
 "microsoft:1970393557168603": {
 "dk": "microsoft|research large language model foundations|unitedstateswashingtonre",
 "first": "2026-12-31T01:01Z",
@@ -11992,6 +11999,12 @@
 "dk": "siemens|manufacture engineer|jakarta",
 "first": "2026-12-30T02:01Z",
 "fp": "siemens|manufacture engineer",
+"status": "skip:not-us"
+},
+"siemens:529769": {
+"dk": "siemens|manufacture digitalization|jakartajakartarayaindone",
+"first": "2026-12-31T15:32Z",
+"fp": "siemens|manufacture digitalization",
 "status": "skip:not-us"
 },
 "siemens:529787": {
