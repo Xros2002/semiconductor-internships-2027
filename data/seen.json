@@ -14374,6 +14374,48 @@
 "st": "TX",
 "status": "Strong"
 },
+"ti:25020931": {
+"dk": "texas instruments|manufacturing technician lehi ut|lehiutunitedstates",
+"first": "2027-01-01T06:32Z",
+"fp": "texas instruments|manufacturing technician lehi ut",
+"st": "UT",
+"status": "Possible"
+},
+"ti:25020934": {
+"dk": "texas instruments|manufacturing technician dallas richardson tx|dallastxunitedstates",
+"first": "2027-01-01T06:32Z",
+"fp": "texas instruments|manufacturing technician dallas richardson tx",
+"st": "TX",
+"status": "Possible"
+},
+"ti:25020936": {
+"dk": "texas instruments|manufacturing technician south portland me|southportlandmeunitedsta",
+"first": "2027-01-01T06:32Z",
+"fp": "texas instruments|manufacturing technician south portland me",
+"st": "ME",
+"status": "Possible"
+},
+"ti:25020938": {
+"dk": "texas instruments|dow skillbridge equipment technician lehi ut|lehiutunitedstates",
+"first": "2027-01-01T06:32Z",
+"fp": "texas instruments|dow skillbridge equipment technician lehi ut",
+"st": "UT",
+"status": "Possible"
+},
+"ti:25020939": {
+"dk": "texas instruments|dow skillbridge equipment technician south portland me|southportlandmeunitedsta",
+"first": "2027-01-01T06:32Z",
+"fp": "texas instruments|dow skillbridge equipment technician south portland me",
+"st": "ME",
+"status": "Possible"
+},
+"ti:25020941": {
+"dk": "texas instruments|dow skillbridge equipment technician dallas richardson tx|dallastxunitedstates",
+"first": "2027-01-01T06:32Z",
+"fp": "texas instruments|dow skillbridge equipment technician dallas richardson tx",
+"st": "TX",
+"status": "Possible"
+},
 "toshiba-gcs:5251239007": {
 "first": "2026-11-13T18:02Z",
 "fp": "toshiba global commerce solutions|qa automation",
