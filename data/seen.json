@@ -3575,6 +3575,11 @@
 "fp": "dupont|engineering opportunities",
 "status": "Low"
 },
+"dupont:250298W": {
+"first": "2027-01-01T06:02Z",
+"fp": "dupont|semester engineering opportunities",
+"status": "skip:posted-earlier"
+},
 "dupont:250642W": {
 "dk": "dupont|dupont in performance building solutions|midlandmichiganunitedsta",
 "first": "2026-11-20T20:31Z",
@@ -12263,6 +12268,12 @@
 "dk": "siemens|qc 10|jakartajakartarayaindone",
 "first": "2026-12-31T08:32Z",
 "fp": "siemens|qc 10",
+"status": "skip:not-us"
+},
+"siemens:533873": {
+"dk": "siemens|enterprise computing strategic student|seongnamsigyeonggidokore",
+"first": "2027-01-01T06:02Z",
+"fp": "siemens|enterprise computing strategic student",
 "status": "skip:not-us"
 },
 "silabs:/job/Austin/Summer-2027-Internships----Design-Engineering_21049-1": {
