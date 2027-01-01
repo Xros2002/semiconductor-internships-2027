@@ -129,10 +129,10 @@
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fc828",
-  "fails": 334,
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f1304",
+  "fails": 335,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-01T08:02Z",
+  "last_try": "2027-01-01T09:02Z",
   "ok": false,
   "sig": "eda323498d"
  },
@@ -210,7 +210,7 @@
  },
  "bae": {
   "alerted": false,
-  "count": 3,
+  "count": 8,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-01",
@@ -699,9 +699,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 717,
+  "fails": 718,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-01T08:32Z",
+  "last_try": "2027-01-01T09:02Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -824,7 +824,7 @@
  },
  "honda": {
   "alerted": false,
-  "count": 8,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-01",
@@ -878,7 +878,7 @@
  },
  "hyundai-americas": {
   "alerted": false,
-  "count": 37,
+  "count": 34,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-01",
@@ -935,9 +935,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 564,
+  "fails": 565,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-01T08:32Z",
+  "last_try": "2027-01-01T09:02Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -1015,7 +1015,7 @@
  },
  "lenovo": {
   "alerted": false,
-  "count": 10,
+  "count": 9,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-01",
@@ -1285,7 +1285,7 @@
  },
  "northrop": {
   "alerted": false,
-  "count": 2,
+  "count": 4,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-01",
@@ -1369,9 +1369,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 556,
+  "fails": 557,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-01T08:32Z",
+  "last_try": "2027-01-01T09:02Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -1440,7 +1440,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 10,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-01",
@@ -1908,7 +1908,7 @@
  },
  "trane": {
   "alerted": false,
-  "count": 8,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-01",

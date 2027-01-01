@@ -9234,6 +9234,13 @@
 "st": "CA",
 "status": "Low"
 },
+"northrop:/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623": {
+"dk": "northrop grumman|process product engineer redondo beach ca|unitedstatescaliforniama",
+"first": "2027-01-01T09:02Z",
+"fp": "northrop grumman|process product engineer redondo beach ca",
+"st": "CA",
+"status": "Possible"
+},
 "northrop:/job/United-States-California-Northridge/XMLNAME-2027-Materials---Process-Engineering-Intern---Northridge-CA_R10260526": {
 "dk": "northrop grumman|materials process engineering northridge ca|unitedstatescaliforniano",
 "first": "2026-11-13T18:02Z",
@@ -9328,6 +9335,13 @@
 "first": "2026-11-14T00:18Z",
 "fp": "northrop grumman|manufacturing engineering sunnyvale ca",
 "status": "Possible"
+},
+"northrop:/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071": {
+"dk": "northrop grumman|quality engineering sunnyvale ca|unitedstatescaliforniasu",
+"first": "2027-01-01T09:02Z",
+"fp": "northrop grumman|quality engineering sunnyvale ca",
+"st": "CA",
+"status": "Low"
 },
 "northrop:/job/United-States-California-Woodland-Hills/XMLNAME-2027-Mechanical-Engineer-Intern---Woodland-Hills-CA_R10249483": {
 "dk": "northrop grumman|mechanical engineer woodland hills ca|unitedstatescaliforniawo",
