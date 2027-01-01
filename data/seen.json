@@ -12198,6 +12198,12 @@
 "fp": "siemens|strategic student simulation solutions gscs",
 "status": "Possible"
 },
+"siemens:530548": {
+"dk": "siemens|qc|jakartajakartarayaindone",
+"first": "2027-01-01T12:02Z",
+"fp": "siemens|qc",
+"status": "skip:not-us"
+},
 "siemens:531312": {
 "dk": "siemens|aboriginal and torres strait islander opportunities|sydneynewsouthwalesaustr",
 "first": "2026-12-31T08:32Z",
