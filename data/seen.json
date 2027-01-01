@@ -11975,6 +11975,12 @@
 "fp": "siemens|campus2careers curricular internships",
 "status": "skip:not-us"
 },
+"siemens:502094": {
+"dk": "siemens|siemens masterworks thesis internships|amadoralisboaportugal",
+"first": "2027-01-01T07:32Z",
+"fp": "siemens|siemens masterworks thesis internships",
+"status": "skip:not-us"
+},
 "siemens:507974": {
 "dk": "siemens|strategic student ssp systems modeling|multiplelocations",
 "first": "2026-12-31T11:32Z",
