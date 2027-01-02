@@ -129,10 +129,10 @@
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f5ff4",
-  "fails": 355,
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fa17c",
+  "fails": 356,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-02T05:02Z",
+  "last_try": "2027-01-02T06:02Z",
   "ok": false,
   "sig": "eda323498d"
  },
@@ -184,12 +184,10 @@
  "ashland": {
   "alerted": false,
   "count": 0,
-  "down_since": "2027-01-02T05:34Z",
-  "error": "FetchError: HTTP 502 from https://ashland.wd12.myworkdayjobs.com/wday/cxs/ashland/AshlandCareers1/jobs",
-  "fails": 1,
+  "error": "",
+  "fails": 0,
   "last_ok": "2027-01-02",
-  "last_try": "2027-01-02T05:34Z",
-  "ok": false,
+  "ok": true,
   "sig": "05457014e8"
  },
  "asm": {
@@ -701,9 +699,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 762,
+  "fails": 763,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-02T05:34Z",
+  "last_try": "2027-01-02T06:02Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -826,7 +824,7 @@
  },
  "honda": {
   "alerted": false,
-  "count": 5,
+  "count": 6,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-02",
@@ -937,9 +935,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 609,
+  "fails": 610,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-02T05:34Z",
+  "last_try": "2027-01-02T06:02Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -1371,9 +1369,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 601,
+  "fails": 602,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-02T05:34Z",
+  "last_try": "2027-01-02T06:02Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -1442,7 +1440,7 @@
  },
  "qnity": {
   "alerted": false,
-  "count": 9,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-02",
@@ -1676,7 +1674,7 @@
  },
  "siemens": {
   "alerted": false,
-  "count": 30,
+  "count": 32,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-02",
@@ -1712,7 +1710,7 @@
  },
  "simplify": {
   "alerted": false,
-  "count": 1008,
+  "count": 1007,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-02",
@@ -1910,7 +1908,7 @@
  },
  "trane": {
   "alerted": false,
-  "count": 10,
+  "count": 7,
   "error": "",
   "fails": 0,
   "last_ok": "2027-01-02",
