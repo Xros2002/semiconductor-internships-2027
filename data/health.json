@@ -4,7 +4,7 @@
   "count": 18,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "476b35a48d"
  },
@@ -13,7 +13,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "69c80da6b4"
  },
@@ -22,7 +22,7 @@
   "count": 49,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "657b671027"
  },
@@ -31,7 +31,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "9ca394fcf1"
  },
@@ -40,7 +40,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "1d0527193b"
  },
@@ -49,7 +49,7 @@
   "count": 21,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "449fd806b7"
  },
@@ -58,7 +58,7 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "4654de65d9"
  },
@@ -67,7 +67,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "a5f9506fac"
  },
@@ -76,7 +76,7 @@
   "count": 14,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "0db3f7c4c2"
  },
@@ -85,7 +85,7 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "dc02e4e671"
  },
@@ -94,7 +94,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "1c9b842c4a"
  },
@@ -103,7 +103,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "3a3d0ace1e"
  },
@@ -112,7 +112,7 @@
   "count": 41,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "defeff367d"
  },
@@ -121,7 +121,7 @@
   "count": 15,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "07bacdb7ab"
  },
@@ -129,10 +129,10 @@
   "alerted": true,
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
-  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fa604",
-  "fails": 349,
+  "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fbf28",
+  "fails": 350,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-01T23:02Z",
+  "last_try": "2027-01-02T00:02Z",
   "ok": false,
   "sig": "eda323498d"
  },
@@ -141,7 +141,7 @@
   "count": 27,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "1f839aee18"
  },
@@ -150,7 +150,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ac86387461"
  },
@@ -159,7 +159,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "04f2b472c2"
  },
@@ -168,7 +168,7 @@
   "count": 25,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "caed92f981"
  },
@@ -177,7 +177,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "be325fea7d"
  },
@@ -186,7 +186,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "05457014e8"
  },
@@ -195,7 +195,7 @@
   "count": 17,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "f03db2e752"
  },
@@ -204,16 +204,16 @@
   "count": 125,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "306f15dc4e"
  },
  "bae": {
   "alerted": false,
-  "count": 3,
+  "count": 8,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "6f46845c7e"
  },
@@ -222,7 +222,7 @@
   "count": 28,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "163d642d41"
  },
@@ -231,7 +231,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "a6c9f277dd"
  },
@@ -240,7 +240,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "453c7a1ab1"
  },
@@ -249,7 +249,7 @@
   "count": 31,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "5156996018"
  },
@@ -258,7 +258,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "6034381386"
  },
@@ -267,7 +267,7 @@
   "count": 32,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "a6b361465e"
  },
@@ -276,7 +276,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "caae54b458"
  },
@@ -285,7 +285,7 @@
   "count": 27,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ef05798a71"
  },
@@ -294,7 +294,7 @@
   "count": 98,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ea3530ccaf"
  },
@@ -303,7 +303,7 @@
   "count": 8,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e8b8cb09a2"
  },
@@ -312,7 +312,7 @@
   "count": 15,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "8ffeca6927"
  },
@@ -321,7 +321,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "fade63fb78"
  },
@@ -330,7 +330,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "14c54ce1a0"
  },
@@ -339,7 +339,7 @@
   "count": 12,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c9ee0a192d"
  },
@@ -348,7 +348,7 @@
   "count": 10,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "61b87d23ca"
  },
@@ -357,7 +357,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "be1df29bd7"
  },
@@ -366,7 +366,7 @@
   "count": 8,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "8bc4347698"
  },
@@ -375,7 +375,7 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "396bb64e24"
  },
@@ -384,7 +384,7 @@
   "count": 33,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "6e563d4903"
  },
@@ -393,19 +393,17 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2633c12b09"
  },
  "chemours": {
   "alerted": false,
-  "count": 0,
-  "down_since": "2027-01-01T23:32Z",
-  "error": "FetchError: HTTP 502 from https://chemours.wd103.myworkdayjobs.com/wday/cxs/chemours/Chemours/jobs",
-  "fails": 1,
-  "last_ok": "2027-01-01",
-  "last_try": "2027-01-01T23:32Z",
-  "ok": false,
+  "count": 6,
+  "error": "",
+  "fails": 0,
+  "last_ok": "2027-01-02",
+  "ok": true,
   "sig": "81c10e3186"
  },
  "ciena": {
@@ -413,7 +411,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "fbeb041a50"
  },
@@ -422,7 +420,7 @@
   "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "bf61d2f094"
  },
@@ -431,7 +429,7 @@
   "count": 26,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "b58957bec2"
  },
@@ -440,7 +438,7 @@
   "count": 21,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "573f204646"
  },
@@ -449,7 +447,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "19a04ae523"
  },
@@ -458,7 +456,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "27bd49afe4"
  },
@@ -467,7 +465,7 @@
   "count": 57,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "f05cf05e5c"
  },
@@ -476,7 +474,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d4e2fd20f0"
  },
@@ -485,7 +483,7 @@
   "count": 53,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "5c18b682df"
  },
@@ -494,7 +492,7 @@
   "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "3976b833a7"
  },
@@ -503,7 +501,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d384d029d7"
  },
@@ -512,7 +510,7 @@
   "count": 13,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "681a22dd27"
  },
@@ -521,7 +519,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "38b5e08af7"
  },
@@ -530,7 +528,7 @@
   "count": 15,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c5239e0084"
  },
@@ -539,7 +537,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "a0db35ee95"
  },
@@ -548,7 +546,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c16f855a6c"
  },
@@ -557,7 +555,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e2a727ed3e"
  },
@@ -566,7 +564,7 @@
   "count": 21,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e9eb688ead"
  },
@@ -575,7 +573,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "990cb54119"
  },
@@ -584,7 +582,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "57ea11e280"
  },
@@ -593,7 +591,7 @@
   "count": 37,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "bb2e2020e3"
  },
@@ -602,7 +600,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "239ecb3983"
  },
@@ -611,7 +609,7 @@
   "count": 17,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "a6463799bb"
  },
@@ -620,7 +618,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "f5a6373e2f"
  },
@@ -629,7 +627,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "69beb50db6"
  },
@@ -638,7 +636,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "5f651f9b3b"
  },
@@ -647,7 +645,7 @@
   "count": 10,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e497281afd"
  },
@@ -656,7 +654,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2331fa2b9b"
  },
@@ -665,7 +663,7 @@
   "count": 41,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "f2e81088a0"
  },
@@ -674,7 +672,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "305dfd2a97"
  },
@@ -683,7 +681,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c1cfacae0a"
  },
@@ -692,7 +690,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d139deaa59"
  },
@@ -701,9 +699,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 749,
+  "fails": 750,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-01T23:32Z",
+  "last_try": "2027-01-02T00:02Z",
   "ok": false,
   "sig": "c5afbc30f0"
  },
@@ -712,7 +710,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "4815763085"
  },
@@ -721,7 +719,7 @@
   "count": 13,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2365660d08"
  },
@@ -730,7 +728,7 @@
   "count": 55,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "63a04a356b"
  },
@@ -739,7 +737,7 @@
   "count": 53,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "6621f8837b"
  },
@@ -748,7 +746,7 @@
   "count": 47,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "3aaa3e0f4d"
  },
@@ -757,7 +755,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "3daff6bcad"
  },
@@ -766,7 +764,7 @@
   "count": 25,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e37eeccb49"
  },
@@ -775,7 +773,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "640e0f395c"
  },
@@ -784,7 +782,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "66020b69ab"
  },
@@ -793,7 +791,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "da4a0184e9"
  },
@@ -802,7 +800,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e41f17d640"
  },
@@ -811,7 +809,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "be2a22c581"
  },
@@ -820,16 +818,16 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "4b464f9979"
  },
  "honda": {
   "alerted": false,
-  "count": 7,
+  "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "42f3d303f9"
  },
@@ -838,7 +836,7 @@
   "count": 55,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "264f2102d6"
  },
@@ -847,7 +845,7 @@
   "count": 27,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "0264ffcb38"
  },
@@ -856,7 +854,7 @@
   "count": 167,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "0d0bb22318"
  },
@@ -865,7 +863,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "032af90d1a"
  },
@@ -874,7 +872,7 @@
   "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "1ca07efd69"
  },
@@ -883,7 +881,7 @@
   "count": 37,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e71c7fdce3"
  },
@@ -892,7 +890,7 @@
   "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "030cc7a944"
  },
@@ -901,7 +899,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "edf9b11602"
  },
@@ -910,7 +908,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "5f9292406e"
  },
@@ -919,7 +917,7 @@
   "count": 27,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "9a236f580f"
  },
@@ -928,7 +926,7 @@
   "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "dbd2e3330f"
  },
@@ -937,9 +935,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "FetchError: HTTP 403 from https://jobs.keysight.com/api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true&internal=false",
-  "fails": 596,
+  "fails": 597,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-01T23:32Z",
+  "last_try": "2027-01-02T00:02Z",
   "ok": false,
   "sig": "b8930304f0"
  },
@@ -948,7 +946,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "df6c46f387"
  },
@@ -957,7 +955,7 @@
   "count": 62,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "39f9608665"
  },
@@ -966,7 +964,7 @@
   "count": 87,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "419ec111bd"
  },
@@ -975,7 +973,7 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "31a3f91f5d"
  },
@@ -984,7 +982,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "029bec503f"
  },
@@ -993,7 +991,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "dc3b623e77"
  },
@@ -1002,7 +1000,7 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "65e56f5fd7"
  },
@@ -1011,7 +1009,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "5075892abe"
  },
@@ -1020,7 +1018,7 @@
   "count": 10,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2b3c5aa901"
  },
@@ -1029,7 +1027,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "8172ded23c"
  },
@@ -1038,7 +1036,7 @@
   "count": 16,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "cb3d8c7bb7"
  },
@@ -1047,7 +1045,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "f6dd64896c"
  },
@@ -1056,7 +1054,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "5e05704eef"
  },
@@ -1065,7 +1063,7 @@
   "count": 35,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "0f2fc9d807"
  },
@@ -1074,7 +1072,7 @@
   "count": 20,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2b36fc49e2"
  },
@@ -1083,7 +1081,7 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e5d88f4f45"
  },
@@ -1092,7 +1090,7 @@
   "count": 47,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d8cabfbae7"
  },
@@ -1101,7 +1099,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "aaccefd120"
  },
@@ -1110,7 +1108,7 @@
   "count": 12,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d164348824"
  },
@@ -1119,7 +1117,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2452fb4f8d"
  },
@@ -1128,7 +1126,7 @@
   "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "4dacdf8736"
  },
@@ -1137,7 +1135,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "81b5d75bb3"
  },
@@ -1146,7 +1144,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "b7f53de4fc"
  },
@@ -1155,7 +1153,7 @@
   "count": 45,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "759abc913e"
  },
@@ -1164,7 +1162,7 @@
   "count": 18,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "62fa8cb482"
  },
@@ -1173,7 +1171,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "07158c19ea"
  },
@@ -1182,7 +1180,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c8893cbb2d"
  },
@@ -1191,7 +1189,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "6a1180378c"
  },
@@ -1200,7 +1198,7 @@
   "count": 158,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2105f44e52"
  },
@@ -1209,7 +1207,7 @@
   "count": 71,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c0e8270488"
  },
@@ -1218,7 +1216,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c4ab9b3afe"
  },
@@ -1227,7 +1225,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "73873dab5f"
  },
@@ -1236,7 +1234,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "788de899d7"
  },
@@ -1245,7 +1243,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "bd2a23079f"
  },
@@ -1254,7 +1252,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "82bd80d54c"
  },
@@ -1263,7 +1261,7 @@
   "count": 8,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "81326fde0f"
  },
@@ -1272,7 +1270,7 @@
   "count": 54,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "0968392aa2"
  },
@@ -1281,7 +1279,7 @@
   "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "831cd6326b"
  },
@@ -1290,7 +1288,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d8052cf1e2"
  },
@@ -1299,7 +1297,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "74e9c5d926"
  },
@@ -1308,7 +1306,7 @@
   "count": 108,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "7ee8f14ad0"
  },
@@ -1317,7 +1315,7 @@
   "count": 20,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "13d4f4fab0"
  },
@@ -1326,7 +1324,7 @@
   "count": 14,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "1cff27de04"
  },
@@ -1335,7 +1333,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "b05245df34"
  },
@@ -1344,7 +1342,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "9ff32faaa8"
  },
@@ -1353,7 +1351,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "3e36067fec"
  },
@@ -1362,7 +1360,7 @@
   "count": 50,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "0c7e6fee9c"
  },
@@ -1371,9 +1369,9 @@
   "count": 0,
   "down_since": "2026-12-17T16:34Z",
   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fails": 588,
+  "fails": 589,
   "last_ok": "2026-12-17",
-  "last_try": "2027-01-01T23:32Z",
+  "last_try": "2027-01-02T00:02Z",
   "ok": false,
   "sig": "5610b247b2"
  },
@@ -1382,7 +1380,7 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "4d967e9c17"
  },
@@ -1391,7 +1389,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d203619eb3"
  },
@@ -1400,7 +1398,7 @@
   "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "0164837425"
  },
@@ -1409,7 +1407,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "af73c2c491"
  },
@@ -1418,7 +1416,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2a822d297c"
  },
@@ -1427,7 +1425,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "41a345337c"
  },
@@ -1436,16 +1434,16 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "fb95ef946d"
  },
  "qnity": {
   "alerted": false,
-  "count": 7,
+  "count": 10,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ce0f610f11"
  },
@@ -1454,7 +1452,7 @@
   "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "a8973f7d6e"
  },
@@ -1463,7 +1461,7 @@
   "count": 17,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "68ff9bbbb2"
  },
@@ -1472,7 +1470,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ebb9070ab2"
  },
@@ -1481,7 +1479,7 @@
   "count": 20,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "88d0749de9"
  },
@@ -1490,7 +1488,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "1d8a61ec5d"
  },
@@ -1499,7 +1497,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c924e1fd35"
  },
@@ -1508,7 +1506,7 @@
   "count": 14,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "bd4ac8e97d"
  },
@@ -1517,7 +1515,7 @@
   "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "3356e3665d"
  },
@@ -1526,7 +1524,7 @@
   "count": 21,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "04bc042b8c"
  },
@@ -1535,7 +1533,7 @@
   "count": 18,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "07f51d60e7"
  },
@@ -1544,7 +1542,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "03724dba26"
  },
@@ -1553,7 +1551,7 @@
   "count": 55,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "7f95e1096a"
  },
@@ -1562,7 +1560,7 @@
   "count": 12,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2db4f5b393"
  },
@@ -1571,7 +1569,7 @@
   "count": 25,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "6854f15a42"
  },
@@ -1580,7 +1578,7 @@
   "count": 23,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "6bbdf609ac"
  },
@@ -1589,7 +1587,7 @@
   "count": 13,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "03e445d835"
  },
@@ -1598,7 +1596,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "0598b8d7d4"
  },
@@ -1607,7 +1605,7 @@
   "count": 21,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2d851defda"
  },
@@ -1616,7 +1614,7 @@
   "count": 152,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "257251b1b2"
  },
@@ -1625,7 +1623,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "5392c24865"
  },
@@ -1634,7 +1632,7 @@
   "count": 33,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "299bc879da"
  },
@@ -1643,7 +1641,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "b407db00f8"
  },
@@ -1652,7 +1650,7 @@
   "count": 47,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ebb1306b8f"
  },
@@ -1661,7 +1659,7 @@
   "count": 26,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "43cfd06c2f"
  },
@@ -1670,16 +1668,16 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2c219495ee"
  },
  "siemens": {
   "alerted": false,
-  "count": 29,
+  "count": 32,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "9e8d5b90e1"
  },
@@ -1688,7 +1686,7 @@
   "count": 2,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "69c20c2477"
  },
@@ -1697,7 +1695,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "1b846fd040"
  },
@@ -1706,16 +1704,16 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "aab0a48073"
  },
  "simplify": {
   "alerted": false,
-  "count": 1024,
+  "count": 1011,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "6d65337311"
  },
@@ -1724,7 +1722,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "869c515d1e"
  },
@@ -1733,7 +1731,7 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "de60c7123e"
  },
@@ -1742,7 +1740,7 @@
   "count": 25,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c953be0c2d"
  },
@@ -1751,7 +1749,7 @@
   "count": 175,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c0fb98330e"
  },
@@ -1760,7 +1758,7 @@
   "count": 15,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2221c5ec72"
  },
@@ -1769,7 +1767,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "2a212c8481"
  },
@@ -1778,7 +1776,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "80aea00860"
  },
@@ -1787,7 +1785,7 @@
   "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "7db48e4fa8"
  },
@@ -1796,7 +1794,7 @@
   "count": 13,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "a2849a92e0"
  },
@@ -1805,7 +1803,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "98cae673ae"
  },
@@ -1814,7 +1812,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "cc9669b099"
  },
@@ -1823,7 +1821,7 @@
   "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "be72144c10"
  },
@@ -1832,7 +1830,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "b2915ef927"
  },
@@ -1841,7 +1839,7 @@
   "count": 35,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "95df78bd0e"
  },
@@ -1850,7 +1848,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e9d448c5fa"
  },
@@ -1859,7 +1857,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "21d68b78d2"
  },
@@ -1868,7 +1866,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "17d371a982"
  },
@@ -1877,7 +1875,7 @@
   "count": 12,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "00ba490bf6"
  },
@@ -1886,7 +1884,7 @@
   "count": 77,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "96f1416594"
  },
@@ -1895,7 +1893,7 @@
   "count": 80,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "b021605d30"
  },
@@ -1904,16 +1902,16 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ba05c34bdf"
  },
  "trane": {
   "alerted": false,
-  "count": 4,
+  "count": 11,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "8298dca4de"
  },
@@ -1922,7 +1920,7 @@
   "count": 43,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "b5d846d7f5"
  },
@@ -1931,7 +1929,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "8739a2de84"
  },
@@ -1940,7 +1938,7 @@
   "count": 35,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "723a8d0ef9"
  },
@@ -1949,7 +1947,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ee87f5d3f7"
  },
@@ -1958,7 +1956,7 @@
   "count": 20,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "22eb8330d2"
  },
@@ -1967,7 +1965,7 @@
   "count": 26,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ce52fe188f"
  },
@@ -1976,7 +1974,7 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "dc7873d2a4"
  },
@@ -1985,7 +1983,7 @@
   "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "5f8a18b80b"
  },
@@ -1994,7 +1992,7 @@
   "count": 3,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "a6ad1f5ecc"
  },
@@ -2003,7 +2001,7 @@
   "count": 5,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "3c0c62452d"
  },
@@ -2012,7 +2010,7 @@
   "count": 7,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "bc1756c86f"
  },
@@ -2021,7 +2019,7 @@
   "count": 4,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "ad5fc10d16"
  },
@@ -2030,7 +2028,7 @@
   "count": 12,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "e98a74c029"
  },
@@ -2039,7 +2037,7 @@
   "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "118250cf81"
  },
@@ -2048,7 +2046,7 @@
   "count": 22,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "80a848a801"
  },
@@ -2057,7 +2055,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d240b18bab"
  },
@@ -2066,7 +2064,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "de9d5c4da2"
  },
@@ -2075,7 +2073,7 @@
   "count": 0,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "61233e0f4b"
  },
@@ -2084,7 +2082,7 @@
   "count": 6,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "d5ed405d4e"
  },
@@ -2093,7 +2091,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "668b9cfcc6"
  },
@@ -2102,7 +2100,7 @@
   "count": 1,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "b1f52f024b"
  },
@@ -2111,7 +2109,7 @@
   "count": 9,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "46bfcec850"
  },
@@ -2120,7 +2118,7 @@
   "count": 19,
   "error": "",
   "fails": 0,
-  "last_ok": "2027-01-01",
+  "last_ok": "2027-01-02",
   "ok": true,
   "sig": "c3959e8160"
  }
